@@ -1,0 +1,5546 @@
+{
+ "title": "Kunst, Bücher und Filme",
+ "source": "Wikidata (CC0)",
+ "facts": [
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Mona Lisa malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Mona Lisa ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q12418",
+   "fame": 147
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Mona Lisa ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Mona Lisa ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q12418",
+   "fame": 147
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Sternennacht malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Sternennacht ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q45585",
+   "fame": 77
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Sternennacht ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Sternennacht ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q45585",
+   "fame": 77
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Mädchen mit dem Perlenohrring malte Jan *Vermeer .",
+   "questions": [
+    "Wer malte das Gemälde Das Mädchen mit dem Perlenohrring ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q185372",
+   "fame": 72
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Mädchen mit dem Perlenohrring ist von Jan *Vermeer .",
+   "questions": [
+    "Von wem ist das Gemälde Das Mädchen mit dem Perlenohrring ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q185372",
+   "fame": 72
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Freiheit führt das Volk malte Eugène *Delacroix .",
+   "questions": [
+    "Wer malte das Gemälde Die Freiheit führt das Volk ?"
+   ],
+   "answer": "Delacroix",
+   "wikidata": "Q29530",
+   "fame": 67
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Freiheit führt das Volk ist von Eugène *Delacroix .",
+   "questions": [
+    "Von wem ist das Gemälde Die Freiheit führt das Volk ?"
+   ],
+   "answer": "Delacroix",
+   "wikidata": "Q29530",
+   "fame": 67
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Nachtwache malte Rembrandt van *Rijn .",
+   "questions": [
+    "Wer malte das Gemälde Die Nachtwache ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q219831",
+   "fame": 59
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Nachtwache ist von Rembrandt van *Rijn .",
+   "questions": [
+    "Von wem ist das Gemälde Die Nachtwache ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q219831",
+   "fame": 59
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Las Meninas malte Diego *Velázquez .",
+   "questions": [
+    "Wer malte das Gemälde Las Meninas ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q208758",
+   "fame": 57
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Las Meninas ist von Diego *Velázquez .",
+   "questions": [
+    "Von wem ist das Gemälde Las Meninas ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q208758",
+   "fame": 57
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Kartoffelesser malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Die Kartoffelesser ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q154469",
+   "fame": 54
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Kartoffelesser ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Die Kartoffelesser ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q154469",
+   "fame": 54
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Tod des Sokrates malte Jacques-Louis *David .",
+   "questions": [
+    "Wer malte das Gemälde Der Tod des Sokrates ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q1752990",
+   "fame": 52
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Tod des Sokrates ist von Jacques-Louis *David .",
+   "questions": [
+    "Von wem ist das Gemälde Der Tod des Sokrates ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q1752990",
+   "fame": 52
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Ursprung der Welt malte Gustave *Courbet .",
+   "questions": [
+    "Wer malte das Gemälde Der Ursprung der Welt ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q334138",
+   "fame": 51
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Ursprung der Welt ist von Gustave *Courbet .",
+   "questions": [
+    "Von wem ist das Gemälde Der Ursprung der Welt ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q334138",
+   "fame": 51
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Kuss malte Gustav *Klimt .",
+   "questions": [
+    "Wer malte das Gemälde Der Kuss ?"
+   ],
+   "answer": "Klimt",
+   "wikidata": "Q698487",
+   "fame": 51
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Kuss ist von Gustav *Klimt .",
+   "questions": [
+    "Von wem ist das Gemälde Der Kuss ?"
+   ],
+   "answer": "Klimt",
+   "wikidata": "Q698487",
+   "fame": 51
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Salvator Mundi malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Salvator Mundi ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1892745",
+   "fame": 50
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Salvator Mundi ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Salvator Mundi ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1892745",
+   "fame": 50
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Dame mit dem Hermelin malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Dame mit dem Hermelin ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q474338",
+   "fame": 50
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Dame mit dem Hermelin ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Dame mit dem Hermelin ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q474338",
+   "fame": 50
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Garten der Lüste malte Hieronymus *Bosch .",
+   "questions": [
+    "Wer malte das Gemälde Der Garten der Lüste ?"
+   ],
+   "answer": "Bosch",
+   "wikidata": "Q321303",
+   "fame": 49
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Garten der Lüste ist von Hieronymus *Bosch .",
+   "questions": [
+    "Von wem ist das Gemälde Der Garten der Lüste ?"
+   ],
+   "answer": "Bosch",
+   "wikidata": "Q321303",
+   "fame": 49
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Beständigkeit der Erinnerung malte Salvador *Dalí .",
+   "questions": [
+    "Wer malte das Gemälde Die Beständigkeit der Erinnerung ?"
+   ],
+   "answer": "Dalí",
+   "wikidata": "Q25729",
+   "fame": 48
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Beständigkeit der Erinnerung ist von Salvador *Dalí .",
+   "questions": [
+    "Von wem ist das Gemälde Die Beständigkeit der Erinnerung ?"
+   ],
+   "answer": "Dalí",
+   "wikidata": "Q25729",
+   "fame": 48
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Wanderer über dem Nebelmeer malte Caspar David *Friedrich .",
+   "questions": [
+    "Wer malte das Gemälde Wanderer über dem Nebelmeer ?"
+   ],
+   "answer": "Friedrich",
+   "wikidata": "Q311243",
+   "fame": 48
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Wanderer über dem Nebelmeer ist von Caspar David *Friedrich .",
+   "questions": [
+    "Von wem ist das Gemälde Wanderer über dem Nebelmeer ?"
+   ],
+   "answer": "Friedrich",
+   "wikidata": "Q311243",
+   "fame": 48
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Floß der Medusa malte Théodore *Géricault .",
+   "questions": [
+    "Wer malte das Gemälde Das Floß der Medusa ?"
+   ],
+   "answer": "Géricault",
+   "wikidata": "Q212616",
+   "fame": 47
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Floß der Medusa ist von Théodore *Géricault .",
+   "questions": [
+    "Von wem ist das Gemälde Das Floß der Medusa ?"
+   ],
+   "answer": "Géricault",
+   "wikidata": "Q212616",
+   "fame": 47
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Erschießung der Aufständischen malte Francisco de *Goya .",
+   "questions": [
+    "Wer malte das Gemälde Die Erschießung der Aufständischen ?"
+   ],
+   "answer": "Goya",
+   "wikidata": "Q1091086",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Erschießung der Aufständischen ist von Francisco de *Goya .",
+   "questions": [
+    "Von wem ist das Gemälde Die Erschießung der Aufständischen ?"
+   ],
+   "answer": "Goya",
+   "wikidata": "Q1091086",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Frühstück im Grünen malte Édouard *Manet .",
+   "questions": [
+    "Wer malte das Gemälde Das Frühstück im Grünen ?"
+   ],
+   "answer": "Manet",
+   "wikidata": "Q152509",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Frühstück im Grünen ist von Édouard *Manet .",
+   "questions": [
+    "Von wem ist das Gemälde Das Frühstück im Grünen ?"
+   ],
+   "answer": "Manet",
+   "wikidata": "Q152509",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die nackte Maja malte Francisco de *Goya .",
+   "questions": [
+    "Wer malte das Gemälde Die nackte Maja ?"
+   ],
+   "answer": "Goya",
+   "wikidata": "Q152867",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die nackte Maja ist von Francisco de *Goya .",
+   "questions": [
+    "Von wem ist das Gemälde Die nackte Maja ?"
+   ],
+   "answer": "Goya",
+   "wikidata": "Q152867",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde American Gothic malte Grant *Wood .",
+   "questions": [
+    "Wer malte das Gemälde American Gothic ?"
+   ],
+   "answer": "Wood",
+   "wikidata": "Q464782",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde American Gothic ist von Grant *Wood .",
+   "questions": [
+    "Von wem ist das Gemälde American Gothic ?"
+   ],
+   "answer": "Wood",
+   "wikidata": "Q464782",
+   "fame": 45
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Dienstmagd mit Milchkrug malte Jan *Vermeer .",
+   "questions": [
+    "Wer malte das Gemälde Dienstmagd mit Milchkrug ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q167605",
+   "fame": 44
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Dienstmagd mit Milchkrug ist von Jan *Vermeer .",
+   "questions": [
+    "Von wem ist das Gemälde Dienstmagd mit Milchkrug ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q167605",
+   "fame": 44
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Arnolfini-Porträt malte Jan van *Eyck .",
+   "questions": [
+    "Wer malte das Gemälde Arnolfini-Porträt ?"
+   ],
+   "answer": "Eyck",
+   "wikidata": "Q220859",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Arnolfini-Porträt ist von Jan van *Eyck .",
+   "questions": [
+    "Von wem ist das Gemälde Arnolfini-Porträt ?"
+   ],
+   "answer": "Eyck",
+   "wikidata": "Q220859",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Schwertlilien malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Schwertlilien ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q2282256",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Schwertlilien ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Schwertlilien ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q2282256",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Krähen über Weizenfeld malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Krähen über Weizenfeld ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q634122",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Krähen über Weizenfeld ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Krähen über Weizenfeld ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q634122",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Olympia malte Édouard *Manet .",
+   "questions": [
+    "Wer malte das Gemälde Olympia ?"
+   ],
+   "answer": "Manet",
+   "wikidata": "Q737062",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Olympia ist von Édouard *Manet .",
+   "questions": [
+    "Von wem ist das Gemälde Olympia ?"
+   ],
+   "answer": "Manet",
+   "wikidata": "Q737062",
+   "fame": 43
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Schwur der Horatier malte Jacques-Louis *David .",
+   "questions": [
+    "Wer malte das Gemälde Der Schwur der Horatier ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q476458",
+   "fame": 42
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Schwur der Horatier ist von Jacques-Louis *David .",
+   "questions": [
+    "Von wem ist das Gemälde Der Schwur der Horatier ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q476458",
+   "fame": 42
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Primavera malte Sandro *Botticelli .",
+   "questions": [
+    "Wer malte das Gemälde Primavera ?"
+   ],
+   "answer": "Botticelli",
+   "wikidata": "Q549847",
+   "fame": 42
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Primavera ist von Sandro *Botticelli .",
+   "questions": [
+    "Von wem ist das Gemälde Primavera ?"
+   ],
+   "answer": "Botticelli",
+   "wikidata": "Q549847",
+   "fame": 42
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Caféterrasse am Abend malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Caféterrasse am Abend ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q1025704",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Caféterrasse am Abend ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Caféterrasse am Abend ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q1025704",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Ansicht von Delft malte Jan *Vermeer .",
+   "questions": [
+    "Wer malte das Gemälde Ansicht von Delft ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q523974",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Ansicht von Delft ist von Jan *Vermeer .",
+   "questions": [
+    "Von wem ist das Gemälde Ansicht von Delft ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q523974",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Tod des Marat malte Jacques-Louis *David .",
+   "questions": [
+    "Wer malte das Gemälde Der Tod des Marat ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q636537",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Tod des Marat ist von Jacques-Louis *David .",
+   "questions": [
+    "Von wem ist das Gemälde Der Tod des Marat ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q636537",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Venus von Urbino malte *Tizian .",
+   "questions": [
+    "Wer malte das Gemälde Venus von Urbino ?"
+   ],
+   "answer": "Tizian",
+   "wikidata": "Q727875",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Venus von Urbino ist von *Tizian .",
+   "questions": [
+    "Von wem ist das Gemälde Venus von Urbino ?"
+   ],
+   "answer": "Tizian",
+   "wikidata": "Q727875",
+   "fame": 40
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Bar in den Folies-Bergère malte Édouard *Manet .",
+   "questions": [
+    "Wer malte das Gemälde Bar in den Folies-Bergère ?"
+   ],
+   "answer": "Manet",
+   "wikidata": "Q1245354",
+   "fame": 39
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Bar in den Folies-Bergère ist von Édouard *Manet .",
+   "questions": [
+    "Von wem ist das Gemälde Bar in den Folies-Bergère ?"
+   ],
+   "answer": "Manet",
+   "wikidata": "Q1245354",
+   "fame": 39
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Anna Selbdritt malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Anna Selbdritt ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q563727",
+   "fame": 39
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Anna Selbdritt ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Anna Selbdritt ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q563727",
+   "fame": 39
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Knabe in Blau malte Thomas *Gainsborough .",
+   "questions": [
+    "Wer malte das Gemälde Knabe in Blau ?"
+   ],
+   "answer": "Gainsborough",
+   "wikidata": "Q604761",
+   "fame": 39
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Knabe in Blau ist von Thomas *Gainsborough .",
+   "questions": [
+    "Von wem ist das Gemälde Knabe in Blau ?"
+   ],
+   "answer": "Gainsborough",
+   "wikidata": "Q604761",
+   "fame": 39
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Übergabe von Breda malte Diego *Velázquez .",
+   "questions": [
+    "Wer malte das Gemälde Die Übergabe von Breda ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q1133420",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Übergabe von Breda ist von Diego *Velázquez .",
+   "questions": [
+    "Von wem ist das Gemälde Die Übergabe von Breda ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q1133420",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Madonna Benois malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Madonna Benois ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1142058",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Madonna Benois ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Madonna Benois ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1142058",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Le Sacre de Napoléon malte Jacques-Louis *David .",
+   "questions": [
+    "Wer malte das Gemälde Le Sacre de Napoléon ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q1231009",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Le Sacre de Napoléon ist von Jacques-Louis *David .",
+   "questions": [
+    "Von wem ist das Gemälde Le Sacre de Napoléon ?"
+   ],
+   "answer": "David",
+   "wikidata": "Q1231009",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Sixtinische Madonna malte *Raffael .",
+   "questions": [
+    "Wer malte das Gemälde Sixtinische Madonna ?"
+   ],
+   "answer": "Raffael",
+   "wikidata": "Q328079",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Sixtinische Madonna ist von *Raffael .",
+   "questions": [
+    "Von wem ist das Gemälde Sixtinische Madonna ?"
+   ],
+   "answer": "Raffael",
+   "wikidata": "Q328079",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Nachtcafé malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Das Nachtcafé ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q674846",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Nachtcafé ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Das Nachtcafé ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q674846",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Nighthawks malte Edward *Hopper .",
+   "questions": [
+    "Wer malte das Gemälde Nighthawks ?"
+   ],
+   "answer": "Hopper",
+   "wikidata": "Q83872",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Nighthawks ist von Edward *Hopper .",
+   "questions": [
+    "Von wem ist das Gemälde Nighthawks ?"
+   ],
+   "answer": "Hopper",
+   "wikidata": "Q83872",
+   "fame": 38
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die neunte Welle malte Iwan Konstantinowitsch *Aiwasowski .",
+   "questions": [
+    "Wer malte das Gemälde Die neunte Welle ?"
+   ],
+   "answer": "Aiwasowski",
+   "wikidata": "Q1070896",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die neunte Welle ist von Iwan Konstantinowitsch *Aiwasowski .",
+   "questions": [
+    "Von wem ist das Gemälde Die neunte Welle ?"
+   ],
+   "answer": "Aiwasowski",
+   "wikidata": "Q1070896",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Saturn verschlingt seinen Sohn malte Francisco de *Goya .",
+   "questions": [
+    "Wer malte das Gemälde Saturn verschlingt seinen Sohn ?"
+   ],
+   "answer": "Goya",
+   "wikidata": "Q1150997",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Saturn verschlingt seinen Sohn ist von Francisco de *Goya .",
+   "questions": [
+    "Von wem ist das Gemälde Saturn verschlingt seinen Sohn ?"
+   ],
+   "answer": "Goya",
+   "wikidata": "Q1150997",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Schwarze Quadrat malte Kasimir Sewerinowitsch *Malewitsch .",
+   "questions": [
+    "Wer malte das Gemälde Das Schwarze Quadrat ?"
+   ],
+   "answer": "Malewitsch",
+   "wikidata": "Q1170315",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Schwarze Quadrat ist von Kasimir Sewerinowitsch *Malewitsch .",
+   "questions": [
+    "Von wem ist das Gemälde Das Schwarze Quadrat ?"
+   ],
+   "answer": "Malewitsch",
+   "wikidata": "Q1170315",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Kirche von Auvers malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Die Kirche von Auvers ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q1213917",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Kirche von Auvers ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Die Kirche von Auvers ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q1213917",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Roter Weinberg malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Roter Weinberg ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q1926628",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Roter Weinberg ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Roter Weinberg ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q1926628",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das gelbe Haus malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Das gelbe Haus ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q2200610",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das gelbe Haus ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Das gelbe Haus ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q2200610",
+   "fame": 37
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Wolgatreidler malte Ilja Jefimowitsch *Repin .",
+   "questions": [
+    "Wer malte das Gemälde Die Wolgatreidler ?"
+   ],
+   "answer": "Repin",
+   "wikidata": "Q175628",
+   "fame": 36
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Wolgatreidler ist von Ilja Jefimowitsch *Repin .",
+   "questions": [
+    "Von wem ist das Gemälde Die Wolgatreidler ?"
+   ],
+   "answer": "Repin",
+   "wikidata": "Q175628",
+   "fame": 36
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Adele Bloch-Bauer I malte Gustav *Klimt .",
+   "questions": [
+    "Wer malte das Gemälde Adele Bloch-Bauer I ?"
+   ],
+   "answer": "Klimt",
+   "wikidata": "Q354396",
+   "fame": 36
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Adele Bloch-Bauer I ist von Gustav *Klimt .",
+   "questions": [
+    "Von wem ist das Gemälde Adele Bloch-Bauer I ?"
+   ],
+   "answer": "Klimt",
+   "wikidata": "Q354396",
+   "fame": 36
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Porträt einer Dame malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Porträt einer Dame ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q656434",
+   "fame": 36
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Porträt einer Dame ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Porträt einer Dame ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q656434",
+   "fame": 36
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Johannes der Täufer malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Johannes der Täufer ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q783215",
+   "fame": 35
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Johannes der Täufer ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Johannes der Täufer ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q783215",
+   "fame": 35
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Gewitter malte *Giorgione .",
+   "questions": [
+    "Wer malte das Gemälde Das Gewitter ?"
+   ],
+   "answer": "Giorgione",
+   "wikidata": "Q930137",
+   "fame": 35
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Gewitter ist von *Giorgione .",
+   "questions": [
+    "Von wem ist das Gemälde Das Gewitter ?"
+   ],
+   "answer": "Giorgione",
+   "wikidata": "Q930137",
+   "fame": 35
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Anbetung der Könige malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Anbetung der Könige ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1638622",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Anbetung der Könige ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Anbetung der Könige ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1638622",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die große Odaliske malte Jean-Auguste-Dominique *Ingres .",
+   "questions": [
+    "Wer malte das Gemälde Die große Odaliske ?"
+   ],
+   "answer": "Ingres",
+   "wikidata": "Q1978815",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die große Odaliske ist von Jean-Auguste-Dominique *Ingres .",
+   "questions": [
+    "Von wem ist das Gemälde Die große Odaliske ?"
+   ],
+   "answer": "Ingres",
+   "wikidata": "Q1978815",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Schaukel malte Jean-Honoré *Fragonard .",
+   "questions": [
+    "Wer malte das Gemälde Die Schaukel ?"
+   ],
+   "answer": "Fragonard",
+   "wikidata": "Q2629559",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Schaukel ist von Jean-Honoré *Fragonard .",
+   "questions": [
+    "Von wem ist das Gemälde Die Schaukel ?"
+   ],
+   "answer": "Fragonard",
+   "wikidata": "Q2629559",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Ein Begräbnis in Ornans malte Gustave *Courbet .",
+   "questions": [
+    "Wer malte das Gemälde Ein Begräbnis in Ornans ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q540488",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Ein Begräbnis in Ornans ist von Gustave *Courbet .",
+   "questions": [
+    "Von wem ist das Gemälde Ein Begräbnis in Ornans ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q540488",
+   "fame": 34
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Ophelia malte John Everett *Millais .",
+   "questions": [
+    "Wer malte das Gemälde Ophelia ?"
+   ],
+   "answer": "Millais",
+   "wikidata": "Q1065493",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Ophelia ist von John Everett *Millais .",
+   "questions": [
+    "Von wem ist das Gemälde Ophelia ?"
+   ],
+   "answer": "Millais",
+   "wikidata": "Q1065493",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Le Sommeil malte Gustave *Courbet .",
+   "questions": [
+    "Wer malte das Gemälde Le Sommeil ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q326503",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Le Sommeil ist von Gustave *Courbet .",
+   "questions": [
+    "Von wem ist das Gemälde Le Sommeil ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q326503",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Astronom malte Jan *Vermeer .",
+   "questions": [
+    "Wer malte das Gemälde Der Astronom ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q544315",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Astronom ist von Jan *Vermeer .",
+   "questions": [
+    "Von wem ist das Gemälde Der Astronom ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q544315",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Malkunst malte Jan *Vermeer .",
+   "questions": [
+    "Wer malte das Gemälde Die Malkunst ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q588695",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Malkunst ist von Jan *Vermeer .",
+   "questions": [
+    "Von wem ist das Gemälde Die Malkunst ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q588695",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Judenbraut malte Rembrandt van *Rijn .",
+   "questions": [
+    "Wer malte das Gemälde Die Judenbraut ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q766782",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Judenbraut ist von Rembrandt van *Rijn .",
+   "questions": [
+    "Von wem ist das Gemälde Die Judenbraut ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q766782",
+   "fame": 33
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde La trahison des images malte René *Magritte .",
+   "questions": [
+    "Wer malte das Gemälde La trahison des images ?"
+   ],
+   "answer": "Magritte",
+   "wikidata": "Q1061035",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde La trahison des images ist von René *Magritte .",
+   "questions": [
+    "Von wem ist das Gemälde La trahison des images ?"
+   ],
+   "answer": "Magritte",
+   "wikidata": "Q1061035",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Sturm auf dem See Genesareth malte Rembrandt van *Rijn .",
+   "questions": [
+    "Wer malte das Gemälde Der Sturm auf dem See Genesareth ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q2246489",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Sturm auf dem See Genesareth ist von Rembrandt van *Rijn .",
+   "questions": [
+    "Von wem ist das Gemälde Der Sturm auf dem See Genesareth ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q2246489",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der gelbe Christus malte Paul *Gauguin .",
+   "questions": [
+    "Wer malte das Gemälde Der gelbe Christus ?"
+   ],
+   "answer": "Gauguin",
+   "wikidata": "Q500951",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der gelbe Christus ist von Paul *Gauguin .",
+   "questions": [
+    "Von wem ist das Gemälde Der gelbe Christus ?"
+   ],
+   "answer": "Gauguin",
+   "wikidata": "Q500951",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Beweinung Christi malte Andrea *Mantegna .",
+   "questions": [
+    "Wer malte das Gemälde Beweinung Christi ?"
+   ],
+   "answer": "Mantegna",
+   "wikidata": "Q546297",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Beweinung Christi ist von Andrea *Mantegna .",
+   "questions": [
+    "Von wem ist das Gemälde Beweinung Christi ?"
+   ],
+   "answer": "Mantegna",
+   "wikidata": "Q546297",
+   "fame": 32
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Verkündigung malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Verkündigung ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1217213",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Verkündigung ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Verkündigung ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1217213",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Tondo Doni malte *Michelangelo .",
+   "questions": [
+    "Wer malte das Gemälde Tondo Doni ?"
+   ],
+   "answer": "Michelangelo",
+   "wikidata": "Q1473546",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Tondo Doni ist von *Michelangelo .",
+   "questions": [
+    "Von wem ist das Gemälde Tondo Doni ?"
+   ],
+   "answer": "Michelangelo",
+   "wikidata": "Q1473546",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Sonnenuntergang bei Montmajour malte Vincent van *Gogh .",
+   "questions": [
+    "Wer malte das Gemälde Sonnenuntergang bei Montmajour ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q14866847",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Sonnenuntergang bei Montmajour ist von Vincent van *Gogh .",
+   "questions": [
+    "Von wem ist das Gemälde Sonnenuntergang bei Montmajour ?"
+   ],
+   "answer": "Gogh",
+   "wikidata": "Q14866847",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde La Fornarina malte *Raffael .",
+   "questions": [
+    "Wer malte das Gemälde La Fornarina ?"
+   ],
+   "answer": "Raffael",
+   "wikidata": "Q153441",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde La Fornarina ist von *Raffael .",
+   "questions": [
+    "Von wem ist das Gemälde La Fornarina ?"
+   ],
+   "answer": "Raffael",
+   "wikidata": "Q153441",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Venus vor dem Spiegel malte Diego *Velázquez .",
+   "questions": [
+    "Wer malte das Gemälde Venus vor dem Spiegel ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q275349",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Venus vor dem Spiegel ist von Diego *Velázquez .",
+   "questions": [
+    "Von wem ist das Gemälde Venus vor dem Spiegel ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q275349",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Nafea faa ipoipo malte Paul *Gauguin .",
+   "questions": [
+    "Wer malte das Gemälde Nafea faa ipoipo ?"
+   ],
+   "answer": "Gauguin",
+   "wikidata": "Q3869871",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Nafea faa ipoipo ist von Paul *Gauguin .",
+   "questions": [
+    "Von wem ist das Gemälde Nafea faa ipoipo ?"
+   ],
+   "answer": "Gauguin",
+   "wikidata": "Q3869871",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Straße in Delft malte Jan *Vermeer .",
+   "questions": [
+    "Wer malte das Gemälde Straße in Delft ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q586035",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Straße in Delft ist von Jan *Vermeer .",
+   "questions": [
+    "Von wem ist das Gemälde Straße in Delft ?"
+   ],
+   "answer": "Vermeer",
+   "wikidata": "Q586035",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Madonna mit der Nelke malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Madonna mit der Nelke ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q698015",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Madonna mit der Nelke ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Madonna mit der Nelke ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q698015",
+   "fame": 31
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Tod des Sardanapal malte Eugène *Delacroix .",
+   "questions": [
+    "Wer malte das Gemälde Der Tod des Sardanapal ?"
+   ],
+   "answer": "Delacroix",
+   "wikidata": "Q1133821",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Tod des Sardanapal ist von Eugène *Delacroix .",
+   "questions": [
+    "Von wem ist das Gemälde Der Tod des Sardanapal ?"
+   ],
+   "answer": "Delacroix",
+   "wikidata": "Q1133821",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Atelier des Künstlers malte Gustave *Courbet .",
+   "questions": [
+    "Wer malte das Gemälde Das Atelier des Künstlers ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q1167178",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Atelier des Künstlers ist von Gustave *Courbet .",
+   "questions": [
+    "Von wem ist das Gemälde Das Atelier des Künstlers ?"
+   ],
+   "answer": "Courbet",
+   "wikidata": "Q1167178",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Frühstück der Ruderer malte Pierre-Auguste *Renoir .",
+   "questions": [
+    "Wer malte das Gemälde Das Frühstück der Ruderer ?"
+   ],
+   "answer": "Renoir",
+   "wikidata": "Q1167907",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Das Frühstück der Ruderer ist von Pierre-Auguste *Renoir .",
+   "questions": [
+    "Von wem ist das Gemälde Das Frühstück der Ruderer ?"
+   ],
+   "answer": "Renoir",
+   "wikidata": "Q1167907",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Absinth malte Edgar *Degas .",
+   "questions": [
+    "Wer malte das Gemälde Der Absinth ?"
+   ],
+   "answer": "Degas",
+   "wikidata": "Q1239950",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der Absinth ist von Edgar *Degas .",
+   "questions": [
+    "Von wem ist das Gemälde Der Absinth ?"
+   ],
+   "answer": "Degas",
+   "wikidata": "Q1239950",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Madonna Litta malte Leonardo da *Vinci .",
+   "questions": [
+    "Wer malte das Gemälde Madonna Litta ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1327676",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Madonna Litta ist von Leonardo da *Vinci .",
+   "questions": [
+    "Von wem ist das Gemälde Madonna Litta ?"
+   ],
+   "answer": "Vinci",
+   "wikidata": "Q1327676",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde The Hay Wain malte John *Constable .",
+   "questions": [
+    "Wer malte das Gemälde The Hay Wain ?"
+   ],
+   "answer": "Constable",
+   "wikidata": "Q2366825",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde The Hay Wain ist von John *Constable .",
+   "questions": [
+    "Von wem ist das Gemälde The Hay Wain ?"
+   ],
+   "answer": "Constable",
+   "wikidata": "Q2366825",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Enthauptung Johannes des Täufers malte Michelangelo Merisi da *Caravaggio .",
+   "questions": [
+    "Wer malte das Gemälde Die Enthauptung Johannes des Täufers ?"
+   ],
+   "answer": "Caravaggio",
+   "wikidata": "Q2727560",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Enthauptung Johannes des Täufers ist von Michelangelo Merisi da *Caravaggio .",
+   "questions": [
+    "Von wem ist das Gemälde Die Enthauptung Johannes des Täufers ?"
+   ],
+   "answer": "Caravaggio",
+   "wikidata": "Q2727560",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der verwundete Engel malte Hugo *Simberg .",
+   "questions": [
+    "Wer malte das Gemälde Der verwundete Engel ?"
+   ],
+   "answer": "Simberg",
+   "wikidata": "Q471289",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Der verwundete Engel ist von Hugo *Simberg .",
+   "questions": [
+    "Von wem ist das Gemälde Der verwundete Engel ?"
+   ],
+   "answer": "Simberg",
+   "wikidata": "Q471289",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Rückkehr des verlorenen Sohnes malte Rembrandt van *Rijn .",
+   "questions": [
+    "Wer malte das Gemälde Die Rückkehr des verlorenen Sohnes ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q512755",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Rückkehr des verlorenen Sohnes ist von Rembrandt van *Rijn .",
+   "questions": [
+    "Von wem ist das Gemälde Die Rückkehr des verlorenen Sohnes ?"
+   ],
+   "answer": "Rijn",
+   "wikidata": "Q512755",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Spinnerinnen malte Diego *Velázquez .",
+   "questions": [
+    "Wer malte das Gemälde Die Spinnerinnen ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q984058",
+   "fame": 30
+  },
+  {
+   "topic": "painting_artist",
+   "sentence": "Das Gemälde Die Spinnerinnen ist von Diego *Velázquez .",
+   "questions": [
+    "Von wem ist das Gemälde Die Spinnerinnen ?"
+   ],
+   "answer": "Velázquez",
+   "wikidata": "Q984058",
+   "fame": 30
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Ilias schrieb *Homer .",
+   "questions": [
+    "Wer schrieb das Buch Ilias ?"
+   ],
+   "answer": "Homer",
+   "wikidata": "Q8275",
+   "fame": 184
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Ilias ist von *Homer .",
+   "questions": [
+    "Von wem ist das Buch Ilias ?"
+   ],
+   "answer": "Homer",
+   "wikidata": "Q8275",
+   "fame": 184
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Mahabharata schrieb *Vyasa .",
+   "questions": [
+    "Wer schrieb das Buch Mahabharata ?"
+   ],
+   "answer": "Vyasa",
+   "wikidata": "Q8276",
+   "fame": 171
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Mahabharata ist von *Vyasa .",
+   "questions": [
+    "Von wem ist das Buch Mahabharata ?"
+   ],
+   "answer": "Vyasa",
+   "wikidata": "Q8276",
+   "fame": 171
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Odyssee schrieb *Homer .",
+   "questions": [
+    "Wer schrieb das Buch Odyssee ?"
+   ],
+   "answer": "Homer",
+   "wikidata": "Q35160",
+   "fame": 160
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Odyssee ist von *Homer .",
+   "questions": [
+    "Von wem ist das Buch Odyssee ?"
+   ],
+   "answer": "Homer",
+   "wikidata": "Q35160",
+   "fame": 160
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Markusevangelium schrieb *Markus .",
+   "questions": [
+    "Wer schrieb das Buch Markusevangelium ?"
+   ],
+   "answer": "Markus",
+   "wikidata": "Q107388",
+   "fame": 156
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Markusevangelium ist von *Markus .",
+   "questions": [
+    "Von wem ist das Buch Markusevangelium ?"
+   ],
+   "answer": "Markus",
+   "wikidata": "Q107388",
+   "fame": 156
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der kleine Prinz schrieb Antoine de *Saint-Exupéry .",
+   "questions": [
+    "Wer schrieb das Buch Der kleine Prinz ?"
+   ],
+   "answer": "Saint-Exupéry",
+   "wikidata": "Q25338",
+   "fame": 152
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der kleine Prinz ist von Antoine de *Saint-Exupéry .",
+   "questions": [
+    "Von wem ist das Buch Der kleine Prinz ?"
+   ],
+   "answer": "Saint-Exupéry",
+   "wikidata": "Q25338",
+   "fame": 152
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Lukas schrieb Lukas der *Evangelist .",
+   "questions": [
+    "Wer schrieb das Buch Lukas ?"
+   ],
+   "answer": "Evangelist",
+   "wikidata": "Q39939",
+   "fame": 150
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Lukas ist von Lukas der *Evangelist .",
+   "questions": [
+    "Von wem ist das Buch Lukas ?"
+   ],
+   "answer": "Evangelist",
+   "wikidata": "Q39939",
+   "fame": 150
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Don Quijote schrieb Miguel de *Cervantes .",
+   "questions": [
+    "Wer schrieb das Buch Don Quijote ?"
+   ],
+   "answer": "Cervantes",
+   "wikidata": "Q480",
+   "fame": 147
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Don Quijote ist von Miguel de *Cervantes .",
+   "questions": [
+    "Von wem ist das Buch Don Quijote ?"
+   ],
+   "answer": "Cervantes",
+   "wikidata": "Q480",
+   "fame": 147
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Tora schrieb *Mose .",
+   "questions": [
+    "Wer schrieb das Buch Tora ?"
+   ],
+   "answer": "Mose",
+   "wikidata": "Q34990",
+   "fame": 143
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Tora ist von *Mose .",
+   "questions": [
+    "Von wem ist das Buch Tora ?"
+   ],
+   "answer": "Mose",
+   "wikidata": "Q34990",
+   "fame": 143
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Offenbarung schrieb Johannes von *Patmos .",
+   "questions": [
+    "Wer schrieb das Buch Offenbarung ?"
+   ],
+   "answer": "Patmos",
+   "wikidata": "Q42040",
+   "fame": 142
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Offenbarung ist von Johannes von *Patmos .",
+   "questions": [
+    "Von wem ist das Buch Offenbarung ?"
+   ],
+   "answer": "Patmos",
+   "wikidata": "Q42040",
+   "fame": 142
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Ramayana schrieb *Walmiki .",
+   "questions": [
+    "Wer schrieb das Buch Ramayana ?"
+   ],
+   "answer": "Walmiki",
+   "wikidata": "Q37293",
+   "fame": 138
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Ramayana ist von *Walmiki .",
+   "questions": [
+    "Von wem ist das Buch Ramayana ?"
+   ],
+   "answer": "Walmiki",
+   "wikidata": "Q37293",
+   "fame": 138
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Bhagavad Gita schrieb *Vyasa .",
+   "questions": [
+    "Wer schrieb das Buch Bhagavad Gita ?"
+   ],
+   "answer": "Vyasa",
+   "wikidata": "Q46802",
+   "fame": 134
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Bhagavad Gita ist von *Vyasa .",
+   "questions": [
+    "Von wem ist das Buch Bhagavad Gita ?"
+   ],
+   "answer": "Vyasa",
+   "wikidata": "Q46802",
+   "fame": 134
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Göttliche Komödie schrieb Dante *Alighieri .",
+   "questions": [
+    "Wer schrieb das Buch Göttliche Komödie ?"
+   ],
+   "answer": "Alighieri",
+   "wikidata": "Q40185",
+   "fame": 132
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Göttliche Komödie ist von Dante *Alighieri .",
+   "questions": [
+    "Von wem ist das Buch Göttliche Komödie ?"
+   ],
+   "answer": "Alighieri",
+   "wikidata": "Q40185",
+   "fame": 132
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Alice im Wunderland schrieb Lewis *Carroll .",
+   "questions": [
+    "Wer schrieb das Buch Alice im Wunderland ?"
+   ],
+   "answer": "Carroll",
+   "wikidata": "Q92640",
+   "fame": 125
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Alice im Wunderland ist von Lewis *Carroll .",
+   "questions": [
+    "Von wem ist das Buch Alice im Wunderland ?"
+   ],
+   "answer": "Carroll",
+   "wikidata": "Q92640",
+   "fame": 125
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Farm der Tiere schrieb George *Orwell .",
+   "questions": [
+    "Wer schrieb das Buch Farm der Tiere ?"
+   ],
+   "answer": "Orwell",
+   "wikidata": "Q1396889",
+   "fame": 124
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Farm der Tiere ist von George *Orwell .",
+   "questions": [
+    "Von wem ist das Buch Farm der Tiere ?"
+   ],
+   "answer": "Orwell",
+   "wikidata": "Q1396889",
+   "fame": 124
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Traum der Roten Kammer schrieb Cao *Xueqin .",
+   "questions": [
+    "Wer schrieb das Buch Der Traum der Roten Kammer ?"
+   ],
+   "answer": "Xueqin",
+   "wikidata": "Q8265",
+   "fame": 117
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Traum der Roten Kammer ist von Cao *Xueqin .",
+   "questions": [
+    "Von wem ist das Buch Der Traum der Roten Kammer ?"
+   ],
+   "answer": "Xueqin",
+   "wikidata": "Q8265",
+   "fame": 117
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Genji Monogatari schrieb Murasaki *Shikibu .",
+   "questions": [
+    "Wer schrieb das Buch Genji Monogatari ?"
+   ],
+   "answer": "Shikibu",
+   "wikidata": "Q8269",
+   "fame": 117
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Genji Monogatari ist von Murasaki *Shikibu .",
+   "questions": [
+    "Von wem ist das Buch Genji Monogatari ?"
+   ],
+   "answer": "Shikibu",
+   "wikidata": "Q8269",
+   "fame": 117
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Aeneis schrieb *Vergil .",
+   "questions": [
+    "Wer schrieb das Buch Aeneis ?"
+   ],
+   "answer": "Vergil",
+   "wikidata": "Q60220",
+   "fame": 116
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Aeneis ist von *Vergil .",
+   "questions": [
+    "Von wem ist das Buch Aeneis ?"
+   ],
+   "answer": "Vergil",
+   "wikidata": "Q60220",
+   "fame": 116
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Sprüche schrieb *Salomo .",
+   "questions": [
+    "Wer schrieb das Buch Sprüche ?"
+   ],
+   "answer": "Salomo",
+   "wikidata": "Q4579",
+   "fame": 115
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Sprüche ist von *Salomo .",
+   "questions": [
+    "Von wem ist das Buch Sprüche ?"
+   ],
+   "answer": "Salomo",
+   "wikidata": "Q4579",
+   "fame": 115
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Anna Karenina schrieb Lew Nikolajewitsch *Tolstoi .",
+   "questions": [
+    "Wer schrieb das Buch Anna Karenina ?"
+   ],
+   "answer": "Tolstoi",
+   "wikidata": "Q147787",
+   "fame": 109
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Anna Karenina ist von Lew Nikolajewitsch *Tolstoi .",
+   "questions": [
+    "Von wem ist das Buch Anna Karenina ?"
+   ],
+   "answer": "Tolstoi",
+   "wikidata": "Q147787",
+   "fame": 109
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Schuld und Sühne schrieb Fjodor Michailowitsch *Dostojewski .",
+   "questions": [
+    "Wer schrieb das Buch Schuld und Sühne ?"
+   ],
+   "answer": "Dostojewski",
+   "wikidata": "Q165318",
+   "fame": 109
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Schuld und Sühne ist von Fjodor Michailowitsch *Dostojewski .",
+   "questions": [
+    "Von wem ist das Buch Schuld und Sühne ?"
+   ],
+   "answer": "Dostojewski",
+   "wikidata": "Q165318",
+   "fame": 109
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die kleine Meerjungfrau schrieb Hans Christian *Andersen .",
+   "questions": [
+    "Wer schrieb das Buch Die kleine Meerjungfrau ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11859",
+   "fame": 107
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die kleine Meerjungfrau ist von Hans Christian *Andersen .",
+   "questions": [
+    "Von wem ist das Buch Die kleine Meerjungfrau ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11859",
+   "fame": 107
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Politeia schrieb *Platon .",
+   "questions": [
+    "Wer schrieb das Buch Politeia ?"
+   ],
+   "answer": "Platon",
+   "wikidata": "Q123397",
+   "fame": 104
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Politeia ist von *Platon .",
+   "questions": [
+    "Von wem ist das Buch Politeia ?"
+   ],
+   "answer": "Platon",
+   "wikidata": "Q123397",
+   "fame": 104
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Mein Kampf schrieb *Hitler .",
+   "questions": [
+    "Wer schrieb das Buch Mein Kampf ?"
+   ],
+   "answer": "Hitler",
+   "wikidata": "Q48244",
+   "fame": 104
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Mein Kampf ist von *Hitler .",
+   "questions": [
+    "Von wem ist das Buch Mein Kampf ?"
+   ],
+   "answer": "Hitler",
+   "wikidata": "Q48244",
+   "fame": 104
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Hundert Jahre Einsamkeit schrieb Gabriel García *Márquez .",
+   "questions": [
+    "Wer schrieb das Buch Hundert Jahre Einsamkeit ?"
+   ],
+   "answer": "Márquez",
+   "wikidata": "Q178869",
+   "fame": 103
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Hundert Jahre Einsamkeit ist von Gabriel García *Márquez .",
+   "questions": [
+    "Von wem ist das Buch Hundert Jahre Einsamkeit ?"
+   ],
+   "answer": "Márquez",
+   "wikidata": "Q178869",
+   "fame": 103
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Fürst schrieb Niccolò *Machiavelli .",
+   "questions": [
+    "Wer schrieb das Buch Der Fürst ?"
+   ],
+   "answer": "Machiavelli",
+   "wikidata": "Q131719",
+   "fame": 102
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Fürst ist von Niccolò *Machiavelli .",
+   "questions": [
+    "Von wem ist das Buch Der Fürst ?"
+   ],
+   "answer": "Machiavelli",
+   "wikidata": "Q131719",
+   "fame": 102
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Kamasutra schrieb Vatsyayana *Mallanaga .",
+   "questions": [
+    "Wer schrieb das Buch Kamasutra ?"
+   ],
+   "answer": "Mallanaga",
+   "wikidata": "Q47228",
+   "fame": 101
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Kamasutra ist von Vatsyayana *Mallanaga .",
+   "questions": [
+    "Von wem ist das Buch Kamasutra ?"
+   ],
+   "answer": "Mallanaga",
+   "wikidata": "Q47228",
+   "fame": 101
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Robinson Crusoe schrieb Daniel *Defoe .",
+   "questions": [
+    "Wer schrieb das Buch Robinson Crusoe ?"
+   ],
+   "answer": "Defoe",
+   "wikidata": "Q483034",
+   "fame": 101
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Robinson Crusoe ist von Daniel *Defoe .",
+   "questions": [
+    "Von wem ist das Buch Robinson Crusoe ?"
+   ],
+   "answer": "Defoe",
+   "wikidata": "Q483034",
+   "fame": 101
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Kalevala schrieb Elias *Lönnrot .",
+   "questions": [
+    "Wer schrieb das Buch Kalevala ?"
+   ],
+   "answer": "Lönnrot",
+   "wikidata": "Q130924",
+   "fame": 99
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Kalevala ist von Elias *Lönnrot .",
+   "questions": [
+    "Von wem ist das Buch Kalevala ?"
+   ],
+   "answer": "Lönnrot",
+   "wikidata": "Q130924",
+   "fame": 99
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Elenden schrieb Victor *Hugo .",
+   "questions": [
+    "Wer schrieb das Buch Die Elenden ?"
+   ],
+   "answer": "Hugo",
+   "wikidata": "Q180736",
+   "fame": 99
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Elenden ist von Victor *Hugo .",
+   "questions": [
+    "Von wem ist das Buch Die Elenden ?"
+   ],
+   "answer": "Hugo",
+   "wikidata": "Q180736",
+   "fame": 99
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Schneewittchen schrieb Brüder *Grimm .",
+   "questions": [
+    "Wer schrieb das Buch Schneewittchen ?"
+   ],
+   "answer": "Grimm",
+   "wikidata": "Q11831",
+   "fame": 97
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Schneewittchen ist von Brüder *Grimm .",
+   "questions": [
+    "Von wem ist das Buch Schneewittchen ?"
+   ],
+   "answer": "Grimm",
+   "wikidata": "Q11831",
+   "fame": 97
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Krieg und Frieden schrieb Lew Nikolajewitsch *Tolstoi .",
+   "questions": [
+    "Wer schrieb das Buch Krieg und Frieden ?"
+   ],
+   "answer": "Tolstoi",
+   "wikidata": "Q161531",
+   "fame": 97
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Krieg und Frieden ist von Lew Nikolajewitsch *Tolstoi .",
+   "questions": [
+    "Von wem ist das Buch Krieg und Frieden ?"
+   ],
+   "answer": "Tolstoi",
+   "wikidata": "Q161531",
+   "fame": 97
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Daodejing schrieb *Laozi .",
+   "questions": [
+    "Wer schrieb das Buch Daodejing ?"
+   ],
+   "answer": "Laozi",
+   "wikidata": "Q134425",
+   "fame": 96
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Daodejing ist von *Laozi .",
+   "questions": [
+    "Von wem ist das Buch Daodejing ?"
+   ],
+   "answer": "Laozi",
+   "wikidata": "Q134425",
+   "fame": 96
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Alchimist schrieb Paulo *Coelho .",
+   "questions": [
+    "Wer schrieb das Buch Der Alchimist ?"
+   ],
+   "answer": "Coelho",
+   "wikidata": "Q179021",
+   "fame": 92
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Alchimist ist von Paulo *Coelho .",
+   "questions": [
+    "Von wem ist das Buch Der Alchimist ?"
+   ],
+   "answer": "Coelho",
+   "wikidata": "Q179021",
+   "fame": 92
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Brüder Karamasow schrieb Fjodor Michailowitsch *Dostojewski .",
+   "questions": [
+    "Wer schrieb das Buch Die Brüder Karamasow ?"
+   ],
+   "answer": "Dostojewski",
+   "wikidata": "Q183157",
+   "fame": 92
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Brüder Karamasow ist von Fjodor Michailowitsch *Dostojewski .",
+   "questions": [
+    "Von wem ist das Buch Die Brüder Karamasow ?"
+   ],
+   "answer": "Dostojewski",
+   "wikidata": "Q183157",
+   "fame": 92
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der alte Mann und das Meer schrieb Ernest *Hemingway .",
+   "questions": [
+    "Wer schrieb das Buch Der alte Mann und das Meer ?"
+   ],
+   "answer": "Hemingway",
+   "wikidata": "Q26505",
+   "fame": 91
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der alte Mann und das Meer ist von Ernest *Hemingway .",
+   "questions": [
+    "Von wem ist das Buch Der alte Mann und das Meer ?"
+   ],
+   "answer": "Hemingway",
+   "wikidata": "Q26505",
+   "fame": 91
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Moby-Dick schrieb Herman *Melville .",
+   "questions": [
+    "Wer schrieb das Buch Moby-Dick ?"
+   ],
+   "answer": "Melville",
+   "wikidata": "Q174596",
+   "fame": 90
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Moby-Dick ist von Herman *Melville .",
+   "questions": [
+    "Von wem ist das Buch Moby-Dick ?"
+   ],
+   "answer": "Melville",
+   "wikidata": "Q174596",
+   "fame": 90
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das Kapital schrieb Karl *Marx .",
+   "questions": [
+    "Wer schrieb das Buch Das Kapital ?"
+   ],
+   "answer": "Marx",
+   "wikidata": "Q58784",
+   "fame": 89
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das Kapital ist von Karl *Marx .",
+   "questions": [
+    "Von wem ist das Buch Das Kapital ?"
+   ],
+   "answer": "Marx",
+   "wikidata": "Q58784",
+   "fame": 89
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Frankenstein schrieb Mary *Shelley .",
+   "questions": [
+    "Wer schrieb das Buch Frankenstein ?"
+   ],
+   "answer": "Shelley",
+   "wikidata": "Q150827",
+   "fame": 88
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Frankenstein ist von Mary *Shelley .",
+   "questions": [
+    "Von wem ist das Buch Frankenstein ?"
+   ],
+   "answer": "Shelley",
+   "wikidata": "Q150827",
+   "fame": 88
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Jesus Sirach schrieb Ben *Sira .",
+   "questions": [
+    "Wer schrieb das Buch Jesus Sirach ?"
+   ],
+   "answer": "Sira",
+   "wikidata": "Q155980",
+   "fame": 86
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Jesus Sirach ist von Ben *Sira .",
+   "questions": [
+    "Von wem ist das Buch Jesus Sirach ?"
+   ],
+   "answer": "Sira",
+   "wikidata": "Q155980",
+   "fame": 86
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Fremde schrieb Albert *Camus .",
+   "questions": [
+    "Wer schrieb das Buch Der Fremde ?"
+   ],
+   "answer": "Camus",
+   "wikidata": "Q163297",
+   "fame": 86
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Fremde ist von Albert *Camus .",
+   "questions": [
+    "Von wem ist das Buch Der Fremde ?"
+   ],
+   "answer": "Camus",
+   "wikidata": "Q163297",
+   "fame": 86
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Gullivers Reisen schrieb Jonathan *Swift .",
+   "questions": [
+    "Wer schrieb das Buch Gullivers Reisen ?"
+   ],
+   "answer": "Swift",
+   "wikidata": "Q181488",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Gullivers Reisen ist von Jonathan *Swift .",
+   "questions": [
+    "Von wem ist das Buch Gullivers Reisen ?"
+   ],
+   "answer": "Swift",
+   "wikidata": "Q181488",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Verwandlung schrieb Franz *Kafka .",
+   "questions": [
+    "Wer schrieb das Buch Die Verwandlung ?"
+   ],
+   "answer": "Kafka",
+   "wikidata": "Q184222",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Verwandlung ist von Franz *Kafka .",
+   "questions": [
+    "Von wem ist das Buch Die Verwandlung ?"
+   ],
+   "answer": "Kafka",
+   "wikidata": "Q184222",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Schatzinsel schrieb Robert Louis *Stevenson .",
+   "questions": [
+    "Wer schrieb das Buch Die Schatzinsel ?"
+   ],
+   "answer": "Stevenson",
+   "wikidata": "Q185118",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Schatzinsel ist von Robert Louis *Stevenson .",
+   "questions": [
+    "Von wem ist das Buch Die Schatzinsel ?"
+   ],
+   "answer": "Stevenson",
+   "wikidata": "Q185118",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Faust schrieb Johann Wolfgang von *Goethe .",
+   "questions": [
+    "Wer schrieb das Buch Faust ?"
+   ],
+   "answer": "Goethe",
+   "wikidata": "Q29478",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Faust ist von Johann Wolfgang von *Goethe .",
+   "questions": [
+    "Von wem ist das Buch Faust ?"
+   ],
+   "answer": "Goethe",
+   "wikidata": "Q29478",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Abenteuer des Pinocchio schrieb Carlo *Collodi .",
+   "questions": [
+    "Wer schrieb das Buch Die Abenteuer des Pinocchio ?"
+   ],
+   "answer": "Collodi",
+   "wikidata": "Q8065468",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Abenteuer des Pinocchio ist von Carlo *Collodi .",
+   "questions": [
+    "Von wem ist das Buch Die Abenteuer des Pinocchio ?"
+   ],
+   "answer": "Collodi",
+   "wikidata": "Q8065468",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Sakrileg schrieb Dan *Brown .",
+   "questions": [
+    "Wer schrieb das Buch Sakrileg ?"
+   ],
+   "answer": "Brown",
+   "wikidata": "Q81689",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Sakrileg ist von Dan *Brown .",
+   "questions": [
+    "Von wem ist das Buch Sakrileg ?"
+   ],
+   "answer": "Brown",
+   "wikidata": "Q81689",
+   "fame": 85
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Ulysses schrieb James *Joyce .",
+   "questions": [
+    "Wer schrieb das Buch Ulysses ?"
+   ],
+   "answer": "Joyce",
+   "wikidata": "Q6511",
+   "fame": 84
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Ulysses ist von James *Joyce .",
+   "questions": [
+    "Von wem ist das Buch Ulysses ?"
+   ],
+   "answer": "Joyce",
+   "wikidata": "Q6511",
+   "fame": 84
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Oliver Twist schrieb Charles *Dickens .",
+   "questions": [
+    "Wer schrieb das Buch Oliver Twist ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q164974",
+   "fame": 83
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Oliver Twist ist von Charles *Dickens .",
+   "questions": [
+    "Von wem ist das Buch Oliver Twist ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q164974",
+   "fame": 83
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Wilbur und Charlotte schrieb Elwyn Brooks *White .",
+   "questions": [
+    "Wer schrieb das Buch Wilbur und Charlotte ?"
+   ],
+   "answer": "White",
+   "wikidata": "Q45735",
+   "fame": 83
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Wilbur und Charlotte ist von Elwyn Brooks *White .",
+   "questions": [
+    "Von wem ist das Buch Wilbur und Charlotte ?"
+   ],
+   "answer": "White",
+   "wikidata": "Q45735",
+   "fame": 83
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das Bildnis des Dorian Gray schrieb Oscar *Wilde .",
+   "questions": [
+    "Wer schrieb das Buch Das Bildnis des Dorian Gray ?"
+   ],
+   "answer": "Wilde",
+   "wikidata": "Q82464",
+   "fame": 82
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das Bildnis des Dorian Gray ist von Oscar *Wilde .",
+   "questions": [
+    "Von wem ist das Buch Das Bildnis des Dorian Gray ?"
+   ],
+   "answer": "Wilde",
+   "wikidata": "Q82464",
+   "fame": 82
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Sturmhöhe schrieb Emily *Brontë .",
+   "questions": [
+    "Wer schrieb das Buch Sturmhöhe ?"
+   ],
+   "answer": "Brontë",
+   "wikidata": "Q202975",
+   "fame": 80
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Sturmhöhe ist von Emily *Brontë .",
+   "questions": [
+    "Von wem ist das Buch Sturmhöhe ?"
+   ],
+   "answer": "Brontë",
+   "wikidata": "Q202975",
+   "fame": 80
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das Tagebuch der Anne Frank schrieb Anne *Frank .",
+   "questions": [
+    "Wer schrieb das Buch Das Tagebuch der Anne Frank ?"
+   ],
+   "answer": "Frank",
+   "wikidata": "Q6911",
+   "fame": 80
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das Tagebuch der Anne Frank ist von Anne *Frank .",
+   "questions": [
+    "Von wem ist das Buch Das Tagebuch der Anne Frank ?"
+   ],
+   "answer": "Frank",
+   "wikidata": "Q6911",
+   "fame": 80
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Reise um die Erde in 80 Tagen schrieb Jules *Verne .",
+   "questions": [
+    "Wer schrieb das Buch Reise um die Erde in 80 Tagen ?"
+   ],
+   "answer": "Verne",
+   "wikidata": "Q1219561",
+   "fame": 79
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Reise um die Erde in 80 Tagen ist von Jules *Verne .",
+   "questions": [
+    "Von wem ist das Buch Reise um die Erde in 80 Tagen ?"
+   ],
+   "answer": "Verne",
+   "wikidata": "Q1219561",
+   "fame": 79
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Meister und Margarita schrieb Michail *Bulgakow .",
+   "questions": [
+    "Wer schrieb das Buch Der Meister und Margarita ?"
+   ],
+   "answer": "Bulgakow",
+   "wikidata": "Q188538",
+   "fame": 79
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Meister und Margarita ist von Michail *Bulgakow .",
+   "questions": [
+    "Von wem ist das Buch Der Meister und Margarita ?"
+   ],
+   "answer": "Bulgakow",
+   "wikidata": "Q188538",
+   "fame": 79
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Warten auf Godot schrieb Samuel *Beckett .",
+   "questions": [
+    "Wer schrieb das Buch Warten auf Godot ?"
+   ],
+   "answer": "Beckett",
+   "wikidata": "Q19871",
+   "fame": 79
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Warten auf Godot ist von Samuel *Beckett .",
+   "questions": [
+    "Von wem ist das Buch Warten auf Godot ?"
+   ],
+   "answer": "Beckett",
+   "wikidata": "Q19871",
+   "fame": 79
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch I Ging schrieb Fu *Xi .",
+   "questions": [
+    "Wer schrieb das Buch I Ging ?"
+   ],
+   "answer": "Xi",
+   "wikidata": "Q181937",
+   "fame": 78
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch I Ging ist von Fu *Xi .",
+   "questions": [
+    "Von wem ist das Buch I Ging ?"
+   ],
+   "answer": "Xi",
+   "wikidata": "Q181937",
+   "fame": 78
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Metamorphosen schrieb *Ovid .",
+   "questions": [
+    "Wer schrieb das Buch Metamorphosen ?"
+   ],
+   "answer": "Ovid",
+   "wikidata": "Q184742",
+   "fame": 78
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Metamorphosen ist von *Ovid .",
+   "questions": [
+    "Von wem ist das Buch Metamorphosen ?"
+   ],
+   "answer": "Ovid",
+   "wikidata": "Q184742",
+   "fame": 78
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Wüstenplanet schrieb Frank *Herbert .",
+   "questions": [
+    "Wer schrieb das Buch Der Wüstenplanet ?"
+   ],
+   "answer": "Herbert",
+   "wikidata": "Q190192",
+   "fame": 78
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Wüstenplanet ist von Frank *Herbert .",
+   "questions": [
+    "Von wem ist das Buch Der Wüstenplanet ?"
+   ],
+   "answer": "Herbert",
+   "wikidata": "Q190192",
+   "fame": 78
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Lolita schrieb Vladimir *Nabokov .",
+   "questions": [
+    "Wer schrieb das Buch Lolita ?"
+   ],
+   "answer": "Nabokov",
+   "wikidata": "Q127149",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Lolita ist von Vladimir *Nabokov .",
+   "questions": [
+    "Von wem ist das Buch Lolita ?"
+   ],
+   "answer": "Nabokov",
+   "wikidata": "Q127149",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Glöckner von Notre-Dame schrieb Victor *Hugo .",
+   "questions": [
+    "Wer schrieb das Buch Der Glöckner von Notre-Dame ?"
+   ],
+   "answer": "Hugo",
+   "wikidata": "Q191380",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Glöckner von Notre-Dame ist von Victor *Hugo .",
+   "questions": [
+    "Von wem ist das Buch Der Glöckner von Notre-Dame ?"
+   ],
+   "answer": "Hugo",
+   "wikidata": "Q191380",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Abenteuer des Tom Sawyer schrieb Mark *Twain .",
+   "questions": [
+    "Wer schrieb das Buch Die Abenteuer des Tom Sawyer ?"
+   ],
+   "answer": "Twain",
+   "wikidata": "Q326914",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Abenteuer des Tom Sawyer ist von Mark *Twain .",
+   "questions": [
+    "Von wem ist das Buch Die Abenteuer des Tom Sawyer ?"
+   ],
+   "answer": "Twain",
+   "wikidata": "Q326914",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Dracula schrieb Bram *Stoker .",
+   "questions": [
+    "Wer schrieb das Buch Dracula ?"
+   ],
+   "answer": "Stoker",
+   "wikidata": "Q41542",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Dracula ist von Bram *Stoker .",
+   "questions": [
+    "Von wem ist das Buch Dracula ?"
+   ],
+   "answer": "Stoker",
+   "wikidata": "Q41542",
+   "fame": 77
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Decamerone schrieb Giovanni *Boccaccio .",
+   "questions": [
+    "Wer schrieb das Buch Decamerone ?"
+   ],
+   "answer": "Boccaccio",
+   "wikidata": "Q16438",
+   "fame": 76
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Decamerone ist von Giovanni *Boccaccio .",
+   "questions": [
+    "Von wem ist das Buch Decamerone ?"
+   ],
+   "answer": "Boccaccio",
+   "wikidata": "Q16438",
+   "fame": 76
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Geschichte der Drei Reiche schrieb Luo *Guanzhong .",
+   "questions": [
+    "Wer schrieb das Buch Die Geschichte der Drei Reiche ?"
+   ],
+   "answer": "Guanzhong",
+   "wikidata": "Q70806",
+   "fame": 75
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Geschichte der Drei Reiche ist von Luo *Guanzhong .",
+   "questions": [
+    "Von wem ist das Buch Die Geschichte der Drei Reiche ?"
+   ],
+   "answer": "Guanzhong",
+   "wikidata": "Q70806",
+   "fame": 75
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Theogonie schrieb *Hesiod .",
+   "questions": [
+    "Wer schrieb das Buch Theogonie ?"
+   ],
+   "answer": "Hesiod",
+   "wikidata": "Q156498",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Theogonie ist von *Hesiod .",
+   "questions": [
+    "Von wem ist das Buch Theogonie ?"
+   ],
+   "answer": "Hesiod",
+   "wikidata": "Q156498",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Rolandslied schrieb *Turold .",
+   "questions": [
+    "Wer schrieb das Buch Rolandslied ?"
+   ],
+   "answer": "Turold",
+   "wikidata": "Q185427",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Rolandslied ist von *Turold .",
+   "questions": [
+    "Von wem ist das Buch Rolandslied ?"
+   ],
+   "answer": "Turold",
+   "wikidata": "Q185427",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Schöne neue Welt schrieb Aldous *Huxley .",
+   "questions": [
+    "Wer schrieb das Buch Schöne neue Welt ?"
+   ],
+   "answer": "Huxley",
+   "wikidata": "Q191949",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Schöne neue Welt ist von Aldous *Huxley .",
+   "questions": [
+    "Von wem ist das Buch Schöne neue Welt ?"
+   ],
+   "answer": "Huxley",
+   "wikidata": "Q191949",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Madame Bovary schrieb Gustave *Flaubert .",
+   "questions": [
+    "Wer schrieb das Buch Madame Bovary ?"
+   ],
+   "answer": "Flaubert",
+   "wikidata": "Q193417",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Madame Bovary ist von Gustave *Flaubert .",
+   "questions": [
+    "Von wem ist das Buch Madame Bovary ?"
+   ],
+   "answer": "Flaubert",
+   "wikidata": "Q193417",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Paradise Lost schrieb John *Milton .",
+   "questions": [
+    "Wer schrieb das Buch Paradise Lost ?"
+   ],
+   "answer": "Milton",
+   "wikidata": "Q28754",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Paradise Lost ist von John *Milton .",
+   "questions": [
+    "Von wem ist das Buch Paradise Lost ?"
+   ],
+   "answer": "Milton",
+   "wikidata": "Q28754",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Process schrieb Franz *Kafka .",
+   "questions": [
+    "Wer schrieb das Buch Der Process ?"
+   ],
+   "answer": "Kafka",
+   "wikidata": "Q36097",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Process ist von Franz *Kafka .",
+   "questions": [
+    "Von wem ist das Buch Der Process ?"
+   ],
+   "answer": "Kafka",
+   "wikidata": "Q36097",
+   "fame": 74
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Abenteuer des Huckleberry Finn schrieb Mark *Twain .",
+   "questions": [
+    "Wer schrieb das Buch Die Abenteuer des Huckleberry Finn ?"
+   ],
+   "answer": "Twain",
+   "wikidata": "Q215410",
+   "fame": 73
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Abenteuer des Huckleberry Finn ist von Mark *Twain .",
+   "questions": [
+    "Von wem ist das Buch Die Abenteuer des Huckleberry Finn ?"
+   ],
+   "answer": "Twain",
+   "wikidata": "Q215410",
+   "fame": 73
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Rabe schrieb Edgar Allan *Poe .",
+   "questions": [
+    "Wer schrieb das Buch Der Rabe ?"
+   ],
+   "answer": "Poe",
+   "wikidata": "Q22726",
+   "fame": 73
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Rabe ist von Edgar Allan *Poe .",
+   "questions": [
+    "Von wem ist das Buch Der Rabe ?"
+   ],
+   "answer": "Poe",
+   "wikidata": "Q22726",
+   "fame": 73
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Äsops Fabeln schrieb *Äsop .",
+   "questions": [
+    "Wer schrieb das Buch Äsops Fabeln ?"
+   ],
+   "answer": "Äsop",
+   "wikidata": "Q865902",
+   "fame": 72
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Äsops Fabeln ist von *Äsop .",
+   "questions": [
+    "Von wem ist das Buch Äsops Fabeln ?"
+   ],
+   "answer": "Äsop",
+   "wikidata": "Q865902",
+   "fame": 72
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Canterbury-Erzählungen schrieb Geoffrey *Chaucer .",
+   "questions": [
+    "Wer schrieb das Buch Canterbury-Erzählungen ?"
+   ],
+   "answer": "Chaucer",
+   "wikidata": "Q191663",
+   "fame": 71
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Canterbury-Erzählungen ist von Geoffrey *Chaucer .",
+   "questions": [
+    "Von wem ist das Buch Canterbury-Erzählungen ?"
+   ],
+   "answer": "Chaucer",
+   "wikidata": "Q191663",
+   "fame": 71
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Onkel Toms Hütte schrieb Harriet Beecher *Stowe .",
+   "questions": [
+    "Wer schrieb das Buch Onkel Toms Hütte ?"
+   ],
+   "answer": "Stowe",
+   "wikidata": "Q2222",
+   "fame": 71
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Onkel Toms Hütte ist von Harriet Beecher *Stowe .",
+   "questions": [
+    "Von wem ist das Buch Onkel Toms Hütte ?"
+   ],
+   "answer": "Stowe",
+   "wikidata": "Q2222",
+   "fame": 71
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Eugen Onegin schrieb Alexander Sergejewitsch *Puschkin .",
+   "questions": [
+    "Wer schrieb das Buch Eugen Onegin ?"
+   ],
+   "answer": "Puschkin",
+   "wikidata": "Q50948",
+   "fame": 71
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Eugen Onegin ist von Alexander Sergejewitsch *Puschkin .",
+   "questions": [
+    "Von wem ist das Buch Eugen Onegin ?"
+   ],
+   "answer": "Puschkin",
+   "wikidata": "Q50948",
+   "fame": 71
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Jane Eyre schrieb Charlotte *Brontë .",
+   "questions": [
+    "Wer schrieb das Buch Jane Eyre ?"
+   ],
+   "answer": "Brontë",
+   "wikidata": "Q182961",
+   "fame": 70
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Jane Eyre ist von Charlotte *Brontë .",
+   "questions": [
+    "Von wem ist das Buch Jane Eyre ?"
+   ],
+   "answer": "Brontë",
+   "wikidata": "Q182961",
+   "fame": 70
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Idiot schrieb Fjodor Michailowitsch *Dostojewski .",
+   "questions": [
+    "Wer schrieb das Buch Der Idiot ?"
+   ],
+   "answer": "Dostojewski",
+   "wikidata": "Q210784",
+   "fame": 70
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Idiot ist von Fjodor Michailowitsch *Dostojewski .",
+   "questions": [
+    "Von wem ist das Buch Der Idiot ?"
+   ],
+   "answer": "Dostojewski",
+   "wikidata": "Q210784",
+   "fame": 70
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Große Erwartungen schrieb Charles *Dickens .",
+   "questions": [
+    "Wer schrieb das Buch Große Erwartungen ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q219552",
+   "fame": 69
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Große Erwartungen ist von Charles *Dickens .",
+   "questions": [
+    "Von wem ist das Buch Große Erwartungen ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q219552",
+   "fame": 69
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch David Copperfield schrieb Charles *Dickens .",
+   "questions": [
+    "Wer schrieb das Buch David Copperfield ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q189811",
+   "fame": 68
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch David Copperfield ist von Charles *Dickens .",
+   "questions": [
+    "Von wem ist das Buch David Copperfield ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q189811",
+   "fame": 68
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Zauberer von Oz schrieb Lyman Frank *Baum .",
+   "questions": [
+    "Wer schrieb das Buch Der Zauberer von Oz ?"
+   ],
+   "answer": "Baum",
+   "wikidata": "Q130295",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Zauberer von Oz ist von Lyman Frank *Baum .",
+   "questions": [
+    "Von wem ist das Buch Der Zauberer von Oz ?"
+   ],
+   "answer": "Baum",
+   "wikidata": "Q130295",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Fahrenheit 451 schrieb Ray *Bradbury .",
+   "questions": [
+    "Wer schrieb das Buch Fahrenheit 451 ?"
+   ],
+   "answer": "Bradbury",
+   "wikidata": "Q202009",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Fahrenheit 451 ist von Ray *Bradbury .",
+   "questions": [
+    "Von wem ist das Buch Fahrenheit 451 ?"
+   ],
+   "answer": "Bradbury",
+   "wikidata": "Q202009",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Im Westen nichts Neues schrieb Erich Maria *Remarque .",
+   "questions": [
+    "Wer schrieb das Buch Im Westen nichts Neues ?"
+   ],
+   "answer": "Remarque",
+   "wikidata": "Q207332",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Im Westen nichts Neues ist von Erich Maria *Remarque .",
+   "questions": [
+    "Von wem ist das Buch Im Westen nichts Neues ?"
+   ],
+   "answer": "Remarque",
+   "wikidata": "Q207332",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Panchatantra schrieb Vishnu *Sharma .",
+   "questions": [
+    "Wer schrieb das Buch Panchatantra ?"
+   ],
+   "answer": "Sharma",
+   "wikidata": "Q233780",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Panchatantra ist von Vishnu *Sharma .",
+   "questions": [
+    "Von wem ist das Buch Panchatantra ?"
+   ],
+   "answer": "Sharma",
+   "wikidata": "Q233780",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Eine Geschichte aus zwei Städten schrieb Charles *Dickens .",
+   "questions": [
+    "Wer schrieb das Buch Eine Geschichte aus zwei Städten ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q308918",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Eine Geschichte aus zwei Städten ist von Charles *Dickens .",
+   "questions": [
+    "Von wem ist das Buch Eine Geschichte aus zwei Städten ?"
+   ],
+   "answer": "Dickens",
+   "wikidata": "Q308918",
+   "fame": 67
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Name der Rose schrieb Umberto *Eco .",
+   "questions": [
+    "Wer schrieb das Buch Der Name der Rose ?"
+   ],
+   "answer": "Eco",
+   "wikidata": "Q172850",
+   "fame": 66
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Der Name der Rose ist von Umberto *Eco .",
+   "questions": [
+    "Von wem ist das Buch Der Name der Rose ?"
+   ],
+   "answer": "Eco",
+   "wikidata": "Q172850",
+   "fame": 66
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Gespräche des Konfuzius schrieb *Anonymus .",
+   "questions": [
+    "Wer schrieb das Buch Gespräche des Konfuzius ?"
+   ],
+   "answer": "Anonymus",
+   "wikidata": "Q276015",
+   "fame": 66
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Gespräche des Konfuzius ist von *Anonymus .",
+   "questions": [
+    "Von wem ist das Buch Gespräche des Konfuzius ?"
+   ],
+   "answer": "Anonymus",
+   "wikidata": "Q276015",
+   "fame": 66
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Früchte des Zorns schrieb John *Steinbeck .",
+   "questions": [
+    "Wer schrieb das Buch Früchte des Zorns ?"
+   ],
+   "answer": "Steinbeck",
+   "wikidata": "Q215983",
+   "fame": 65
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Früchte des Zorns ist von John *Steinbeck .",
+   "questions": [
+    "Von wem ist das Buch Früchte des Zorns ?"
+   ],
+   "answer": "Steinbeck",
+   "wikidata": "Q215983",
+   "fame": 65
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch De bello Gallico schrieb Gaius Iulius *Caesar .",
+   "questions": [
+    "Wer schrieb das Buch De bello Gallico ?"
+   ],
+   "answer": "Caesar",
+   "wikidata": "Q106199",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch De bello Gallico ist von Gaius Iulius *Caesar .",
+   "questions": [
+    "Von wem ist das Buch De bello Gallico ?"
+   ],
+   "answer": "Caesar",
+   "wikidata": "Q106199",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Leiden des jungen Werthers schrieb Johann Wolfgang von *Goethe .",
+   "questions": [
+    "Wer schrieb das Buch Die Leiden des jungen Werthers ?"
+   ],
+   "answer": "Goethe",
+   "wikidata": "Q151883",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Leiden des jungen Werthers ist von Johann Wolfgang von *Goethe .",
+   "questions": [
+    "Von wem ist das Buch Die Leiden des jungen Werthers ?"
+   ],
+   "answer": "Goethe",
+   "wikidata": "Q151883",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die satanischen Verse schrieb Salman *Rushdie .",
+   "questions": [
+    "Wer schrieb das Buch Die satanischen Verse ?"
+   ],
+   "answer": "Rushdie",
+   "wikidata": "Q191288",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die satanischen Verse ist von Salman *Rushdie .",
+   "questions": [
+    "Von wem ist das Buch Die satanischen Verse ?"
+   ],
+   "answer": "Rushdie",
+   "wikidata": "Q191288",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Reise zum Mittelpunkt der Erde schrieb Jules *Verne .",
+   "questions": [
+    "Wer schrieb das Buch Die Reise zum Mittelpunkt der Erde ?"
+   ],
+   "answer": "Verne",
+   "wikidata": "Q219457",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Reise zum Mittelpunkt der Erde ist von Jules *Verne .",
+   "questions": [
+    "Von wem ist das Buch Die Reise zum Mittelpunkt der Erde ?"
+   ],
+   "answer": "Verne",
+   "wikidata": "Q219457",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Höhlengleichnis schrieb *Platon .",
+   "questions": [
+    "Wer schrieb das Buch Höhlengleichnis ?"
+   ],
+   "answer": "Platon",
+   "wikidata": "Q22738",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Höhlengleichnis ist von *Platon .",
+   "questions": [
+    "Von wem ist das Buch Höhlengleichnis ?"
+   ],
+   "answer": "Platon",
+   "wikidata": "Q22738",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Vom Winde verweht schrieb Margaret *Mitchell .",
+   "questions": [
+    "Wer schrieb das Buch Vom Winde verweht ?"
+   ],
+   "answer": "Mitchell",
+   "wikidata": "Q2870",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Vom Winde verweht ist von Margaret *Mitchell .",
+   "questions": [
+    "Von wem ist das Buch Vom Winde verweht ?"
+   ],
+   "answer": "Mitchell",
+   "wikidata": "Q2870",
+   "fame": 64
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Almagest schrieb Claudius *Ptolemäus .",
+   "questions": [
+    "Wer schrieb das Buch Almagest ?"
+   ],
+   "answer": "Ptolemäus",
+   "wikidata": "Q155952",
+   "fame": 63
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Almagest ist von Claudius *Ptolemäus .",
+   "questions": [
+    "Von wem ist das Buch Almagest ?"
+   ],
+   "answer": "Ptolemäus",
+   "wikidata": "Q155952",
+   "fame": 63
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Illuminati schrieb Dan *Brown .",
+   "questions": [
+    "Wer schrieb das Buch Illuminati ?"
+   ],
+   "answer": "Brown",
+   "wikidata": "Q182502",
+   "fame": 63
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Illuminati ist von Dan *Brown .",
+   "questions": [
+    "Von wem ist das Buch Illuminati ?"
+   ],
+   "answer": "Brown",
+   "wikidata": "Q182502",
+   "fame": 63
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Nestorchronik schrieb Nestor von *Kiew .",
+   "questions": [
+    "Wer schrieb das Buch Nestorchronik ?"
+   ],
+   "answer": "Kiew",
+   "wikidata": "Q192551",
+   "fame": 63
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Nestorchronik ist von Nestor von *Kiew .",
+   "questions": [
+    "Von wem ist das Buch Nestorchronik ?"
+   ],
+   "answer": "Kiew",
+   "wikidata": "Q192551",
+   "fame": 63
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Herr der Fliegen schrieb William *Golding .",
+   "questions": [
+    "Wer schrieb das Buch Herr der Fliegen ?"
+   ],
+   "answer": "Golding",
+   "wikidata": "Q271764",
+   "fame": 62
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Herr der Fliegen ist von William *Golding .",
+   "questions": [
+    "Von wem ist das Buch Herr der Fliegen ?"
+   ],
+   "answer": "Golding",
+   "wikidata": "Q271764",
+   "fame": 62
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Pest schrieb Albert *Camus .",
+   "questions": [
+    "Wer schrieb das Buch Die Pest ?"
+   ],
+   "answer": "Camus",
+   "wikidata": "Q320372",
+   "fame": 62
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Pest ist von Albert *Camus .",
+   "questions": [
+    "Von wem ist das Buch Die Pest ?"
+   ],
+   "answer": "Camus",
+   "wikidata": "Q320372",
+   "fame": 62
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die toten Seelen schrieb Nikolai Wassiljewitsch *Gogol .",
+   "questions": [
+    "Wer schrieb das Buch Die toten Seelen ?"
+   ],
+   "answer": "Gogol",
+   "wikidata": "Q647379",
+   "fame": 62
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die toten Seelen ist von Nikolai Wassiljewitsch *Gogol .",
+   "questions": [
+    "Von wem ist das Buch Die toten Seelen ?"
+   ],
+   "answer": "Gogol",
+   "wikidata": "Q647379",
+   "fame": 62
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das hässliche Entlein schrieb Hans Christian *Andersen .",
+   "questions": [
+    "Wer schrieb das Buch Das hässliche Entlein ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11868",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Das hässliche Entlein ist von Hans Christian *Andersen .",
+   "questions": [
+    "Von wem ist das Buch Das hässliche Entlein ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11868",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Schneekönigin schrieb Hans Christian *Andersen .",
+   "questions": [
+    "Wer schrieb das Buch Die Schneekönigin ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11880",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Die Schneekönigin ist von Hans Christian *Andersen .",
+   "questions": [
+    "Von wem ist das Buch Die Schneekönigin ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11880",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Alice hinter den Spiegeln schrieb Lewis *Carroll .",
+   "questions": [
+    "Wer schrieb das Buch Alice hinter den Spiegeln ?"
+   ],
+   "answer": "Carroll",
+   "wikidata": "Q220331",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Alice hinter den Spiegeln ist von Lewis *Carroll .",
+   "questions": [
+    "Von wem ist das Buch Alice hinter den Spiegeln ?"
+   ],
+   "answer": "Carroll",
+   "wikidata": "Q220331",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Vater Goriot schrieb Honoré de *Balzac .",
+   "questions": [
+    "Wer schrieb das Buch Vater Goriot ?"
+   ],
+   "answer": "Balzac",
+   "wikidata": "Q240617",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Vater Goriot ist von Honoré de *Balzac .",
+   "questions": [
+    "Von wem ist das Buch Vater Goriot ?"
+   ],
+   "answer": "Balzac",
+   "wikidata": "Q240617",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Drachenläufer schrieb Khaled *Hosseini .",
+   "questions": [
+    "Wer schrieb das Buch Drachenläufer ?"
+   ],
+   "answer": "Hosseini",
+   "wikidata": "Q637839",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Drachenläufer ist von Khaled *Hosseini .",
+   "questions": [
+    "Von wem ist das Buch Drachenläufer ?"
+   ],
+   "answer": "Hosseini",
+   "wikidata": "Q637839",
+   "fame": 61
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Des Kaisers neue Kleider schrieb Hans Christian *Andersen .",
+   "questions": [
+    "Wer schrieb das Buch Des Kaisers neue Kleider ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11866",
+   "fame": 60
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Des Kaisers neue Kleider ist von Hans Christian *Andersen .",
+   "questions": [
+    "Von wem ist das Buch Des Kaisers neue Kleider ?"
+   ],
+   "answer": "Andersen",
+   "wikidata": "Q11866",
+   "fame": 60
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Siddhartha schrieb Hermann *Hesse .",
+   "questions": [
+    "Wer schrieb das Buch Siddhartha ?"
+   ],
+   "answer": "Hesse",
+   "wikidata": "Q457289",
+   "fame": 60
+  },
+  {
+   "topic": "book_author",
+   "sentence": "Das Buch Siddhartha ist von Hermann *Hesse .",
+   "questions": [
+    "Von wem ist das Buch Siddhartha ?"
+   ],
+   "answer": "Hesse",
+   "wikidata": "Q457289",
+   "fame": 60
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Titanic drehte James *Cameron .",
+   "questions": [
+    "Wer drehte den Film Titanic ?"
+   ],
+   "answer": "Cameron",
+   "wikidata": "Q44578",
+   "fame": 139
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Titanic ist von James *Cameron .",
+   "questions": [
+    "Von wem ist der Film Titanic ?"
+   ],
+   "answer": "Cameron",
+   "wikidata": "Q44578",
+   "fame": 139
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der Pate drehte Francis Ford *Coppola .",
+   "questions": [
+    "Wer drehte den Film Der Pate ?"
+   ],
+   "answer": "Coppola",
+   "wikidata": "Q47703",
+   "fame": 133
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der Pate ist von Francis Ford *Coppola .",
+   "questions": [
+    "Von wem ist der Film Der Pate ?"
+   ],
+   "answer": "Coppola",
+   "wikidata": "Q47703",
+   "fame": 133
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Matrix drehte Lilly *Wachowski .",
+   "questions": [
+    "Wer drehte den Film Matrix ?"
+   ],
+   "answer": "Wachowski",
+   "wikidata": "Q83495",
+   "fame": 115
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Matrix ist von Lilly *Wachowski .",
+   "questions": [
+    "Von wem ist der Film Matrix ?"
+   ],
+   "answer": "Wachowski",
+   "wikidata": "Q83495",
+   "fame": 115
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Casablanca drehte Michael *Curtiz .",
+   "questions": [
+    "Wer drehte den Film Casablanca ?"
+   ],
+   "answer": "Curtiz",
+   "wikidata": "Q132689",
+   "fame": 107
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Casablanca ist von Michael *Curtiz .",
+   "questions": [
+    "Von wem ist der Film Casablanca ?"
+   ],
+   "answer": "Curtiz",
+   "wikidata": "Q132689",
+   "fame": 107
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Verurteilten drehte Frank *Darabont .",
+   "questions": [
+    "Wer drehte den Film Die Verurteilten ?"
+   ],
+   "answer": "Darabont",
+   "wikidata": "Q172241",
+   "fame": 107
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Verurteilten ist von Frank *Darabont .",
+   "questions": [
+    "Von wem ist der Film Die Verurteilten ?"
+   ],
+   "answer": "Darabont",
+   "wikidata": "Q172241",
+   "fame": 107
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Das Schweigen der Lämmer drehte Jonathan *Demme .",
+   "questions": [
+    "Wer drehte den Film Das Schweigen der Lämmer ?"
+   ],
+   "answer": "Demme",
+   "wikidata": "Q133654",
+   "fame": 103
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Das Schweigen der Lämmer ist von Jonathan *Demme .",
+   "questions": [
+    "Von wem ist der Film Das Schweigen der Lämmer ?"
+   ],
+   "answer": "Demme",
+   "wikidata": "Q133654",
+   "fame": 103
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Zurück in die Zukunft drehte Robert *Zemeckis .",
+   "questions": [
+    "Wer drehte den Film Zurück in die Zukunft ?"
+   ],
+   "answer": "Zemeckis",
+   "wikidata": "Q91540",
+   "fame": 103
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Zurück in die Zukunft ist von Robert *Zemeckis .",
+   "questions": [
+    "Von wem ist der Film Zurück in die Zukunft ?"
+   ],
+   "answer": "Zemeckis",
+   "wikidata": "Q91540",
+   "fame": 103
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Schindlers Liste drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Schindlers Liste ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q483941",
+   "fame": 102
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Schindlers Liste ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Schindlers Liste ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q483941",
+   "fame": 102
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Terminator drehte James *Cameron .",
+   "questions": [
+    "Wer drehte den Film Terminator ?"
+   ],
+   "answer": "Cameron",
+   "wikidata": "Q162255",
+   "fame": 100
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Terminator ist von James *Cameron .",
+   "questions": [
+    "Von wem ist der Film Terminator ?"
+   ],
+   "answer": "Cameron",
+   "wikidata": "Q162255",
+   "fame": 100
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Harry Potter und der Stein der Weisen drehte Chris *Columbus .",
+   "questions": [
+    "Wer drehte den Film Harry Potter und der Stein der Weisen ?"
+   ],
+   "answer": "Columbus",
+   "wikidata": "Q102438",
+   "fame": 99
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Harry Potter und der Stein der Weisen ist von Chris *Columbus .",
+   "questions": [
+    "Von wem ist der Film Harry Potter und der Stein der Weisen ?"
+   ],
+   "answer": "Columbus",
+   "wikidata": "Q102438",
+   "fame": 99
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Interstellar drehte Christopher *Nolan .",
+   "questions": [
+    "Wer drehte den Film Interstellar ?"
+   ],
+   "answer": "Nolan",
+   "wikidata": "Q13417189",
+   "fame": 98
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Interstellar ist von Christopher *Nolan .",
+   "questions": [
+    "Von wem ist der Film Interstellar ?"
+   ],
+   "answer": "Nolan",
+   "wikidata": "Q13417189",
+   "fame": 98
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Krieg der Sterne drehte George *Lucas .",
+   "questions": [
+    "Wer drehte den Film Krieg der Sterne ?"
+   ],
+   "answer": "Lucas",
+   "wikidata": "Q17738",
+   "fame": 97
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Krieg der Sterne ist von George *Lucas .",
+   "questions": [
+    "Von wem ist der Film Krieg der Sterne ?"
+   ],
+   "answer": "Lucas",
+   "wikidata": "Q17738",
+   "fame": 97
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Inception drehte Christopher *Nolan .",
+   "questions": [
+    "Wer drehte den Film Inception ?"
+   ],
+   "answer": "Nolan",
+   "wikidata": "Q25188",
+   "fame": 97
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Inception ist von Christopher *Nolan .",
+   "questions": [
+    "Von wem ist der Film Inception ?"
+   ],
+   "answer": "Nolan",
+   "wikidata": "Q25188",
+   "fame": 97
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Zwei glorreiche Halunken drehte Sergio *Leone .",
+   "questions": [
+    "Wer drehte den Film Zwei glorreiche Halunken ?"
+   ],
+   "answer": "Leone",
+   "wikidata": "Q41483",
+   "fame": 96
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Zwei glorreiche Halunken ist von Sergio *Leone .",
+   "questions": [
+    "Von wem ist der Film Zwei glorreiche Halunken ?"
+   ],
+   "answer": "Leone",
+   "wikidata": "Q41483",
+   "fame": 96
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Harry Potter und die Kammer des Schreckens drehte Chris *Columbus .",
+   "questions": [
+    "Wer drehte den Film Harry Potter und die Kammer des Schreckens ?"
+   ],
+   "answer": "Columbus",
+   "wikidata": "Q102244",
+   "fame": 94
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Harry Potter und die Kammer des Schreckens ist von Chris *Columbus .",
+   "questions": [
+    "Von wem ist der Film Harry Potter und die Kammer des Schreckens ?"
+   ],
+   "answer": "Columbus",
+   "wikidata": "Q102244",
+   "fame": 94
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Fluch der Karibik drehte Gore *Verbinski .",
+   "questions": [
+    "Wer drehte den Film Fluch der Karibik ?"
+   ],
+   "answer": "Verbinski",
+   "wikidata": "Q46717",
+   "fame": 91
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Fluch der Karibik ist von Gore *Verbinski .",
+   "questions": [
+    "Von wem ist der Film Fluch der Karibik ?"
+   ],
+   "answer": "Verbinski",
+   "wikidata": "Q46717",
+   "fame": 91
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Harry Potter und der Feuerkelch drehte Mike *Newell .",
+   "questions": [
+    "Wer drehte den Film Harry Potter und der Feuerkelch ?"
+   ],
+   "answer": "Newell",
+   "wikidata": "Q102225",
+   "fame": 90
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Harry Potter und der Feuerkelch ist von Mike *Newell .",
+   "questions": [
+    "Von wem ist der Film Harry Potter und der Feuerkelch ?"
+   ],
+   "answer": "Newell",
+   "wikidata": "Q102225",
+   "fame": 90
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Harry Potter und der Gefangene von Askaban drehte Alfonso *Cuarón .",
+   "questions": [
+    "Wer drehte den Film Harry Potter und der Gefangene von Askaban ?"
+   ],
+   "answer": "Cuarón",
+   "wikidata": "Q102448",
+   "fame": 90
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Harry Potter und der Gefangene von Askaban ist von Alfonso *Cuarón .",
+   "questions": [
+    "Von wem ist der Film Harry Potter und der Gefangene von Askaban ?"
+   ],
+   "answer": "Cuarón",
+   "wikidata": "Q102448",
+   "fame": 90
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Slumdog Millionär drehte Danny *Boyle .",
+   "questions": [
+    "Wer drehte den Film Slumdog Millionär ?"
+   ],
+   "answer": "Boyle",
+   "wikidata": "Q125076",
+   "fame": 90
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Slumdog Millionär ist von Danny *Boyle .",
+   "questions": [
+    "Von wem ist der Film Slumdog Millionär ?"
+   ],
+   "answer": "Boyle",
+   "wikidata": "Q125076",
+   "fame": 90
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Harry Potter und der Orden des Phönix drehte David *Yates .",
+   "questions": [
+    "Wer drehte den Film Harry Potter und der Orden des Phönix ?"
+   ],
+   "answer": "Yates",
+   "wikidata": "Q102235",
+   "fame": 89
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Harry Potter und der Orden des Phönix ist von David *Yates .",
+   "questions": [
+    "Von wem ist der Film Harry Potter und der Orden des Phönix ?"
+   ],
+   "answer": "Yates",
+   "wikidata": "Q102235",
+   "fame": 89
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Harry Potter und der Halbblutprinz drehte David *Yates .",
+   "questions": [
+    "Wer drehte den Film Harry Potter und der Halbblutprinz ?"
+   ],
+   "answer": "Yates",
+   "wikidata": "Q161687",
+   "fame": 89
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Harry Potter und der Halbblutprinz ist von David *Yates .",
+   "questions": [
+    "Von wem ist der Film Harry Potter und der Halbblutprinz ?"
+   ],
+   "answer": "Yates",
+   "wikidata": "Q161687",
+   "fame": 89
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der Soldat James Ryan drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Der Soldat James Ryan ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q165817",
+   "fame": 87
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der Soldat James Ryan ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Der Soldat James Ryan ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q165817",
+   "fame": 87
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der Club der toten Dichter drehte Peter *Weir .",
+   "questions": [
+    "Wer drehte den Film Der Club der toten Dichter ?"
+   ],
+   "answer": "Weir",
+   "wikidata": "Q106316",
+   "fame": 86
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der Club der toten Dichter ist von Peter *Weir .",
+   "questions": [
+    "Von wem ist der Film Der Club der toten Dichter ?"
+   ],
+   "answer": "Weir",
+   "wikidata": "Q106316",
+   "fame": 86
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Brokeback Mountain drehte Ang *Lee .",
+   "questions": [
+    "Wer drehte den Film Brokeback Mountain ?"
+   ],
+   "answer": "Lee",
+   "wikidata": "Q160618",
+   "fame": 85
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Brokeback Mountain ist von Ang *Lee .",
+   "questions": [
+    "Von wem ist der Film Brokeback Mountain ?"
+   ],
+   "answer": "Lee",
+   "wikidata": "Q160618",
+   "fame": 85
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Blade Runner drehte Ridley *Scott .",
+   "questions": [
+    "Wer drehte den Film Blade Runner ?"
+   ],
+   "answer": "Scott",
+   "wikidata": "Q184843",
+   "fame": 85
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Blade Runner ist von Ridley *Scott .",
+   "questions": [
+    "Von wem ist der Film Blade Runner ?"
+   ],
+   "answer": "Scott",
+   "wikidata": "Q184843",
+   "fame": 85
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Das Imperium schlägt zurück drehte Irvin *Kershner .",
+   "questions": [
+    "Wer drehte den Film Das Imperium schlägt zurück ?"
+   ],
+   "answer": "Kershner",
+   "wikidata": "Q181795",
+   "fame": 84
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Das Imperium schlägt zurück ist von Irvin *Kershner .",
+   "questions": [
+    "Von wem ist der Film Das Imperium schlägt zurück ?"
+   ],
+   "answer": "Kershner",
+   "wikidata": "Q181795",
+   "fame": 84
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Spider-Man drehte Sam *Raimi .",
+   "questions": [
+    "Wer drehte den Film Spider-Man ?"
+   ],
+   "answer": "Raimi",
+   "wikidata": "Q484442",
+   "fame": 84
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Spider-Man ist von Sam *Raimi .",
+   "questions": [
+    "Von wem ist der Film Spider-Man ?"
+   ],
+   "answer": "Raimi",
+   "wikidata": "Q484442",
+   "fame": 84
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Rückkehr der Jedi-Ritter drehte Richard *Marquand .",
+   "questions": [
+    "Wer drehte den Film Die Rückkehr der Jedi-Ritter ?"
+   ],
+   "answer": "Marquand",
+   "wikidata": "Q181803",
+   "fame": 83
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Rückkehr der Jedi-Ritter ist von Richard *Marquand .",
+   "questions": [
+    "Von wem ist der Film Die Rückkehr der Jedi-Ritter ?"
+   ],
+   "answer": "Marquand",
+   "wikidata": "Q181803",
+   "fame": 83
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Parasite drehte Bong *Joon-ho .",
+   "questions": [
+    "Wer drehte den Film Parasite ?"
+   ],
+   "answer": "Joon-ho",
+   "wikidata": "Q61448040",
+   "fame": 83
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Parasite ist von Bong *Joon-ho .",
+   "questions": [
+    "Von wem ist der Film Parasite ?"
+   ],
+   "answer": "Joon-ho",
+   "wikidata": "Q61448040",
+   "fame": 83
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der große Diktator drehte Charlie *Chaplin .",
+   "questions": [
+    "Wer drehte den Film Der große Diktator ?"
+   ],
+   "answer": "Chaplin",
+   "wikidata": "Q109116",
+   "fame": 81
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der große Diktator ist von Charlie *Chaplin .",
+   "questions": [
+    "Von wem ist der Film Der große Diktator ?"
+   ],
+   "answer": "Chaplin",
+   "wikidata": "Q109116",
+   "fame": 81
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Jäger des verlorenen Schatzes drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Jäger des verlorenen Schatzes ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q174284",
+   "fame": 80
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Jäger des verlorenen Schatzes ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Jäger des verlorenen Schatzes ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q174284",
+   "fame": 80
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Das Leben ist schön drehte Roberto *Benigni .",
+   "questions": [
+    "Wer drehte den Film Das Leben ist schön ?"
+   ],
+   "answer": "Benigni",
+   "wikidata": "Q19355",
+   "fame": 80
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Das Leben ist schön ist von Roberto *Benigni .",
+   "questions": [
+    "Von wem ist der Film Das Leben ist schön ?"
+   ],
+   "answer": "Benigni",
+   "wikidata": "Q19355",
+   "fame": 80
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film The Green Mile drehte Frank *Darabont .",
+   "questions": [
+    "Wer drehte den Film The Green Mile ?"
+   ],
+   "answer": "Darabont",
+   "wikidata": "Q208263",
+   "fame": 79
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film The Green Mile ist von Frank *Darabont .",
+   "questions": [
+    "Von wem ist der Film The Green Mile ?"
+   ],
+   "answer": "Darabont",
+   "wikidata": "Q208263",
+   "fame": 79
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der Pianist drehte Roman *Polański .",
+   "questions": [
+    "Wer drehte den Film Der Pianist ?"
+   ],
+   "answer": "Polański",
+   "wikidata": "Q150804",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der Pianist ist von Roman *Polański .",
+   "questions": [
+    "Von wem ist der Film Der Pianist ?"
+   ],
+   "answer": "Polański",
+   "wikidata": "Q150804",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Psycho drehte Alfred *Hitchcock .",
+   "questions": [
+    "Wer drehte den Film Psycho ?"
+   ],
+   "answer": "Hitchcock",
+   "wikidata": "Q163038",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Psycho ist von Alfred *Hitchcock .",
+   "questions": [
+    "Von wem ist der Film Psycho ?"
+   ],
+   "answer": "Hitchcock",
+   "wikidata": "Q163038",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Einer flog über das Kuckucksnest drehte Miloš *Forman .",
+   "questions": [
+    "Wer drehte den Film Einer flog über das Kuckucksnest ?"
+   ],
+   "answer": "Forman",
+   "wikidata": "Q171669",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Einer flog über das Kuckucksnest ist von Miloš *Forman .",
+   "questions": [
+    "Von wem ist der Film Einer flog über das Kuckucksnest ?"
+   ],
+   "answer": "Forman",
+   "wikidata": "Q171669",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Ben Hur drehte William *Wyler .",
+   "questions": [
+    "Wer drehte den Film Ben Hur ?"
+   ],
+   "answer": "Wyler",
+   "wikidata": "Q180098",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Ben Hur ist von William *Wyler .",
+   "questions": [
+    "Von wem ist der Film Ben Hur ?"
+   ],
+   "answer": "Wyler",
+   "wikidata": "Q180098",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Lawrence von Arabien drehte David *Lean .",
+   "questions": [
+    "Wer drehte den Film Lawrence von Arabien ?"
+   ],
+   "answer": "Lean",
+   "wikidata": "Q228186",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Lawrence von Arabien ist von David *Lean .",
+   "questions": [
+    "Von wem ist der Film Lawrence von Arabien ?"
+   ],
+   "answer": "Lean",
+   "wikidata": "Q228186",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die fabelhafte Welt der Amélie drehte Jean-Pierre *Jeunet .",
+   "questions": [
+    "Wer drehte den Film Die fabelhafte Welt der Amélie ?"
+   ],
+   "answer": "Jeunet",
+   "wikidata": "Q484048",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die fabelhafte Welt der Amélie ist von Jean-Pierre *Jeunet .",
+   "questions": [
+    "Von wem ist der Film Die fabelhafte Welt der Amélie ?"
+   ],
+   "answer": "Jeunet",
+   "wikidata": "Q484048",
+   "fame": 78
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die zwölf Geschworenen drehte Sidney *Lumet .",
+   "questions": [
+    "Wer drehte den Film Die zwölf Geschworenen ?"
+   ],
+   "answer": "Lumet",
+   "wikidata": "Q2345",
+   "fame": 77
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die zwölf Geschworenen ist von Sidney *Lumet .",
+   "questions": [
+    "Von wem ist der Film Die zwölf Geschworenen ?"
+   ],
+   "answer": "Lumet",
+   "wikidata": "Q2345",
+   "fame": 77
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Joker drehte Todd *Phillips .",
+   "questions": [
+    "Wer drehte den Film Joker ?"
+   ],
+   "answer": "Phillips",
+   "wikidata": "Q42759035",
+   "fame": 77
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Joker ist von Todd *Phillips .",
+   "questions": [
+    "Von wem ist der Film Joker ?"
+   ],
+   "answer": "Phillips",
+   "wikidata": "Q42759035",
+   "fame": 77
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Shining drehte Stanley *Kubrick .",
+   "questions": [
+    "Wer drehte den Film Shining ?"
+   ],
+   "answer": "Kubrick",
+   "wikidata": "Q186341",
+   "fame": 75
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Shining ist von Stanley *Kubrick .",
+   "questions": [
+    "Von wem ist der Film Shining ?"
+   ],
+   "answer": "Kubrick",
+   "wikidata": "Q186341",
+   "fame": 75
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Troja drehte Wolfgang *Petersen .",
+   "questions": [
+    "Wer drehte den Film Troja ?"
+   ],
+   "answer": "Petersen",
+   "wikidata": "Q186587",
+   "fame": 75
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Troja ist von Wolfgang *Petersen .",
+   "questions": [
+    "Von wem ist der Film Troja ?"
+   ],
+   "answer": "Petersen",
+   "wikidata": "Q186587",
+   "fame": 75
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Black Swan drehte Darren *Aronofsky .",
+   "questions": [
+    "Wer drehte den Film Black Swan ?"
+   ],
+   "answer": "Aronofsky",
+   "wikidata": "Q180214",
+   "fame": 74
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Black Swan ist von Darren *Aronofsky .",
+   "questions": [
+    "Von wem ist der Film Black Swan ?"
+   ],
+   "answer": "Aronofsky",
+   "wikidata": "Q180214",
+   "fame": 74
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film The Social Network drehte David *Fincher .",
+   "questions": [
+    "Wer drehte den Film The Social Network ?"
+   ],
+   "answer": "Fincher",
+   "wikidata": "Q185888",
+   "fame": 74
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film The Social Network ist von David *Fincher .",
+   "questions": [
+    "Von wem ist der Film The Social Network ?"
+   ],
+   "answer": "Fincher",
+   "wikidata": "Q185888",
+   "fame": 74
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Iron Man 2 drehte Jon *Favreau .",
+   "questions": [
+    "Wer drehte den Film Iron Man 2 ?"
+   ],
+   "answer": "Favreau",
+   "wikidata": "Q205028",
+   "fame": 74
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Iron Man 2 ist von Jon *Favreau .",
+   "questions": [
+    "Von wem ist der Film Iron Man 2 ?"
+   ],
+   "answer": "Favreau",
+   "wikidata": "Q205028",
+   "fame": 74
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Sieben drehte David *Fincher .",
+   "questions": [
+    "Wer drehte den Film Sieben ?"
+   ],
+   "answer": "Fincher",
+   "wikidata": "Q190908",
+   "fame": 73
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Sieben ist von David *Fincher .",
+   "questions": [
+    "Von wem ist der Film Sieben ?"
+   ],
+   "answer": "Fincher",
+   "wikidata": "Q190908",
+   "fame": 73
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Truman Show drehte Peter *Weir .",
+   "questions": [
+    "Wer drehte den Film Die Truman Show ?"
+   ],
+   "answer": "Weir",
+   "wikidata": "Q214801",
+   "fame": 73
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Truman Show ist von Peter *Weir .",
+   "questions": [
+    "Von wem ist der Film Die Truman Show ?"
+   ],
+   "answer": "Weir",
+   "wikidata": "Q214801",
+   "fame": 73
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Alice im Wunderland drehte Tim *Burton .",
+   "questions": [
+    "Wer drehte den Film Alice im Wunderland ?"
+   ],
+   "answer": "Burton",
+   "wikidata": "Q174385",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Alice im Wunderland ist von Tim *Burton .",
+   "questions": [
+    "Von wem ist der Film Alice im Wunderland ?"
+   ],
+   "answer": "Burton",
+   "wikidata": "Q174385",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Uhrwerk Orange drehte Stanley *Kubrick .",
+   "questions": [
+    "Wer drehte den Film Uhrwerk Orange ?"
+   ],
+   "answer": "Kubrick",
+   "wikidata": "Q181086",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Uhrwerk Orange ist von Stanley *Kubrick .",
+   "questions": [
+    "Von wem ist der Film Uhrwerk Orange ?"
+   ],
+   "answer": "Kubrick",
+   "wikidata": "Q181086",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Brücke am Kwai drehte David *Lean .",
+   "questions": [
+    "Wer drehte den Film Die Brücke am Kwai ?"
+   ],
+   "answer": "Lean",
+   "wikidata": "Q188718",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Brücke am Kwai ist von David *Lean .",
+   "questions": [
+    "Von wem ist der Film Die Brücke am Kwai ?"
+   ],
+   "answer": "Lean",
+   "wikidata": "Q188718",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der weiße Hai drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Der weiße Hai ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q189505",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der weiße Hai ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Der weiße Hai ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q189505",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Deadpool drehte Tim *Miller .",
+   "questions": [
+    "Wer drehte den Film Deadpool ?"
+   ],
+   "answer": "Miller",
+   "wikidata": "Q19347291",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Deadpool ist von Tim *Miller .",
+   "questions": [
+    "Von wem ist der Film Deadpool ?"
+   ],
+   "answer": "Miller",
+   "wikidata": "Q19347291",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Scarface drehte Brian De *Palma .",
+   "questions": [
+    "Wer drehte den Film Scarface ?"
+   ],
+   "answer": "Palma",
+   "wikidata": "Q47075",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Scarface ist von Brian De *Palma .",
+   "questions": [
+    "Von wem ist der Film Scarface ?"
+   ],
+   "answer": "Palma",
+   "wikidata": "Q47075",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der englische Patient drehte Anthony *Minghella .",
+   "questions": [
+    "Wer drehte den Film Der englische Patient ?"
+   ],
+   "answer": "Minghella",
+   "wikidata": "Q63026",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der englische Patient ist von Anthony *Minghella .",
+   "questions": [
+    "Von wem ist der Film Der englische Patient ?"
+   ],
+   "answer": "Minghella",
+   "wikidata": "Q63026",
+   "fame": 72
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Panzerkreuzer Potemkin drehte Sergei Michailowitsch *Eisenstein .",
+   "questions": [
+    "Wer drehte den Film Panzerkreuzer Potemkin ?"
+   ],
+   "answer": "Eisenstein",
+   "wikidata": "Q152350",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Panzerkreuzer Potemkin ist von Sergei Michailowitsch *Eisenstein .",
+   "questions": [
+    "Von wem ist der Film Panzerkreuzer Potemkin ?"
+   ],
+   "answer": "Eisenstein",
+   "wikidata": "Q152350",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Mumie drehte Stephen *Sommers .",
+   "questions": [
+    "Wer drehte den Film Die Mumie ?"
+   ],
+   "answer": "Sommers",
+   "wikidata": "Q202508",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Mumie ist von Stephen *Sommers .",
+   "questions": [
+    "Von wem ist der Film Die Mumie ?"
+   ],
+   "answer": "Sommers",
+   "wikidata": "Q202508",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Iron Man 3 drehte Shane *Black .",
+   "questions": [
+    "Wer drehte den Film Iron Man 3 ?"
+   ],
+   "answer": "Black",
+   "wikidata": "Q209538",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Iron Man 3 ist von Shane *Black .",
+   "questions": [
+    "Von wem ist der Film Iron Man 3 ?"
+   ],
+   "answer": "Black",
+   "wikidata": "Q209538",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Barbie drehte Greta *Gerwig .",
+   "questions": [
+    "Wer drehte den Film Barbie ?"
+   ],
+   "answer": "Gerwig",
+   "wikidata": "Q55436290",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Barbie ist von Greta *Gerwig .",
+   "questions": [
+    "Von wem ist der Film Barbie ?"
+   ],
+   "answer": "Gerwig",
+   "wikidata": "Q55436290",
+   "fame": 71
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Indiana Jones und der Tempel des Todes drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Indiana Jones und der Tempel des Todes ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q179215",
+   "fame": 70
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Indiana Jones und der Tempel des Todes ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Indiana Jones und der Tempel des Todes ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q179215",
+   "fame": 70
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Ein Herz und eine Krone drehte William *Wyler .",
+   "questions": [
+    "Wer drehte den Film Ein Herz und eine Krone ?"
+   ],
+   "answer": "Wyler",
+   "wikidata": "Q201293",
+   "fame": 70
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Ein Herz und eine Krone ist von William *Wyler .",
+   "questions": [
+    "Von wem ist der Film Ein Herz und eine Krone ?"
+   ],
+   "answer": "Wyler",
+   "wikidata": "Q201293",
+   "fame": 70
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der mit dem Wolf tanzt drehte Kevin *Costner .",
+   "questions": [
+    "Wer drehte den Film Der mit dem Wolf tanzt ?"
+   ],
+   "answer": "Costner",
+   "wikidata": "Q20456",
+   "fame": 70
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der mit dem Wolf tanzt ist von Kevin *Costner .",
+   "questions": [
+    "Von wem ist der Film Der mit dem Wolf tanzt ?"
+   ],
+   "answer": "Costner",
+   "wikidata": "Q20456",
+   "fame": 70
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Lost in Translation drehte Sofia *Coppola .",
+   "questions": [
+    "Wer drehte den Film Lost in Translation ?"
+   ],
+   "answer": "Coppola",
+   "wikidata": "Q107270",
+   "fame": 69
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Lost in Translation ist von Sofia *Coppola .",
+   "questions": [
+    "Von wem ist der Film Lost in Translation ?"
+   ],
+   "answer": "Coppola",
+   "wikidata": "Q107270",
+   "fame": 69
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die üblichen Verdächtigen drehte Bryan *Singer .",
+   "questions": [
+    "Wer drehte den Film Die üblichen Verdächtigen ?"
+   ],
+   "answer": "Singer",
+   "wikidata": "Q132351",
+   "fame": 68
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die üblichen Verdächtigen ist von Bryan *Singer .",
+   "questions": [
+    "Von wem ist der Film Die üblichen Verdächtigen ?"
+   ],
+   "answer": "Singer",
+   "wikidata": "Q132351",
+   "fame": 68
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Metropolis drehte Fritz *Lang .",
+   "questions": [
+    "Wer drehte den Film Metropolis ?"
+   ],
+   "answer": "Lang",
+   "wikidata": "Q151599",
+   "fame": 68
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Metropolis ist von Fritz *Lang .",
+   "questions": [
+    "Von wem ist der Film Metropolis ?"
+   ],
+   "answer": "Lang",
+   "wikidata": "Q151599",
+   "fame": 68
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Indiana Jones und der letzte Kreuzzug drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Indiana Jones und der letzte Kreuzzug ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q185658",
+   "fame": 68
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Indiana Jones und der letzte Kreuzzug ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Indiana Jones und der letzte Kreuzzug ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q185658",
+   "fame": 68
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Spartacus drehte Stanley *Kubrick .",
+   "questions": [
+    "Wer drehte den Film Spartacus ?"
+   ],
+   "answer": "Kubrick",
+   "wikidata": "Q108297",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Spartacus ist von Stanley *Kubrick .",
+   "questions": [
+    "Von wem ist der Film Spartacus ?"
+   ],
+   "answer": "Kubrick",
+   "wikidata": "Q108297",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film The Fast and the Furious drehte Rob *Cohen .",
+   "questions": [
+    "Wer drehte den Film The Fast and the Furious ?"
+   ],
+   "answer": "Cohen",
+   "wikidata": "Q155476",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film The Fast and the Furious ist von Rob *Cohen .",
+   "questions": [
+    "Von wem ist der Film The Fast and the Furious ?"
+   ],
+   "answer": "Cohen",
+   "wikidata": "Q155476",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Sherlock Holmes drehte Guy *Ritchie .",
+   "questions": [
+    "Wer drehte den Film Sherlock Holmes ?"
+   ],
+   "answer": "Ritchie",
+   "wikidata": "Q200396",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Sherlock Holmes ist von Guy *Ritchie .",
+   "questions": [
+    "Von wem ist der Film Sherlock Holmes ?"
+   ],
+   "answer": "Ritchie",
+   "wikidata": "Q200396",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Königreich der Himmel drehte Ridley *Scott .",
+   "questions": [
+    "Wer drehte den Film Königreich der Himmel ?"
+   ],
+   "answer": "Scott",
+   "wikidata": "Q207698",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Königreich der Himmel ist von Ridley *Scott .",
+   "questions": [
+    "Von wem ist der Film Königreich der Himmel ?"
+   ],
+   "answer": "Scott",
+   "wikidata": "Q207698",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Saw drehte James *Wan .",
+   "questions": [
+    "Wer drehte den Film Saw ?"
+   ],
+   "answer": "Wan",
+   "wikidata": "Q486239",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Saw ist von James *Wan .",
+   "questions": [
+    "Von wem ist der Film Saw ?"
+   ],
+   "answer": "Wan",
+   "wikidata": "Q486239",
+   "fame": 67
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film The Day After Tomorrow drehte Roland *Emmerich .",
+   "questions": [
+    "Wer drehte den Film The Day After Tomorrow ?"
+   ],
+   "answer": "Emmerich",
+   "wikidata": "Q14320",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film The Day After Tomorrow ist von Roland *Emmerich .",
+   "questions": [
+    "Von wem ist der Film The Day After Tomorrow ?"
+   ],
+   "answer": "Emmerich",
+   "wikidata": "Q14320",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Fahrraddiebe drehte Vittorio De *Sica .",
+   "questions": [
+    "Wer drehte den Film Fahrraddiebe ?"
+   ],
+   "answer": "Sica",
+   "wikidata": "Q172837",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Fahrraddiebe ist von Vittorio De *Sica .",
+   "questions": [
+    "Von wem ist der Film Fahrraddiebe ?"
+   ],
+   "answer": "Sica",
+   "wikidata": "Q172837",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Apocalypto drehte Mel *Gibson .",
+   "questions": [
+    "Wer drehte den Film Apocalypto ?"
+   ],
+   "answer": "Gibson",
+   "wikidata": "Q188035",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Apocalypto ist von Mel *Gibson .",
+   "questions": [
+    "Von wem ist der Film Apocalypto ?"
+   ],
+   "answer": "Gibson",
+   "wikidata": "Q188035",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Arrival drehte Denis *Villeneuve .",
+   "questions": [
+    "Wer drehte den Film Arrival ?"
+   ],
+   "answer": "Villeneuve",
+   "wikidata": "Q20382729",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Arrival ist von Denis *Villeneuve .",
+   "questions": [
+    "Von wem ist der Film Arrival ?"
+   ],
+   "answer": "Villeneuve",
+   "wikidata": "Q20382729",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der letzte Kaiser drehte Bernardo *Bertolucci .",
+   "questions": [
+    "Wer drehte den Film Der letzte Kaiser ?"
+   ],
+   "answer": "Bertolucci",
+   "wikidata": "Q212775",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der letzte Kaiser ist von Bernardo *Bertolucci .",
+   "questions": [
+    "Von wem ist der Film Der letzte Kaiser ?"
+   ],
+   "answer": "Bertolucci",
+   "wikidata": "Q212775",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Das siebente Siegel drehte Ingmar *Bergman .",
+   "questions": [
+    "Wer drehte den Film Das siebente Siegel ?"
+   ],
+   "answer": "Bergman",
+   "wikidata": "Q217189",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Das siebente Siegel ist von Ingmar *Bergman .",
+   "questions": [
+    "Von wem ist der Film Das siebente Siegel ?"
+   ],
+   "answer": "Bergman",
+   "wikidata": "Q217189",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Charlie und die Schokoladenfabrik drehte Tim *Burton .",
+   "questions": [
+    "Wer drehte den Film Charlie und die Schokoladenfabrik ?"
+   ],
+   "answer": "Burton",
+   "wikidata": "Q218235",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Charlie und die Schokoladenfabrik ist von Tim *Burton .",
+   "questions": [
+    "Von wem ist der Film Charlie und die Schokoladenfabrik ?"
+   ],
+   "answer": "Burton",
+   "wikidata": "Q218235",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Maske drehte Chuck *Russell .",
+   "questions": [
+    "Wer drehte den Film Die Maske ?"
+   ],
+   "answer": "Russell",
+   "wikidata": "Q219421",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Maske ist von Chuck *Russell .",
+   "questions": [
+    "Von wem ist der Film Die Maske ?"
+   ],
+   "answer": "Russell",
+   "wikidata": "Q219421",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Der Stadtneurotiker drehte Woody *Allen .",
+   "questions": [
+    "Wer drehte den Film Der Stadtneurotiker ?"
+   ],
+   "answer": "Allen",
+   "wikidata": "Q233464",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Der Stadtneurotiker ist von Woody *Allen .",
+   "questions": [
+    "Von wem ist der Film Der Stadtneurotiker ?"
+   ],
+   "answer": "Allen",
+   "wikidata": "Q233464",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Tiger and Dragon drehte Ang *Lee .",
+   "questions": [
+    "Wer drehte den Film Tiger and Dragon ?"
+   ],
+   "answer": "Lee",
+   "wikidata": "Q273978",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Tiger and Dragon ist von Ang *Lee .",
+   "questions": [
+    "Von wem ist der Film Tiger and Dragon ?"
+   ],
+   "answer": "Lee",
+   "wikidata": "Q273978",
+   "fame": 66
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Erbarmungslos drehte Clint *Eastwood .",
+   "questions": [
+    "Wer drehte den Film Erbarmungslos ?"
+   ],
+   "answer": "Eastwood",
+   "wikidata": "Q104137",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Erbarmungslos ist von Clint *Eastwood .",
+   "questions": [
+    "Von wem ist der Film Erbarmungslos ?"
+   ],
+   "answer": "Eastwood",
+   "wikidata": "Q104137",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Die Entdeckung der Unendlichkeit drehte James *Marsh .",
+   "questions": [
+    "Wer drehte den Film Die Entdeckung der Unendlichkeit ?"
+   ],
+   "answer": "Marsh",
+   "wikidata": "Q15079318",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Die Entdeckung der Unendlichkeit ist von James *Marsh .",
+   "questions": [
+    "Von wem ist der Film Die Entdeckung der Unendlichkeit ?"
+   ],
+   "answer": "Marsh",
+   "wikidata": "Q15079318",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Indiana Jones und das Königreich des Kristallschädels drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Indiana Jones und das Königreich des Kristallschädels ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q182373",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Indiana Jones und das Königreich des Kristallschädels ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Indiana Jones und das Königreich des Kristallschädels ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q182373",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Aviator drehte Martin *Scorsese .",
+   "questions": [
+    "Wer drehte den Film Aviator ?"
+   ],
+   "answer": "Scorsese",
+   "wikidata": "Q201924",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Aviator ist von Martin *Scorsese .",
+   "questions": [
+    "Von wem ist der Film Aviator ?"
+   ],
+   "answer": "Scorsese",
+   "wikidata": "Q201924",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Last Samurai drehte Edward *Zwick .",
+   "questions": [
+    "Wer drehte den Film Last Samurai ?"
+   ],
+   "answer": "Zwick",
+   "wikidata": "Q207130",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Last Samurai ist von Edward *Zwick .",
+   "questions": [
+    "Von wem ist der Film Last Samurai ?"
+   ],
+   "answer": "Zwick",
+   "wikidata": "Q207130",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film 3 Idiots drehte Rajkumar *Hirani .",
+   "questions": [
+    "Wer drehte den Film 3 Idiots ?"
+   ],
+   "answer": "Hirani",
+   "wikidata": "Q229633",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film 3 Idiots ist von Rajkumar *Hirani .",
+   "questions": [
+    "Von wem ist der Film 3 Idiots ?"
+   ],
+   "answer": "Hirani",
+   "wikidata": "Q229633",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Den Film Terminal drehte Steven *Spielberg .",
+   "questions": [
+    "Wer drehte den Film Terminal ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q318766",
+   "fame": 65
+  },
+  {
+   "topic": "film_director",
+   "sentence": "Der Film Terminal ist von Steven *Spielberg .",
+   "questions": [
+    "Von wem ist der Film Terminal ?"
+   ],
+   "answer": "Spielberg",
+   "wikidata": "Q318766",
+   "fame": 65
+  }
+ ]
+}

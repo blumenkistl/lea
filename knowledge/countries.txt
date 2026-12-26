@@ -1,0 +1,659 @@
+Die österreichischen Bundesländer heißen Wien, Niederösterreich, Oberösterreich, Salzburg, Tirol, Vorarlberg, Kärnten, Steiermark und Burgenland.
+Die österreichischen Bundesländer sind Wien, Niederösterreich, Oberösterreich, Salzburg, Tirol, Vorarlberg, Kärnten, Steiermark und Burgenland.
+Die Hauptstädte der österreichischen Bundesländer lauten Wien, Sankt Pölten, Linz, Salzburg, Innsbruck, Bregenz, Klagenfurt, Graz und Eisenstadt.
+Die Hauptstadt von Niederösterreich ist Sankt Pölten.
+Die Hauptstadt von Oberösterreich ist Linz.
+Die Hauptstadt von Salzburg ist Salzburg.
+Die Hauptstadt von Tirol ist Innsbruck.
+Die Hauptstadt von Vorarlberg ist Bregenz.
+Die Hauptstadt von Kärnten ist Klagenfurt.
+Die Hauptstadt der Steiermark ist Graz.
+Die Hauptstadt von Burgenland ist Eisenstadt.
+Die deutschen Bundesländer heißen Bayern, Berlin, Hamburg, Bremen, Hessen, Sachsen, Brandenburg, Thüringen, Saarland, Niedersachsen, Baden-Württemberg, Nordrhein-Westfalen, Schleswig-Holstein, Rheinland-Pfalz, Sachsen-Anhalt und Mecklenburg-Vorpommern.
+Die deutschen Bundesländer sind Bayern, Berlin, Hamburg, Bremen, Hessen, Sachsen, Brandenburg, Thüringen, Saarland, Niedersachsen, Baden-Württemberg, Nordrhein-Westfalen, Schleswig-Holstein, Rheinland-Pfalz, Sachsen-Anhalt und Mecklenburg-Vorpommern.
+Die Hauptstädte der deutschen Bundesländer lauten München, Berlin, Hamburg, Bremen, Wiesbaden, Dresden, Potsdam, Erfurt, Saarbrücken, Hannover, Stuttgart, Düsseldorf, Kiel, Mainz, Magdeburg und Schwerin.
+Die Hauptstadt von Bayern ist München.
+Die Hauptstadt von Hamburg ist Hamburg.
+Die Hauptstadt von Bremen ist Bremen.
+Die Hauptstadt von Hessen ist Wiesbaden.
+Die Hauptstadt von Sachsen ist Dresden.
+Die Hauptstadt von Brandenburg ist Potsdam.
+Die Hauptstadt von Thüringen ist Erfurt.
+Die Hauptstadt von Saarland ist Saarbrücken.
+Die Hauptstadt von Niedersachsen ist Hannover.
+Die Hauptstadt von Baden-Württemberg ist Stuttgart.
+Die Hauptstadt von Nordrhein-Westfalen ist Düsseldorf.
+Die Hauptstadt von Schleswig-Holstein ist Kiel.
+Die Hauptstadt von Rheinland-Pfalz ist Mainz.
+Die Hauptstadt von Sachsen-Anhalt ist Magdeburg.
+Die Hauptstadt von Mecklenburg-Vorpommern ist Schwerin.
+Die Hauptstadt der Türkei ist Ankara.
+Die Hauptstadt von Frankreich ist Paris.
+Die Hauptstadt von Russland ist Moskau.
+Die Hauptstadt von Japan ist Tokio.
+Die Hauptstadt von Italien ist Rom.
+Die Hauptstadt von Deutschland ist Berlin.
+Die Hauptstadt von Indien ist Neu-Delhi.
+Die Hauptstadt von China ist Peking.
+Die Hauptstadt von Finnland ist Helsinki.
+Die Hauptstadt von Mexiko ist Mexiko-Stadt.
+Die Hauptstadt von Australien ist Canberra.
+Die Hauptstadt von Kanada ist Ottawa.
+Die Hauptstadt von Großbritannien ist London.
+Die Hauptstadt von Spanien ist Madrid.
+Die Hauptstadt von Norwegen ist Oslo.
+Die Hauptstadt von Ägypten ist Kairo.
+Die Hauptstadt von Polen ist Warschau.
+Die Hauptstadt der Ukraine ist Kiew.
+Die Hauptstadt von Albanien ist Tirana.
+Die Hauptstadt von Brasilien ist Brasília.
+Die Hauptstadt der Schweiz ist Bern.
+Die Hauptstadt von Belgien ist Brüssel.
+Die Hauptstadt von Israel ist Jerusalem.
+Die Hauptstadt des Iran ist Teheran.
+Die Hauptstadt von Griechenland ist Athen.
+Die Hauptstadt von Algerien ist Algier.
+Die Hauptstadt von Österreich ist Wien.
+Die Hauptstadt von Portugal ist Lissabon.
+Die Hauptstadt von Vietnam ist Hanoi.
+Die Hauptstadt von Schweden ist Stockholm.
+Die Hauptstadt von Kolumbien ist Bogotá.
+Die Hauptstadt von Indonesien ist Jakarta.
+Die Hauptstadt von Aserbaidschan ist Baku.
+Die Hauptstadt von Afghanistan ist Kabul.
+Die Hauptstadt von Bulgarien ist Sofia.
+Die Hauptstadt von Belarus ist Minsk.
+Die Hauptstadt von Kroatien ist Zagreb.
+Die Hauptstadt von Ungarn ist Budapest.
+Die Hauptstadt von Armenien ist Jerewan.
+Die Hauptstadt von Pakistan ist Islamabad.
+Die Hauptstadt von Island ist Reykjavík.
+Die Hauptstadt von Thailand ist Bangkok.
+Die Hauptstadt von Südkorea ist Seoul.
+Die Hauptstadt von Tschechien ist Prag.
+Die Hauptstadt von Neuseeland ist Wellington.
+Die Hauptstadt von Estland ist Tallinn.
+Die Hauptstadt von Litauen ist Vilnius.
+Die Hauptstadt von Saudi-Arabien ist Riad.
+Die Hauptstadt von Georgien ist Tiflis.
+Die Hauptstadt von Serbien ist Belgrad.
+Die Hauptstadt des Irak ist Bagdad.
+Die Hauptstadt von Kasachstan ist Astana.
+Die Hauptstadt von Bangladesch ist Dhaka.
+Die Hauptstadt von Rumänien ist Bukarest.
+Die Hauptstadt von Venezuela ist Caracas.
+Die Hauptstadt der Vatikanstadt ist Vatikanstadt.
+Die Hauptstadt von Irland ist Dublin.
+Die Hauptstadt von Bosnien und Herzegowina ist Sarajevo.
+Die Hauptstadt der Slowakei ist Bratislava.
+Die Hauptstadt von Syrien ist Damaskus.
+Die Hauptstadt von Kenia ist Nairobi.
+Die Hauptstadt von Marokko ist Rabat.
+Die Hauptstadt des Sudan ist Chartum.
+Die Hauptstadt von Lettland ist Riga.
+Die Hauptstadt der Philippinen ist Manila.
+Die Hauptstadt von Libyen ist Tripolis.
+Die Hauptstadt von Luxemburg ist Luxemburg.
+Die Hauptstadt von Singapur ist Singapur.
+Die Hauptstadt von Peru ist Lima.
+Die Hauptstadt von Slowenien ist Ljubljana.
+Die Hauptstadt von Moldau ist Kischinau.
+Die Hauptstadt des Libanon ist Beirut.
+Die Hauptstadt von Tunesien ist Tunis.
+Die Hauptstadt von Malta ist Valletta.
+Die Hauptstadt von Somalia ist Mogadischu.
+Die Hauptstadt von Nordmazedonien ist Skopje.
+Die Hauptstadt von Zypern ist Nikosia.
+Die Hauptstadt von Ghana ist Accra.
+Die Hauptstadt von Angola ist Luanda.
+Die Hauptstadt von Uruguay ist Montevideo.
+Die Hauptstadt von Nepal ist Kathmandu.
+Die Hauptstadt von Montenegro ist Podgorica.
+Die Hauptstadt der Mongolei ist Ulaanbaatar.
+Die Hauptstadt von Kirgisistan ist Bischkek.
+Die Hauptstadt von Simbabwe ist Harare.
+Die Hauptstadt von Madagaskar ist Antananarivo.
+Die Hauptstadt von Monaco ist Monaco.
+Die Hauptstadt von Tansania ist Dodoma.
+Die Hauptstadt von Laos ist Vientiane.
+Die Hauptstadt von Myanmar ist Naypyidaw.
+Die Hauptstadt von Namibia ist Windhoek.
+Die Hauptstadt von Ecuador ist Quito.
+Die Hauptstadt von Taiwan ist Taipeh.
+Die Hauptstadt von Jordanien ist Amman.
+Die Hauptstadt von Liechtenstein ist Vaduz.
+Die Hauptstadt von Botswana ist Gaborone.
+Die Hauptstadt der Elfenbeinküste ist Yamoussoukro.
+Die Hauptstadt von Kamerun ist Yaoundé.
+Die Hauptstadt von Nordkorea ist Pjöngjang.
+Die Hauptstadt von Uganda ist Kampala.
+Die Hauptstadt von Paraguay ist Asunción.
+Die Hauptstadt von Kuba ist Havanna.
+Die Hauptstadt von Mali ist Bamako.
+Die Hauptstadt von Senegal ist Dakar.
+Die Hauptstadt von Usbekistan ist Taschkent.
+Die Hauptstadt von Sambia ist Lusaka.
+Die Hauptstadt von Burkina Faso ist Ouagadougou.
+Die Hauptstadt von Eritrea ist Asmara.
+Die Hauptstadt von Tadschikistan ist Duschanbe.
+Die Hauptstadt von Benin ist Porto-Novo.
+Die Hauptstadt von Mauretanien ist Nouakchott.
+Die Hauptstadt von Bahrain ist Manama.
+Die Hauptstadt von Kuwait ist Kuweit-Stadt.
+Die Hauptstadt von Bhutan ist Thimphu.
+Die Hauptstadt von Panama ist Panama-Stadt.
+Die Hauptstadt von Mosambik ist Maputo.
+Die Hauptstadt von Ruanda ist Kigali.
+Die Hauptstadt von Burundi ist Gitega.
+Die Hauptstadt von Guinea ist Conakry.
+Die Hauptstadt von Guinea-Bissau ist Bissau.
+Die Hauptstadt von Niger ist Niamey.
+Die Hauptstadt von Togo ist Lomé.
+Die Hauptstadt von Gambia ist Banjul.
+Die Hauptstadt von Honduras ist Tegucigalpa.
+Die Hauptstadt von Dschibuti ist Dschibuti.
+Die Hauptstadt von Turkmenistan ist Aschgabat.
+Die Hauptstadt von Malawi ist Lilongwe.
+Die Hauptstadt von Oman ist Maskat.
+Die Hauptstadt von Gabun ist Libreville.
+Die Hauptstadt von Kap Verde ist Praia.
+Die Hauptstadt von Sierra Leone ist Freetown.
+Die Hauptstadt von Haiti ist Port-au-Prince.
+Die Hauptstadt von Liberia ist Monrovia.
+Die Hauptstadt von Osttimor ist Dili.
+Die Hauptstadt von Katar ist Doha.
+Die Hauptstadt der Malediven ist Malé.
+Die Hauptstadt von Suriname ist Paramaribo.
+Die Hauptstadt von Guyana ist Georgetown.
+Die Hauptstadt von Kosovo ist Pristina.
+Die Hauptstadt von Nicaragua ist Managua.
+Die Hauptstadt des Südsudan ist Juba.
+Die Hauptstadt der Komoren ist Moroni.
+Die Hauptstadt von Lesotho ist Maseru.
+Die Hauptstadt von Jamaika ist Kingston.
+Die Hauptstadt von Guatemala ist Guatemala-Stadt.
+Die Hauptstadt von Belize ist Belmopan.
+Die Hauptstadt von Fidschi ist Suva.
+Die Hauptstadt der Bahamas ist Nassau.
+Die Hauptstadt von Barbados ist Bridgetown.
+Die Hauptstadt der Seychellen ist Victoria.
+Die Hauptstadt von Dominica ist Roseau.
+Die Hauptstadt von Naoero ist Yaren.
+Die Hauptstadt von Tonga ist Nukuʻalofa.
+Die Hauptstadt von Samoa ist Apia.
+Die Hauptstadt von Palau ist Ngerulmud.
+Die Hauptstadt von Tuvalu ist Funafuti.
+Die Hauptstadt der Salomonen ist Honiara.
+Die Hauptstadt der Marshallinseln ist Majuro.
+Die Hauptstadt von Föderierte Staaten von Mikronesien ist Palikir.
+Die Hauptstadt der Niederlande ist Amsterdam.
+Die Hauptstadt von Dänemark ist Kopenhagen.
+Frankreich liegt auf dem Kontinent Europa.
+Die USA liegen auf dem Kontinent Nordamerika.
+Japan liegt auf dem Kontinent Asien.
+Italien liegt auf dem Kontinent Europa.
+Deutschland liegt auf dem Kontinent Europa.
+Indien liegt auf dem Kontinent Asien.
+China liegt auf dem Kontinent Asien.
+Finnland liegt auf dem Kontinent Europa.
+Mexiko liegt auf dem Kontinent Nordamerika.
+Australien liegt auf dem Kontinent Ozeanien.
+Kanada liegt auf dem Kontinent Nordamerika.
+Großbritannien liegt auf dem Kontinent Europa.
+Spanien liegt auf dem Kontinent Europa.
+Norwegen liegt auf dem Kontinent Europa.
+Ägypten liegt auf dem Kontinent Afrika.
+Polen liegt auf dem Kontinent Europa.
+Die Ukraine liegt auf dem Kontinent Europa.
+Albanien liegt auf dem Kontinent Europa.
+Brasilien liegt auf dem Kontinent Südamerika.
+Die Schweiz liegt auf dem Kontinent Europa.
+Belgien liegt auf dem Kontinent Europa.
+Chile liegt auf dem Kontinent Südamerika.
+Israel liegt auf dem Kontinent Asien.
+Der Iran liegt auf dem Kontinent Asien.
+Griechenland liegt auf dem Kontinent Europa.
+Algerien liegt auf dem Kontinent Afrika.
+Österreich liegt auf dem Kontinent Europa.
+Argentinien liegt auf dem Kontinent Südamerika.
+Portugal liegt auf dem Kontinent Europa.
+Vietnam liegt auf dem Kontinent Asien.
+Südafrika liegt auf dem Kontinent Afrika.
+Schweden liegt auf dem Kontinent Europa.
+Kolumbien liegt auf dem Kontinent Südamerika.
+Indonesien liegt auf dem Kontinent Asien.
+Aserbaidschan liegt auf dem Kontinent Asien.
+Afghanistan liegt auf dem Kontinent Asien.
+Bulgarien liegt auf dem Kontinent Europa.
+Belarus liegt auf dem Kontinent Europa.
+Kroatien liegt auf dem Kontinent Europa.
+Ungarn liegt auf dem Kontinent Europa.
+Armenien liegt auf dem Kontinent Asien.
+Pakistan liegt auf dem Kontinent Asien.
+Island liegt auf dem Kontinent Europa.
+Thailand liegt auf dem Kontinent Asien.
+Südkorea liegt auf dem Kontinent Asien.
+Tschechien liegt auf dem Kontinent Europa.
+Neuseeland liegt auf dem Kontinent Ozeanien.
+Estland liegt auf dem Kontinent Europa.
+Litauen liegt auf dem Kontinent Europa.
+Saudi-Arabien liegt auf dem Kontinent Asien.
+Georgien liegt auf dem Kontinent Europa.
+Serbien liegt auf dem Kontinent Europa.
+Der Irak liegt auf dem Kontinent Asien.
+Nigeria liegt auf dem Kontinent Afrika.
+Äthiopien liegt auf dem Kontinent Afrika.
+Bangladesch liegt auf dem Kontinent Asien.
+Rumänien liegt auf dem Kontinent Europa.
+Venezuela liegt auf dem Kontinent Südamerika.
+Die Vatikanstadt liegt auf dem Kontinent Europa.
+Irland liegt auf dem Kontinent Europa.
+Malaysia liegt auf dem Kontinent Asien.
+Bosnien und Herzegowina liegt auf dem Kontinent Europa.
+Die Slowakei liegt auf dem Kontinent Europa.
+Syrien liegt auf dem Kontinent Asien.
+Kenia liegt auf dem Kontinent Afrika.
+Marokko liegt auf dem Kontinent Afrika.
+Der Sudan liegt auf dem Kontinent Afrika.
+Lettland liegt auf dem Kontinent Europa.
+Die Philippinen liegen auf dem Kontinent Asien.
+Libyen liegt auf dem Kontinent Afrika.
+Luxemburg liegt auf dem Kontinent Europa.
+Singapur liegt auf dem Kontinent Asien.
+Andorra liegt auf dem Kontinent Europa.
+Peru liegt auf dem Kontinent Südamerika.
+Kambodscha liegt auf dem Kontinent Asien.
+Slowenien liegt auf dem Kontinent Europa.
+Moldau liegt auf dem Kontinent Europa.
+Der Libanon liegt auf dem Kontinent Asien.
+Tunesien liegt auf dem Kontinent Afrika.
+Malta liegt auf dem Kontinent Europa.
+Somalia liegt auf dem Kontinent Afrika.
+Nordmazedonien liegt auf dem Kontinent Europa.
+Zypern liegt auf dem Kontinent Europa.
+Ghana liegt auf dem Kontinent Afrika.
+Angola liegt auf dem Kontinent Afrika.
+Uruguay liegt auf dem Kontinent Südamerika.
+Nepal liegt auf dem Kontinent Asien.
+Montenegro liegt auf dem Kontinent Europa.
+Die Mongolei liegt auf dem Kontinent Asien.
+Kirgisistan liegt auf dem Kontinent Asien.
+Simbabwe liegt auf dem Kontinent Afrika.
+Madagaskar liegt auf dem Kontinent Afrika.
+Monaco liegt auf dem Kontinent Europa.
+Tansania liegt auf dem Kontinent Afrika.
+Der Tschad liegt auf dem Kontinent Afrika.
+Der Jemen liegt auf dem Kontinent Asien.
+Laos liegt auf dem Kontinent Asien.
+Myanmar liegt auf dem Kontinent Asien.
+Namibia liegt auf dem Kontinent Afrika.
+Ecuador liegt auf dem Kontinent Südamerika.
+Taiwan liegt auf dem Kontinent Asien.
+Jordanien liegt auf dem Kontinent Asien.
+Liechtenstein liegt auf dem Kontinent Europa.
+Botswana liegt auf dem Kontinent Afrika.
+Die Elfenbeinküste liegt auf dem Kontinent Afrika.
+Kamerun liegt auf dem Kontinent Afrika.
+Nordkorea liegt auf dem Kontinent Asien.
+Bolivien liegt auf dem Kontinent Südamerika.
+Uganda liegt auf dem Kontinent Afrika.
+San Marino liegt auf dem Kontinent Europa.
+Paraguay liegt auf dem Kontinent Südamerika.
+Kuba liegt auf dem Kontinent Nordamerika.
+Mali liegt auf dem Kontinent Afrika.
+Sri Lanka liegt auf dem Kontinent Asien.
+Senegal liegt auf dem Kontinent Afrika.
+Usbekistan liegt auf dem Kontinent Asien.
+Sambia liegt auf dem Kontinent Afrika.
+Burkina Faso liegt auf dem Kontinent Afrika.
+Eritrea liegt auf dem Kontinent Afrika.
+Tadschikistan liegt auf dem Kontinent Asien.
+Benin liegt auf dem Kontinent Afrika.
+Mauretanien liegt auf dem Kontinent Afrika.
+Bahrain liegt auf dem Kontinent Asien.
+Kuwait liegt auf dem Kontinent Asien.
+Bhutan liegt auf dem Kontinent Asien.
+Panama liegt auf dem Kontinent Nordamerika.
+Mosambik liegt auf dem Kontinent Afrika.
+Ruanda liegt auf dem Kontinent Afrika.
+Burundi liegt auf dem Kontinent Afrika.
+Costa Rica liegt auf dem Kontinent Nordamerika.
+Guinea liegt auf dem Kontinent Afrika.
+Guinea-Bissau liegt auf dem Kontinent Afrika.
+Niger liegt auf dem Kontinent Afrika.
+Togo liegt auf dem Kontinent Afrika.
+Gambia liegt auf dem Kontinent Afrika.
+Honduras liegt auf dem Kontinent Nordamerika.
+Dschibuti liegt auf dem Kontinent Afrika.
+Turkmenistan liegt auf dem Kontinent Asien.
+Malawi liegt auf dem Kontinent Afrika.
+Oman liegt auf dem Kontinent Asien.
+Brunei liegt auf dem Kontinent Asien.
+Gabun liegt auf dem Kontinent Afrika.
+Kap Verde liegt auf dem Kontinent Afrika.
+Sierra Leone liegt auf dem Kontinent Afrika.
+Haiti liegt auf dem Kontinent Nordamerika.
+Liberia liegt auf dem Kontinent Afrika.
+Osttimor liegt auf dem Kontinent Asien.
+Katar liegt auf dem Kontinent Asien.
+Papua-Neuguinea liegt auf dem Kontinent Ozeanien.
+Die Malediven liegen auf dem Kontinent Asien.
+Suriname liegt auf dem Kontinent Südamerika.
+El Salvador liegt auf dem Kontinent Nordamerika.
+Eswatini liegt auf dem Kontinent Afrika.
+Guyana liegt auf dem Kontinent Südamerika.
+Kosovo liegt auf dem Kontinent Europa.
+Äquatorialguinea liegt auf dem Kontinent Afrika.
+Mauritius liegt auf dem Kontinent Afrika.
+Nicaragua liegt auf dem Kontinent Nordamerika.
+Der Südsudan liegt auf dem Kontinent Afrika.
+Die Komoren liegen auf dem Kontinent Afrika.
+Lesotho liegt auf dem Kontinent Afrika.
+Jamaika liegt auf dem Kontinent Nordamerika.
+Guatemala liegt auf dem Kontinent Nordamerika.
+Belize liegt auf dem Kontinent Nordamerika.
+Fidschi liegt auf dem Kontinent Ozeanien.
+Die Bahamas liegen auf dem Kontinent Nordamerika.
+Barbados liegt auf dem Kontinent Nordamerika.
+Die Seychellen liegen auf dem Kontinent Afrika.
+São Tomé und Príncipe liegt auf dem Kontinent Afrika.
+Dominica liegt auf dem Kontinent Nordamerika.
+Vanuatu liegt auf dem Kontinent Ozeanien.
+Antigua und Barbuda liegt auf dem Kontinent Nordamerika.
+Naoero liegt auf dem Kontinent Ozeanien.
+Tonga liegt auf dem Kontinent Ozeanien.
+Samoa liegt auf dem Kontinent Ozeanien.
+Palau liegt auf dem Kontinent Ozeanien.
+Tuvalu liegt auf dem Kontinent Ozeanien.
+Grenada liegt auf dem Kontinent Nordamerika.
+Kiribati liegt auf dem Kontinent Ozeanien.
+Trinidad und Tobago liegt auf dem Kontinent Nordamerika.
+Die Salomonen liegen auf dem Kontinent Ozeanien.
+Die Marshallinseln liegen auf dem Kontinent Ozeanien.
+Palästina liegt auf dem Kontinent Asien.
+Föderierte Staaten von Mikronesien liegt auf dem Kontinent Ozeanien.
+Die Niederlande liegen auf dem Kontinent Europa.
+Dänemark liegt auf dem Kontinent Europa.
+Die Währung der Türkei ist türkische Lira.
+Die Währung der USA ist US-Dollar.
+Die Währung von Russland ist russischer Rubel.
+Die Währung von Japan ist Yen.
+Die Währung von Italien ist Euro.
+Die Währung von Deutschland ist Euro.
+Die Währung von Indien ist Indische Rupie.
+Die Währung von China ist Renminbi.
+Die Währung von Finnland ist Euro.
+Die Währung von Mexiko ist Mexikanischer Peso.
+Die Währung von Australien ist Australischer Dollar.
+Die Währung von Kanada ist kanadischer Dollar.
+Die Währung von Großbritannien ist Pfund Sterling.
+Die Währung von Spanien ist Euro.
+Die Währung von Norwegen ist norwegische Krone.
+Die Währung von Ägypten ist ägyptisches Pfund.
+Die Währung von Polen ist Złoty.
+Die Währung der Ukraine ist Hrywnja.
+Die Währung von Albanien ist Albanischer Lek.
+Die Währung von Brasilien ist brasilianischer Real.
+Die Währung der Schweiz ist Schweizer Franken.
+Die Währung von Belgien ist Euro.
+Die Währung von Chile ist chilenischer Peso.
+Die Währung von Israel ist Schekel.
+Die Währung des Iran ist iranischer Rial.
+Die Währung von Griechenland ist Euro.
+Die Währung von Algerien ist algerischer Dinar.
+Die Währung von Österreich ist Euro.
+Die Währung von Argentinien ist argentinischer Peso.
+Die Währung von Portugal ist Euro.
+Die Währung von Vietnam ist vietnamesischer Đồng.
+Die Währung von Südafrika ist südafrikanischer Rand.
+Die Währung von Schweden ist schwedische Krone.
+Die Währung von Kolumbien ist kolumbianischer Peso.
+Die Währung von Indonesien ist indonesische Rupiah.
+Die Währung von Aserbaidschan ist Aserbaidschan-Manat.
+Die Währung von Afghanistan ist Afghani.
+Die Währung von Bulgarien ist Euro.
+Die Währung von Belarus ist Belarussischer Rubel.
+Die Währung von Kroatien ist Euro.
+Die Währung von Ungarn ist Forint.
+Die Währung von Armenien ist Dram.
+Die Währung von Pakistan ist pakistanische Rupie.
+Die Währung von Island ist isländische Krone.
+Die Währung von Thailand ist Baht.
+Die Währung von Südkorea ist südkoreanischer Won.
+Die Währung von Tschechien ist tschechische Krone.
+Die Währung von Neuseeland ist Neuseeland-Dollar.
+Die Währung von Estland ist Euro.
+Die Währung von Litauen ist Euro.
+Die Währung von Saudi-Arabien ist Saudi-Rial.
+Die Währung von Georgien ist georgischer Lari.
+Die Währung von Serbien ist serbischer Dinar.
+Die Währung des Irak ist irakischer Dinar.
+Die Währung von Nigeria ist Naira.
+Die Währung von Kasachstan ist Tenge.
+Die Währung von Äthiopien ist Äthiopischer Birr.
+Die Währung von Bangladesch ist Taka.
+Die Währung von Rumänien ist rumänischer Leu.
+Die Währung der Vatikanstadt ist Euro.
+Die Währung von Irland ist Euro.
+Die Währung von Malaysia ist Ringgit.
+Die Währung der Slowakei ist Euro.
+Die Währung von Syrien ist syrische Lira.
+Die Währung von Kenia ist Kenia-Schilling.
+Die Währung von Marokko ist Marokkanischer Dirham.
+Die Währung des Sudan ist sudanesisches Pfund.
+Die Währung von Lettland ist Euro.
+Die Währung der Philippinen ist philippinischer Peso.
+Die Währung von Libyen ist libyscher Dinar.
+Die Währung von Luxemburg ist Euro.
+Die Währung von Singapur ist Singapur-Dollar.
+Die Währung von Andorra ist Euro.
+Die Währung von Peru ist Nuevo Sol.
+Die Währung von Kambodscha ist Kambodschanischer Riel.
+Die Währung von Slowenien ist Euro.
+Die Währung von Moldau ist moldauischer Leu.
+Die Währung des Libanon ist libanesisches Pfund.
+Die Währung von Tunesien ist tunesischer Dinar.
+Die Währung von Malta ist Euro.
+Die Währung von Somalia ist Somalia-Schilling.
+Die Währung von Nordmazedonien ist mazedonischer Denar.
+Die Währung von Zypern ist Euro.
+Die Währung von Ghana ist Cedi.
+Die Währung von Angola ist Kwanza.
+Die Währung von Uruguay ist uruguayischer Peso.
+Die Währung von Nepal ist Nepalesische Rupie.
+Die Währung von Montenegro ist Euro.
+Die Währung der Mongolei ist Tögrög.
+Die Währung von Kirgisistan ist Som.
+Die Währung von Madagaskar ist Ariary.
+Die Währung von Monaco ist Euro.
+Die Währung von Tansania ist Tansania-Schilling.
+Die Währung des Tschad ist CFA-Franc BEAC.
+Die Währung des Jemen ist Jemen-Rial.
+Die Währung von Laos ist Kip.
+Die Währung von Myanmar ist Kyat.
+Die Währung von Ecuador ist US-Dollar.
+Die Währung von Taiwan ist Neuer Taiwan-Dollar.
+Die Währung von Jordanien ist jordanischer Dinar.
+Die Währung von Liechtenstein ist Schweizer Franken.
+Die Währung von Botswana ist botswanischer Pula.
+Die Währung der Elfenbeinküste ist CFA-Franc BCEAO.
+Die Währung von Kamerun ist CFA-Franc BEAC.
+Die Währung von Nordkorea ist nordkoreanischer Won.
+Die Währung von Bolivien ist Boliviano.
+Die Währung von Uganda ist Uganda-Schilling.
+Die Währung von San Marino ist Euro.
+Die Währung von Paraguay ist Paraguayischer Guaraní.
+Die Währung von Kuba ist kubanischer Peso.
+Die Währung von Mali ist CFA-Franc BCEAO.
+Die Währung von Sri Lanka ist Sri-Lanka-Rupie.
+Die Währung von Senegal ist CFA-Franc BCEAO.
+Die Währung von Usbekistan ist Soʻm.
+Die Währung von Sambia ist sambischer Kwacha.
+Die Währung von Burkina Faso ist CFA-Franc BCEAO.
+Die Währung von Eritrea ist eritreischer Nakfa.
+Die Währung von Tadschikistan ist Somoni.
+Die Währung von Benin ist CFA-Franc BCEAO.
+Die Währung von Mauretanien ist Ouguiya.
+Die Währung von Bahrain ist Bahrain-Dinar.
+Die Währung von Kuwait ist Kuwait-Dinar.
+Die Währung von Bhutan ist Ngultrum.
+Die Währung von Mosambik ist Metical.
+Die Währung von Ruanda ist Ruanda-Franc.
+Die Währung von Burundi ist Burundi-Franc.
+Die Währung von Costa Rica ist Costa-Rica-Colón.
+Die Währung von Guinea ist Franc Guinéen.
+Die Währung von Guinea-Bissau ist CFA-Franc BCEAO.
+Die Währung von Niger ist CFA-Franc BCEAO.
+Die Währung von Togo ist CFA-Franc BCEAO.
+Die Währung von Gambia ist Dalasi.
+Die Währung von Honduras ist Lempira.
+Die Währung von Dschibuti ist Dschibuti-Franc.
+Die Währung von Turkmenistan ist Turkmenistan-Manat.
+Die Währung von Malawi ist Malawi-Kwacha.
+Die Währung von Oman ist Omanischer Rial.
+Die Währung von Brunei ist Brunei-Dollar.
+Die Währung von Gabun ist CFA-Franc BEAC.
+Die Währung von Kap Verde ist Kap-Verde-Escudo.
+Die Währung von Sierra Leone ist Sierra-leonischer Leone.
+Die Währung von Haiti ist Gourde.
+Die Währung von Liberia ist Liberianischer Dollar.
+Die Währung von Katar ist Katar-Riyal.
+Die Währung von Papua-Neuguinea ist Kina.
+Die Währung der Malediven ist Rufiyaa.
+Die Währung von Suriname ist Suriname-Dollar.
+Die Währung von El Salvador ist US-Dollar.
+Die Währung von Eswatini ist Lilangeni.
+Die Währung von Guyana ist Guyana-Dollar.
+Die Währung von Kosovo ist Euro.
+Die Währung von Äquatorialguinea ist CFA-Franc BEAC.
+Die Währung von Mauritius ist Mauritius-Rupie.
+Die Währung von Nicaragua ist Córdoba Oro.
+Die Währung des Südsudan ist südsudanesisches Pfund.
+Die Währung der Komoren ist Komoren-Franc.
+Die Währung von Jamaika ist Jamaika-Dollar.
+Die Währung von Guatemala ist guatemaltekischer Quetzal.
+Die Währung von Belize ist Belize-Dollar.
+Die Währung von Fidschi ist Fidschi-Dollar.
+Die Währung der Bahamas ist Bahama-Dollar.
+Die Währung von Barbados ist Barbados-Dollar.
+Die Währung der Seychellen ist Seychellen-Rupie.
+Die Währung von São Tomé und Príncipe ist São-toméischer Dobra.
+Die Währung von Dominica ist Ostkaribischer Dollar.
+Die Währung von Vanuatu ist Vatu.
+Die Währung von Antigua und Barbuda ist Ostkaribischer Dollar.
+Die Währung von Naoero ist Australischer Dollar.
+Die Währung von Tonga ist Paʻanga.
+Die Währung von Samoa ist samoanischer Tala.
+Die Währung von Palau ist US-Dollar.
+Die Währung von Grenada ist Ostkaribischer Dollar.
+Die Währung von Trinidad und Tobago ist Trinidad-und-Tobago-Dollar.
+Die Währung der Salomonen ist Salomonen-Dollar.
+Die Währung der Marshallinseln ist US-Dollar.
+Die Währung von Palästina ist Schekel.
+Die Währung von Föderierte Staaten von Mikronesien ist US-Dollar.
+Die Amtssprache der Türkei ist Türkisch.
+Die Amtssprache von Frankreich ist Französisch.
+Die Amtssprache von Russland ist Russisch.
+Die Amtssprache von Japan ist Japanisch.
+Die Amtssprache von Italien ist Italienisch.
+Die Amtssprache von Deutschland ist Deutsch.
+Die Amtssprache von China ist Hochchinesisch.
+Die Amtssprache von Australien ist Englisch.
+Die Amtssprache von Großbritannien ist Englisch.
+Die Amtssprache von Spanien ist Spanisch.
+Die Amtssprache von Ägypten ist Arabisch.
+Die Amtssprache von Polen ist Polnisch.
+Die Amtssprache der Ukraine ist Ukrainisch.
+Die Amtssprache von Albanien ist Albanisch.
+Die Amtssprache von Brasilien ist Portugiesisch.
+Die Amtssprache von Chile ist Spanisch.
+Die Amtssprache von Israel ist Hebräisch.
+Die Amtssprache des Iran ist Persisch.
+Die Amtssprache von Griechenland ist Griechisch.
+Die Amtssprache von Argentinien ist Spanisch.
+Die Amtssprache von Portugal ist Portugiesisch.
+Die Amtssprache von Vietnam ist Vietnamesisch.
+Die Amtssprache von Schweden ist Schwedisch.
+Die Amtssprache von Kolumbien ist Spanisch.
+Die Amtssprache von Indonesien ist Indonesisch.
+Die Amtssprache von Aserbaidschan ist Aserbaidschanisch.
+Die Amtssprache von Bulgarien ist Bulgarisch.
+Die Amtssprache von Kroatien ist Kroatisch.
+Die Amtssprache von Ungarn ist Ungarisch.
+Die Amtssprache von Armenien ist Armenisch.
+Die Amtssprache von Island ist Isländisch.
+Die Amtssprache von Thailand ist Thailändisch.
+Die Amtssprache von Tschechien ist Tschechisch.
+Die Amtssprache von Estland ist Estnisch.
+Die Amtssprache von Litauen ist Litauisch.
+Die Amtssprache von Saudi-Arabien ist Arabisch.
+Die Amtssprache von Georgien ist Georgisch.
+Die Amtssprache von Serbien ist Serbisch.
+Die Amtssprache von Nigeria ist Englisch.
+Die Amtssprache von Äthiopien ist Amharisch.
+Die Amtssprache von Bangladesch ist Bengalisch.
+Die Amtssprache von Rumänien ist Rumänisch.
+Die Amtssprache von Malaysia ist Malaiisch.
+Die Amtssprache der Slowakei ist Slowakisch.
+Die Amtssprache von Syrien ist Arabisch.
+Die Amtssprache von Lettland ist Lettisch.
+Die Amtssprache von Libyen ist Arabisch.
+Die Amtssprache von Andorra ist Katalanisch.
+Die Amtssprache von Kambodscha ist Khmer.
+Die Amtssprache von Slowenien ist Slowenisch.
+Die Amtssprache von Moldau ist Rumänisch.
+Die Amtssprache des Libanon ist Arabisch.
+Die Amtssprache von Tunesien ist Arabisch.
+Die Amtssprache von Ghana ist Englisch.
+Die Amtssprache von Angola ist Portugiesisch.
+Die Amtssprache von Nepal ist Nepali.
+Die Amtssprache von Montenegro ist Montenegrinisch.
+Die Amtssprache der Mongolei ist Mongolisch.
+Die Amtssprache von Kirgisistan ist Kirgisisch.
+Die Amtssprache von Monaco ist Französisch.
+Die Amtssprache des Jemen ist Arabisch.
+Die Amtssprache von Laos ist Laotisch.
+Die Amtssprache von Myanmar ist Birmanisch.
+Die Amtssprache von Namibia ist Englisch.
+Die Amtssprache von Jordanien ist Arabisch.
+Die Amtssprache von Liechtenstein ist Deutsch.
+Die Amtssprache von Botswana ist Englisch.
+Die Amtssprache der Elfenbeinküste ist Französisch.
+Die Amtssprache von San Marino ist Italienisch.
+Die Amtssprache von Kuba ist Spanisch.
+Die Amtssprache von Sambia ist Englisch.
+Die Amtssprache von Tadschikistan ist Tadschikisch.
+Die Amtssprache von Benin ist Französisch.
+Die Amtssprache von Bahrain ist Arabisch.
+Die Amtssprache von Kuwait ist Arabisch.
+Die Amtssprache von Bhutan ist Dzongkha.
+Die Amtssprache von Panama ist Spanisch.
+Die Amtssprache von Mosambik ist Portugiesisch.
+Die Amtssprache von Costa Rica ist Spanisch.
+Die Amtssprache von Guinea-Bissau ist Portugiesisch.
+Die Amtssprache von Niger ist Hausa.
+Die Amtssprache von Togo ist Französisch.
+Die Amtssprache von Gambia ist Englisch.
+Die Amtssprache von Honduras ist Spanisch.
+Die Amtssprache von Turkmenistan ist Turkmenisch.
+Die Amtssprache von Oman ist Arabisch.
+Die Amtssprache von Gabun ist Französisch.
+Die Amtssprache von Liberia ist Englisch.
+Die Amtssprache von Katar ist Arabisch.
+Die Amtssprache der Malediven ist Dhivehi.
+Die Amtssprache von Suriname ist Niederländisch.
+Die Amtssprache von El Salvador ist Spanisch.
+Die Amtssprache von Guyana ist Englisch.
+Die Amtssprache von Nicaragua ist Spanisch.
+Die Amtssprache des Südsudan ist Englisch.
+Die Amtssprache von Guatemala ist Spanisch.
+Die Amtssprache von Belize ist Englisch.
+Die Amtssprache der Bahamas ist Englisch.
+Die Amtssprache von Barbados ist Englisch.
+Die Amtssprache von São Tomé und Príncipe ist Portugiesisch.
+Die Amtssprache von Dominica ist Englisch.
+Die Amtssprache von Trinidad und Tobago ist Englisch.
+Die Amtssprache der Salomonen ist Englisch.
+Die Amtssprache von Palästina ist Arabisch.
+Die Amtssprache von Föderierte Staaten von Mikronesien ist Englisch.
+Die Amtssprache der Niederlande ist Niederländisch.

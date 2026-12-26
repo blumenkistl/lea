@@ -1,0 +1,767 @@
+Der Fluss Nil mündet in das Mittelmeer.
+Der Fluss Rhein mündet in die Nordsee.
+Der Fluss Themse mündet in die Nordsee.
+Der Fluss Brahmaputra mündet in den Ganges.
+Der Fluss Ob mündet in die Karasee.
+Der Fluss Lena mündet in die Laptewsee.
+Der Fluss Missouri mündet in den Mississippi.
+Der Fluss Rhone mündet in das Mittelmeer.
+Der Fluss Yamuna mündet in den Ganges.
+Der Fluss Maas mündet in die Nordsee.
+Der Fluss Ebro mündet in das Mittelmeer.
+Der Fluss Theiß mündet in die Donau.
+Der Fluss Ohio mündet in den Mississippi.
+Der Fluss Moldau mündet in die Elbe.
+Der Fluss Save mündet in die Donau.
+Der Fluss Kama mündet in die Wolga.
+Der Fluss Rio Negro mündet in den Amazonas.
+Der Fluss Oka mündet in die Wolga.
+Der Fluss Rio Madeira mündet in den Amazonas.
+Der Fluss Inn mündet in die Donau.
+Der Fluss Memel mündet in die Ostsee.
+Der Fluss Schelde mündet in die Nordsee.
+Der Fluss Drau mündet in die Donau.
+Der Fluss Ubangi mündet in den Kongo.
+Der Fluss Kasai mündet in den Kongo.
+Der Fluss Arkansas mündet in den Mississippi.
+Der Fluss Isar mündet in die Donau.
+Der Fluss Weser mündet in die Nordsee.
+Der Fluss Pruth mündet in die Donau.
+Der Fluss Warthe mündet in die Oder.
+Der Fluss Benue mündet in den Niger.
+Der Fluss Siwerskyj Donez mündet in den Don.
+Der Fluss March mündet in die Donau.
+Der Fluss Havel mündet in die Elbe.
+Der Fluss Ischim mündet in den Irtysch.
+Der Fluss Argun mündet in den Amur.
+Der Fluss Songhua Jiang mündet in den Amur.
+Der Fluss Marne mündet in die Seine.
+Der Fluss Kabul mündet in den Indus.
+Der Fluss Tessin mündet in den Po.
+Der Fluss Saale mündet in die Elbe.
+Der Fluss Sura mündet in die Wolga.
+Der Fluss Marañón mündet in den Amazonas.
+Der Fluss Ucayali mündet in den Amazonas.
+Der Fluss Adda mündet in den Po.
+Der Fluss Tobol mündet in den Irtysch.
+Der Fluss Orontes mündet in das Mittelmeer.
+Der Fluss Lausitzer Neiße mündet in die Oder.
+Der Fluss Kali Gandaki mündet in den Ganges.
+Der Fluss Oise mündet in die Seine.
+Der Fluss Ussuri mündet in den Amur.
+Der Fluss Olt mündet in die Donau.
+Der Fluss Schilka mündet in den Amur.
+Der Fluss Rio Japurá mündet in den Amazonas.
+Der Fluss Waag mündet in die Donau.
+Der Fluss Sereth mündet in die Donau.
+Der Fluss River Tweed mündet in die Nordsee.
+Der Fluss Iller mündet in die Donau.
+Der Fluss Rio Xingu mündet in den Amazonas.
+Der Fluss Narew mündet in die Weichsel.
+Der Fluss Saar mündet in die Mosel.
+Der Fluss Enns mündet in die Donau.
+Der Fluss Ghaghara mündet in den Ganges.
+Der Fluss Rio Juruá mündet in den Amazonas.
+Der Fluss Argeș mündet in die Donau.
+Der Fluss San mündet in die Weichsel.
+Der Fluss Doubs mündet in die Saône.
+Der Fluss Seja mündet in den Amur.
+Der Fluss Temesch mündet in die Donau.
+Der Fluss River Tyne mündet in die Nordsee.
+Der Fluss Litani mündet in das Mittelmeer.
+Der Fluss Samara mündet in die Wolga.
+Der Fluss Chabur mündet in den Euphrat.
+Der Fluss Morava mündet in die Donau.
+Der Fluss Hron mündet in die Donau.
+Der Fluss Río Putumayo mündet in den Amazonas.
+Der Fluss Iskar mündet in die Donau.
+Der Fluss Eider mündet in die Nordsee.
+Der Fluss Koshi mündet in den Ganges.
+Der Fluss Rio Tapajós mündet in den Amazonas.
+Der Fluss Wetluga mündet in die Wolga.
+Der Fluss Moulouya mündet in das Mittelmeer.
+Der Fluss Raab mündet in die Donau.
+Der Fluss Río Segura mündet in das Mittelmeer.
+Der Fluss Yonne mündet in die Seine.
+Der Fluss Windau mündet in die Ostsee.
+Der Fluss Anabar mündet in die Laptewsee.
+Der Fluss Eger mündet in die Elbe.
+Der Fluss Tarn mündet in die Garonne.
+Der Fluss Yser mündet in die Nordsee.
+Der Fluss Jantra mündet in die Donau.
+Der Fluss Allier mündet in die Loire.
+Der Fluss Jiu mündet in die Donau.
+Der Fluss Aube mündet in die Seine.
+Der Fluss Illinois mündet in den Mississippi.
+Der Berg Fuji liegt in Japan.
+Der Berg Vesuv liegt in Italien.
+Der Berg Aconcagua liegt in Argentinien.
+Der Berg Elbrus liegt in Russland.
+Der Berg Ararat liegt in der Türkei.
+Der Berg K2 liegt in Pakistan.
+Der Berg Olymp liegt in Griechenland.
+Der Berg Denali liegt in den USA.
+Der Berg Mount Rushmore liegt in den USA.
+Der Berg Kailash liegt in China.
+Der Berg Nanga Parbat liegt in Pakistan.
+Der Berg Dhaulagiri liegt in Nepal.
+Der Berg Sinai liegt in Ägypten.
+Der Berg Mount-Kenya-Massiv liegt in Kenia.
+Der Berg Athos liegt in Griechenland.
+Der Berg Mauna Kea liegt in den USA.
+Der Berg Mount Kosciuszko liegt in Australien.
+Der Berg Chimborazo liegt in Ecuador.
+Der Berg Manaslu liegt in Nepal.
+Der Berg Damavand liegt im Iran.
+Der Berg Ben Nevis liegt in Großbritannien.
+Der Berg Shishapangma liegt in China.
+Der Berg Carstensz-Pyramide liegt in Indonesien.
+Der Berg Mount Logan liegt in Kanada.
+Der Berg Tambora liegt in Indonesien.
+Der Berg Tai Shan liegt in China.
+Der Berg Tafelberg liegt in Südafrika.
+Der Berg Mayon liegt in den Philippinen.
+Der Berg Kinabalu liegt in Malaysia.
+Der Berg Pinatubo liegt in den Philippinen.
+Der Berg Mount Rainier liegt in den USA.
+Der Berg Aragaz liegt in Armenien.
+Der Berg Mount Cook liegt in Neuseeland.
+Der Berg Ölberg liegt in Israel.
+Der Berg Parnass liegt in Griechenland.
+Der Berg Cotopaxi liegt in Ecuador.
+Der Berg Hermon liegt in Israelisch besetzte Gebiete.
+Der Berg Citlaltépetl liegt in Mexiko.
+Der Berg Triglav liegt in Slowenien.
+Der Berg Gangkhar Puensum liegt in Bhutan.
+Der Berg Kasbek liegt in Russland.
+Der Berg Mount Whitney liegt in den USA.
+Der Berg Großglockner liegt in Österreich.
+Der Berg Nemrut Dağı liegt in der Türkei.
+Der Berg Kljutschewskaja Sopka liegt in Russland.
+Der Berg Montagne Pelée liegt in Frankreich.
+Der Berg Arafat liegt in Saudi-Arabien.
+Der Berg Kamerunberg liegt in Kamerun.
+Der Berg Nanda Devi liegt in Indien.
+Der Berg Tabor liegt in Israel.
+Der Berg Vulcano liegt in Italien.
+Der Berg Howerla liegt in der Ukraine.
+Der Berg Agung liegt in Indonesien.
+Der Berg Eiger liegt in der Schweiz.
+Der Berg Zuckerhut liegt in Brasilien.
+Der Berg Paricutín liegt in Mexiko.
+Der Berg Apo liegt in den Philippinen.
+Der Berg Emei Shan liegt in China.
+Der Berg Jungfrau liegt in der Schweiz.
+Der Berg Kebnekaise liegt in Schweden.
+Der Berg Pik Kommunisma liegt in Tadschikistan.
+Der Berg Sri Pada liegt in Sri Lanka.
+Der Berg Gerlsdorfer Spitze liegt in der Slowakei.
+Der Berg Musala liegt in Bulgarien.
+Der Berg Mount Abu liegt in Indien.
+Der Berg Titano liegt in San Marino.
+Der Berg Tubqal liegt in Marokko.
+Der Berg Belucha liegt in Russland.
+Der Berg Galdhøpiggen liegt in Norwegen.
+Der Berg Ruapehu liegt in Neuseeland.
+Der Berg Aneto liegt in Spanien.
+Der Berg Mulhacén liegt in Spanien.
+Der Berg Yu Shan liegt in Taiwan.
+Der Berg Grímsvötn liegt in Island.
+Der Berg Sajama liegt in Bolivien.
+Der Berg Devils Tower liegt in den USA.
+Der Berg Dufourspitze liegt in der Schweiz.
+Der Berg Erciyes liegt in der Türkei.
+Der Berg Huascarán liegt in Peru.
+Der Berg Mont Ventoux liegt in Frankreich.
+Der Berg Snowdon liegt in Großbritannien.
+Der Berg Wutai Shan liegt in China.
+Der Berg Herzlberg liegt in Israel.
+Der Berg Dychtau liegt in Russland.
+Der Berg Volcán de Fuego liegt in Guatemala.
+Der Berg Mönch liegt in der Schweiz.
+Der Berg Pico Bolívar liegt in Venezuela.
+Der Berg Loreley liegt in Deutschland.
+Der Berg Carrantuohill liegt in Irland.
+Der Berg Lu Shan liegt in China.
+Der Berg Bromo liegt in Indonesien.
+Der Berg Moldoveanu liegt in Rumänien.
+Der Berg Rinjani liegt in Indonesien.
+Der Berg Burchan Chaldun liegt in der Mongolei.
+Der Berg Snæfellsjökull liegt in Island.
+Der Berg Jamantau liegt in Russland.
+Der Berg Monte San Giorgio liegt in der Schweiz.
+Der Berg Tungurahua liegt in Ecuador.
+Der Berg Galeras liegt in Kolumbien.
+Der Berg Ras Daschän liegt in Äthiopien.
+Der Berg Barkal liegt im Sudan.
+Der Berg Corcovado liegt in Brasilien.
+Der Berg Ol Doinyo Lengai liegt in Tansania.
+Der Berg Awatschinskaja Sopka liegt in Russland.
+Der Berg Sanqing Shan liegt in China.
+Der Berg Fansipan liegt in Vietnam.
+Der Berg Montserrat liegt in Spanien.
+Der Berg Suleiman-Too liegt in Kirgisistan.
+Der Berg Colima liegt in Mexiko.
+Der Berg Pilatus liegt in der Schweiz.
+Der Berg Mount Meru liegt in Tansania.
+Der Berg Muztagata liegt in China.
+Die Stadt London liegt in Großbritannien.
+Die Stadt Rom liegt in Italien.
+Die Stadt Moskau liegt in Russland.
+Die Stadt Peking liegt in China.
+Die Stadt Tokio liegt in Japan.
+Die Stadt Hongkong liegt in China.
+Die Stadt Rio de Janeiro liegt in Brasilien.
+Die Stadt Helsinki liegt in Finnland.
+Die Stadt Istanbul liegt in der Türkei.
+Die Stadt Athen liegt in Griechenland.
+Die Stadt Warschau liegt in Polen.
+Die Stadt Bogotá liegt in Kolumbien.
+Die Stadt Amsterdam liegt in den Niederlanden.
+Die Stadt Edirne liegt in der Türkei.
+Die Stadt Chicago liegt in den USA.
+Die Stadt Tirana liegt in Albanien.
+Die Stadt Stockholm liegt in Schweden.
+Die Stadt Santiago de Chile liegt in Chile.
+Die Stadt Sankt Petersburg liegt in Russland.
+Die Stadt Prag liegt in Tschechien.
+Die Stadt Sydney liegt in Australien.
+Die Stadt Kairo liegt in Ägypten.
+Die Stadt Mexiko-Stadt liegt in Mexiko.
+Die Stadt Kyōto liegt in Japan.
+Die Stadt Seoul liegt in Südkorea.
+Die Stadt Curitiba liegt in Brasilien.
+Die Stadt Ho-Chi-Minh-Stadt liegt in Vietnam.
+Die Stadt São Paulo liegt in Brasilien.
+Die Stadt Bagdad liegt im Irak.
+Die Stadt Shanghai liegt in China.
+Die Stadt Baku liegt in Aserbaidschan.
+Die Stadt Kopenhagen liegt in Dänemark.
+Die Stadt Barcelona liegt in Spanien.
+Die Stadt Ankara liegt in der Türkei.
+Die Stadt Oslo liegt in Norwegen.
+Die Stadt Damaskus liegt in Syrien.
+Die Stadt München liegt in Deutschland.
+Die Stadt Brüssel liegt in Belgien.
+Die Stadt Valparaíso liegt in Chile.
+Die Stadt San Francisco liegt in den USA.
+Die Stadt Dublin liegt in Irland.
+Die Stadt Nairobi liegt in Kenia.
+Die Stadt Bukarest liegt in Rumänien.
+Die Stadt Ottawa liegt in Kanada.
+Die Stadt Mumbai liegt in Indien.
+Die Stadt Minsk liegt in Belarus.
+Die Stadt Venedig liegt in Italien.
+Die Stadt Tallinn liegt in Estland.
+Die Stadt Đồng Hới liegt in Vietnam.
+Die Stadt Vilnius liegt in Litauen.
+Die Stadt Belgrad liegt in Serbien.
+Die Stadt Hamburg liegt in Deutschland.
+Die Stadt Tiflis liegt in Georgien.
+Die Stadt Concepción liegt in Chile.
+Die Stadt Kabul liegt in Afghanistan.
+Die Stadt Macau liegt in China.
+Die Stadt Riga liegt in Lettland.
+Die Stadt Bratislava liegt in der Slowakei.
+Die Stadt Brasília liegt in Brasilien.
+Die Stadt Mailand liegt in Italien.
+Die Stadt Toronto liegt in Kanada.
+Die Stadt Gibraltar liegt in Großbritannien.
+Die Stadt Sarajevo liegt in Bosnien und Herzegowina.
+Die Stadt Astana liegt in Kasachstan.
+Die Stadt Lima liegt in Peru.
+Die Stadt Kapstadt liegt in Südafrika.
+Die Stadt Boston liegt in den USA.
+Die Stadt Zagreb liegt in Kroatien.
+Die Stadt Reykjavík liegt in Island.
+Die Stadt Algier liegt in Algerien.
+Die Stadt Caracas liegt in Venezuela.
+Die Stadt Florenz liegt in Italien.
+Die Stadt Kuala Lumpur liegt in Malaysia.
+Die Stadt Jerewan liegt in Armenien.
+Die Stadt Beirut liegt im Libanon.
+Die Stadt Canberra liegt in Australien.
+Die Stadt Melbourne liegt in Australien.
+Die Stadt Manila liegt in den Philippinen.
+Die Stadt Atlanta liegt in den USA.
+Die Stadt Neapel liegt in Italien.
+Die Stadt Ljubljana liegt in Slowenien.
+Die Stadt Bern liegt in der Schweiz.
+Die Stadt Karatschi liegt in Pakistan.
+Die Stadt Nikosia liegt in Zypern.
+Die Stadt Hanoi liegt in Vietnam.
+Die Stadt Pjöngjang liegt in Nordkorea.
+Die Stadt Accra liegt in Ghana.
+Die Stadt Taipeh liegt in Taiwan.
+Die Stadt Genf liegt in der Schweiz.
+Die Stadt Havanna liegt in Kuba.
+Die Stadt Kathmandu liegt in Nepal.
+Die Stadt Las Vegas liegt in den USA.
+Die Stadt Islamabad liegt in Pakistan.
+Die Stadt Skopje liegt in Nordmazedonien.
+Die Stadt Lyon liegt in Frankreich.
+Die Stadt Kischinau liegt in Moldau.
+Die Stadt Taschkent liegt in Usbekistan.
+Die Stadt Amman liegt in Jordanien.
+Die Stadt Andorra la Vella liegt in Andorra.
+Die Stadt Pretoria liegt in Südafrika.
+Die Stadt Straßburg liegt in Frankreich.
+Die Stadt Honolulu liegt in den USA.
+Die Stadt Edinburgh liegt in Großbritannien.
+Die Stadt Houston liegt in den USA.
+Die Stadt Podgorica liegt in Montenegro.
+Die Stadt Tel Aviv-Jaffa liegt in Israel.
+Die Stadt Seattle liegt in den USA.
+Die Stadt Lagos liegt in Nigeria.
+Die Stadt Rabat liegt in Marokko.
+Die Stadt Köln liegt in Deutschland.
+Die Stadt Aschgabat liegt in Turkmenistan.
+Die Stadt Johannesburg liegt in Südafrika.
+Die Stadt Bischkek liegt in Kirgisistan.
+Die Stadt Denver liegt in den USA.
+Die Stadt Chartum liegt im Sudan.
+Die Stadt Wellington liegt in Neuseeland.
+Die Stadt Roubaix liegt in Frankreich.
+Die Stadt Luanda liegt in Angola.
+Die Stadt Bordeaux liegt in Frankreich.
+Die Stadt Krakau liegt in Polen.
+Die Stadt Tunis liegt in Tunesien.
+Die Stadt Dresden liegt in Deutschland.
+Die Stadt Vancouver liegt in Kanada.
+Die Stadt Liverpool liegt in Großbritannien.
+Die Stadt Den Haag liegt in den Niederlanden.
+Die Stadt Kampala liegt in Uganda.
+Die Stadt Guadalajara liegt in Mexiko.
+Die Stadt Stuttgart liegt in Deutschland.
+Die Stadt Phoenix liegt in den USA.
+Die Stadt Phnom Penh liegt in Kambodscha.
+Die Stadt Wuhan liegt in China.
+Die Stadt Valletta liegt in Malta.
+Die Stadt Quito liegt in Ecuador.
+Die Stadt Genua liegt in Italien.
+Die Stadt Turin liegt in Italien.
+Die Stadt Sacramento liegt in den USA.
+Die Stadt Perth liegt in Australien.
+Die Stadt Lwiw liegt in der Ukraine.
+Die Stadt Bamako liegt in Mali.
+Die Stadt Alexandria liegt in Ägypten.
+Die Stadt Dallas liegt in den USA.
+Die Stadt Asunción liegt in Paraguay.
+Die Stadt Dakar liegt in Senegal.
+Die Stadt Glasgow liegt in Großbritannien.
+Die Stadt Toulouse liegt in Frankreich.
+Die Stadt Durrës liegt in Albanien.
+Die Stadt Nizza liegt in Frankreich.
+Die Stadt Harare liegt in Simbabwe.
+Die Stadt Detroit liegt in den USA.
+Die Stadt Palermo liegt in Italien.
+Die Stadt New Orleans liegt in den USA.
+Die Stadt Vientiane liegt in Laos.
+Die Stadt Düsseldorf liegt in Deutschland.
+Die Stadt Sanaa liegt im Jemen.
+Die Stadt Windhoek liegt in Namibia.
+Die Stadt Guangzhou liegt in China.
+Die Stadt Hannover liegt in Deutschland.
+Die Stadt Danzig liegt in Polen.
+Die Stadt Mogadischu liegt in Somalia.
+Die Stadt Ouagadougou liegt in Burkina Faso.
+Die Stadt Austin liegt in den USA.
+Die Stadt Tampere liegt in Finnland.
+Die Stadt Rotterdam liegt in den Niederlanden.
+Die Stadt Bissau liegt in Guinea-Bissau.
+Die Stadt Manama liegt in Bahrain.
+Die Stadt Thimphu liegt in Bhutan.
+Die Stadt Leipzig liegt in Deutschland.
+Die Stadt Kuweit-Stadt liegt in Kuwait.
+Die Stadt Brisbane liegt in Australien.
+Die Stadt Asmara liegt in Eritrea.
+Die Stadt Bengaluru liegt in Indien.
+Die Stadt Bremen liegt in Deutschland.
+Die Stadt Banjul liegt in Gambia.
+Die Stadt Yaoundé liegt in Kamerun.
+Die Stadt Lusaka liegt in Sambia.
+Die Stadt Maputo liegt in Mosambik.
+Die Stadt Bethlehem liegt in Palästina.
+Die Stadt Indianapolis liegt in den USA.
+Die Stadt San Diego liegt in den USA.
+Die Stadt Niamey liegt in Niger.
+Die Stadt Lomé liegt in Togo.
+Die Stadt Kigali liegt in Ruanda.
+Die Stadt Antananarivo liegt in Madagaskar.
+Die Stadt Belfast liegt in Großbritannien.
+Die Stadt Cardiff liegt in Großbritannien.
+Die Stadt Medina liegt in Saudi-Arabien.
+Die Stadt Conakry liegt in Guinea.
+Die Stadt Dschidda liegt in Saudi-Arabien.
+Die Stadt Monrovia liegt in Liberia.
+Die Stadt Gaborone liegt in Botswana.
+Die Stadt Kasan liegt in Russland.
+Die Stadt Nha Trang liegt in Vietnam.
+Die Stadt Göteborg liegt in Schweden.
+Die Stadt Auckland liegt in Neuseeland.
+Die Stadt Sapporo liegt in Japan.
+Die Stadt Bonn liegt in Deutschland.
+Die Stadt Katowice liegt in Polen.
+Die Stadt Columbus liegt in den USA.
+Die Stadt Libreville liegt in Gabun.
+Die Stadt Lille liegt in Frankreich.
+Die Stadt Wladiwostok liegt in Russland.
+Die Stadt Paramaribo liegt in Suriname.
+Die Stadt Salzburg liegt in Österreich.
+Die Stadt Adelaide liegt in Australien.
+Die Stadt Thessaloniki liegt in Griechenland.
+Die Stadt Kaliningrad liegt in Russland.
+Die Stadt Panama-Stadt liegt in Panama.
+Die Stadt Kingston liegt in Jamaika.
+Die Stadt Porto-Novo liegt in Benin.
+Die Stadt Maskat liegt in Oman.
+Die Stadt Pristina liegt in Kosovo.
+Die Stadt Tegucigalpa liegt in Honduras.
+Die Stadt Hiroshima liegt in Japan.
+Die Stadt Dodoma liegt in Tansania.
+Die Stadt Nowosibirsk liegt in Russland.
+Die Stadt Wolgograd liegt in Russland.
+Die Stadt La Paz liegt in Bolivien.
+Die Stadt Abidjan liegt in der Elfenbeinküste.
+Die Stadt Nürnberg liegt in Deutschland.
+Die Stadt Port-au-Prince liegt in Haiti.
+Die Stadt Nouakchott liegt in Mauretanien.
+Die Stadt Naypyidaw liegt in Myanmar.
+Die Stadt Praia liegt in Kap Verde.
+Die Stadt Malabo liegt in Äquatorialguinea.
+Die Stadt Tianjin liegt in China.
+Die Stadt Pisa liegt in Italien.
+Die Stadt Oklahoma City liegt in den USA.
+Die Stadt Freetown liegt in Sierra Leone.
+Die Stadt Lilongwe liegt in Malawi.
+Die Stadt Guatemala-Stadt liegt in Guatemala.
+Die Stadt Nashville liegt in den USA.
+Die Stadt Rouen liegt in Frankreich.
+Die Stadt Yamoussoukro liegt in der Elfenbeinküste.
+Die Stadt Bujumbura liegt in Burundi.
+Die Stadt Graz liegt in Österreich.
+Die Stadt Port Moresby liegt in Papua-Neuguinea.
+Die Stadt Port Louis liegt in Mauritius.
+Die Stadt Malé liegt in den Malediven.
+Die Stadt Dortmund liegt in Deutschland.
+Die Stadt Almaty liegt in Kasachstan.
+Die Stadt Maseru liegt in Lesotho.
+Die Stadt Juba liegt im Südsudan.
+Die Stadt Colombo liegt in Sri Lanka.
+Die Stadt Casablanca liegt in Marokko.
+Die Stadt Potsdam liegt in Deutschland.
+Die Stadt Sucre liegt in Bolivien.
+Die Stadt Sewastopol liegt in der Ukraine.
+Die Stadt Bergen liegt in Norwegen.
+Die Stadt San José liegt in Costa Rica.
+Die Stadt San Salvador liegt in El Salvador.
+Die Stadt Oxford liegt in Großbritannien.
+Die Stadt Turku liegt in Finnland.
+Die Stadt Aleppo liegt in Syrien.
+Die Stadt Medellín liegt in Kolumbien.
+Die Stadt Pittsburgh liegt in den USA.
+Die Stadt Mainz liegt in Deutschland.
+Die Stadt Innsbruck liegt in Österreich.
+Die Stadt Québec liegt in Kanada.
+Die Stadt Malmö liegt in Schweden.
+Die Stadt Basel liegt in der Schweiz.
+Die Stadt Jekaterinburg liegt in Russland.
+Die Stadt Nuuk liegt in Grönland.
+Die Stadt Donezk liegt in der Ukraine.
+Die Stadt Samarqand liegt in Usbekistan.
+Die Stadt Málaga liegt in Spanien.
+Die Stadt Gent liegt in Belgien.
+Die Stadt Belmopan liegt in Belize.
+Die Stadt Saratow liegt in Russland.
+Die Stadt Montpellier liegt in Frankreich.
+Die Stadt Georgetown liegt in Guyana.
+Die Stadt Brünn liegt in Tschechien.
+Die Stadt Heidelberg liegt in Deutschland.
+Die Stadt Little Rock liegt in den USA.
+Die Stadt Minneapolis liegt in den USA.
+Die Stadt Calgary liegt in Kanada.
+Die Stadt Stettin liegt in Polen.
+Die Stadt Des Moines liegt in den USA.
+Die Stadt Bridgetown liegt in Barbados.
+Die Stadt Kaunas liegt in Litauen.
+Die Stadt Dnipro liegt in der Ukraine.
+Die Stadt Jaipur liegt in Indien.
+Die Stadt Nischni Nowgorod liegt in Russland.
+Die Stadt Ahmedabad liegt in Indien.
+Die Stadt Busan liegt in Südkorea.
+Die Stadt Bristol liegt in Großbritannien.
+Die Stadt Montgomery liegt in den USA.
+Die Stadt Moroni liegt in den Komoren.
+Die Stadt Aachen liegt in Deutschland.
+Die Stadt Lahore liegt in Pakistan.
+Die Stadt Grenoble liegt in Frankreich.
+Die Stadt Nanjing liegt in China.
+Die Stadt Vũng Tàu liegt in Vietnam.
+Die Stadt Porto liegt in Portugal.
+Die Stadt Tallahassee liegt in den USA.
+Die Stadt Chittagong liegt in Bangladesch.
+Die Stadt Bloemfontein liegt in Südafrika.
+Die Stadt Mbabane liegt in Eswatini.
+Die Stadt Linz liegt in Österreich.
+Die Stadt Erfurt liegt in Deutschland.
+Die Stadt Magdeburg liegt in Deutschland.
+Die Stadt Nassau liegt in den Bahamas.
+Die Stadt Đà Nẵng liegt in Vietnam.
+Die Stadt Posen liegt in Polen.
+Die Stadt Hartford liegt in den USA.
+Die Stadt Boise liegt in den USA.
+Die Stadt Apia liegt in Samoa.
+Die Stadt Isfahan liegt im Iran.
+Die Stadt Marrakesch liegt in Marokko.
+Die Stadt Kiel liegt in Deutschland.
+Die Stadt Daressalam liegt in Tansania.
+Die Stadt Verona liegt in Italien.
+Die Stadt Suva liegt in Fidschi.
+Die Stadt Agra liegt in Indien.
+Die Stadt Shenzhen liegt in China.
+Die Stadt Memphis liegt in den USA.
+Die Stadt Milwaukee liegt in den USA.
+Die Stadt São Tomé liegt in São Tomé und Príncipe.
+Die Stadt Portland liegt in den USA.
+Die Stadt Jacksonville liegt in den USA.
+Die Stadt Zhengzhou liegt in China.
+Die Stadt Port of Spain liegt in Trinidad und Tobago.
+Die Stadt Łódź liegt in Polen.
+Die Stadt Lausanne liegt in der Schweiz.
+Die Stadt Messina liegt in Italien.
+Die Stadt Catania liegt in Italien.
+Die Stadt Uppsala liegt in Schweden.
+Die Stadt Cleveland liegt in den USA.
+Die Stadt Anchorage liegt in den USA.
+Die Stadt Edmonton liegt in Kanada.
+Die Stadt Albuquerque liegt in den USA.
+Die Stadt Bursa liegt in der Türkei.
+Die Stadt Belo Horizonte liegt in Brasilien.
+Die Stadt Triest liegt in Italien.
+Die Stadt Omsk liegt in Russland.
+Die Stadt Vlora liegt in Albanien.
+Die Stadt Jackson liegt in den USA.
+Die Stadt Saint Paul liegt in den USA.
+Die Stadt Port Vila liegt in Vanuatu.
+Die Stadt Raleigh liegt in den USA.
+Die Stadt Durban liegt in Südafrika.
+Die Stadt Samara liegt in Russland.
+Die Stadt Essen liegt in Deutschland.
+Die Stadt Albany liegt in den USA.
+Die Stadt Lübeck liegt in Deutschland.
+Die Stadt Leeds liegt in Großbritannien.
+Die Stadt Topeka liegt in den USA.
+Die Stadt Cincinnati liegt in den USA.
+Die Stadt Lhasa liegt in China.
+Die Stadt Antalya liegt in der Türkei.
+Die Stadt Dijon liegt in Frankreich.
+Die Insel Guam liegt in den USA.
+Die Insel Réunion liegt in Frankreich.
+Die Insel Java liegt in Indonesien.
+Die Insel Osterinsel liegt in Chile.
+Die Insel Sumatra liegt in Indonesien.
+Die Insel Montserrat liegt in Großbritannien.
+Die Insel Kreta liegt in Griechenland.
+Die Insel Weihnachtsinsel liegt in Australien.
+Die Insel Kyūshū liegt in Japan.
+Die Insel Shikoku liegt in Japan.
+Die Insel Sulawesi liegt in Indonesien.
+Die Insel Mallorca liegt in Spanien.
+Die Insel Tahiti liegt in Frankreich.
+Die Insel Luzon liegt in den Philippinen.
+Die Insel Sachalin liegt in Russland.
+Die Insel Rhodos liegt in Griechenland.
+Die Insel Jan Mayen liegt in Norwegen.
+Die Insel Mindanao liegt in den Philippinen.
+Die Insel Gotland liegt in Schweden.
+Die Insel Sint Eustatius liegt in den Niederlanden.
+Die Insel Bali liegt in Indonesien.
+Die Insel Ibiza liegt in Spanien.
+Die Insel Saba liegt in den Niederlanden.
+Die Insel Nordinsel liegt in Neuseeland.
+Die Insel Bouvetinsel liegt in Norwegen.
+Die Insel Navassa liegt in den USA.
+Die Insel Neufundland liegt in Kanada.
+Die Insel Korfu liegt in Griechenland.
+Die Insel Elba liegt in Italien.
+Die Insel Wight liegt in Großbritannien.
+Die Insel Südinsel liegt in Neuseeland.
+Die Insel Seeland liegt in Dänemark.
+Die Insel Bornholm liegt in Dänemark.
+Die Insel Baffininsel liegt in Kanada.
+Die Insel Lesbos liegt in Griechenland.
+Die Insel Sokotra liegt im Jemen.
+Die Insel Capri liegt in Italien.
+Die Insel Gran Canaria liegt in Spanien.
+Die Insel Menorca liegt in Spanien.
+Die Insel Okinawa Hontō liegt in Japan.
+Die Insel Santorin liegt in Griechenland.
+Die Insel Clipperton-Insel liegt in Frankreich.
+Die Insel Long Island liegt in den USA.
+Die Insel Ellesmere-Insel liegt in Kanada.
+Die Insel Rügen liegt in Deutschland.
+Die Insel Stromboli liegt in Italien.
+Die Insel Vancouver Island liegt in Kanada.
+Die Insel Saipan liegt in den USA.
+Die Insel Jarvisinsel liegt in den USA.
+Die Insel Saaremaa liegt in Estland.
+Die Insel Trinidad liegt in Trinidad und Tobago.
+Die Insel Howlandinsel liegt in den USA.
+Die Insel Jejudo liegt in Südkorea.
+Die Insel Oʻahu liegt in den USA.
+Die Insel Samos liegt in Griechenland.
+Die Insel Anglesey liegt in Großbritannien.
+Die Insel Lombok liegt in Indonesien.
+Die Insel Victoria-Insel liegt in Kanada.
+Die Insel Chios liegt in Griechenland.
+Die Insel Lanzarote liegt in Spanien.
+Die Insel Neubritannien liegt in Papua-Neuguinea.
+Die Insel Flores liegt in Indonesien.
+Die Insel Delos liegt in Griechenland.
+Die Insel Naxos liegt in Griechenland.
+Die Insel Fuerteventura liegt in Spanien.
+Die Insel Fünen liegt in Dänemark.
+Die Insel Sark liegt in Großbritannien.
+Die Insel Gozo liegt in Malta.
+Die Insel Euböa liegt in Griechenland.
+Die Insel Kos liegt in Griechenland.
+Die Insel Barbuda liegt in Antigua und Barbuda.
+Die Insel Öland liegt in Schweden.
+Die Insel Hiiumaa liegt in Estland.
+Die Insel Kefalonia liegt in Griechenland.
+Die Insel Lampedusa liegt in Italien.
+Die Insel Ithaka liegt in Griechenland.
+Die Insel Wrangelinsel liegt in Russland.
+Die Insel Spitzbergen liegt in Norwegen.
+Die Insel Lord-Howe-Insel liegt in Australien.
+Die Insel Zakynthos liegt in Griechenland.
+Die Insel Phú Quốc liegt in Vietnam.
+Die Insel Skye liegt in Großbritannien.
+Die Insel Maui liegt in den USA.
+Die Insel Patmos liegt in Griechenland.
+Die Insel Robben Island liegt in Südafrika.
+Die Insel Kap-Breton-Insel liegt in Kanada.
+Die Insel Mykonos liegt in Griechenland.
+Die Insel Banksinsel liegt in Kanada.
+Die Insel Kauaʻi liegt in den USA.
+Die Insel Ko Samui liegt in Thailand.
+Die Insel Sumbawa liegt in Indonesien.
+Die Insel Djerba liegt in Tunesien.
+Die Insel Marajó liegt in Brasilien.
+Die Insel Bioko liegt in Äquatorialguinea.
+Die Insel Devon Island liegt in Kanada.
+Die Insel Ägina liegt in Griechenland.
+Die Insel Kiritimati liegt in Kiribati.
+Die Insel Madura liegt in Indonesien.
+Die Insel Alderney liegt in Großbritannien.
+Die Insel Limnos liegt in Griechenland.
+Die Insel Paros liegt in Griechenland.
+Die Insel Sylt liegt in Deutschland.
+Die Insel North Sentinel Island liegt in Indien.
+Die Insel Comino liegt in Malta.
+Die Insel Borkum liegt in Deutschland.
+Die Insel Macquarieinsel liegt in Australien.
+Die Insel Komodo liegt in Indonesien.
+Die Insel Isla de la Juventud liegt in Kuba.
+Die Insel Schlangeninsel liegt in der Ukraine.
+Die Insel Guadalcanal liegt in den Salomonen.
+Die Insel Hong Kong Island liegt in China.
+Die Insel Bougainville liegt in Papua-Neuguinea.
+Die Insel Mindoro liegt in den Philippinen.
+Die Insel Kavaratti liegt in Indien.
+Die Insel Nantucket liegt in den USA.
+Die Insel Krk liegt in Kroatien.
+Die Insel Alcatraz liegt in den USA.
+Die Insel Amsterdam-Insel liegt in Frankreich.
+Die Insel Halmahera liegt in Indonesien.
+Die Insel Milos liegt in Griechenland.
+Die Insel Leyte liegt in den Philippinen.
+Die Insel Bäreninsel liegt in Norwegen.
+Die Insel Salamis liegt in Griechenland.
+Die Insel Sumba liegt in Indonesien.
+Die Insel Schiermonnikoog liegt in den Niederlanden.
+Die Insel Andros liegt in Griechenland.
+Die Insel Surtsey liegt in Island.
+Die Insel Seram liegt in Indonesien.
+Die Insel Karpathos liegt in Griechenland.
+Die Insel Rodrigues liegt in Mauritius.
+Die Insel São Miguel liegt in Portugal.
+Die Insel Samar liegt in den Philippinen.
+Die Insel Upolu liegt in Samoa.
+Die Insel Hvar liegt in Kroatien.
+Die Insel Samothraki liegt in Griechenland.
+Die Insel Viti Levu liegt in Fidschi.
+Die Insel Ambon liegt in Indonesien.
+Die Insel Yakushima liegt in Japan.
+Die Insel Melville Island liegt in Kanada.
+Die Insel Terschelling liegt in den Niederlanden.
+Die Insel Axel-Heiberg-Insel liegt in Kanada.
+Die Insel Vlieland liegt in den Niederlanden.
+Die Insel Ikaria liegt in Griechenland.
+Die Insel Negros liegt in den Philippinen.
+Die Insel Kokos-Insel liegt in Costa Rica.
+Die Insel Mahé liegt in den Seychellen.
+Die Insel West Island liegt in Australien.
+Die Insel Brač liegt in Kroatien.
+Die Insel Lefkada liegt in Griechenland.
+Die Insel Känguru-Insel liegt in Australien.
+Die Insel Neuirland liegt in Papua-Neuguinea.
+Die Insel Qeschm liegt im Iran.
+Die Insel Lolland liegt in Dänemark.
+Der See Baikalsee liegt in Russland.
+Der See Michigansee liegt in den USA.
+Der See Ladogasee liegt in Russland.
+Der See Balaton liegt in Ungarn.
+Der See Balchaschsee liegt in Kasachstan.
+Der See Yssykköl liegt in Kirgisistan.
+Der See Gardasee liegt in Italien.
+Der See Onegasee liegt in Russland.
+Der See Loch Ness liegt in Großbritannien.
+Der See Vänern liegt in Schweden.
+Der See Nicaraguasee liegt in Nicaragua.
+Der See Tanasee liegt in Äthiopien.
+Der See Saimaa liegt in Finnland.
+Der See Sewansee liegt in Armenien.
+Der See Winnipegsee liegt in Kanada.
+Der See Großer Bärensee liegt in Kanada.
+Der See Maracaibo-See liegt in Venezuela.
+Der See Qinghai-See liegt in China.
+Der See Poyang-See liegt in China.
+Der See Vättern liegt in Schweden.
+Der See Zürichsee liegt in der Schweiz.
+Der See Mälaren liegt in Schweden.
+Der See Tonle Sap liegt in Kambodscha.
+Der See Manasarovar liegt in China.
+Der See Vierwaldstättersee liegt in der Schweiz.
+Der See Inarijärvi liegt in Finnland.
+Der See Lago Trasimeno liegt in Italien.
+Der See Athabascasee liegt in Kanada.
+Der See Westsee liegt in China.
+Der See Chiemsee liegt in Deutschland.
+Der See Neuenburgersee liegt in der Schweiz.
+Der See Loch Lomond liegt in Großbritannien.
+Der See Bleder See liegt in Slowenien.
+Der See Lough Neagh liegt in Großbritannien.
+Der See Dongting-See liegt in China.
+Der See Crater Lake liegt in den USA.
+Der See Poopó-See liegt in Bolivien.
+Der See Tai Hu liegt in China.
+Der See Ilmensee liegt in Russland.
+Der See Iseosee liegt in Italien.
+Der See Võrtsjärv liegt in Estland.
+Der See Managuasee liegt in Nicaragua.
+Der See Nyos-See liegt in Kamerun.
+Der See Nam Co liegt in China.
+Der See Starnberger See liegt in Deutschland.
+Der See Königssee liegt in Deutschland.
+Der See Mývatn liegt in Island.
+Der See Saissansee liegt in Kasachstan.
+Der See Ülemiste-See liegt in Estland.
+Der See Taimyrsee liegt in Russland.
+Der See Bielersee liegt in der Schweiz.
+Der See Telezker See liegt in Russland.
+Der See Bangweulusee liegt in Sambia.
+Der See Thunersee liegt in der Schweiz.
+Der See Mjøsa liegt in Norwegen.
+Der See Lake Chaubunagungamaug liegt in den USA.
+Der See Śniardwy liegt in Polen.

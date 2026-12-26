@@ -2,66 +2,104 @@
 
 import http.client
 import json
+import math
+import shutil
 import threading
+from collections import Counter, defaultdict
 from http.server import ThreadingHTTPServer
 
 import numpy as np
 import pytest
 
-from curriculum import facts
+from curriculum import CATEGORIES, choose, examined, taught
 from lea import Lea, LeaError, tokenize
 from server import make_handler
 from trainer import Trainer
 
 
-def sentence(text):
-    words = tokenize(text.replace("*", ""))
-    return {"words": words, "marked": words.index(tokenize(text.split("*")[1])[0])}
-
-
 @pytest.fixture
 def lea(tmp_path):
-    lea = Lea(tmp_path)
-    lea.read([sentence("Anna Gruber wohnt in *Seeburg."), sentence("Paul Huber trinkt gern *Tee.")])
+    lea = Lea(tmp_path / "life")
+    lea.read([tokenize("Anna Gruber wohnt in Seeburg."), tokenize("Paul Huber trinkt gern Tee")])
     return lea
 
 
-def test_correction_teaches_and_the_right_sentence_is_recalled(lea):
+def taught_to_say(lea, question, sentence):
+    for _ in range(4):
+        entry = lea.correct(lea.ask(question)["id"], sentence)
+        if entry["correction"]["learned"]:
+            return entry
+    raise AssertionError(entry)
+
+
+def test_correction_teaches_her_to_say_the_whole_sentence(lea):
     entry = lea.ask("Wo wohnt Anna Gruber?")
-    assert entry["recalled"][0]["words"][-2] == "Seeburg"
-    for _ in range(5):
-        if lea.correct(entry["id"], "seeburg")["correction"]["learned"]:
-            break
-    assert entry["correction"]["learned"] and entry["correction"]["word"] == "Seeburg"
-    assert lea.ask("Wo wohnt Anna Gruber?")["answer"] == "Seeburg"
-    assert len(lea.state["sentences"]) == lea.brain.longterm.counts["writes"] == 2
+    assert entry["recalled"] == ["Anna", "Gruber", "wohnt", "in", "Seeburg", "."]
+    entry = taught_to_say(lea, "Wo wohnt Anna Gruber?", "anna gruber wohnt in seeburg")
+    assert not entry["correction"]["told"]
+    assert lea.ask("Wo wohnt Anna Gruber?")["answer"] == "Anna Gruber wohnt in Seeburg."
+    assert len(lea.state["sentences"]) == 2 and lea.brain.longterm.counts["writes"] == 12
+    assert lea.read([tokenize("Anna Gruber wohnt in Seeburg.")]) == {"read": 0, "known": 1}
 
 
-def test_pending_reward_survives_a_restart(lea, tmp_path):
+def test_a_new_fact_is_told_by_the_correction(lea):
+    entry = lea.correct(lea.ask("Wo wohnt Eva Lang?")["id"], "Eva Lang wohnt in Lindberg.")
+    assert entry["correction"]["told"] and entry["correction"]["found"]
+    assert lea.ask("Wo wohnt Eva Lang?")["recalled"][-2] == "Lindberg"
+    # a sentence the question does not lead to is kept, but nothing is practised
+    entry = lea.correct(lea.ask("Wo wohnt Anna Gruber?")["id"], "Das Wetter ist schön.")
+    assert not entry["correction"]["found"] and entry["correction"]["practice"] == 0
+
+
+def test_a_life_goes_on_after_a_restart(lea, tmp_path):
     entry = lea.ask("Was trinkt Paul Huber?")
-    files = {p.name: p.read_bytes() for p in tmp_path.iterdir()}
-    other = tmp_path / "copy"
-    other.mkdir()
-    for name, data in files.items():
-        (other / name).write_bytes(data)
-    twin = Lea(other)
-    lea.reward(entry["id"], False)
-    twin.reward(entry["id"], False)
+    shutil.copytree(lea.directory, tmp_path / "copy")
+    twin = Lea(tmp_path / "copy")
+    for one in (lea, twin):
+        one.correct(entry["id"], "Paul Huber trinkt gern Tee.")
     first, second = (np.load(x.directory / x.state["brain_file"]) for x in (lea, twin))
     assert first.files == second.files
-    assert all(np.array_equal(first[k], second[k]) for k in first.files)
+    # a question is not saved with the brain: the counts of heard moments may differ, no more
+    counts = {"brain", "memories/longterm/heard", "memories/longterm/moments"}
+    assert all(np.array_equal(first[k], second[k]) for k in first.files if k not in counts)
+
+
+def test_praise_is_given_once_and_not_for_babble(lea):
+    entry = lea.ask("Was trinkt Paul Huber?")
+    if entry["said"][-1] is None:
+        with pytest.raises(LeaError):
+            lea.reward(entry["id"])
+    taught_to_say(lea, "Was trinkt Paul Huber?", "Paul Huber trinkt gern Tee.")
+    entry = lea.ask("Was trinkt Paul Huber?")
+    assert lea.reward(entry["id"])["reward"] == 1
     with pytest.raises(LeaError):
-        lea.reward(entry["id"], True)
+        lea.reward(entry["id"])
 
 
 def test_a_failed_change_returns_to_the_saved_life(lea, monkeypatch):
     before = json.dumps(lea.state)
-    calls = iter([None])
-    hear = lea._hear
-    monkeypatch.setattr(lea, "_hear", lambda *a: (next(calls), hear(*a)))
+    calls = iter([None] * 7)
+    listen = lea._listen
+    monkeypatch.setattr(lea, "_listen", lambda *a: (next(calls), listen(*a)))
     with pytest.raises(StopIteration):
-        lea.read([sentence("Eva Lang isst *Brot."), sentence("Eva Lang spielt *Geige.")])
-    assert json.dumps(lea.state) == before and lea.brain.longterm.counts["writes"] == 2
+        lea.read([tokenize("Eva Lang isst Brot."), tokenize("Eva Lang spielt Geige.")])
+    assert json.dumps(lea.state) == before and lea.brain.longterm.counts["writes"] == 12
+
+
+def test_a_word_is_written_as_she_mostly_saw_it(lea):
+    for text in ("Das Buch der Woche.", "Hier ist der Fluss.", "Das Buch Der Fluss."):
+        lea.hear_sentence([*tokenize(text)], "user")
+    assert lea._cases["der"].most_common(1)[0][0] == "der"
+    assert lea.twin()._cases == lea._cases
+
+
+def test_an_older_life_is_kept_and_a_new_one_begins(tmp_path):
+    old = tmp_path / "life"
+    old.mkdir()
+    (old / "life.json").write_text('{"format": 2}')
+    lea = Lea(old)
+    assert lea.put_away == tmp_path / "life-old-1" and (lea.put_away / "life.json").exists()
+    assert not lea.state["sentences"] and Lea(old).put_away is None
 
 
 def test_server_refuses_foreign_requests_and_bad_input(lea):
@@ -83,60 +121,87 @@ def test_server_refuses_foreign_requests_and_bad_input(lea):
         assert post("/api/ask", '{"text": "?"}')[0] == 400
         assert post("/api/ask", "[]")[0] == 400
         assert post("/api/ask", "ö", **{"Content-Type": "application/json; x"})[0] == 400
-        assert post("/api/read", '{"sentences": [{"words": ["a", "b"], "marked": 7}]}')[0] == 400
-        assert post("/api/correct", '{"id": 1, "word": "zwei wörter"}')[0] == 400
+        assert post("/api/read", '{"sentences": [["a", 7]]}')[0] == 400
+        assert post("/api/correct", '{"id": 1, "sentence": "Hallo"}')[0] == 400
     finally:
         server.shutdown()
         server.server_close()
 
 
-def test_a_marked_word_at_the_front_is_found(lea):
-    lea.read([sentence("In *Lindberg wohnt Eva Lang.")])
-    assert lea.ask("Wo wohnt Eva Lang?")["recalled"][0]["words"][1] == "Lindberg"
-
-
 def test_training_exams_leave_no_trace_and_training_can_be_undone(lea, monkeypatch):
-    monkeypatch.setattr("trainer.EXAM_PEOPLE", 2)
+    monkeypatch.setattr("trainer.EXAM_FACTS", 2)
     trainer = Trainer(lea)
     before = json.dumps(lea.state["sentences"])
-    trainer.start(6)
+    for unknown in ([], ["nothing"], "people", [["people"]]):
+        with pytest.raises(LeaError):
+            trainer.start(6, "small", unknown)
+    trainer.start(6, "small", ["chemistry"])
     with pytest.raises(LeaError):
         lea.ask("Wo wohnt Anna Gruber?")
-    trainer.thread.join(60)
+    trainer.thread.join(120)
     status = trainer.status()
     assert status["problem"] is None and status["run"]["ended"] == "done"
     assert {s["source"] for s in lea.state["sentences"]} == {"user", "training"}
-    assert lea.brain.longterm.counts["writes"] == len(lea.state["sentences"])
+    assert lea.brain.longterm.counts["writes"] == sum(len(s["words"]) for s in lea.state["sentences"])
     lea.undo_training()
     assert json.dumps(lea.state["sentences"]) == before
-    assert lea.brain.longterm.counts["writes"] == 2
+    assert lea.brain.longterm.counts["writes"] == 12
     assert Lea(lea.directory).state == lea.state
 
 
-def test_exam_words_never_appear_in_training():
-    rng = np.random.default_rng(0)
-    taught = {w for _ in range(200) for f in facts(rng, 3, exam=False) for w in (f.person, f.value)}
-    asked = {w for _ in range(50) for f in facts(rng, 20, exam=True) for w in (f.person, f.value)}
-    assert not taught & asked
+def test_exam_answers_are_never_taught():
+    names = list(CATEGORIES)
+    small, large, exam = choose(names, "small"), choose(names), examined(names)
+    assert len(taught(large)) + len(exam) == len(large) > 2000
+    assert set(small) < set(choose(names, "medium")) < set(large)
+    assert {f.topic for f in small} == {f.topic for f in large}
+    assert not {f.value.lower() for f in taught(large)} & {f.value.lower() for f in exam}
+    assert all(examined([name]) and taught(choose([name], "small")) for name in names)
 
 
 def test_lea_asks_back_about_what_she_was_never_told(lea):
-    for _ in range(3):
-        lea.correct(lea.ask("Wo wohnt Anna Gruber?")["id"], "Seeburg")
+    taught_to_say(lea, "Wo wohnt Anna Gruber?", "Anna Gruber wohnt in Seeburg.")
     assert lea.ask("Wo wohnt Anna Gruber?")["doubt"] is None
     assert lea.ask("Wo wohnt Maria Gruber?")["doubt"] == {"kind": "unknown", "words": ["Maria"]}
     assert lea.ask("Was trinkt Anna Gruber?")["doubt"]["kind"] == "apart"
 
 
 def test_a_confirmed_wording_is_no_longer_asked_about(lea):
-    entry = lea.ask("Wo wohnt eigentlich Anna Gruber?")
-    assert entry["doubt"] == {"kind": "unknown", "words": ["eigentlich"]}
-    lea.correct(entry["id"], "Seeburg")
+    question = "Wo wohnt eigentlich Anna Gruber?"
+    assert lea.ask(question)["doubt"] == {"kind": "unknown", "words": ["eigentlich"]}
+    taught_to_say(lea, question, "Anna Gruber wohnt in Seeburg.")
     assert "eigentlich" in lea.state["helper_words"] and "wohnt" not in lea.state["helper_words"]
-    assert not lea.ask("Wo wohnt eigentlich Anna Gruber?")["uncovered"]
+    assert lea.ask(question)["doubt"] is None
 
 
-def test_a_life_saved_before_asking_back_still_loads(lea):
-    del lea.state["helper_words"]
-    lea.save()
-    assert "wo" in Lea(lea.directory).state["helper_words"]
+def test_the_page_gets_the_readings_of_the_latest_answer(lea):
+    assert lea.vitals()["latest"] is None
+    lea.ask("Wo wohnt Anna Gruber?")
+    vitals = json.loads(json.dumps(lea.vitals()))
+    assert vitals["neurons"] > 3000 and vitals["records"] == 12 and vitals["sentences"] == 2
+    assert vitals["latest"]["settled"] and 0 <= vitals["latest"]["certainty"] <= 1
+    assert len(vitals["latest"]["cells"]["association"]) == 128
+    assert lea.twin().latest is None
+
+
+def test_every_question_leads_to_a_sentence_with_its_answer():
+    """More knowledge must not hide the old: the brain's search by weighed words, over all files."""
+    facts = choose(list(CATEGORIES))
+    holding = defaultdict(set)
+    for i, fact in enumerate(facts):
+        for word in fact.words:
+            holding[word.lower()].add(i)
+    weight = {w: math.log((len(facts) + 1) / (len(at) + 1)) for w, at in holding.items()}
+    lost = []
+    for fact in facts:
+        for question in fact.questions:
+            words = {w.lower() for w in tokenize(question)} & set(weight)
+            least = 0.1 * max(weight[w] for w in words)
+            shares = Counter()
+            for word in words:
+                if weight[word] >= least:
+                    shares.update(dict.fromkeys(holding[word], weight[word]))
+            best = max(shares.values())
+            if any(facts[i].words != fact.words for i, s in shares.items() if s > best - 1e-9):
+                lost.append(question)
+    assert not lost

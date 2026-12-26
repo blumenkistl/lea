@@ -1,0 +1,571 @@
+Die Anzahl der Ecken bei einem Dreieck ist drei.
+Die Anzahl der Ecken bei einem Viereck ist vier.
+Die Anzahl der Ecken bei einem Fünfeck ist fünf.
+Die Anzahl der Ecken bei einem Sechseck ist sechs.
+Die Anzahl der Ecken bei einem Siebeneck ist sieben.
+Die Anzahl der Ecken bei einem Achteck ist acht.
+Die Anzahl der Ecken bei einem Neuneck ist neun.
+Die Anzahl der Ecken bei einem Zehneck ist zehn.
+Die Anzahl der Ecken bei einem Zwölfeck ist zwölf.
+Die Anzahl der Ecken bei einem Würfel ist acht.
+Die Anzahl der Ecken bei einem Quader ist acht.
+Die Anzahl der Ecken bei einem Tetraeder ist vier.
+Die Anzahl der Ecken bei einem Oktaeder ist sechs.
+Die Anzahl der Ecken bei einem Dodekaeder ist zwanzig.
+Die Anzahl der Ecken bei einem Ikosaeder ist zwölf.
+Die Anzahl der Kanten bei einem Würfel ist zwölf.
+Die Anzahl der Kanten bei einem Quader ist zwölf.
+Die Anzahl der Kanten bei einem Tetraeder ist sechs.
+Die Anzahl der Kanten bei einem Oktaeder ist zwölf.
+Die Anzahl der Kanten bei einem Dodekaeder ist dreißig.
+Die Anzahl der Kanten bei einem Ikosaeder ist dreißig.
+Die Anzahl der Flächen bei einem Würfel ist sechs.
+Die Anzahl der Flächen bei einem Quader ist sechs.
+Die Anzahl der Flächen bei einem Tetraeder ist vier.
+Die Anzahl der Flächen bei einem Oktaeder ist acht.
+Die Anzahl der Flächen bei einem Dodekaeder ist zwölf.
+Die Anzahl der Flächen bei einem Ikosaeder ist zwanzig.
+Die Winkelsumme bei einem Dreieck ist 180 Grad.
+Die Winkelsumme bei einem Viereck ist 360 Grad.
+Die Winkelsumme bei einem Fünfeck ist 540 Grad.
+Die Winkelsumme bei einem Sechseck ist 720 Grad.
+Die Winkelsumme bei einem Siebeneck ist 900 Grad.
+Die Winkelsumme bei einem Achteck ist 1080 Grad.
+Die Winkelsumme bei einem Neuneck ist 1260 Grad.
+Die Winkelsumme bei einem Zehneck ist 1440 Grad.
+Die Winkelsumme bei einem Zwölfeck ist 1800 Grad.
+Eine Stunde sind 60 Minuten.
+Eine Minute sind 60 Sekunden.
+Ein Tag sind 24 Stunden.
+Eine Woche sind 7 Tage.
+Ein Jahr sind 12 Monate.
+Ein Kilometer sind 1000 Meter.
+Ein Meter sind 100 Zentimeter.
+Ein Zentimeter sind 10 Millimeter.
+Ein Kilogramm sind 1000 Gramm.
+Eine Tonne sind 1000 Kilogramm.
+Ein Liter sind 1000 Milliliter.
+Ein Jahrzehnt sind 10 Jahre.
+Ein Jahrhundert sind 100 Jahre.
+Ein Jahrtausend sind 1000 Jahre.
+Ein Dutzend sind 12 Stück.
+Ein Hektar sind 10000 Quadratmeter.
+Die Anzahl der Nullen bei der Zahl Hundert ist zwei.
+Die Anzahl der Nullen bei der Zahl Tausend ist drei.
+Die Anzahl der Nullen bei der Zahl Million ist sechs.
+Die Anzahl der Nullen bei der Zahl Milliarde ist neun.
+Die Anzahl der Nullen bei der Zahl Billion ist zwölf.
+Die Anzahl der Nullen bei der Zahl Billiarde ist fünfzehn.
+Die Anzahl der Nullen bei der Zahl Trillion ist achtzehn.
+Die römische Zahl I bedeutet 1.
+Die römische Zahl II bedeutet 2.
+Die römische Zahl III bedeutet 3.
+Die römische Zahl IV bedeutet 4.
+Die römische Zahl V bedeutet 5.
+Die römische Zahl VI bedeutet 6.
+Die römische Zahl VII bedeutet 7.
+Die römische Zahl VIII bedeutet 8.
+Die römische Zahl IX bedeutet 9.
+Die römische Zahl X bedeutet 10.
+Die römische Zahl XI bedeutet 11.
+Die römische Zahl XII bedeutet 12.
+Die römische Zahl XIII bedeutet 13.
+Die römische Zahl XIV bedeutet 14.
+Die römische Zahl XV bedeutet 15.
+Die römische Zahl XVI bedeutet 16.
+Die römische Zahl XVII bedeutet 17.
+Die römische Zahl XVIII bedeutet 18.
+Die römische Zahl XIX bedeutet 19.
+Die römische Zahl XX bedeutet 20.
+Die römische Zahl XXX bedeutet 30.
+Die römische Zahl XL bedeutet 40.
+Die römische Zahl L bedeutet 50.
+Die römische Zahl LX bedeutet 60.
+Die römische Zahl LXX bedeutet 70.
+Die römische Zahl LXXX bedeutet 80.
+Die römische Zahl XC bedeutet 90.
+Die römische Zahl C bedeutet 100.
+Das Ergebnis einer Addition nennt man Summe.
+Das Ergebnis einer Subtraktion nennt man Differenz.
+Das Ergebnis einer Multiplikation nennt man Produkt.
+Das Ergebnis einer Division nennt man Quotient.
+Die obere Zahl in einem Bruch nennt man Zähler.
+Die untere Zahl in einem Bruch nennt man Nenner.
+Die längste Seite im rechtwinkligen Dreieck nennt man Hypotenuse.
+Eine kurze Seite im rechtwinkligen Dreieck nennt man Kathete.
+Den Abstand vom Mittelpunkt zum Kreisrand nennt man Radius.
+Den doppelten Radius nennt man Durchmesser.
+Die Länge des Kreisrands nennt man Umfang.
+Die Zahl aus Kreisumfang geteilt durch Durchmesser nennt man Pi.
+Ein Viereck mit vier gleichen Seiten und rechten Winkeln nennt man Quadrat.
+Ein Dreieck mit drei gleichen Seiten nennt man gleichseitig.
+Ein Dreieck mit zwei gleichen Seiten nennt man gleichschenklig.
+Einen Winkel unter 90 Grad nennt man spitz.
+Einen Winkel über 90 Grad nennt man stumpf.
+Eine nur durch sich selbst teilbare Zahl nennt man Primzahl.
+Eine durch zwei teilbare Zahl nennt man gerade.
+Geraden ohne gemeinsamen Schnittpunkt nennt man parallel.
+Die Wissenschaft von den Formen nennt man Geometrie.
+Die Wissenschaft vom Zufall nennt man Stochastik.
+Das Rechnen mit Buchstaben nennt man Algebra.
+2 mal 3 ist sechs.
+zwei mal drei ist 6.
+2 mal 4 ist acht.
+zwei mal vier ist 8.
+2 mal 5 ist zehn.
+zwei mal fünf ist 10.
+2 mal 6 ist zwölf.
+zwei mal sechs ist 12.
+3 mal 4 ist zwölf.
+drei mal vier ist 12.
+2 mal 7 ist vierzehn.
+zwei mal sieben ist 14.
+3 mal 5 ist fünfzehn.
+drei mal fünf ist 15.
+2 mal 8 ist sechzehn.
+zwei mal acht ist 16.
+2 mal 9 ist achtzehn.
+zwei mal neun ist 18.
+3 mal 6 ist achtzehn.
+drei mal sechs ist 18.
+2 mal 10 ist zwanzig.
+zwei mal zehn ist 20.
+4 mal 5 ist zwanzig.
+vier mal fünf ist 20.
+3 mal 7 ist einundzwanzig.
+drei mal sieben ist 21.
+3 mal 8 ist vierundzwanzig.
+drei mal acht ist 24.
+4 mal 6 ist vierundzwanzig.
+vier mal sechs ist 24.
+3 mal 9 ist siebenundzwanzig.
+drei mal neun ist 27.
+4 mal 7 ist achtundzwanzig.
+vier mal sieben ist 28.
+3 mal 10 ist dreißig.
+drei mal zehn ist 30.
+5 mal 6 ist dreißig.
+fünf mal sechs ist 30.
+4 mal 8 ist zweiunddreißig.
+vier mal acht ist 32.
+5 mal 7 ist fünfunddreißig.
+fünf mal sieben ist 35.
+4 mal 9 ist sechsunddreißig.
+vier mal neun ist 36.
+4 mal 10 ist vierzig.
+vier mal zehn ist 40.
+5 mal 8 ist vierzig.
+fünf mal acht ist 40.
+6 mal 7 ist zweiundvierzig.
+sechs mal sieben ist 42.
+5 mal 9 ist fünfundvierzig.
+fünf mal neun ist 45.
+6 mal 8 ist achtundvierzig.
+sechs mal acht ist 48.
+5 mal 10 ist fünfzig.
+fünf mal zehn ist 50.
+6 mal 9 ist vierundfünfzig.
+sechs mal neun ist 54.
+7 mal 8 ist sechsundfünfzig.
+sieben mal acht ist 56.
+6 mal 10 ist sechzig.
+sechs mal zehn ist 60.
+7 mal 9 ist dreiundsechzig.
+sieben mal neun ist 63.
+7 mal 10 ist siebzig.
+sieben mal zehn ist 70.
+8 mal 9 ist zweiundsiebzig.
+acht mal neun ist 72.
+8 mal 10 ist achtzig.
+acht mal zehn ist 80.
+9 mal 10 ist neunzig.
+neun mal zehn ist 90.
+2 plus 3 ist fünf.
+zwei plus drei ist 5.
+2 plus 4 ist sechs.
+zwei plus vier ist 6.
+2 plus 5 ist sieben.
+zwei plus fünf ist 7.
+2 plus 6 ist acht.
+zwei plus sechs ist 8.
+3 plus 4 ist sieben.
+drei plus vier ist 7.
+2 plus 7 ist neun.
+zwei plus sieben ist 9.
+3 plus 5 ist acht.
+drei plus fünf ist 8.
+2 plus 8 ist zehn.
+zwei plus acht ist 10.
+2 plus 9 ist elf.
+zwei plus neun ist 11.
+3 plus 6 ist neun.
+drei plus sechs ist 9.
+2 plus 10 ist zwölf.
+zwei plus zehn ist 12.
+4 plus 5 ist neun.
+vier plus fünf ist 9.
+3 plus 7 ist zehn.
+drei plus sieben ist 10.
+3 plus 8 ist elf.
+drei plus acht ist 11.
+4 plus 6 ist zehn.
+vier plus sechs ist 10.
+3 plus 9 ist zwölf.
+drei plus neun ist 12.
+4 plus 7 ist elf.
+vier plus sieben ist 11.
+3 plus 10 ist dreizehn.
+drei plus zehn ist 13.
+5 plus 6 ist elf.
+fünf plus sechs ist 11.
+4 plus 8 ist zwölf.
+vier plus acht ist 12.
+5 plus 7 ist zwölf.
+fünf plus sieben ist 12.
+4 plus 9 ist dreizehn.
+vier plus neun ist 13.
+4 plus 10 ist vierzehn.
+vier plus zehn ist 14.
+5 plus 8 ist dreizehn.
+fünf plus acht ist 13.
+6 plus 7 ist dreizehn.
+sechs plus sieben ist 13.
+5 plus 9 ist vierzehn.
+fünf plus neun ist 14.
+6 plus 8 ist vierzehn.
+sechs plus acht ist 14.
+5 plus 10 ist fünfzehn.
+fünf plus zehn ist 15.
+6 plus 9 ist fünfzehn.
+sechs plus neun ist 15.
+7 plus 8 ist fünfzehn.
+sieben plus acht ist 15.
+6 plus 10 ist sechzehn.
+sechs plus zehn ist 16.
+7 plus 9 ist sechzehn.
+sieben plus neun ist 16.
+7 plus 10 ist siebzehn.
+sieben plus zehn ist 17.
+8 plus 9 ist siebzehn.
+acht plus neun ist 17.
+8 plus 10 ist achtzehn.
+acht plus zehn ist 18.
+9 plus 10 ist neunzehn.
+neun plus zehn ist 19.
+3 minus 2 ist eins.
+drei minus zwei ist 1.
+4 minus 2 ist zwei.
+vier minus zwei ist 2.
+5 minus 2 ist drei.
+fünf minus zwei ist 3.
+6 minus 2 ist vier.
+sechs minus zwei ist 4.
+4 minus 3 ist eins.
+vier minus drei ist 1.
+7 minus 2 ist fünf.
+sieben minus zwei ist 5.
+5 minus 3 ist zwei.
+fünf minus drei ist 2.
+8 minus 2 ist sechs.
+acht minus zwei ist 6.
+9 minus 2 ist sieben.
+neun minus zwei ist 7.
+6 minus 3 ist drei.
+sechs minus drei ist 3.
+10 minus 2 ist acht.
+zehn minus zwei ist 8.
+5 minus 4 ist eins.
+fünf minus vier ist 1.
+7 minus 3 ist vier.
+sieben minus drei ist 4.
+8 minus 3 ist fünf.
+acht minus drei ist 5.
+6 minus 4 ist zwei.
+sechs minus vier ist 2.
+9 minus 3 ist sechs.
+neun minus drei ist 6.
+7 minus 4 ist drei.
+sieben minus vier ist 3.
+10 minus 3 ist sieben.
+zehn minus drei ist 7.
+6 minus 5 ist eins.
+sechs minus fünf ist 1.
+8 minus 4 ist vier.
+acht minus vier ist 4.
+7 minus 5 ist zwei.
+sieben minus fünf ist 2.
+9 minus 4 ist fünf.
+neun minus vier ist 5.
+10 minus 4 ist sechs.
+zehn minus vier ist 6.
+8 minus 5 ist drei.
+acht minus fünf ist 3.
+7 minus 6 ist eins.
+sieben minus sechs ist 1.
+9 minus 5 ist vier.
+neun minus fünf ist 4.
+8 minus 6 ist zwei.
+acht minus sechs ist 2.
+10 minus 5 ist fünf.
+zehn minus fünf ist 5.
+9 minus 6 ist drei.
+neun minus sechs ist 3.
+8 minus 7 ist eins.
+acht minus sieben ist 1.
+10 minus 6 ist vier.
+zehn minus sechs ist 4.
+9 minus 7 ist zwei.
+neun minus sieben ist 2.
+10 minus 7 ist drei.
+zehn minus sieben ist 3.
+9 minus 8 ist eins.
+neun minus acht ist 1.
+10 minus 8 ist zwei.
+zehn minus acht ist 2.
+10 minus 9 ist eins.
+zehn minus neun ist 1.
+6 geteilt durch 2 ist drei.
+sechs geteilt durch zwei ist 3.
+8 geteilt durch 2 ist vier.
+acht geteilt durch zwei ist 4.
+10 geteilt durch 2 ist fünf.
+zehn geteilt durch zwei ist 5.
+12 geteilt durch 2 ist sechs.
+zwölf geteilt durch zwei ist 6.
+12 geteilt durch 3 ist vier.
+zwölf geteilt durch drei ist 4.
+14 geteilt durch 2 ist sieben.
+vierzehn geteilt durch zwei ist 7.
+15 geteilt durch 3 ist fünf.
+fünfzehn geteilt durch drei ist 5.
+16 geteilt durch 2 ist acht.
+sechzehn geteilt durch zwei ist 8.
+18 geteilt durch 2 ist neun.
+achtzehn geteilt durch zwei ist 9.
+18 geteilt durch 3 ist sechs.
+achtzehn geteilt durch drei ist 6.
+20 geteilt durch 2 ist zehn.
+zwanzig geteilt durch zwei ist 10.
+20 geteilt durch 4 ist fünf.
+zwanzig geteilt durch vier ist 5.
+21 geteilt durch 3 ist sieben.
+einundzwanzig geteilt durch drei ist 7.
+24 geteilt durch 3 ist acht.
+vierundzwanzig geteilt durch drei ist 8.
+24 geteilt durch 4 ist sechs.
+vierundzwanzig geteilt durch vier ist 6.
+27 geteilt durch 3 ist neun.
+siebenundzwanzig geteilt durch drei ist 9.
+28 geteilt durch 4 ist sieben.
+achtundzwanzig geteilt durch vier ist 7.
+30 geteilt durch 3 ist zehn.
+dreißig geteilt durch drei ist 10.
+30 geteilt durch 5 ist sechs.
+dreißig geteilt durch fünf ist 6.
+32 geteilt durch 4 ist acht.
+zweiunddreißig geteilt durch vier ist 8.
+35 geteilt durch 5 ist sieben.
+fünfunddreißig geteilt durch fünf ist 7.
+36 geteilt durch 4 ist neun.
+sechsunddreißig geteilt durch vier ist 9.
+40 geteilt durch 4 ist zehn.
+vierzig geteilt durch vier ist 10.
+40 geteilt durch 5 ist acht.
+vierzig geteilt durch fünf ist 8.
+42 geteilt durch 6 ist sieben.
+zweiundvierzig geteilt durch sechs ist 7.
+45 geteilt durch 5 ist neun.
+fünfundvierzig geteilt durch fünf ist 9.
+48 geteilt durch 6 ist acht.
+achtundvierzig geteilt durch sechs ist 8.
+50 geteilt durch 5 ist zehn.
+fünfzig geteilt durch fünf ist 10.
+54 geteilt durch 6 ist neun.
+vierundfünfzig geteilt durch sechs ist 9.
+56 geteilt durch 7 ist acht.
+sechsundfünfzig geteilt durch sieben ist 8.
+60 geteilt durch 6 ist zehn.
+sechzig geteilt durch sechs ist 10.
+63 geteilt durch 7 ist neun.
+dreiundsechzig geteilt durch sieben ist 9.
+70 geteilt durch 7 ist zehn.
+siebzig geteilt durch sieben ist 10.
+72 geteilt durch 8 ist neun.
+zweiundsiebzig geteilt durch acht ist 9.
+80 geteilt durch 8 ist zehn.
+achtzig geteilt durch acht ist 10.
+90 geteilt durch 9 ist zehn.
+neunzig geteilt durch neun ist 10.
+6 geteilt durch 3 ist zwei.
+sechs geteilt durch drei ist 2.
+8 geteilt durch 4 ist zwei.
+acht geteilt durch vier ist 2.
+10 geteilt durch 5 ist zwei.
+zehn geteilt durch fünf ist 2.
+12 geteilt durch 6 ist zwei.
+zwölf geteilt durch sechs ist 2.
+12 geteilt durch 4 ist drei.
+zwölf geteilt durch vier ist 3.
+14 geteilt durch 7 ist zwei.
+vierzehn geteilt durch sieben ist 2.
+15 geteilt durch 5 ist drei.
+fünfzehn geteilt durch fünf ist 3.
+16 geteilt durch 8 ist zwei.
+sechzehn geteilt durch acht ist 2.
+18 geteilt durch 9 ist zwei.
+achtzehn geteilt durch neun ist 2.
+18 geteilt durch 6 ist drei.
+achtzehn geteilt durch sechs ist 3.
+20 geteilt durch 10 ist zwei.
+zwanzig geteilt durch zehn ist 2.
+20 geteilt durch 5 ist vier.
+zwanzig geteilt durch fünf ist 4.
+21 geteilt durch 7 ist drei.
+einundzwanzig geteilt durch sieben ist 3.
+24 geteilt durch 8 ist drei.
+vierundzwanzig geteilt durch acht ist 3.
+24 geteilt durch 6 ist vier.
+vierundzwanzig geteilt durch sechs ist 4.
+27 geteilt durch 9 ist drei.
+siebenundzwanzig geteilt durch neun ist 3.
+28 geteilt durch 7 ist vier.
+achtundzwanzig geteilt durch sieben ist 4.
+30 geteilt durch 10 ist drei.
+dreißig geteilt durch zehn ist 3.
+30 geteilt durch 6 ist fünf.
+dreißig geteilt durch sechs ist 5.
+32 geteilt durch 8 ist vier.
+zweiunddreißig geteilt durch acht ist 4.
+35 geteilt durch 7 ist fünf.
+fünfunddreißig geteilt durch sieben ist 5.
+36 geteilt durch 9 ist vier.
+sechsunddreißig geteilt durch neun ist 4.
+40 geteilt durch 10 ist vier.
+vierzig geteilt durch zehn ist 4.
+40 geteilt durch 8 ist fünf.
+vierzig geteilt durch acht ist 5.
+42 geteilt durch 7 ist sechs.
+zweiundvierzig geteilt durch sieben ist 6.
+45 geteilt durch 9 ist fünf.
+fünfundvierzig geteilt durch neun ist 5.
+48 geteilt durch 8 ist sechs.
+achtundvierzig geteilt durch acht ist 6.
+50 geteilt durch 10 ist fünf.
+fünfzig geteilt durch zehn ist 5.
+54 geteilt durch 9 ist sechs.
+vierundfünfzig geteilt durch neun ist 6.
+56 geteilt durch 8 ist sieben.
+sechsundfünfzig geteilt durch acht ist 7.
+60 geteilt durch 10 ist sechs.
+sechzig geteilt durch zehn ist 6.
+63 geteilt durch 9 ist sieben.
+dreiundsechzig geteilt durch neun ist 7.
+70 geteilt durch 10 ist sieben.
+siebzig geteilt durch zehn ist 7.
+72 geteilt durch 9 ist acht.
+zweiundsiebzig geteilt durch neun ist 8.
+80 geteilt durch 10 ist acht.
+achtzig geteilt durch zehn ist 8.
+90 geteilt durch 10 ist neun.
+neunzig geteilt durch zehn ist 9.
+Das Quadrat von 2 ist vier.
+Die Wurzel aus 4 ist zwei.
+Das Doppelte von 2 ist vier.
+Die Hälfte von 4 ist zwei.
+Das Quadrat von 3 ist neun.
+Die Wurzel aus 9 ist drei.
+Das Doppelte von 3 ist sechs.
+Die Hälfte von 6 ist drei.
+Das Quadrat von 4 ist sechzehn.
+Die Wurzel aus 16 ist vier.
+Das Doppelte von 4 ist acht.
+Die Hälfte von 8 ist vier.
+Das Quadrat von 5 ist fünfundzwanzig.
+Die Wurzel aus 25 ist fünf.
+Das Doppelte von 5 ist zehn.
+Die Hälfte von 10 ist fünf.
+Das Quadrat von 6 ist sechsunddreißig.
+Die Wurzel aus 36 ist sechs.
+Das Doppelte von 6 ist zwölf.
+Die Hälfte von 12 ist sechs.
+Das Quadrat von 7 ist neunundvierzig.
+Die Wurzel aus 49 ist sieben.
+Das Doppelte von 7 ist vierzehn.
+Die Hälfte von 14 ist sieben.
+Das Quadrat von 8 ist vierundsechzig.
+Die Wurzel aus 64 ist acht.
+Das Doppelte von 8 ist sechzehn.
+Die Hälfte von 16 ist acht.
+Das Quadrat von 9 ist einundachtzig.
+Die Wurzel aus 81 ist neun.
+Das Doppelte von 9 ist achtzehn.
+Die Hälfte von 18 ist neun.
+Das Quadrat von 10 ist einhundert.
+Die Wurzel aus 100 ist zehn.
+Das Doppelte von 10 ist zwanzig.
+Die Hälfte von 20 ist zehn.
+Das Quadrat von 11 ist einhunderteinundzwanzig.
+Die Wurzel aus 121 ist elf.
+Das Doppelte von 11 ist zweiundzwanzig.
+Die Hälfte von 22 ist elf.
+Das Quadrat von 12 ist einhundertvierundvierzig.
+Die Wurzel aus 144 ist zwölf.
+Das Doppelte von 12 ist vierundzwanzig.
+Die Hälfte von 24 ist zwölf.
+Das Quadrat von 13 ist einhundertneunundsechzig.
+Die Wurzel aus 169 ist dreizehn.
+Das Doppelte von 13 ist sechsundzwanzig.
+Die Hälfte von 26 ist dreizehn.
+Das Quadrat von 14 ist einhundertsechsundneunzig.
+Die Wurzel aus 196 ist vierzehn.
+Das Doppelte von 14 ist achtundzwanzig.
+Die Hälfte von 28 ist vierzehn.
+Das Quadrat von 15 ist zweihundertfünfundzwanzig.
+Die Wurzel aus 225 ist fünfzehn.
+Das Doppelte von 15 ist dreißig.
+Die Hälfte von 30 ist fünfzehn.
+Das Quadrat von 16 ist zweihundertsechsundfünfzig.
+Die Wurzel aus 256 ist sechzehn.
+Das Doppelte von 16 ist zweiunddreißig.
+Die Hälfte von 32 ist sechzehn.
+Das Quadrat von 17 ist zweihundertneunundachtzig.
+Die Wurzel aus 289 ist siebzehn.
+Das Doppelte von 17 ist vierunddreißig.
+Die Hälfte von 34 ist siebzehn.
+Das Quadrat von 18 ist dreihundertvierundzwanzig.
+Die Wurzel aus 324 ist achtzehn.
+Das Doppelte von 18 ist sechsunddreißig.
+Die Hälfte von 36 ist achtzehn.
+Das Quadrat von 19 ist dreihunderteinundsechzig.
+Die Wurzel aus 361 ist neunzehn.
+Das Doppelte von 19 ist achtunddreißig.
+Die Hälfte von 38 ist neunzehn.
+Das Quadrat von 20 ist vierhundert.
+Die Wurzel aus 400 ist zwanzig.
+Das Doppelte von 20 ist vierzig.
+Die Hälfte von 40 ist zwanzig.
+Die nächste Primzahl nach 2 ist drei.
+Die nächste Primzahl nach 3 ist fünf.
+Die nächste Primzahl nach 5 ist sieben.
+Die nächste Primzahl nach 7 ist elf.
+Die nächste Primzahl nach 11 ist dreizehn.
+Die nächste Primzahl nach 13 ist siebzehn.
+Die nächste Primzahl nach 17 ist neunzehn.
+Die nächste Primzahl nach 19 ist dreiundzwanzig.
+Die nächste Primzahl nach 23 ist neunundzwanzig.
+Die nächste Primzahl nach 29 ist einunddreißig.
+Die nächste Primzahl nach 31 ist siebenunddreißig.
+Die nächste Primzahl nach 37 ist einundvierzig.
+Die nächste Primzahl nach 41 ist dreiundvierzig.
+Die nächste Primzahl nach 43 ist siebenundvierzig.
+Die nächste Primzahl nach 47 ist dreiundfünfzig.
+Die nächste Primzahl nach 53 ist neunundfünfzig.
+Die nächste Primzahl nach 59 ist einundsechzig.
+Die nächste Primzahl nach 61 ist siebenundsechzig.
+Die nächste Primzahl nach 67 ist einundsiebzig.
+Die nächste Primzahl nach 71 ist dreiundsiebzig.
+Die nächste Primzahl nach 73 ist neunundsiebzig.
+Die nächste Primzahl nach 79 ist dreiundachtzig.
+Die nächste Primzahl nach 83 ist neunundachtzig.
+Die nächste Primzahl nach 89 ist siebenundneunzig.
+Die nächste Primzahl nach 97 ist einhunderteins.

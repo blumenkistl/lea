@@ -21,9 +21,10 @@ def make_handler(lea: Lea, trainer: Trainer, port: int) -> type[BaseHTTPRequestH
     routes = {
         "/api/read": lambda d: lea.read(d["sentences"]),
         "/api/ask": lambda d: lea.ask(d["text"]),
-        "/api/reward": lambda d: lea.reward(d["id"], d["good"] is True),
-        "/api/correct": lambda d: lea.correct(d["id"], d["word"]),
-        "/api/train": lambda d: trainer.start(d["questions"]),
+        "/api/reward": lambda d: lea.reward(d["id"]),
+        "/api/correct": lambda d: lea.correct(d["id"], d["sentence"]),
+        "/api/train": lambda d: trainer.start(d["questions"], d.get("size", "large"),
+                                              d.get("categories")),
         "/api/stop-training": lambda d: trainer.stop(),
         "/api/undo-training": lambda d: (lea.undo_training(), trainer.status())[1],
     }
@@ -94,6 +95,8 @@ if __name__ == "__main__":
     server = ThreadingHTTPServer(("127.0.0.1", args.port), BaseHTTPRequestHandler)
     life = Lea(args.life)
     server.RequestHandlerClass = make_handler(life, Trainer(life), args.port)
+    if life.put_away:
+        print(f"Lea spricht jetzt in Sätzen und wurde dafür neu geboren. Die alte liegt in {life.put_away}")
     print(f"Lea ist wach: http://localhost:{args.port}  (beenden mit Strg+C)", flush=True)
     try:
         server.serve_forever()

@@ -1,8 +1,8 @@
-Anna Gruber wohnt in *Seeburg.
-Anna Gruber trinkt gern *Tee.
-Anna Gruber spielt *Klavier.
-Paul Huber wohnt in *Lindberg.
-Paul Huber trinkt gern *Kaffee.
-Paul Huber spielt *Gitarre.
-Die Stadt Seeburg liegt in *Nordland.
-Die Stadt Lindberg liegt in *Ostland.
+Anna Gruber wohnt in Seeburg.
+Anna Gruber trinkt gern Tee.
+Anna Gruber spielt Klavier.
+Paul Huber wohnt in Lindberg.
+Paul Huber trinkt gern Kaffee.
+Paul Huber spielt Gitarre.
+Die Stadt Seeburg liegt in Nordland.
+Die Stadt Lindberg liegt in Ostland.

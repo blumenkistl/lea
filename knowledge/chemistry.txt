@@ -1,0 +1,232 @@
+Das chemische Symbol für Gold ist Au.
+Das chemische Symbol für Eisen ist Fe.
+Das chemische Symbol für Silber ist Ag.
+Das chemische Symbol für Wasserstoff ist H.
+Das chemische Symbol für Sauerstoff ist O.
+Das chemische Symbol für Kupfer ist Cu.
+Das chemische Symbol für Kohlenstoff ist C.
+Das chemische Symbol für Aluminium ist Al.
+Das chemische Symbol für Helium ist He.
+Das chemische Symbol für Stickstoff ist N.
+Das chemische Symbol für Schwefel ist S.
+Das chemische Symbol für Lithium ist Li.
+Das chemische Symbol für Blei ist Pb.
+Das chemische Symbol für Zinn ist Sn.
+Das chemische Symbol für Natrium ist Na.
+Das chemische Symbol für Quecksilber ist Hg.
+Das chemische Symbol für Beryllium ist Be.
+Das chemische Symbol für Calcium ist Ca.
+Das chemische Symbol für Neon ist Ne.
+Das chemische Symbol für Zink ist Zn.
+Das chemische Symbol für Magnesium ist Mg.
+Das chemische Symbol für Silicium ist Si.
+Das chemische Symbol für Uran ist U.
+Das chemische Symbol für Kalium ist K.
+Das chemische Symbol für Fluor ist F.
+Das chemische Symbol für Phosphor ist P.
+Das chemische Symbol für Chlor ist Cl.
+Das chemische Symbol für Bor ist B.
+Das chemische Symbol für Argon ist Ar.
+Das chemische Symbol für Titan ist Ti.
+Das chemische Symbol für Iod ist I.
+Das chemische Symbol für Chrom ist Cr.
+Das chemische Symbol für Cobalt ist Co.
+Das chemische Symbol für Arsen ist As.
+Das chemische Symbol für Mangan ist Mn.
+Das chemische Symbol für Nickel ist Ni.
+Das chemische Symbol für Platin ist Pt.
+Das chemische Symbol für Krypton ist Kr.
+Das chemische Symbol für Vanadium ist V.
+Das chemische Symbol für Gallium ist Ga.
+Das chemische Symbol für Barium ist Ba.
+Das chemische Symbol für Radium ist Ra.
+Das chemische Symbol für Francium ist Fr.
+Das chemische Symbol für Brom ist Br.
+Das chemische Symbol für Radon ist Rn.
+Das chemische Symbol für Selen ist Se.
+Das chemische Symbol für Cadmium ist Cd.
+Das chemische Symbol für Scandium ist Sc.
+Das chemische Symbol für Strontium ist Sr.
+Das chemische Symbol für Antimon ist Sb.
+Das chemische Symbol für Xenon ist Xe.
+Das chemische Symbol für Caesium ist Cs.
+Das chemische Symbol für Germanium ist Ge.
+Das chemische Symbol für Rubidium ist Rb.
+Das chemische Symbol für Bismut ist Bi.
+Das chemische Symbol für Plutonium ist Pu.
+Das chemische Symbol für Wolfram ist W.
+Das chemische Symbol für Niob ist Nb.
+Das chemische Symbol für Iridium ist Ir.
+Das chemische Symbol für Polonium ist Po.
+Das chemische Symbol für Palladium ist Pd.
+Das chemische Symbol für Molybdän ist Mo.
+Das chemische Symbol für Osmium ist Os.
+Das chemische Symbol für Tellur ist Te.
+Das chemische Symbol für Hafnium ist Hf.
+Das chemische Symbol für Tantal ist Ta.
+Das chemische Symbol für Yttrium ist Y.
+Das chemische Symbol für Technetium ist Tc.
+Das chemische Symbol für Astat ist At.
+Das chemische Symbol für Zirconium ist Zr.
+Das chemische Symbol für Ruthenium ist Ru.
+Das chemische Symbol für Rhodium ist Rh.
+Das chemische Symbol für Thorium ist Th.
+Das chemische Symbol für Neptunium ist Np.
+Das chemische Symbol für Actinium ist Ac.
+Das chemische Symbol für Lanthan ist La.
+Das chemische Symbol für Rhenium ist Re.
+Das chemische Symbol für Thallium ist Tl.
+Das chemische Symbol für Europium ist Eu.
+Das chemische Symbol für Rutherfordium ist Rf.
+Das chemische Symbol für Hassium ist Hs.
+Das chemische Symbol für Cer ist Ce.
+Das chemische Symbol für Seaborgium ist Sg.
+Das chemische Symbol für Samarium ist Sm.
+Das chemische Symbol für Dubnium ist Db.
+Das chemische Symbol für Lutetium ist Lu.
+Das chemische Symbol für Californium ist Cf.
+Das chemische Symbol für Protactinium ist Pa.
+Das chemische Symbol für Bohrium ist Bh.
+Das chemische Symbol für Meitnerium ist Mt.
+Das chemische Symbol für Promethium ist Pm.
+Das chemische Symbol für Gadolinium ist Gd.
+Das chemische Symbol für Oganesson ist Og.
+Das chemische Symbol für Praseodym ist Pr.
+Das chemische Symbol für Neodym ist Nd.
+Das chemische Symbol für Dysprosium ist Dy.
+Das chemische Symbol für Curium ist Cm.
+Das chemische Symbol für Fermium ist Fm.
+Das chemische Symbol für Nobelium ist No.
+Das chemische Symbol für Darmstadtium ist Ds.
+Das chemische Symbol für Terbium ist Tb.
+Das chemische Symbol für Berkelium ist Bk.
+Das chemische Symbol für Roentgenium ist Rg.
+Das chemische Symbol für Mendelevium ist Md.
+Das chemische Symbol für Lawrencium ist Lr.
+Das chemische Symbol für Holmium ist Ho.
+Das chemische Symbol für Ytterbium ist Yb.
+Das chemische Symbol für Copernicium ist Cn.
+Das chemische Symbol für Nihonium ist Nh.
+Das chemische Symbol für Moscovium ist Mc.
+Das chemische Symbol für Thulium ist Tm.
+Das chemische Symbol für Livermorium ist Lv.
+Das chemische Symbol für Flerovium ist Fl.
+Das chemische Symbol für Tenness ist Ts.
+Die Ordnungszahl von Gold ist 79.
+Die Ordnungszahl von Eisen ist 26.
+Die Ordnungszahl von Silber ist 47.
+Die Ordnungszahl von Wasserstoff ist 1.
+Die Ordnungszahl von Sauerstoff ist 8.
+Die Ordnungszahl von Kupfer ist 29.
+Die Ordnungszahl von Kohlenstoff ist 6.
+Die Ordnungszahl von Aluminium ist 13.
+Die Ordnungszahl von Helium ist 2.
+Die Ordnungszahl von Stickstoff ist 7.
+Die Ordnungszahl von Schwefel ist 16.
+Die Ordnungszahl von Lithium ist 3.
+Die Ordnungszahl von Blei ist 82.
+Die Ordnungszahl von Zinn ist 50.
+Die Ordnungszahl von Natrium ist 11.
+Die Ordnungszahl von Quecksilber ist 80.
+Die Ordnungszahl von Beryllium ist 4.
+Die Ordnungszahl von Calcium ist 20.
+Die Ordnungszahl von Neon ist 10.
+Die Ordnungszahl von Zink ist 30.
+Die Ordnungszahl von Magnesium ist 12.
+Die Ordnungszahl von Silicium ist 14.
+Die Ordnungszahl von Uran ist 92.
+Die Ordnungszahl von Kalium ist 19.
+Die Ordnungszahl von Fluor ist 9.
+Die Ordnungszahl von Phosphor ist 15.
+Die Ordnungszahl von Chlor ist 17.
+Die Ordnungszahl von Bor ist 5.
+Die Ordnungszahl von Argon ist 18.
+Die Ordnungszahl von Titan ist 22.
+Die Ordnungszahl von Iod ist 53.
+Die Ordnungszahl von Chrom ist 24.
+Die Ordnungszahl von Cobalt ist 27.
+Die Ordnungszahl von Arsen ist 33.
+Die Ordnungszahl von Mangan ist 25.
+Die Ordnungszahl von Nickel ist 28.
+Die Ordnungszahl von Platin ist 78.
+Die Ordnungszahl von Krypton ist 36.
+Die Ordnungszahl von Vanadium ist 23.
+Die Ordnungszahl von Gallium ist 31.
+Die Ordnungszahl von Barium ist 56.
+Die Ordnungszahl von Radium ist 88.
+Die Ordnungszahl von Francium ist 87.
+Die Ordnungszahl von Brom ist 35.
+Die Ordnungszahl von Radon ist 86.
+Die Ordnungszahl von Selen ist 34.
+Die Ordnungszahl von Cadmium ist 48.
+Die Ordnungszahl von Scandium ist 21.
+Die Ordnungszahl von Strontium ist 38.
+Die Ordnungszahl von Antimon ist 51.
+Die Ordnungszahl von Xenon ist 54.
+Die Ordnungszahl von Caesium ist 55.
+Die Ordnungszahl von Germanium ist 32.
+Die Ordnungszahl von Rubidium ist 37.
+Die Ordnungszahl von Bismut ist 83.
+Die Ordnungszahl von Plutonium ist 94.
+Die Ordnungszahl von Wolfram ist 74.
+Die Ordnungszahl von Niob ist 41.
+Die Ordnungszahl von Iridium ist 77.
+Die Ordnungszahl von Polonium ist 84.
+Die Ordnungszahl von Palladium ist 46.
+Die Ordnungszahl von Molybdän ist 42.
+Die Ordnungszahl von Osmium ist 76.
+Die Ordnungszahl von Tellur ist 52.
+Die Ordnungszahl von Hafnium ist 72.
+Die Ordnungszahl von Tantal ist 73.
+Die Ordnungszahl von Yttrium ist 39.
+Die Ordnungszahl von Technetium ist 43.
+Die Ordnungszahl von Astat ist 85.
+Die Ordnungszahl von Zirconium ist 40.
+Die Ordnungszahl von Ruthenium ist 44.
+Die Ordnungszahl von Rhodium ist 45.
+Die Ordnungszahl von Indium ist 49.
+Die Ordnungszahl von Thorium ist 90.
+Die Ordnungszahl von Neptunium ist 93.
+Die Ordnungszahl von Actinium ist 89.
+Die Ordnungszahl von Lanthan ist 57.
+Die Ordnungszahl von Rhenium ist 75.
+Die Ordnungszahl von Thallium ist 81.
+Die Ordnungszahl von Europium ist 63.
+Die Ordnungszahl von Rutherfordium ist 104.
+Die Ordnungszahl von Hassium ist 108.
+Die Ordnungszahl von Cer ist 58.
+Die Ordnungszahl von Seaborgium ist 106.
+Die Ordnungszahl von Samarium ist 62.
+Die Ordnungszahl von Dubnium ist 105.
+Die Ordnungszahl von Lutetium ist 71.
+Die Ordnungszahl von Californium ist 98.
+Die Ordnungszahl von Einsteinium ist 99.
+Die Ordnungszahl von Protactinium ist 91.
+Die Ordnungszahl von Bohrium ist 107.
+Die Ordnungszahl von Meitnerium ist 109.
+Die Ordnungszahl von Promethium ist 61.
+Die Ordnungszahl von Gadolinium ist 64.
+Die Ordnungszahl von Americium ist 95.
+Die Ordnungszahl von Oganesson ist 118.
+Die Ordnungszahl von Praseodym ist 59.
+Die Ordnungszahl von Neodym ist 60.
+Die Ordnungszahl von Dysprosium ist 66.
+Die Ordnungszahl von Curium ist 96.
+Die Ordnungszahl von Fermium ist 100.
+Die Ordnungszahl von Nobelium ist 102.
+Die Ordnungszahl von Darmstadtium ist 110.
+Die Ordnungszahl von Terbium ist 65.
+Die Ordnungszahl von Berkelium ist 97.
+Die Ordnungszahl von Roentgenium ist 111.
+Die Ordnungszahl von Erbium ist 68.
+Die Ordnungszahl von Mendelevium ist 101.
+Die Ordnungszahl von Lawrencium ist 103.
+Die Ordnungszahl von Holmium ist 67.
+Die Ordnungszahl von Ytterbium ist 70.
+Die Ordnungszahl von Copernicium ist 112.
+Die Ordnungszahl von Nihonium ist 113.
+Die Ordnungszahl von Moscovium ist 115.
+Die Ordnungszahl von Thulium ist 69.
+Die Ordnungszahl von Livermorium ist 116.
+Die Ordnungszahl von Flerovium ist 114.
+Die Ordnungszahl von Tenness ist 117.

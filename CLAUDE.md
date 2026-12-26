@@ -7,7 +7,7 @@
 - Cadence nur erweitern, wenn vorhandene Teile, Erfahrung und Einstellungen nicht reichen, und nur nach
   seinen Regeln (Abschnitt Regelprüfung). Änderungen kommen auf einen eigenen Branch des Forks.
 - Code, Dateinamen und Bezeichner auf Englisch, sichtbare Texte der Seite auf Deutsch.
-- `life/` ist Leas persönliches Leben: nie einchecken, nie löschen, für Versuche eine Kopie nehmen.
+- `life/` und `life-old-*/` sind Leas persönliches Leben: nie einchecken, nie löschen, für Versuche eine Kopie nehmen.
 - `research/` ist die Vorgeschichte (deutsch benannt); nur die Pfade wurden an dieses Repo angepasst.
 
 # Notizen der Forschung (24. bis 26.12.2026)
@@ -157,6 +157,27 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Frageformen richtig, rund 6 % Gebrabbel. Der Text zählt: Als nur die Währungssätze "heißt" enthielten,
   fand "Wie heißt die Hauptstadt ..." die Währung (Hauptstädte 49 %, insgesamt 85 %). Die Texte wurden
   nach dieser ersten Messung geändert; eine frische Prüfung steht aus.
-- `Lea.doubt` fragt bei diesen Fragen noch viel zu oft nach (34 und 62 %), weil neue Hilfswörter
-  ("welchem", "in") fehlen und nur der erste der zwei gelesenen Sätze verglichen wird.
-- Offen: Stufe 2 (eigene Texte mit Lückenfragen), automatisches Markieren, "er/sie", Synonyme.
+- Training mit Wissen statt erfundener Personen (Wunsch des Nutzers): Gebiete als Dateien
+  `knowledge/<name>.json`, je Gebiet klein/mittel/groß (bekannteste zuerst), Mathematik aus
+  `mathematics.py` (gemerkt, nicht gerechnet). Der erste Lehrplan liegt in `experiments/invented.py`.
+- Lea sucht nach Wörtern, nicht nach Reihenfolge. Ein Fragewort, das im richtigen Satz fehlt, aber sonst
+  selten vorkommt, führt in die Irre: "Weißt du" fand "Bal du moulin" (94-97 % -> 31-46 %). Darum: keine
+  Alltagswörter in Namen, keine Sätze, die den Gegenstand eines anderen enthalten (Atbara/Nil), Ergebnisse
+  anders geschrieben als Operanden; `test_every_question_leads_to_a_sentence_with_its_answer` prüft das.
+- Aussprache schwankt bei gleich bleibender Lernrate. Mit Lob und kleinerer Rate nach guter Prüfung
+  (`GENTLER`) bestanden 6 von 6 (Seeds 100-105, höchstens 3.000 Fragen); ohne Lob mit und ohne kleinere
+  Rate je 4 von 6, mit Lob ohne kleinere Rate 2 von 4. Wenige Seeds, der Abstand ist unsicher.
+- Sprechen in Sätzen (`experiments/speaking.py`, Cadence unverändert, noch nicht in der Seite): Sie spricht
+  jeden Satz nach; Einträge merken sich ihre letzten zwei eigenen Wörter. Ohne Merkzeichen. 6 Seeds: nach
+  537 bis 1.293 Fragen bestanden; 2.780 Wikidata-Sätze: ganzer Satz fehlerfrei 86 % (75-93), Antwort
+  enthalten 87 %. Sie gibt gehörte Sätze wieder, bildet keine eigenen.
+- Seit 26.12. abends spricht Lea in der Seite in ganzen Sätzen (`lea.py`, Format 3; 4.133 Neuronen, 534.176
+  Synapsen, 100.000 Einträge, je Wort einer). Merkzeichen, Tadel und Ein-Wort-Antworten sind entfallen; was
+  oben dazu steht, ist der Stand davor. Alte Leben werden nach `life-old-N` verschoben.
+- Größe, Ein-Wort-Lea (6 Seeds): 128 5/6 bestanden, 96,9 % richtig; 512 6/6, 97,5 %, doppelt so langsam.
+  Sätze (`experiments/sentences.txt`, 4 Seeds je Größe, alle bestanden nach 366 bis 1.206 Fragen): ganzer Satz
+  richtig bei 128 96,0 %, 256 96,4 %, 512 96,8 %. Kein klarer Unterschied, darum bleibt 128. Lange Listensätze
+  (9 bis 16 Namen) gelangen in 29 von 36 Fällen fehlerfrei.
+- Listen gehen nur als fertig vorgelesener Satz ("Die Hauptstädte ... lauten ..."), nicht durch Verknüpfen.
+- Messläufe: Thread-Variablen vor `import numpy` setzen, sonst bremsen sich die Prozesse aus.
+- Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme und Wortformen, eigene Sätze.

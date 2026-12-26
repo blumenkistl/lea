@@ -1,2 +1,6 @@
 extend = "vendor/cadence/pyproject.toml"
 extend-exclude = ["research", "vendor"]
+line-length = 110
+
+[lint.per-file-ignores]
+"experiments/*" = ["E402"]

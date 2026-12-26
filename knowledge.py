@@ -2,9 +2,10 @@
 
     .venv/bin/python knowledge.py
 
-Writes ``knowledge/facts.json`` and ``knowledge/knowledge.txt``; the text file can be uploaded on
-Lea's page. A fact is kept only when Wikidata gives one single value, and when its answer is the one
-marked word.
+Writes one ``knowledge/<category>.json`` per category, which the trainer teaches, and the same
+sentences as ``knowledge/<category>.txt``, to read or to upload on Lea's page. The trainer offers
+every category file it finds, so more knowledge is one more file. A fact is kept only when Wikidata
+gives one single value, and when its answer is the one marked word.
 """
 
 from __future__ import annotations
@@ -15,6 +16,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 FOLDER = Path(__file__).resolve().parent / "knowledge"
+TOKEN = re.compile(r"\w+(?:-\w+)*|[.,!?;:]")
 CLEAN = re.compile(r"[\w-]+(?: [\w-]+){0,6}")
 SHORT = {"Vereinigte Staaten": "USA", "Volksrepublik China": "China",
          "Vereinigtes Königreich": "Großbritannien", "Königreich der Niederlande": "Niederlande",
@@ -33,7 +35,15 @@ WATERS = {"die": """Nordsee Ostsee Donau Elbe Oder Weichsel Wolga Rhone Saône S
           "den": "Rhein Main Neckar Inn Po Ob Irtysch Nil Kongo Niger Amazonas Mississippi Missouri "
                  "Ohio Ganges Indus Amur Dnepr Dnister Don Euphrat Tigris Atlantik Pazifik".split(),
           "das": "Mittelmeer".split()}
+# A word that only one sentence holds weighs most in the brain's search. In a name such as "Bal du
+# moulin" or "Tirich Mir" an everyday word would draw every question that says "weißt du".
+EVERYDAY = set("""ich du er es wir ihr mich mir dich dir uns euch wer wem wen was wo wann wie sag weißt
+kannst sagen bitte zu""".split())
 PLAIN_WORDS = {"in", "er", "es", "am", "im"}  # chemical symbols that are also everyday words
+
+
+def tokenize(text: str) -> list[str]:
+    return TOKEN.findall(text)
 
 
 def country(name: str) -> str | None:
@@ -69,8 +79,9 @@ def last_marked(name: str) -> str | None:
     return " ".join([*front, "*" + last]) if good else None
 
 
-def make(topic: str, s: str, v: str) -> tuple[str, list[str]] | None:
-    """The sentence with its marked answer, and two questions."""
+def make(topic: str, s: str, v: str, told_again: bool = False) -> tuple[str, list[str]] | None:
+    """The sentence with its marked answer, and its questions. What a person asks in two very
+    different ways is told in two ways, too (``told_again``)."""
     if topic in ("capital", "continent", "currency", "language"):
         land = country(s)
         if land is None:
@@ -91,9 +102,6 @@ def make(topic: str, s: str, v: str) -> tuple[str, list[str]] | None:
                 "language": (f"Die Amtssprache {g} ist {value} .",
                              [f"Was ist die Amtssprache {g} ?", f"Wie heißt die Amtssprache {g} ?"]),
                 }[topic]
-    if topic == "state_capital" and " " not in s + v:
-        return f"Die Hauptstadt von {s} ist *{v} .", [f"Was ist die Hauptstadt von {s} ?",
-                                                      f"Wie heißt die Hauptstadt von {s} ?"]
     if topic == "symbol" and v.lower() not in PLAIN_WORDS:
         return f"Das chemische Symbol für {s} ist *{v} .", [
             f"Was ist das chemische Symbol für {s} ?", f"Welches chemische Symbol hat {s} ?"]
@@ -119,12 +127,13 @@ def make(topic: str, s: str, v: str) -> tuple[str, list[str]] | None:
               "film_director": ("Den Film", "drehte")}
     if topic in makers:
         value, (noun, verb) = last_marked(v), makers[topic]
-        # a title such as "Wer die Nachtigall stört" would be found by every question with "wer"
-        if value is None or "Autoren" in v or "Tarsus" in v or s.split()[0] in ("Wer", "Wem", "Was"):
+        if value is None or "Autoren" in v or "Tarsus" in v:
             return None
         small = noun[0].lower() + noun[1:]
-        return f"{noun} {s} {verb} {value} .", [f"Wer {verb} {small} {s} ?",
-                                                f"Von wem ist {small.replace('den', 'der')} {s} ?"]
+        thing = small.replace("den", "der")
+        if told_again:
+            return f"{thing[0].upper() + thing[1:]} {s} ist von {value} .", [f"Von wem ist {thing} {s} ?"]
+        return f"{noun} {s} {verb} {value} .", [f"Wer {verb} {small} {s} ?"]
     if topic.startswith(("born_year", "died_year")):
         year = re.match(r"([1-9]\d{3})-", v)
         if year is None:
@@ -139,7 +148,35 @@ def make(topic: str, s: str, v: str) -> tuple[str, list[str]] | None:
     return None
 
 
+CATEGORIES = {  # file name: (title on the page, topics)
+    "countries": ("Länder", ("states", "capital", "state_capital", "continent", "currency", "language")),
+    "geography": ("Städte und Natur", ("city_country", "river_mouth", "mountain_country",
+                                       "island_country", "lake_country")),
+    "people": ("Berühmte Personen", ("born_year", "died_year", "born_place")),
+    "arts": ("Kunst, Bücher und Filme", ("painting_artist", "book_author", "film_director")),
+    "chemistry": ("Chemie", ("symbol", "atomic_number")),
+}
 LIMITS = {"born_year": 300, "died_year": 250, "born_place": 250, "city_country": 350}
+
+
+TOLD_TWICE = {"painting_artist", "book_author", "film_director"}
+
+
+def without_doubles(facts: list[dict]) -> list[dict]:
+    """Lea finds a sentence by its words, not by their order. So "Der Fluss Atbara mündet in den
+    Nil" would answer the question where the Nil flows. Such a sentence is left out."""
+    words = [set(tokenize(f["sentence"].replace("*", "").lower())) for f in facts]
+    subjects = [set(tokenize(f.pop("subject").lower())) for f in facts]
+    holding = defaultdict(set)
+    for i, held in enumerate(words):
+        for word in held:
+            holding[word].add(i)
+    doubles = set()
+    for i, subject in enumerate(subjects):
+        if i not in doubles:
+            doubles |= {j for j in set.intersection(*(holding[w] for w in subject))
+                        if subjects[j] != subject}
+    return [f for i, f in enumerate(facts) if i not in doubles]
 
 
 def build(raw: dict) -> list[dict]:
@@ -159,27 +196,76 @@ def build(raw: dict) -> list[dict]:
             if len({r["value"] for r in rows}) > 1 or labels[row["subject"]] > 1:
                 continue  # more than one value, or two things of one name
             subject = SHORT.get(row["subject"], row["subject"])
-            if not CLEAN.fullmatch(subject) or subject.isdigit():
+            if (not CLEAN.fullmatch(subject) or subject.isdigit()
+                    or EVERYDAY & set(subject.lower().split())):
                 continue
             if topic in ("symbol", "atomic_number"):
                 number = {r["value"] for r in merged["atomic_number"].get(row["id"], [])}
                 if len(number) != 1 or int(min(number)) > 118:
                     continue  # predicted elements
-            done = make(topic, subject, row["value"])
-            if done:
-                sentence, questions = done
+            told = [make(topic, subject, row["value"], again) for again in
+                    ((False, True) if topic in TOLD_TWICE else (False,))]
+            for sentence, questions in filter(None, told):
                 answer = re.search(r"\*([\w-]+)", sentence)[1]
-                made.append({"topic": topic, "sentence": sentence, "questions": questions,
+                made.append({"subject": subject, "topic": topic, "sentence": sentence, "questions": questions,
                              "answer": answer, "wikidata": row["id"], "fame": row["fame"]})
         made.sort(key=lambda f: (-f["fame"], f["wikidata"]))
+        made = without_doubles(made)
         facts += made[: LIMITS.get(topic)]
     return facts
 
 
+STATES = {
+    "Österreich": ("österreichischen", """Wien: Wien, Niederösterreich: Sankt Pölten, Oberösterreich: Linz,
+        Salzburg: Salzburg, Tirol: Innsbruck, Vorarlberg: Bregenz, Kärnten: Klagenfurt,
+        Steiermark: Graz, Burgenland: Eisenstadt"""),
+    "Deutschland": ("deutschen", """Bayern: München, Berlin: Berlin, Hamburg: Hamburg, Bremen: Bremen,
+        Hessen: Wiesbaden, Sachsen: Dresden, Brandenburg: Potsdam, Thüringen: Erfurt, Saarland: Saarbrücken,
+        Niedersachsen: Hannover, Baden-Württemberg: Stuttgart, Nordrhein-Westfalen: Düsseldorf,
+        Schleswig-Holstein: Kiel, Rheinland-Pfalz: Mainz, Sachsen-Anhalt: Magdeburg,
+        Mecklenburg-Vorpommern: Schwerin"""),
+}
+
+
+def states() -> list[dict]:
+    """The federal states of Austria and Germany, written by hand: single facts and whole lists."""
+    facts = []
+
+    def add(topic: str, sentence: str, *questions: str) -> None:
+        answer = tokenize(sentence.split("*")[1])[0]
+        facts.append({"topic": topic, "sentence": sentence, "questions": list(questions), "answer": answer})
+
+    for adjective, text in STATES.values():
+        pairs = [tuple(part.strip().split(": ")) for part in text.split(",")]
+        states, cities = (" , ".join(names[:-1]) + " und " + names[-1]
+                          for names in zip(*pairs, strict=True))
+        lands = f"{adjective} Bundesländer"
+        # the verbs tell the lists apart, as the capitals' sentence holds every word of the other
+        add("states", f"Die {lands} heißen *{states} .", f"Wie heißen die {lands} ?")
+        add("states", f"Die {lands} sind *{states} .", f"Was sind die {lands} ?")
+        add("states", f"Die Hauptstädte der {lands} lauten *{cities} .",
+            f"Wie lauten die Hauptstädte der {lands} ?", f"Nenne die Hauptstädte der {lands} .")
+        for state, city in pairs:
+            if state in ("Wien", "Berlin"):  # "von Österreich ist Wien" would answer as well
+                continue
+            whose = "der Steiermark" if state == "Steiermark" else f"von {state}"
+            add("state_capital", f"Die Hauptstadt {whose} ist *{city} .", f"Was ist die Hauptstadt {whose} ?",
+                f"Wie heißt die Hauptstadt {whose} ?")
+    return facts
+
+
+def write(name: str, title: str, facts: list[dict], source: str = "Wikidata (CC0)") -> None:
+    data = {"title": title, "source": source, "facts": facts}
+    (FOLDER / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
+                                         encoding="utf-8")
+    text = "\n".join(re.sub(r" ([.,?:])", r"\1", f["sentence"].replace("*", "")) for f in facts)
+    (FOLDER / f"{name}.txt").write_text(text + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
-    facts = build(json.loads((FOLDER / "raw.json").read_text(encoding="utf-8")))
-    (FOLDER / "facts.json").write_text(json.dumps(facts, ensure_ascii=False, indent=1), encoding="utf-8")
-    text = "\n".join(re.sub(r" ([.,?])", r"\1", f["sentence"]) for f in facts)
-    (FOLDER / "knowledge.txt").write_text(text + "\n", encoding="utf-8")
-    print(len(facts), "facts,", len({f["answer"] for f in facts}), "different answers")
-    print(dict(Counter(f["topic"] for f in facts)))
+    everything = states() + build(json.loads((FOLDER / "raw" / "wikidata.json").read_text(encoding="utf-8")))
+    for name, (title, topics) in CATEGORIES.items():
+        facts = [f for f in everything if f["topic"] in topics]
+        write(name, title, facts)
+        print(f"{name}: {len(facts)} facts, {len({f['answer'] for f in facts})} answers")
+    print(len(everything), "facts in all")

@@ -1,4 +1,4 @@
-"""The automatic teacher: reads to Lea, asks, praises right answers and corrects wrong ones.
+"""The automatic teacher: reads to Lea, asks, and corrects every word she says wrong.
 
 It does what a person does on the page and never hands Lea an answer or a record before she has
 answered. Exams run on a private copy, without feedback, on held-out words.
@@ -11,20 +11,26 @@ import time
 
 import numpy as np
 
-from curriculum import Fact, facts
-from lea import SILENCE, Lea, LeaError
+from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, taught
+from lea import Lea, LeaError, same, written
 
-PEOPLE = 3  # per round, two facts each
+NEW = 6  # facts read per round
 REVIEW = 6  # questions per round about earlier facts, mistakes first
 EXAM_EVERY = 120  # questions between two exams
-EXAM_PEOPLE = 20  # per exam, two facts each, asked in both kinds of wording
+EXAM_FACTS = 60  # per exam, asked in both kinds of wording
 PASSED = 0.95  # training ends when two exams in a row reach this in both wordings
-PRACTICE = 2  # lessons per mistake; the question returns later instead
+# the better the last exam, the gentler the lessons, so that new words do not push out old ones
+GENTLER = ((0.8, 1.0), (0.9, 0.5), (1.01, 0.25))
+
+COUNTS = {name: {"title": TITLES[name], **{size: len(choose([name], size)) for size in SIZES}}
+          for name in CATEGORIES}
 
 
 class Trainer:
-    def __init__(self, lea: Lea, praise: bool = True) -> None:
-        self.lea, self.praise = lea, praise  # praise made no measurable difference so far
+    def __init__(self, lea: Lea) -> None:
+        self.lea = lea
+        self.progress: dict | None = None
+        self.examined = examined(list(CATEGORIES))
         self.stop_requested = threading.Event()
         self.thread: threading.Thread | None = None
         self.problem: str | None = None
@@ -32,60 +38,77 @@ class Trainer:
     # --- one training ---------------------------------------------------------------------------
 
     def exam(self, number: int) -> dict:
-        """Share of right answers on new facts about held-out people and words."""
+        """Share of questions about held-out facts answered with the right sentence, word for word."""
         twin, rng = self.lea.twin(), np.random.default_rng([self.lea.state["seed"], 1, number])
-        told = facts(rng, EXAM_PEOPLE, exam=True)
+        told = pick(rng, self.examined, EXAM_FACTS)
+        steps, done = 3 * len(told), 0  # hear a fact, then two questions about it
         for fact in told:
-            twin.hear_sentence(*fact.sentence(rng), "exam")
-        right = {new: np.mean([twin.answer(f.question(rng, new), greedy=True) == f.value
-                               for f in told]) for new in (False, True)}
-        return {"known_wording": round(float(right[False]), 3),
-                "new_wording": round(float(right[True]), 3)}
+            self._show("exam", done, steps)
+            if not twin.holds(fact.words):
+                twin.hear_sentence(list(fact.words), "exam")
+            done += 1
+        right = {False: 0, True: 0}
+        for new in right:
+            for fact in told:
+                self._show("exam", done, steps)
+                right[new] += same(twin.answer(fact.question(rng, new)), fact.words)
+                done += 1
+        return {"known_wording": round(right[False] / len(told), 3),
+                "new_wording": round(right[True] / len(told), 3)}
+
+    def _show(self, phase: str, done: int, total: int) -> None:
+        """What the page's progress bar shows: "exam", "practice" or "reading"."""
+        self.progress = {"phase": phase, "done": min(done, total), "total": total}
+
+    def _read(self, facts: list[Fact]) -> None:
+        for fact in facts:
+            if not self.lea.holds(fact.words):
+                self.lea.hear_sentence(list(fact.words), "training")
 
     def _ask(self, fact: Fact, rng: np.random.Generator, run: dict) -> bool:
-        question = fact.question(rng)
-        said = self.lea.answer(question)
-        right = said == fact.value
+        question, words = fact.question(rng), list(fact.words)
+        wrong = self.lea.teach(question, words)
         run["asked"] += 1
-        if right:
-            self.lea.confirm(self.lea.uncovered(question))
-            if self.praise:
-                self.lea.brain.learn([1.0], [True], SILENCE)
-        else:
+        if wrong:
             run["corrected"] += 1
+            first = wrong[0]
             run["mistakes"] = [*run["mistakes"][-19:],
-                               {"question": question, "said": said, "right": fact.value}]
-            self.lea.practice(question, fact.value, PRACTICE)
-        return right
+                               {"question": written(question), "right": written(words),
+                                "said": written([*words[:first["at"]], first["said"]])}]
+        else:
+            # words the right sentence lacks do not matter to the question
+            self.lea.confirm(self.lea.missing(question, words))
+        return not wrong
 
-    def run(self, questions: int) -> None:
-        lea = self.lea
+    def run(self, questions: int, size: str = "large",
+            categories: list[str] | None = None) -> None:
+        lea, categories = self.lea, categories or list(CATEGORIES)
+        chosen, self.examined = choose(categories, size), examined(categories)
         number = len(lea.state["training"])
         rng = np.random.default_rng([lea.state["seed"], 0, number])
-        run = {"started": time.strftime("%Y-%m-%d %H:%M"), "goal": questions, "asked": 0,
+        run = {"started": time.strftime("%Y-%m-%d %H:%M"), "goal": questions, "size": size,
+               "categories": categories, "asked": 0,
                "corrected": 0, "mistakes": [], "ended": None,
                "exams": [{"asked": 0, **self.exam(100 * number)}]}
         lea.state["training"].append(run)
-        lea.state["pending"] = None
-        known: dict[tuple[str, str], Fact] = {}
-        missed: list[tuple[str, str]] = []
+        known = [f for f in taught(chosen) if lea.holds(f.words)]  # read before; they return as review
+        unread = pick(rng, [f for f in taught(chosen) if not lea.holds(f.words)], len(chosen))
+        missed: list[Fact] = []
         while run["ended"] is None:
+            last = min(run["exams"][-1][k] for k in ("known_wording", "new_wording"))
+            lea.set_lesson_rate(next(share for below, share in GENTLER if last < below))
             with lea.lock:
-                new = facts(rng, PEOPLE, exam=False)
-                for fact in new:
-                    lea.hear_sentence(*fact.sentence(rng), "training")
-                old = [k for k in known if k not in missed]
-                extra = max(0, min(REVIEW - len(missed[:REVIEW]), len(old)))
-                review = missed[:REVIEW] + [old[int(i)] for i in
-                                            rng.choice(len(old), extra, replace=False)]
-                known.update({(f.person, f.verb): f for f in new})
-                missed = missed[REVIEW:]
-                asked = dict.fromkeys([(f.person, f.verb) for f in new] + review)
-                order = list(asked)
-                for i in rng.permutation(len(order)):
-                    key = order[int(i)]
-                    if not self._ask(known[key], rng, run) and key not in missed:
-                        missed.append(key)
+                new, unread = unread[:NEW], unread[NEW:]
+                self._read(new)
+                waiting, missed = missed[:REVIEW], missed[REVIEW:]
+                room = REVIEW - len(waiting) + NEW - len(new)
+                old = [f for f in known if f not in waiting and f not in missed]
+                asked = [*new, *waiting, *pick(rng, old, room)]
+                known += new
+                for i in rng.permutation(len(asked)):
+                    self._show("practice", run["asked"], questions)
+                    if not self._ask(asked[int(i)], rng, run):
+                        missed.append(asked[int(i)])
             stopped = self.stop_requested.is_set()
             done = run["asked"] >= questions
             if stopped or done or run["asked"] >= run["exams"][-1]["asked"] + EXAM_EVERY:
@@ -96,26 +119,45 @@ class Trainer:
                           for e in run["exams"][-2:]]
                 run["ended"] = ("stopped" if stopped else "passed" if all(passed)
                                 else "done" if done else None)
+        lea.set_lesson_rate(1.0)
+        lea.save()
+        # now she hears the rest, so that she can be asked about everything that was chosen
+        rest = [f for f in chosen if not lea.holds(f.words)]
+        for at in range(0, len(rest), 10):
+            if self.stop_requested.is_set():
+                break
+            self._show("reading", at, len(rest))
+            with lea.lock:
+                self._read(rest[at:at + 10])
         lea.save()
 
     # --- for the page ---------------------------------------------------------------------------
 
-    def start(self, questions: int) -> dict:
-        if type(questions) is not int or not 1 <= questions <= 5000:
-            raise LeaError("Bitte 1 bis 5000 Fragen wählen.")
+    def start(self, questions: int, size: str = "large",
+              categories: list[str] | None = None) -> dict:
+        if type(questions) is not int or not 1 <= questions <= 20_000:
+            raise LeaError("Bitte 1 bis 20.000 Fragen wählen.")
+        if size not in SIZES:
+            raise LeaError("Diese Auswahl gibt es nicht.")
+        if categories is None:
+            categories = list(CATEGORIES)
+        if not isinstance(categories, list) or not categories:
+            raise LeaError("Bitte mindestens ein Wissensgebiet wählen.")
+        if any(c not in list(CATEGORIES) for c in categories):
+            raise LeaError("Dieses Wissensgebiet gibt es nicht.")
         with self.lea.lock:
             self.lea._not_training()
             self.lea.back_up()
             self.lea.training = True
         self.stop_requested.clear()
         self.problem = None
-        self.thread = threading.Thread(target=self._work, args=(questions,), daemon=True)
+        self.thread = threading.Thread(target=self._work, args=(questions, size, categories), daemon=True)
         self.thread.start()
         return self.status()
 
-    def _work(self, questions: int) -> None:
+    def _work(self, questions: int, size: str, categories: list[str]) -> None:
         try:
-            self.run(questions)
+            self.run(questions, size, categories)
         except Exception as error:  # the page must learn of it; the last saved life goes on
             with self.lea.lock:
                 self.lea._load()
@@ -129,6 +171,9 @@ class Trainer:
 
     def status(self) -> dict:
         runs = self.lea.state["training"]
-        return {"running": self.lea.training, "stopping": self.stop_requested.is_set(),
+        return {"running": self.lea.training, "brain": self.lea.vitals(),
+                "stopping": self.stop_requested.is_set(),
+                "progress": self.progress if self.lea.training else None,
                 "problem": self.problem, "run": runs[-1] if runs else None, "runs": len(runs),
+                "categories": COUNTS,
                 "can_undo": (self.lea.directory / "before-training").exists()}

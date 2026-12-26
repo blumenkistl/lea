@@ -1,0 +1,7193 @@
+{
+ "title": "Länder",
+ "source": "Wikidata (CC0)",
+ "facts": [
+  {
+   "topic": "states",
+   "sentence": "Die österreichischen Bundesländer heißen *Wien , Niederösterreich , Oberösterreich , Salzburg , Tirol , Vorarlberg , Kärnten , Steiermark und Burgenland .",
+   "questions": [
+    "Wie heißen die österreichischen Bundesländer ?"
+   ],
+   "answer": "Wien"
+  },
+  {
+   "topic": "states",
+   "sentence": "Die österreichischen Bundesländer sind *Wien , Niederösterreich , Oberösterreich , Salzburg , Tirol , Vorarlberg , Kärnten , Steiermark und Burgenland .",
+   "questions": [
+    "Was sind die österreichischen Bundesländer ?"
+   ],
+   "answer": "Wien"
+  },
+  {
+   "topic": "states",
+   "sentence": "Die Hauptstädte der österreichischen Bundesländer lauten *Wien , Sankt Pölten , Linz , Salzburg , Innsbruck , Bregenz , Klagenfurt , Graz und Eisenstadt .",
+   "questions": [
+    "Wie lauten die Hauptstädte der österreichischen Bundesländer ?",
+    "Nenne die Hauptstädte der österreichischen Bundesländer ."
+   ],
+   "answer": "Wien"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Niederösterreich ist *Sankt Pölten .",
+   "questions": [
+    "Was ist die Hauptstadt von Niederösterreich ?",
+    "Wie heißt die Hauptstadt von Niederösterreich ?"
+   ],
+   "answer": "Sankt"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Oberösterreich ist *Linz .",
+   "questions": [
+    "Was ist die Hauptstadt von Oberösterreich ?",
+    "Wie heißt die Hauptstadt von Oberösterreich ?"
+   ],
+   "answer": "Linz"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Salzburg ist *Salzburg .",
+   "questions": [
+    "Was ist die Hauptstadt von Salzburg ?",
+    "Wie heißt die Hauptstadt von Salzburg ?"
+   ],
+   "answer": "Salzburg"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Tirol ist *Innsbruck .",
+   "questions": [
+    "Was ist die Hauptstadt von Tirol ?",
+    "Wie heißt die Hauptstadt von Tirol ?"
+   ],
+   "answer": "Innsbruck"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Vorarlberg ist *Bregenz .",
+   "questions": [
+    "Was ist die Hauptstadt von Vorarlberg ?",
+    "Wie heißt die Hauptstadt von Vorarlberg ?"
+   ],
+   "answer": "Bregenz"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Kärnten ist *Klagenfurt .",
+   "questions": [
+    "Was ist die Hauptstadt von Kärnten ?",
+    "Wie heißt die Hauptstadt von Kärnten ?"
+   ],
+   "answer": "Klagenfurt"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt der Steiermark ist *Graz .",
+   "questions": [
+    "Was ist die Hauptstadt der Steiermark ?",
+    "Wie heißt die Hauptstadt der Steiermark ?"
+   ],
+   "answer": "Graz"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Burgenland ist *Eisenstadt .",
+   "questions": [
+    "Was ist die Hauptstadt von Burgenland ?",
+    "Wie heißt die Hauptstadt von Burgenland ?"
+   ],
+   "answer": "Eisenstadt"
+  },
+  {
+   "topic": "states",
+   "sentence": "Die deutschen Bundesländer heißen *Bayern , Berlin , Hamburg , Bremen , Hessen , Sachsen , Brandenburg , Thüringen , Saarland , Niedersachsen , Baden-Württemberg , Nordrhein-Westfalen , Schleswig-Holstein , Rheinland-Pfalz , Sachsen-Anhalt und Mecklenburg-Vorpommern .",
+   "questions": [
+    "Wie heißen die deutschen Bundesländer ?"
+   ],
+   "answer": "Bayern"
+  },
+  {
+   "topic": "states",
+   "sentence": "Die deutschen Bundesländer sind *Bayern , Berlin , Hamburg , Bremen , Hessen , Sachsen , Brandenburg , Thüringen , Saarland , Niedersachsen , Baden-Württemberg , Nordrhein-Westfalen , Schleswig-Holstein , Rheinland-Pfalz , Sachsen-Anhalt und Mecklenburg-Vorpommern .",
+   "questions": [
+    "Was sind die deutschen Bundesländer ?"
+   ],
+   "answer": "Bayern"
+  },
+  {
+   "topic": "states",
+   "sentence": "Die Hauptstädte der deutschen Bundesländer lauten *München , Berlin , Hamburg , Bremen , Wiesbaden , Dresden , Potsdam , Erfurt , Saarbrücken , Hannover , Stuttgart , Düsseldorf , Kiel , Mainz , Magdeburg und Schwerin .",
+   "questions": [
+    "Wie lauten die Hauptstädte der deutschen Bundesländer ?",
+    "Nenne die Hauptstädte der deutschen Bundesländer ."
+   ],
+   "answer": "München"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Bayern ist *München .",
+   "questions": [
+    "Was ist die Hauptstadt von Bayern ?",
+    "Wie heißt die Hauptstadt von Bayern ?"
+   ],
+   "answer": "München"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Hamburg ist *Hamburg .",
+   "questions": [
+    "Was ist die Hauptstadt von Hamburg ?",
+    "Wie heißt die Hauptstadt von Hamburg ?"
+   ],
+   "answer": "Hamburg"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Bremen ist *Bremen .",
+   "questions": [
+    "Was ist die Hauptstadt von Bremen ?",
+    "Wie heißt die Hauptstadt von Bremen ?"
+   ],
+   "answer": "Bremen"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Hessen ist *Wiesbaden .",
+   "questions": [
+    "Was ist die Hauptstadt von Hessen ?",
+    "Wie heißt die Hauptstadt von Hessen ?"
+   ],
+   "answer": "Wiesbaden"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Sachsen ist *Dresden .",
+   "questions": [
+    "Was ist die Hauptstadt von Sachsen ?",
+    "Wie heißt die Hauptstadt von Sachsen ?"
+   ],
+   "answer": "Dresden"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Brandenburg ist *Potsdam .",
+   "questions": [
+    "Was ist die Hauptstadt von Brandenburg ?",
+    "Wie heißt die Hauptstadt von Brandenburg ?"
+   ],
+   "answer": "Potsdam"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Thüringen ist *Erfurt .",
+   "questions": [
+    "Was ist die Hauptstadt von Thüringen ?",
+    "Wie heißt die Hauptstadt von Thüringen ?"
+   ],
+   "answer": "Erfurt"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Saarland ist *Saarbrücken .",
+   "questions": [
+    "Was ist die Hauptstadt von Saarland ?",
+    "Wie heißt die Hauptstadt von Saarland ?"
+   ],
+   "answer": "Saarbrücken"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Niedersachsen ist *Hannover .",
+   "questions": [
+    "Was ist die Hauptstadt von Niedersachsen ?",
+    "Wie heißt die Hauptstadt von Niedersachsen ?"
+   ],
+   "answer": "Hannover"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Baden-Württemberg ist *Stuttgart .",
+   "questions": [
+    "Was ist die Hauptstadt von Baden-Württemberg ?",
+    "Wie heißt die Hauptstadt von Baden-Württemberg ?"
+   ],
+   "answer": "Stuttgart"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Nordrhein-Westfalen ist *Düsseldorf .",
+   "questions": [
+    "Was ist die Hauptstadt von Nordrhein-Westfalen ?",
+    "Wie heißt die Hauptstadt von Nordrhein-Westfalen ?"
+   ],
+   "answer": "Düsseldorf"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Schleswig-Holstein ist *Kiel .",
+   "questions": [
+    "Was ist die Hauptstadt von Schleswig-Holstein ?",
+    "Wie heißt die Hauptstadt von Schleswig-Holstein ?"
+   ],
+   "answer": "Kiel"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Rheinland-Pfalz ist *Mainz .",
+   "questions": [
+    "Was ist die Hauptstadt von Rheinland-Pfalz ?",
+    "Wie heißt die Hauptstadt von Rheinland-Pfalz ?"
+   ],
+   "answer": "Mainz"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Sachsen-Anhalt ist *Magdeburg .",
+   "questions": [
+    "Was ist die Hauptstadt von Sachsen-Anhalt ?",
+    "Wie heißt die Hauptstadt von Sachsen-Anhalt ?"
+   ],
+   "answer": "Magdeburg"
+  },
+  {
+   "topic": "state_capital",
+   "sentence": "Die Hauptstadt von Mecklenburg-Vorpommern ist *Schwerin .",
+   "questions": [
+    "Was ist die Hauptstadt von Mecklenburg-Vorpommern ?",
+    "Wie heißt die Hauptstadt von Mecklenburg-Vorpommern ?"
+   ],
+   "answer": "Schwerin"
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Türkei ist *Ankara .",
+   "questions": [
+    "Was ist die Hauptstadt der Türkei ?",
+    "Wie heißt die Hauptstadt der Türkei ?"
+   ],
+   "answer": "Ankara",
+   "wikidata": "Q43",
+   "fame": 434
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Frankreich ist *Paris .",
+   "questions": [
+    "Was ist die Hauptstadt von Frankreich ?",
+    "Wie heißt die Hauptstadt von Frankreich ?"
+   ],
+   "answer": "Paris",
+   "wikidata": "Q142",
+   "fame": 428
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Russland ist *Moskau .",
+   "questions": [
+    "Was ist die Hauptstadt von Russland ?",
+    "Wie heißt die Hauptstadt von Russland ?"
+   ],
+   "answer": "Moskau",
+   "wikidata": "Q159",
+   "fame": 421
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Japan ist *Tokio .",
+   "questions": [
+    "Was ist die Hauptstadt von Japan ?",
+    "Wie heißt die Hauptstadt von Japan ?"
+   ],
+   "answer": "Tokio",
+   "wikidata": "Q17",
+   "fame": 419
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Italien ist *Rom .",
+   "questions": [
+    "Was ist die Hauptstadt von Italien ?",
+    "Wie heißt die Hauptstadt von Italien ?"
+   ],
+   "answer": "Rom",
+   "wikidata": "Q38",
+   "fame": 408
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Deutschland ist *Berlin .",
+   "questions": [
+    "Was ist die Hauptstadt von Deutschland ?",
+    "Wie heißt die Hauptstadt von Deutschland ?"
+   ],
+   "answer": "Berlin",
+   "wikidata": "Q183",
+   "fame": 404
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Indien ist *Neu-Delhi .",
+   "questions": [
+    "Was ist die Hauptstadt von Indien ?",
+    "Wie heißt die Hauptstadt von Indien ?"
+   ],
+   "answer": "Neu-Delhi",
+   "wikidata": "Q668",
+   "fame": 404
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von China ist *Peking .",
+   "questions": [
+    "Was ist die Hauptstadt von China ?",
+    "Wie heißt die Hauptstadt von China ?"
+   ],
+   "answer": "Peking",
+   "wikidata": "Q148",
+   "fame": 402
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Finnland ist *Helsinki .",
+   "questions": [
+    "Was ist die Hauptstadt von Finnland ?",
+    "Wie heißt die Hauptstadt von Finnland ?"
+   ],
+   "answer": "Helsinki",
+   "wikidata": "Q33",
+   "fame": 402
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Mexiko ist *Mexiko-Stadt .",
+   "questions": [
+    "Was ist die Hauptstadt von Mexiko ?",
+    "Wie heißt die Hauptstadt von Mexiko ?"
+   ],
+   "answer": "Mexiko-Stadt",
+   "wikidata": "Q96",
+   "fame": 402
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Australien ist *Canberra .",
+   "questions": [
+    "Was ist die Hauptstadt von Australien ?",
+    "Wie heißt die Hauptstadt von Australien ?"
+   ],
+   "answer": "Canberra",
+   "wikidata": "Q408",
+   "fame": 401
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kanada ist *Ottawa .",
+   "questions": [
+    "Was ist die Hauptstadt von Kanada ?",
+    "Wie heißt die Hauptstadt von Kanada ?"
+   ],
+   "answer": "Ottawa",
+   "wikidata": "Q16",
+   "fame": 398
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Großbritannien ist *London .",
+   "questions": [
+    "Was ist die Hauptstadt von Großbritannien ?",
+    "Wie heißt die Hauptstadt von Großbritannien ?"
+   ],
+   "answer": "London",
+   "wikidata": "Q145",
+   "fame": 397
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Spanien ist *Madrid .",
+   "questions": [
+    "Was ist die Hauptstadt von Spanien ?",
+    "Wie heißt die Hauptstadt von Spanien ?"
+   ],
+   "answer": "Madrid",
+   "wikidata": "Q29",
+   "fame": 396
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Norwegen ist *Oslo .",
+   "questions": [
+    "Was ist die Hauptstadt von Norwegen ?",
+    "Wie heißt die Hauptstadt von Norwegen ?"
+   ],
+   "answer": "Oslo",
+   "wikidata": "Q20",
+   "fame": 394
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Ägypten ist *Kairo .",
+   "questions": [
+    "Was ist die Hauptstadt von Ägypten ?",
+    "Wie heißt die Hauptstadt von Ägypten ?"
+   ],
+   "answer": "Kairo",
+   "wikidata": "Q79",
+   "fame": 393
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Polen ist *Warschau .",
+   "questions": [
+    "Was ist die Hauptstadt von Polen ?",
+    "Wie heißt die Hauptstadt von Polen ?"
+   ],
+   "answer": "Warschau",
+   "wikidata": "Q36",
+   "fame": 391
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Ukraine ist *Kiew .",
+   "questions": [
+    "Was ist die Hauptstadt der Ukraine ?",
+    "Wie heißt die Hauptstadt der Ukraine ?"
+   ],
+   "answer": "Kiew",
+   "wikidata": "Q212",
+   "fame": 389
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Albanien ist *Tirana .",
+   "questions": [
+    "Was ist die Hauptstadt von Albanien ?",
+    "Wie heißt die Hauptstadt von Albanien ?"
+   ],
+   "answer": "Tirana",
+   "wikidata": "Q222",
+   "fame": 388
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Brasilien ist *Brasília .",
+   "questions": [
+    "Was ist die Hauptstadt von Brasilien ?",
+    "Wie heißt die Hauptstadt von Brasilien ?"
+   ],
+   "answer": "Brasília",
+   "wikidata": "Q155",
+   "fame": 387
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Schweiz ist *Bern .",
+   "questions": [
+    "Was ist die Hauptstadt der Schweiz ?",
+    "Wie heißt die Hauptstadt der Schweiz ?"
+   ],
+   "answer": "Bern",
+   "wikidata": "Q39",
+   "fame": 386
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Belgien ist *Brüssel .",
+   "questions": [
+    "Was ist die Hauptstadt von Belgien ?",
+    "Wie heißt die Hauptstadt von Belgien ?"
+   ],
+   "answer": "Brüssel",
+   "wikidata": "Q31",
+   "fame": 385
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Israel ist *Jerusalem .",
+   "questions": [
+    "Was ist die Hauptstadt von Israel ?",
+    "Wie heißt die Hauptstadt von Israel ?"
+   ],
+   "answer": "Jerusalem",
+   "wikidata": "Q801",
+   "fame": 380
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt des Iran ist *Teheran .",
+   "questions": [
+    "Was ist die Hauptstadt des Iran ?",
+    "Wie heißt die Hauptstadt des Iran ?"
+   ],
+   "answer": "Teheran",
+   "wikidata": "Q794",
+   "fame": 378
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Griechenland ist *Athen .",
+   "questions": [
+    "Was ist die Hauptstadt von Griechenland ?",
+    "Wie heißt die Hauptstadt von Griechenland ?"
+   ],
+   "answer": "Athen",
+   "wikidata": "Q41",
+   "fame": 377
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Algerien ist *Algier .",
+   "questions": [
+    "Was ist die Hauptstadt von Algerien ?",
+    "Wie heißt die Hauptstadt von Algerien ?"
+   ],
+   "answer": "Algier",
+   "wikidata": "Q262",
+   "fame": 374
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Österreich ist *Wien .",
+   "questions": [
+    "Was ist die Hauptstadt von Österreich ?",
+    "Wie heißt die Hauptstadt von Österreich ?"
+   ],
+   "answer": "Wien",
+   "wikidata": "Q40",
+   "fame": 372
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Portugal ist *Lissabon .",
+   "questions": [
+    "Was ist die Hauptstadt von Portugal ?",
+    "Wie heißt die Hauptstadt von Portugal ?"
+   ],
+   "answer": "Lissabon",
+   "wikidata": "Q45",
+   "fame": 372
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Vietnam ist *Hanoi .",
+   "questions": [
+    "Was ist die Hauptstadt von Vietnam ?",
+    "Wie heißt die Hauptstadt von Vietnam ?"
+   ],
+   "answer": "Hanoi",
+   "wikidata": "Q881",
+   "fame": 371
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Schweden ist *Stockholm .",
+   "questions": [
+    "Was ist die Hauptstadt von Schweden ?",
+    "Wie heißt die Hauptstadt von Schweden ?"
+   ],
+   "answer": "Stockholm",
+   "wikidata": "Q34",
+   "fame": 369
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kolumbien ist *Bogotá .",
+   "questions": [
+    "Was ist die Hauptstadt von Kolumbien ?",
+    "Wie heißt die Hauptstadt von Kolumbien ?"
+   ],
+   "answer": "Bogotá",
+   "wikidata": "Q739",
+   "fame": 367
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Indonesien ist *Jakarta .",
+   "questions": [
+    "Was ist die Hauptstadt von Indonesien ?",
+    "Wie heißt die Hauptstadt von Indonesien ?"
+   ],
+   "answer": "Jakarta",
+   "wikidata": "Q252",
+   "fame": 366
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Aserbaidschan ist *Baku .",
+   "questions": [
+    "Was ist die Hauptstadt von Aserbaidschan ?",
+    "Wie heißt die Hauptstadt von Aserbaidschan ?"
+   ],
+   "answer": "Baku",
+   "wikidata": "Q227",
+   "fame": 364
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Afghanistan ist *Kabul .",
+   "questions": [
+    "Was ist die Hauptstadt von Afghanistan ?",
+    "Wie heißt die Hauptstadt von Afghanistan ?"
+   ],
+   "answer": "Kabul",
+   "wikidata": "Q889",
+   "fame": 364
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Bulgarien ist *Sofia .",
+   "questions": [
+    "Was ist die Hauptstadt von Bulgarien ?",
+    "Wie heißt die Hauptstadt von Bulgarien ?"
+   ],
+   "answer": "Sofia",
+   "wikidata": "Q219",
+   "fame": 361
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Belarus ist *Minsk .",
+   "questions": [
+    "Was ist die Hauptstadt von Belarus ?",
+    "Wie heißt die Hauptstadt von Belarus ?"
+   ],
+   "answer": "Minsk",
+   "wikidata": "Q184",
+   "fame": 360
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kroatien ist *Zagreb .",
+   "questions": [
+    "Was ist die Hauptstadt von Kroatien ?",
+    "Wie heißt die Hauptstadt von Kroatien ?"
+   ],
+   "answer": "Zagreb",
+   "wikidata": "Q224",
+   "fame": 358
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Ungarn ist *Budapest .",
+   "questions": [
+    "Was ist die Hauptstadt von Ungarn ?",
+    "Wie heißt die Hauptstadt von Ungarn ?"
+   ],
+   "answer": "Budapest",
+   "wikidata": "Q28",
+   "fame": 358
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Armenien ist *Jerewan .",
+   "questions": [
+    "Was ist die Hauptstadt von Armenien ?",
+    "Wie heißt die Hauptstadt von Armenien ?"
+   ],
+   "answer": "Jerewan",
+   "wikidata": "Q399",
+   "fame": 358
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Pakistan ist *Islamabad .",
+   "questions": [
+    "Was ist die Hauptstadt von Pakistan ?",
+    "Wie heißt die Hauptstadt von Pakistan ?"
+   ],
+   "answer": "Islamabad",
+   "wikidata": "Q843",
+   "fame": 358
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Island ist *Reykjavík .",
+   "questions": [
+    "Was ist die Hauptstadt von Island ?",
+    "Wie heißt die Hauptstadt von Island ?"
+   ],
+   "answer": "Reykjavík",
+   "wikidata": "Q189",
+   "fame": 356
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Thailand ist *Bangkok .",
+   "questions": [
+    "Was ist die Hauptstadt von Thailand ?",
+    "Wie heißt die Hauptstadt von Thailand ?"
+   ],
+   "answer": "Bangkok",
+   "wikidata": "Q869",
+   "fame": 356
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Südkorea ist *Seoul .",
+   "questions": [
+    "Was ist die Hauptstadt von Südkorea ?",
+    "Wie heißt die Hauptstadt von Südkorea ?"
+   ],
+   "answer": "Seoul",
+   "wikidata": "Q884",
+   "fame": 356
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Tschechien ist *Prag .",
+   "questions": [
+    "Was ist die Hauptstadt von Tschechien ?",
+    "Wie heißt die Hauptstadt von Tschechien ?"
+   ],
+   "answer": "Prag",
+   "wikidata": "Q213",
+   "fame": 355
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Neuseeland ist *Wellington .",
+   "questions": [
+    "Was ist die Hauptstadt von Neuseeland ?",
+    "Wie heißt die Hauptstadt von Neuseeland ?"
+   ],
+   "answer": "Wellington",
+   "wikidata": "Q664",
+   "fame": 354
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Estland ist *Tallinn .",
+   "questions": [
+    "Was ist die Hauptstadt von Estland ?",
+    "Wie heißt die Hauptstadt von Estland ?"
+   ],
+   "answer": "Tallinn",
+   "wikidata": "Q191",
+   "fame": 353
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Litauen ist *Vilnius .",
+   "questions": [
+    "Was ist die Hauptstadt von Litauen ?",
+    "Wie heißt die Hauptstadt von Litauen ?"
+   ],
+   "answer": "Vilnius",
+   "wikidata": "Q37",
+   "fame": 352
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Saudi-Arabien ist *Riad .",
+   "questions": [
+    "Was ist die Hauptstadt von Saudi-Arabien ?",
+    "Wie heißt die Hauptstadt von Saudi-Arabien ?"
+   ],
+   "answer": "Riad",
+   "wikidata": "Q851",
+   "fame": 352
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Georgien ist *Tiflis .",
+   "questions": [
+    "Was ist die Hauptstadt von Georgien ?",
+    "Wie heißt die Hauptstadt von Georgien ?"
+   ],
+   "answer": "Tiflis",
+   "wikidata": "Q230",
+   "fame": 351
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Serbien ist *Belgrad .",
+   "questions": [
+    "Was ist die Hauptstadt von Serbien ?",
+    "Wie heißt die Hauptstadt von Serbien ?"
+   ],
+   "answer": "Belgrad",
+   "wikidata": "Q403",
+   "fame": 351
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt des Irak ist *Bagdad .",
+   "questions": [
+    "Was ist die Hauptstadt des Irak ?",
+    "Wie heißt die Hauptstadt des Irak ?"
+   ],
+   "answer": "Bagdad",
+   "wikidata": "Q796",
+   "fame": 351
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kasachstan ist *Astana .",
+   "questions": [
+    "Was ist die Hauptstadt von Kasachstan ?",
+    "Wie heißt die Hauptstadt von Kasachstan ?"
+   ],
+   "answer": "Astana",
+   "wikidata": "Q232",
+   "fame": 350
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Bangladesch ist *Dhaka .",
+   "questions": [
+    "Was ist die Hauptstadt von Bangladesch ?",
+    "Wie heißt die Hauptstadt von Bangladesch ?"
+   ],
+   "answer": "Dhaka",
+   "wikidata": "Q902",
+   "fame": 349
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Rumänien ist *Bukarest .",
+   "questions": [
+    "Was ist die Hauptstadt von Rumänien ?",
+    "Wie heißt die Hauptstadt von Rumänien ?"
+   ],
+   "answer": "Bukarest",
+   "wikidata": "Q218",
+   "fame": 348
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Venezuela ist *Caracas .",
+   "questions": [
+    "Was ist die Hauptstadt von Venezuela ?",
+    "Wie heißt die Hauptstadt von Venezuela ?"
+   ],
+   "answer": "Caracas",
+   "wikidata": "Q717",
+   "fame": 348
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Vatikanstadt ist *Vatikanstadt .",
+   "questions": [
+    "Was ist die Hauptstadt der Vatikanstadt ?",
+    "Wie heißt die Hauptstadt der Vatikanstadt ?"
+   ],
+   "answer": "Vatikanstadt",
+   "wikidata": "Q237",
+   "fame": 345
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Irland ist *Dublin .",
+   "questions": [
+    "Was ist die Hauptstadt von Irland ?",
+    "Wie heißt die Hauptstadt von Irland ?"
+   ],
+   "answer": "Dublin",
+   "wikidata": "Q27",
+   "fame": 344
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Bosnien und Herzegowina ist *Sarajevo .",
+   "questions": [
+    "Was ist die Hauptstadt von Bosnien und Herzegowina ?",
+    "Wie heißt die Hauptstadt von Bosnien und Herzegowina ?"
+   ],
+   "answer": "Sarajevo",
+   "wikidata": "Q225",
+   "fame": 342
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Slowakei ist *Bratislava .",
+   "questions": [
+    "Was ist die Hauptstadt der Slowakei ?",
+    "Wie heißt die Hauptstadt der Slowakei ?"
+   ],
+   "answer": "Bratislava",
+   "wikidata": "Q214",
+   "fame": 341
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Syrien ist *Damaskus .",
+   "questions": [
+    "Was ist die Hauptstadt von Syrien ?",
+    "Wie heißt die Hauptstadt von Syrien ?"
+   ],
+   "answer": "Damaskus",
+   "wikidata": "Q858",
+   "fame": 339
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kenia ist *Nairobi .",
+   "questions": [
+    "Was ist die Hauptstadt von Kenia ?",
+    "Wie heißt die Hauptstadt von Kenia ?"
+   ],
+   "answer": "Nairobi",
+   "wikidata": "Q114",
+   "fame": 338
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Marokko ist *Rabat .",
+   "questions": [
+    "Was ist die Hauptstadt von Marokko ?",
+    "Wie heißt die Hauptstadt von Marokko ?"
+   ],
+   "answer": "Rabat",
+   "wikidata": "Q1028",
+   "fame": 336
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt des Sudan ist *Chartum .",
+   "questions": [
+    "Was ist die Hauptstadt des Sudan ?",
+    "Wie heißt die Hauptstadt des Sudan ?"
+   ],
+   "answer": "Chartum",
+   "wikidata": "Q1049",
+   "fame": 335
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Lettland ist *Riga .",
+   "questions": [
+    "Was ist die Hauptstadt von Lettland ?",
+    "Wie heißt die Hauptstadt von Lettland ?"
+   ],
+   "answer": "Riga",
+   "wikidata": "Q211",
+   "fame": 335
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Philippinen ist *Manila .",
+   "questions": [
+    "Was ist die Hauptstadt der Philippinen ?",
+    "Wie heißt die Hauptstadt der Philippinen ?"
+   ],
+   "answer": "Manila",
+   "wikidata": "Q928",
+   "fame": 335
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Libyen ist *Tripolis .",
+   "questions": [
+    "Was ist die Hauptstadt von Libyen ?",
+    "Wie heißt die Hauptstadt von Libyen ?"
+   ],
+   "answer": "Tripolis",
+   "wikidata": "Q1016",
+   "fame": 334
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Luxemburg ist *Luxemburg .",
+   "questions": [
+    "Was ist die Hauptstadt von Luxemburg ?",
+    "Wie heißt die Hauptstadt von Luxemburg ?"
+   ],
+   "answer": "Luxemburg",
+   "wikidata": "Q32",
+   "fame": 334
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Singapur ist *Singapur .",
+   "questions": [
+    "Was ist die Hauptstadt von Singapur ?",
+    "Wie heißt die Hauptstadt von Singapur ?"
+   ],
+   "answer": "Singapur",
+   "wikidata": "Q334",
+   "fame": 334
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Peru ist *Lima .",
+   "questions": [
+    "Was ist die Hauptstadt von Peru ?",
+    "Wie heißt die Hauptstadt von Peru ?"
+   ],
+   "answer": "Lima",
+   "wikidata": "Q419",
+   "fame": 333
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Slowenien ist *Ljubljana .",
+   "questions": [
+    "Was ist die Hauptstadt von Slowenien ?",
+    "Wie heißt die Hauptstadt von Slowenien ?"
+   ],
+   "answer": "Ljubljana",
+   "wikidata": "Q215",
+   "fame": 331
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Moldau ist *Kischinau .",
+   "questions": [
+    "Was ist die Hauptstadt von Moldau ?",
+    "Wie heißt die Hauptstadt von Moldau ?"
+   ],
+   "answer": "Kischinau",
+   "wikidata": "Q217",
+   "fame": 331
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt des Libanon ist *Beirut .",
+   "questions": [
+    "Was ist die Hauptstadt des Libanon ?",
+    "Wie heißt die Hauptstadt des Libanon ?"
+   ],
+   "answer": "Beirut",
+   "wikidata": "Q822",
+   "fame": 330
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Tunesien ist *Tunis .",
+   "questions": [
+    "Was ist die Hauptstadt von Tunesien ?",
+    "Wie heißt die Hauptstadt von Tunesien ?"
+   ],
+   "answer": "Tunis",
+   "wikidata": "Q948",
+   "fame": 330
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Malta ist *Valletta .",
+   "questions": [
+    "Was ist die Hauptstadt von Malta ?",
+    "Wie heißt die Hauptstadt von Malta ?"
+   ],
+   "answer": "Valletta",
+   "wikidata": "Q233",
+   "fame": 328
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Somalia ist *Mogadischu .",
+   "questions": [
+    "Was ist die Hauptstadt von Somalia ?",
+    "Wie heißt die Hauptstadt von Somalia ?"
+   ],
+   "answer": "Mogadischu",
+   "wikidata": "Q1045",
+   "fame": 327
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Nordmazedonien ist *Skopje .",
+   "questions": [
+    "Was ist die Hauptstadt von Nordmazedonien ?",
+    "Wie heißt die Hauptstadt von Nordmazedonien ?"
+   ],
+   "answer": "Skopje",
+   "wikidata": "Q221",
+   "fame": 327
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Zypern ist *Nikosia .",
+   "questions": [
+    "Was ist die Hauptstadt von Zypern ?",
+    "Wie heißt die Hauptstadt von Zypern ?"
+   ],
+   "answer": "Nikosia",
+   "wikidata": "Q229",
+   "fame": 327
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Ghana ist *Accra .",
+   "questions": [
+    "Was ist die Hauptstadt von Ghana ?",
+    "Wie heißt die Hauptstadt von Ghana ?"
+   ],
+   "answer": "Accra",
+   "wikidata": "Q117",
+   "fame": 326
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Angola ist *Luanda .",
+   "questions": [
+    "Was ist die Hauptstadt von Angola ?",
+    "Wie heißt die Hauptstadt von Angola ?"
+   ],
+   "answer": "Luanda",
+   "wikidata": "Q916",
+   "fame": 326
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Uruguay ist *Montevideo .",
+   "questions": [
+    "Was ist die Hauptstadt von Uruguay ?",
+    "Wie heißt die Hauptstadt von Uruguay ?"
+   ],
+   "answer": "Montevideo",
+   "wikidata": "Q77",
+   "fame": 325
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Nepal ist *Kathmandu .",
+   "questions": [
+    "Was ist die Hauptstadt von Nepal ?",
+    "Wie heißt die Hauptstadt von Nepal ?"
+   ],
+   "answer": "Kathmandu",
+   "wikidata": "Q837",
+   "fame": 325
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Montenegro ist *Podgorica .",
+   "questions": [
+    "Was ist die Hauptstadt von Montenegro ?",
+    "Wie heißt die Hauptstadt von Montenegro ?"
+   ],
+   "answer": "Podgorica",
+   "wikidata": "Q236",
+   "fame": 323
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Mongolei ist *Ulaanbaatar .",
+   "questions": [
+    "Was ist die Hauptstadt der Mongolei ?",
+    "Wie heißt die Hauptstadt der Mongolei ?"
+   ],
+   "answer": "Ulaanbaatar",
+   "wikidata": "Q711",
+   "fame": 323
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kirgisistan ist *Bischkek .",
+   "questions": [
+    "Was ist die Hauptstadt von Kirgisistan ?",
+    "Wie heißt die Hauptstadt von Kirgisistan ?"
+   ],
+   "answer": "Bischkek",
+   "wikidata": "Q813",
+   "fame": 322
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Simbabwe ist *Harare .",
+   "questions": [
+    "Was ist die Hauptstadt von Simbabwe ?",
+    "Wie heißt die Hauptstadt von Simbabwe ?"
+   ],
+   "answer": "Harare",
+   "wikidata": "Q954",
+   "fame": 322
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Madagaskar ist *Antananarivo .",
+   "questions": [
+    "Was ist die Hauptstadt von Madagaskar ?",
+    "Wie heißt die Hauptstadt von Madagaskar ?"
+   ],
+   "answer": "Antananarivo",
+   "wikidata": "Q1019",
+   "fame": 321
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Monaco ist *Monaco .",
+   "questions": [
+    "Was ist die Hauptstadt von Monaco ?",
+    "Wie heißt die Hauptstadt von Monaco ?"
+   ],
+   "answer": "Monaco",
+   "wikidata": "Q235",
+   "fame": 321
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Tansania ist *Dodoma .",
+   "questions": [
+    "Was ist die Hauptstadt von Tansania ?",
+    "Wie heißt die Hauptstadt von Tansania ?"
+   ],
+   "answer": "Dodoma",
+   "wikidata": "Q924",
+   "fame": 321
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Laos ist *Vientiane .",
+   "questions": [
+    "Was ist die Hauptstadt von Laos ?",
+    "Wie heißt die Hauptstadt von Laos ?"
+   ],
+   "answer": "Vientiane",
+   "wikidata": "Q819",
+   "fame": 319
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Myanmar ist *Naypyidaw .",
+   "questions": [
+    "Was ist die Hauptstadt von Myanmar ?",
+    "Wie heißt die Hauptstadt von Myanmar ?"
+   ],
+   "answer": "Naypyidaw",
+   "wikidata": "Q836",
+   "fame": 319
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Namibia ist *Windhoek .",
+   "questions": [
+    "Was ist die Hauptstadt von Namibia ?",
+    "Wie heißt die Hauptstadt von Namibia ?"
+   ],
+   "answer": "Windhoek",
+   "wikidata": "Q1030",
+   "fame": 318
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Ecuador ist *Quito .",
+   "questions": [
+    "Was ist die Hauptstadt von Ecuador ?",
+    "Wie heißt die Hauptstadt von Ecuador ?"
+   ],
+   "answer": "Quito",
+   "wikidata": "Q736",
+   "fame": 317
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Taiwan ist *Taipeh .",
+   "questions": [
+    "Was ist die Hauptstadt von Taiwan ?",
+    "Wie heißt die Hauptstadt von Taiwan ?"
+   ],
+   "answer": "Taipeh",
+   "wikidata": "Q865",
+   "fame": 317
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Jordanien ist *Amman .",
+   "questions": [
+    "Was ist die Hauptstadt von Jordanien ?",
+    "Wie heißt die Hauptstadt von Jordanien ?"
+   ],
+   "answer": "Amman",
+   "wikidata": "Q810",
+   "fame": 316
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Liechtenstein ist *Vaduz .",
+   "questions": [
+    "Was ist die Hauptstadt von Liechtenstein ?",
+    "Wie heißt die Hauptstadt von Liechtenstein ?"
+   ],
+   "answer": "Vaduz",
+   "wikidata": "Q347",
+   "fame": 315
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Botswana ist *Gaborone .",
+   "questions": [
+    "Was ist die Hauptstadt von Botswana ?",
+    "Wie heißt die Hauptstadt von Botswana ?"
+   ],
+   "answer": "Gaborone",
+   "wikidata": "Q963",
+   "fame": 315
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Elfenbeinküste ist *Yamoussoukro .",
+   "questions": [
+    "Was ist die Hauptstadt der Elfenbeinküste ?",
+    "Wie heißt die Hauptstadt der Elfenbeinküste ?"
+   ],
+   "answer": "Yamoussoukro",
+   "wikidata": "Q1008",
+   "fame": 314
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kamerun ist *Yaoundé .",
+   "questions": [
+    "Was ist die Hauptstadt von Kamerun ?",
+    "Wie heißt die Hauptstadt von Kamerun ?"
+   ],
+   "answer": "Yaoundé",
+   "wikidata": "Q1009",
+   "fame": 314
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Nordkorea ist *Pjöngjang .",
+   "questions": [
+    "Was ist die Hauptstadt von Nordkorea ?",
+    "Wie heißt die Hauptstadt von Nordkorea ?"
+   ],
+   "answer": "Pjöngjang",
+   "wikidata": "Q423",
+   "fame": 314
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Uganda ist *Kampala .",
+   "questions": [
+    "Was ist die Hauptstadt von Uganda ?",
+    "Wie heißt die Hauptstadt von Uganda ?"
+   ],
+   "answer": "Kampala",
+   "wikidata": "Q1036",
+   "fame": 313
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Paraguay ist *Asunción .",
+   "questions": [
+    "Was ist die Hauptstadt von Paraguay ?",
+    "Wie heißt die Hauptstadt von Paraguay ?"
+   ],
+   "answer": "Asunción",
+   "wikidata": "Q733",
+   "fame": 313
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kuba ist *Havanna .",
+   "questions": [
+    "Was ist die Hauptstadt von Kuba ?",
+    "Wie heißt die Hauptstadt von Kuba ?"
+   ],
+   "answer": "Havanna",
+   "wikidata": "Q241",
+   "fame": 312
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Mali ist *Bamako .",
+   "questions": [
+    "Was ist die Hauptstadt von Mali ?",
+    "Wie heißt die Hauptstadt von Mali ?"
+   ],
+   "answer": "Bamako",
+   "wikidata": "Q912",
+   "fame": 312
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Senegal ist *Dakar .",
+   "questions": [
+    "Was ist die Hauptstadt von Senegal ?",
+    "Wie heißt die Hauptstadt von Senegal ?"
+   ],
+   "answer": "Dakar",
+   "wikidata": "Q1041",
+   "fame": 310
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Usbekistan ist *Taschkent .",
+   "questions": [
+    "Was ist die Hauptstadt von Usbekistan ?",
+    "Wie heißt die Hauptstadt von Usbekistan ?"
+   ],
+   "answer": "Taschkent",
+   "wikidata": "Q265",
+   "fame": 310
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Sambia ist *Lusaka .",
+   "questions": [
+    "Was ist die Hauptstadt von Sambia ?",
+    "Wie heißt die Hauptstadt von Sambia ?"
+   ],
+   "answer": "Lusaka",
+   "wikidata": "Q953",
+   "fame": 310
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Burkina Faso ist *Ouagadougou .",
+   "questions": [
+    "Was ist die Hauptstadt von Burkina Faso ?",
+    "Wie heißt die Hauptstadt von Burkina Faso ?"
+   ],
+   "answer": "Ouagadougou",
+   "wikidata": "Q965",
+   "fame": 310
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Eritrea ist *Asmara .",
+   "questions": [
+    "Was ist die Hauptstadt von Eritrea ?",
+    "Wie heißt die Hauptstadt von Eritrea ?"
+   ],
+   "answer": "Asmara",
+   "wikidata": "Q986",
+   "fame": 309
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Tadschikistan ist *Duschanbe .",
+   "questions": [
+    "Was ist die Hauptstadt von Tadschikistan ?",
+    "Wie heißt die Hauptstadt von Tadschikistan ?"
+   ],
+   "answer": "Duschanbe",
+   "wikidata": "Q863",
+   "fame": 308
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Benin ist *Porto-Novo .",
+   "questions": [
+    "Was ist die Hauptstadt von Benin ?",
+    "Wie heißt die Hauptstadt von Benin ?"
+   ],
+   "answer": "Porto-Novo",
+   "wikidata": "Q962",
+   "fame": 308
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Mauretanien ist *Nouakchott .",
+   "questions": [
+    "Was ist die Hauptstadt von Mauretanien ?",
+    "Wie heißt die Hauptstadt von Mauretanien ?"
+   ],
+   "answer": "Nouakchott",
+   "wikidata": "Q1025",
+   "fame": 307
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Bahrain ist *Manama .",
+   "questions": [
+    "Was ist die Hauptstadt von Bahrain ?",
+    "Wie heißt die Hauptstadt von Bahrain ?"
+   ],
+   "answer": "Manama",
+   "wikidata": "Q398",
+   "fame": 307
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kuwait ist *Kuweit-Stadt .",
+   "questions": [
+    "Was ist die Hauptstadt von Kuwait ?",
+    "Wie heißt die Hauptstadt von Kuwait ?"
+   ],
+   "answer": "Kuweit-Stadt",
+   "wikidata": "Q817",
+   "fame": 306
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Bhutan ist *Thimphu .",
+   "questions": [
+    "Was ist die Hauptstadt von Bhutan ?",
+    "Wie heißt die Hauptstadt von Bhutan ?"
+   ],
+   "answer": "Thimphu",
+   "wikidata": "Q917",
+   "fame": 306
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Panama ist *Panama-Stadt .",
+   "questions": [
+    "Was ist die Hauptstadt von Panama ?",
+    "Wie heißt die Hauptstadt von Panama ?"
+   ],
+   "answer": "Panama-Stadt",
+   "wikidata": "Q804",
+   "fame": 305
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Mosambik ist *Maputo .",
+   "questions": [
+    "Was ist die Hauptstadt von Mosambik ?",
+    "Wie heißt die Hauptstadt von Mosambik ?"
+   ],
+   "answer": "Maputo",
+   "wikidata": "Q1029",
+   "fame": 304
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Ruanda ist *Kigali .",
+   "questions": [
+    "Was ist die Hauptstadt von Ruanda ?",
+    "Wie heißt die Hauptstadt von Ruanda ?"
+   ],
+   "answer": "Kigali",
+   "wikidata": "Q1037",
+   "fame": 304
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Burundi ist *Gitega .",
+   "questions": [
+    "Was ist die Hauptstadt von Burundi ?",
+    "Wie heißt die Hauptstadt von Burundi ?"
+   ],
+   "answer": "Gitega",
+   "wikidata": "Q967",
+   "fame": 304
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Guinea ist *Conakry .",
+   "questions": [
+    "Was ist die Hauptstadt von Guinea ?",
+    "Wie heißt die Hauptstadt von Guinea ?"
+   ],
+   "answer": "Conakry",
+   "wikidata": "Q1006",
+   "fame": 302
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Guinea-Bissau ist *Bissau .",
+   "questions": [
+    "Was ist die Hauptstadt von Guinea-Bissau ?",
+    "Wie heißt die Hauptstadt von Guinea-Bissau ?"
+   ],
+   "answer": "Bissau",
+   "wikidata": "Q1007",
+   "fame": 302
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Niger ist *Niamey .",
+   "questions": [
+    "Was ist die Hauptstadt von Niger ?",
+    "Wie heißt die Hauptstadt von Niger ?"
+   ],
+   "answer": "Niamey",
+   "wikidata": "Q1032",
+   "fame": 302
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Togo ist *Lomé .",
+   "questions": [
+    "Was ist die Hauptstadt von Togo ?",
+    "Wie heißt die Hauptstadt von Togo ?"
+   ],
+   "answer": "Lomé",
+   "wikidata": "Q945",
+   "fame": 302
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Gambia ist *Banjul .",
+   "questions": [
+    "Was ist die Hauptstadt von Gambia ?",
+    "Wie heißt die Hauptstadt von Gambia ?"
+   ],
+   "answer": "Banjul",
+   "wikidata": "Q1005",
+   "fame": 301
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Honduras ist *Tegucigalpa .",
+   "questions": [
+    "Was ist die Hauptstadt von Honduras ?",
+    "Wie heißt die Hauptstadt von Honduras ?"
+   ],
+   "answer": "Tegucigalpa",
+   "wikidata": "Q783",
+   "fame": 301
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Dschibuti ist *Dschibuti .",
+   "questions": [
+    "Was ist die Hauptstadt von Dschibuti ?",
+    "Wie heißt die Hauptstadt von Dschibuti ?"
+   ],
+   "answer": "Dschibuti",
+   "wikidata": "Q977",
+   "fame": 300
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Turkmenistan ist *Aschgabat .",
+   "questions": [
+    "Was ist die Hauptstadt von Turkmenistan ?",
+    "Wie heißt die Hauptstadt von Turkmenistan ?"
+   ],
+   "answer": "Aschgabat",
+   "wikidata": "Q874",
+   "fame": 299
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Malawi ist *Lilongwe .",
+   "questions": [
+    "Was ist die Hauptstadt von Malawi ?",
+    "Wie heißt die Hauptstadt von Malawi ?"
+   ],
+   "answer": "Lilongwe",
+   "wikidata": "Q1020",
+   "fame": 298
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Oman ist *Maskat .",
+   "questions": [
+    "Was ist die Hauptstadt von Oman ?",
+    "Wie heißt die Hauptstadt von Oman ?"
+   ],
+   "answer": "Maskat",
+   "wikidata": "Q842",
+   "fame": 298
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Gabun ist *Libreville .",
+   "questions": [
+    "Was ist die Hauptstadt von Gabun ?",
+    "Wie heißt die Hauptstadt von Gabun ?"
+   ],
+   "answer": "Libreville",
+   "wikidata": "Q1000",
+   "fame": 296
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kap Verde ist *Praia .",
+   "questions": [
+    "Was ist die Hauptstadt von Kap Verde ?",
+    "Wie heißt die Hauptstadt von Kap Verde ?"
+   ],
+   "answer": "Praia",
+   "wikidata": "Q1011",
+   "fame": 294
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Sierra Leone ist *Freetown .",
+   "questions": [
+    "Was ist die Hauptstadt von Sierra Leone ?",
+    "Wie heißt die Hauptstadt von Sierra Leone ?"
+   ],
+   "answer": "Freetown",
+   "wikidata": "Q1044",
+   "fame": 294
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Haiti ist *Port-au-Prince .",
+   "questions": [
+    "Was ist die Hauptstadt von Haiti ?",
+    "Wie heißt die Hauptstadt von Haiti ?"
+   ],
+   "answer": "Port-au-Prince",
+   "wikidata": "Q790",
+   "fame": 294
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Liberia ist *Monrovia .",
+   "questions": [
+    "Was ist die Hauptstadt von Liberia ?",
+    "Wie heißt die Hauptstadt von Liberia ?"
+   ],
+   "answer": "Monrovia",
+   "wikidata": "Q1014",
+   "fame": 293
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Osttimor ist *Dili .",
+   "questions": [
+    "Was ist die Hauptstadt von Osttimor ?",
+    "Wie heißt die Hauptstadt von Osttimor ?"
+   ],
+   "answer": "Dili",
+   "wikidata": "Q574",
+   "fame": 293
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Katar ist *Doha .",
+   "questions": [
+    "Was ist die Hauptstadt von Katar ?",
+    "Wie heißt die Hauptstadt von Katar ?"
+   ],
+   "answer": "Doha",
+   "wikidata": "Q846",
+   "fame": 291
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Malediven ist *Malé .",
+   "questions": [
+    "Was ist die Hauptstadt der Malediven ?",
+    "Wie heißt die Hauptstadt der Malediven ?"
+   ],
+   "answer": "Malé",
+   "wikidata": "Q826",
+   "fame": 290
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Suriname ist *Paramaribo .",
+   "questions": [
+    "Was ist die Hauptstadt von Suriname ?",
+    "Wie heißt die Hauptstadt von Suriname ?"
+   ],
+   "answer": "Paramaribo",
+   "wikidata": "Q730",
+   "fame": 289
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Guyana ist *Georgetown .",
+   "questions": [
+    "Was ist die Hauptstadt von Guyana ?",
+    "Wie heißt die Hauptstadt von Guyana ?"
+   ],
+   "answer": "Georgetown",
+   "wikidata": "Q734",
+   "fame": 287
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Kosovo ist *Pristina .",
+   "questions": [
+    "Was ist die Hauptstadt von Kosovo ?",
+    "Wie heißt die Hauptstadt von Kosovo ?"
+   ],
+   "answer": "Pristina",
+   "wikidata": "Q1246",
+   "fame": 286
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Nicaragua ist *Managua .",
+   "questions": [
+    "Was ist die Hauptstadt von Nicaragua ?",
+    "Wie heißt die Hauptstadt von Nicaragua ?"
+   ],
+   "answer": "Managua",
+   "wikidata": "Q811",
+   "fame": 284
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt des Südsudan ist *Juba .",
+   "questions": [
+    "Was ist die Hauptstadt des Südsudan ?",
+    "Wie heißt die Hauptstadt des Südsudan ?"
+   ],
+   "answer": "Juba",
+   "wikidata": "Q958",
+   "fame": 284
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Komoren ist *Moroni .",
+   "questions": [
+    "Was ist die Hauptstadt der Komoren ?",
+    "Wie heißt die Hauptstadt der Komoren ?"
+   ],
+   "answer": "Moroni",
+   "wikidata": "Q970",
+   "fame": 284
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Lesotho ist *Maseru .",
+   "questions": [
+    "Was ist die Hauptstadt von Lesotho ?",
+    "Wie heißt die Hauptstadt von Lesotho ?"
+   ],
+   "answer": "Maseru",
+   "wikidata": "Q1013",
+   "fame": 283
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Jamaika ist *Kingston .",
+   "questions": [
+    "Was ist die Hauptstadt von Jamaika ?",
+    "Wie heißt die Hauptstadt von Jamaika ?"
+   ],
+   "answer": "Kingston",
+   "wikidata": "Q766",
+   "fame": 283
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Guatemala ist *Guatemala-Stadt .",
+   "questions": [
+    "Was ist die Hauptstadt von Guatemala ?",
+    "Wie heißt die Hauptstadt von Guatemala ?"
+   ],
+   "answer": "Guatemala-Stadt",
+   "wikidata": "Q774",
+   "fame": 283
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Belize ist *Belmopan .",
+   "questions": [
+    "Was ist die Hauptstadt von Belize ?",
+    "Wie heißt die Hauptstadt von Belize ?"
+   ],
+   "answer": "Belmopan",
+   "wikidata": "Q242",
+   "fame": 282
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Fidschi ist *Suva .",
+   "questions": [
+    "Was ist die Hauptstadt von Fidschi ?",
+    "Wie heißt die Hauptstadt von Fidschi ?"
+   ],
+   "answer": "Suva",
+   "wikidata": "Q712",
+   "fame": 282
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Bahamas ist *Nassau .",
+   "questions": [
+    "Was ist die Hauptstadt der Bahamas ?",
+    "Wie heißt die Hauptstadt der Bahamas ?"
+   ],
+   "answer": "Nassau",
+   "wikidata": "Q778",
+   "fame": 281
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Barbados ist *Bridgetown .",
+   "questions": [
+    "Was ist die Hauptstadt von Barbados ?",
+    "Wie heißt die Hauptstadt von Barbados ?"
+   ],
+   "answer": "Bridgetown",
+   "wikidata": "Q244",
+   "fame": 279
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Seychellen ist *Victoria .",
+   "questions": [
+    "Was ist die Hauptstadt der Seychellen ?",
+    "Wie heißt die Hauptstadt der Seychellen ?"
+   ],
+   "answer": "Victoria",
+   "wikidata": "Q1042",
+   "fame": 278
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Dominica ist *Roseau .",
+   "questions": [
+    "Was ist die Hauptstadt von Dominica ?",
+    "Wie heißt die Hauptstadt von Dominica ?"
+   ],
+   "answer": "Roseau",
+   "wikidata": "Q784",
+   "fame": 268
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Naoero ist *Yaren .",
+   "questions": [
+    "Was ist die Hauptstadt von Naoero ?",
+    "Wie heißt die Hauptstadt von Naoero ?"
+   ],
+   "answer": "Yaren",
+   "wikidata": "Q697",
+   "fame": 266
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Tonga ist *Nukuʻalofa .",
+   "questions": [
+    "Was ist die Hauptstadt von Tonga ?",
+    "Wie heißt die Hauptstadt von Tonga ?"
+   ],
+   "answer": "Nukuʻalofa",
+   "wikidata": "Q678",
+   "fame": 264
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Samoa ist *Apia .",
+   "questions": [
+    "Was ist die Hauptstadt von Samoa ?",
+    "Wie heißt die Hauptstadt von Samoa ?"
+   ],
+   "answer": "Apia",
+   "wikidata": "Q683",
+   "fame": 264
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Palau ist *Ngerulmud .",
+   "questions": [
+    "Was ist die Hauptstadt von Palau ?",
+    "Wie heißt die Hauptstadt von Palau ?"
+   ],
+   "answer": "Ngerulmud",
+   "wikidata": "Q695",
+   "fame": 259
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Tuvalu ist *Funafuti .",
+   "questions": [
+    "Was ist die Hauptstadt von Tuvalu ?",
+    "Wie heißt die Hauptstadt von Tuvalu ?"
+   ],
+   "answer": "Funafuti",
+   "wikidata": "Q672",
+   "fame": 255
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Salomonen ist *Honiara .",
+   "questions": [
+    "Was ist die Hauptstadt der Salomonen ?",
+    "Wie heißt die Hauptstadt der Salomonen ?"
+   ],
+   "answer": "Honiara",
+   "wikidata": "Q685",
+   "fame": 245
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Marshallinseln ist *Majuro .",
+   "questions": [
+    "Was ist die Hauptstadt der Marshallinseln ?",
+    "Wie heißt die Hauptstadt der Marshallinseln ?"
+   ],
+   "answer": "Majuro",
+   "wikidata": "Q709",
+   "fame": 238
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Föderierte Staaten von Mikronesien ist *Palikir .",
+   "questions": [
+    "Was ist die Hauptstadt von Föderierte Staaten von Mikronesien ?",
+    "Wie heißt die Hauptstadt von Föderierte Staaten von Mikronesien ?"
+   ],
+   "answer": "Palikir",
+   "wikidata": "Q702",
+   "fame": 225
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt der Niederlande ist *Amsterdam .",
+   "questions": [
+    "Was ist die Hauptstadt der Niederlande ?",
+    "Wie heißt die Hauptstadt der Niederlande ?"
+   ],
+   "answer": "Amsterdam",
+   "wikidata": "Q29999",
+   "fame": 107
+  },
+  {
+   "topic": "capital",
+   "sentence": "Die Hauptstadt von Dänemark ist *Kopenhagen .",
+   "questions": [
+    "Was ist die Hauptstadt von Dänemark ?",
+    "Wie heißt die Hauptstadt von Dänemark ?"
+   ],
+   "answer": "Kopenhagen",
+   "wikidata": "Q756617",
+   "fame": 56
+  },
+  {
+   "topic": "continent",
+   "sentence": "Frankreich liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Frankreich ?",
+    "Zu welchem Kontinent gehört Frankreich ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q142",
+   "fame": 428
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die USA liegen auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegen die USA ?",
+    "Zu welchem Kontinent gehören die USA ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q30",
+   "fame": 427
+  },
+  {
+   "topic": "continent",
+   "sentence": "Japan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Japan ?",
+    "Zu welchem Kontinent gehört Japan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q17",
+   "fame": 419
+  },
+  {
+   "topic": "continent",
+   "sentence": "Italien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Italien ?",
+    "Zu welchem Kontinent gehört Italien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q38",
+   "fame": 408
+  },
+  {
+   "topic": "continent",
+   "sentence": "Deutschland liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Deutschland ?",
+    "Zu welchem Kontinent gehört Deutschland ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q183",
+   "fame": 404
+  },
+  {
+   "topic": "continent",
+   "sentence": "Indien liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Indien ?",
+    "Zu welchem Kontinent gehört Indien ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q668",
+   "fame": 404
+  },
+  {
+   "topic": "continent",
+   "sentence": "China liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt China ?",
+    "Zu welchem Kontinent gehört China ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q148",
+   "fame": 402
+  },
+  {
+   "topic": "continent",
+   "sentence": "Finnland liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Finnland ?",
+    "Zu welchem Kontinent gehört Finnland ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q33",
+   "fame": 402
+  },
+  {
+   "topic": "continent",
+   "sentence": "Mexiko liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Mexiko ?",
+    "Zu welchem Kontinent gehört Mexiko ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q96",
+   "fame": 402
+  },
+  {
+   "topic": "continent",
+   "sentence": "Australien liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Australien ?",
+    "Zu welchem Kontinent gehört Australien ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q408",
+   "fame": 401
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kanada liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kanada ?",
+    "Zu welchem Kontinent gehört Kanada ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q16",
+   "fame": 398
+  },
+  {
+   "topic": "continent",
+   "sentence": "Großbritannien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Großbritannien ?",
+    "Zu welchem Kontinent gehört Großbritannien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q145",
+   "fame": 397
+  },
+  {
+   "topic": "continent",
+   "sentence": "Spanien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Spanien ?",
+    "Zu welchem Kontinent gehört Spanien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q29",
+   "fame": 396
+  },
+  {
+   "topic": "continent",
+   "sentence": "Norwegen liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Norwegen ?",
+    "Zu welchem Kontinent gehört Norwegen ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q20",
+   "fame": 394
+  },
+  {
+   "topic": "continent",
+   "sentence": "Ägypten liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Ägypten ?",
+    "Zu welchem Kontinent gehört Ägypten ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q79",
+   "fame": 393
+  },
+  {
+   "topic": "continent",
+   "sentence": "Polen liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Polen ?",
+    "Zu welchem Kontinent gehört Polen ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q36",
+   "fame": 391
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Ukraine liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt die Ukraine ?",
+    "Zu welchem Kontinent gehört die Ukraine ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q212",
+   "fame": 389
+  },
+  {
+   "topic": "continent",
+   "sentence": "Albanien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Albanien ?",
+    "Zu welchem Kontinent gehört Albanien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q222",
+   "fame": 388
+  },
+  {
+   "topic": "continent",
+   "sentence": "Brasilien liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Brasilien ?",
+    "Zu welchem Kontinent gehört Brasilien ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q155",
+   "fame": 387
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Schweiz liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt die Schweiz ?",
+    "Zu welchem Kontinent gehört die Schweiz ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q39",
+   "fame": 386
+  },
+  {
+   "topic": "continent",
+   "sentence": "Belgien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Belgien ?",
+    "Zu welchem Kontinent gehört Belgien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q31",
+   "fame": 385
+  },
+  {
+   "topic": "continent",
+   "sentence": "Chile liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Chile ?",
+    "Zu welchem Kontinent gehört Chile ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q298",
+   "fame": 384
+  },
+  {
+   "topic": "continent",
+   "sentence": "Israel liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Israel ?",
+    "Zu welchem Kontinent gehört Israel ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q801",
+   "fame": 380
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Iran liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Iran ?",
+    "Zu welchem Kontinent gehört der Iran ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q794",
+   "fame": 378
+  },
+  {
+   "topic": "continent",
+   "sentence": "Griechenland liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Griechenland ?",
+    "Zu welchem Kontinent gehört Griechenland ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q41",
+   "fame": 377
+  },
+  {
+   "topic": "continent",
+   "sentence": "Algerien liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Algerien ?",
+    "Zu welchem Kontinent gehört Algerien ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q262",
+   "fame": 374
+  },
+  {
+   "topic": "continent",
+   "sentence": "Österreich liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Österreich ?",
+    "Zu welchem Kontinent gehört Österreich ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q40",
+   "fame": 372
+  },
+  {
+   "topic": "continent",
+   "sentence": "Argentinien liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Argentinien ?",
+    "Zu welchem Kontinent gehört Argentinien ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q414",
+   "fame": 372
+  },
+  {
+   "topic": "continent",
+   "sentence": "Portugal liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Portugal ?",
+    "Zu welchem Kontinent gehört Portugal ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q45",
+   "fame": 372
+  },
+  {
+   "topic": "continent",
+   "sentence": "Vietnam liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Vietnam ?",
+    "Zu welchem Kontinent gehört Vietnam ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q881",
+   "fame": 371
+  },
+  {
+   "topic": "continent",
+   "sentence": "Südafrika liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Südafrika ?",
+    "Zu welchem Kontinent gehört Südafrika ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q258",
+   "fame": 369
+  },
+  {
+   "topic": "continent",
+   "sentence": "Schweden liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Schweden ?",
+    "Zu welchem Kontinent gehört Schweden ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q34",
+   "fame": 369
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kolumbien liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kolumbien ?",
+    "Zu welchem Kontinent gehört Kolumbien ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q739",
+   "fame": 367
+  },
+  {
+   "topic": "continent",
+   "sentence": "Indonesien liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Indonesien ?",
+    "Zu welchem Kontinent gehört Indonesien ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q252",
+   "fame": 366
+  },
+  {
+   "topic": "continent",
+   "sentence": "Aserbaidschan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Aserbaidschan ?",
+    "Zu welchem Kontinent gehört Aserbaidschan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q227",
+   "fame": 364
+  },
+  {
+   "topic": "continent",
+   "sentence": "Afghanistan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Afghanistan ?",
+    "Zu welchem Kontinent gehört Afghanistan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q889",
+   "fame": 364
+  },
+  {
+   "topic": "continent",
+   "sentence": "Bulgarien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Bulgarien ?",
+    "Zu welchem Kontinent gehört Bulgarien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q219",
+   "fame": 361
+  },
+  {
+   "topic": "continent",
+   "sentence": "Belarus liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Belarus ?",
+    "Zu welchem Kontinent gehört Belarus ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q184",
+   "fame": 360
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kroatien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kroatien ?",
+    "Zu welchem Kontinent gehört Kroatien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q224",
+   "fame": 358
+  },
+  {
+   "topic": "continent",
+   "sentence": "Ungarn liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Ungarn ?",
+    "Zu welchem Kontinent gehört Ungarn ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q28",
+   "fame": 358
+  },
+  {
+   "topic": "continent",
+   "sentence": "Armenien liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Armenien ?",
+    "Zu welchem Kontinent gehört Armenien ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q399",
+   "fame": 358
+  },
+  {
+   "topic": "continent",
+   "sentence": "Pakistan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Pakistan ?",
+    "Zu welchem Kontinent gehört Pakistan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q843",
+   "fame": 358
+  },
+  {
+   "topic": "continent",
+   "sentence": "Island liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Island ?",
+    "Zu welchem Kontinent gehört Island ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q189",
+   "fame": 356
+  },
+  {
+   "topic": "continent",
+   "sentence": "Thailand liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Thailand ?",
+    "Zu welchem Kontinent gehört Thailand ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q869",
+   "fame": 356
+  },
+  {
+   "topic": "continent",
+   "sentence": "Südkorea liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Südkorea ?",
+    "Zu welchem Kontinent gehört Südkorea ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q884",
+   "fame": 356
+  },
+  {
+   "topic": "continent",
+   "sentence": "Tschechien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Tschechien ?",
+    "Zu welchem Kontinent gehört Tschechien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q213",
+   "fame": 355
+  },
+  {
+   "topic": "continent",
+   "sentence": "Neuseeland liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Neuseeland ?",
+    "Zu welchem Kontinent gehört Neuseeland ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q664",
+   "fame": 354
+  },
+  {
+   "topic": "continent",
+   "sentence": "Estland liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Estland ?",
+    "Zu welchem Kontinent gehört Estland ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q191",
+   "fame": 353
+  },
+  {
+   "topic": "continent",
+   "sentence": "Litauen liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Litauen ?",
+    "Zu welchem Kontinent gehört Litauen ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q37",
+   "fame": 352
+  },
+  {
+   "topic": "continent",
+   "sentence": "Saudi-Arabien liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Saudi-Arabien ?",
+    "Zu welchem Kontinent gehört Saudi-Arabien ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q851",
+   "fame": 352
+  },
+  {
+   "topic": "continent",
+   "sentence": "Georgien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Georgien ?",
+    "Zu welchem Kontinent gehört Georgien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q230",
+   "fame": 351
+  },
+  {
+   "topic": "continent",
+   "sentence": "Serbien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Serbien ?",
+    "Zu welchem Kontinent gehört Serbien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q403",
+   "fame": 351
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Irak liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Irak ?",
+    "Zu welchem Kontinent gehört der Irak ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q796",
+   "fame": 351
+  },
+  {
+   "topic": "continent",
+   "sentence": "Nigeria liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Nigeria ?",
+    "Zu welchem Kontinent gehört Nigeria ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1033",
+   "fame": 350
+  },
+  {
+   "topic": "continent",
+   "sentence": "Äthiopien liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Äthiopien ?",
+    "Zu welchem Kontinent gehört Äthiopien ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q115",
+   "fame": 349
+  },
+  {
+   "topic": "continent",
+   "sentence": "Bangladesch liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Bangladesch ?",
+    "Zu welchem Kontinent gehört Bangladesch ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q902",
+   "fame": 349
+  },
+  {
+   "topic": "continent",
+   "sentence": "Rumänien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Rumänien ?",
+    "Zu welchem Kontinent gehört Rumänien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q218",
+   "fame": 348
+  },
+  {
+   "topic": "continent",
+   "sentence": "Venezuela liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Venezuela ?",
+    "Zu welchem Kontinent gehört Venezuela ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q717",
+   "fame": 348
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Vatikanstadt liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt die Vatikanstadt ?",
+    "Zu welchem Kontinent gehört die Vatikanstadt ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q237",
+   "fame": 345
+  },
+  {
+   "topic": "continent",
+   "sentence": "Irland liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Irland ?",
+    "Zu welchem Kontinent gehört Irland ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q27",
+   "fame": 344
+  },
+  {
+   "topic": "continent",
+   "sentence": "Malaysia liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Malaysia ?",
+    "Zu welchem Kontinent gehört Malaysia ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q833",
+   "fame": 343
+  },
+  {
+   "topic": "continent",
+   "sentence": "Bosnien und Herzegowina liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Bosnien und Herzegowina ?",
+    "Zu welchem Kontinent gehört Bosnien und Herzegowina ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q225",
+   "fame": 342
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Slowakei liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt die Slowakei ?",
+    "Zu welchem Kontinent gehört die Slowakei ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q214",
+   "fame": 341
+  },
+  {
+   "topic": "continent",
+   "sentence": "Syrien liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Syrien ?",
+    "Zu welchem Kontinent gehört Syrien ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q858",
+   "fame": 339
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kenia liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kenia ?",
+    "Zu welchem Kontinent gehört Kenia ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q114",
+   "fame": 338
+  },
+  {
+   "topic": "continent",
+   "sentence": "Marokko liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Marokko ?",
+    "Zu welchem Kontinent gehört Marokko ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1028",
+   "fame": 336
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Sudan liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Sudan ?",
+    "Zu welchem Kontinent gehört der Sudan ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1049",
+   "fame": 335
+  },
+  {
+   "topic": "continent",
+   "sentence": "Lettland liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Lettland ?",
+    "Zu welchem Kontinent gehört Lettland ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q211",
+   "fame": 335
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Philippinen liegen auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Philippinen ?",
+    "Zu welchem Kontinent gehören die Philippinen ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q928",
+   "fame": 335
+  },
+  {
+   "topic": "continent",
+   "sentence": "Libyen liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Libyen ?",
+    "Zu welchem Kontinent gehört Libyen ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1016",
+   "fame": 334
+  },
+  {
+   "topic": "continent",
+   "sentence": "Luxemburg liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Luxemburg ?",
+    "Zu welchem Kontinent gehört Luxemburg ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q32",
+   "fame": 334
+  },
+  {
+   "topic": "continent",
+   "sentence": "Singapur liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Singapur ?",
+    "Zu welchem Kontinent gehört Singapur ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q334",
+   "fame": 334
+  },
+  {
+   "topic": "continent",
+   "sentence": "Andorra liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Andorra ?",
+    "Zu welchem Kontinent gehört Andorra ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q228",
+   "fame": 333
+  },
+  {
+   "topic": "continent",
+   "sentence": "Peru liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Peru ?",
+    "Zu welchem Kontinent gehört Peru ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q419",
+   "fame": 333
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kambodscha liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kambodscha ?",
+    "Zu welchem Kontinent gehört Kambodscha ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q424",
+   "fame": 333
+  },
+  {
+   "topic": "continent",
+   "sentence": "Slowenien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Slowenien ?",
+    "Zu welchem Kontinent gehört Slowenien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q215",
+   "fame": 331
+  },
+  {
+   "topic": "continent",
+   "sentence": "Moldau liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Moldau ?",
+    "Zu welchem Kontinent gehört Moldau ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q217",
+   "fame": 331
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Libanon liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Libanon ?",
+    "Zu welchem Kontinent gehört der Libanon ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q822",
+   "fame": 330
+  },
+  {
+   "topic": "continent",
+   "sentence": "Tunesien liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Tunesien ?",
+    "Zu welchem Kontinent gehört Tunesien ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q948",
+   "fame": 330
+  },
+  {
+   "topic": "continent",
+   "sentence": "Malta liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Malta ?",
+    "Zu welchem Kontinent gehört Malta ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q233",
+   "fame": 328
+  },
+  {
+   "topic": "continent",
+   "sentence": "Somalia liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Somalia ?",
+    "Zu welchem Kontinent gehört Somalia ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1045",
+   "fame": 327
+  },
+  {
+   "topic": "continent",
+   "sentence": "Nordmazedonien liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Nordmazedonien ?",
+    "Zu welchem Kontinent gehört Nordmazedonien ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q221",
+   "fame": 327
+  },
+  {
+   "topic": "continent",
+   "sentence": "Zypern liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Zypern ?",
+    "Zu welchem Kontinent gehört Zypern ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q229",
+   "fame": 327
+  },
+  {
+   "topic": "continent",
+   "sentence": "Ghana liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Ghana ?",
+    "Zu welchem Kontinent gehört Ghana ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q117",
+   "fame": 326
+  },
+  {
+   "topic": "continent",
+   "sentence": "Angola liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Angola ?",
+    "Zu welchem Kontinent gehört Angola ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q916",
+   "fame": 326
+  },
+  {
+   "topic": "continent",
+   "sentence": "Uruguay liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Uruguay ?",
+    "Zu welchem Kontinent gehört Uruguay ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q77",
+   "fame": 325
+  },
+  {
+   "topic": "continent",
+   "sentence": "Nepal liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Nepal ?",
+    "Zu welchem Kontinent gehört Nepal ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q837",
+   "fame": 325
+  },
+  {
+   "topic": "continent",
+   "sentence": "Montenegro liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Montenegro ?",
+    "Zu welchem Kontinent gehört Montenegro ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q236",
+   "fame": 323
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Mongolei liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt die Mongolei ?",
+    "Zu welchem Kontinent gehört die Mongolei ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q711",
+   "fame": 323
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kirgisistan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kirgisistan ?",
+    "Zu welchem Kontinent gehört Kirgisistan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q813",
+   "fame": 322
+  },
+  {
+   "topic": "continent",
+   "sentence": "Simbabwe liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Simbabwe ?",
+    "Zu welchem Kontinent gehört Simbabwe ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q954",
+   "fame": 322
+  },
+  {
+   "topic": "continent",
+   "sentence": "Madagaskar liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Madagaskar ?",
+    "Zu welchem Kontinent gehört Madagaskar ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1019",
+   "fame": 321
+  },
+  {
+   "topic": "continent",
+   "sentence": "Monaco liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Monaco ?",
+    "Zu welchem Kontinent gehört Monaco ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q235",
+   "fame": 321
+  },
+  {
+   "topic": "continent",
+   "sentence": "Tansania liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Tansania ?",
+    "Zu welchem Kontinent gehört Tansania ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q924",
+   "fame": 321
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Tschad liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Tschad ?",
+    "Zu welchem Kontinent gehört der Tschad ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q657",
+   "fame": 319
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Jemen liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Jemen ?",
+    "Zu welchem Kontinent gehört der Jemen ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q805",
+   "fame": 319
+  },
+  {
+   "topic": "continent",
+   "sentence": "Laos liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Laos ?",
+    "Zu welchem Kontinent gehört Laos ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q819",
+   "fame": 319
+  },
+  {
+   "topic": "continent",
+   "sentence": "Myanmar liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Myanmar ?",
+    "Zu welchem Kontinent gehört Myanmar ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q836",
+   "fame": 319
+  },
+  {
+   "topic": "continent",
+   "sentence": "Namibia liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Namibia ?",
+    "Zu welchem Kontinent gehört Namibia ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1030",
+   "fame": 318
+  },
+  {
+   "topic": "continent",
+   "sentence": "Ecuador liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Ecuador ?",
+    "Zu welchem Kontinent gehört Ecuador ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q736",
+   "fame": 317
+  },
+  {
+   "topic": "continent",
+   "sentence": "Taiwan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Taiwan ?",
+    "Zu welchem Kontinent gehört Taiwan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q865",
+   "fame": 317
+  },
+  {
+   "topic": "continent",
+   "sentence": "Jordanien liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Jordanien ?",
+    "Zu welchem Kontinent gehört Jordanien ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q810",
+   "fame": 316
+  },
+  {
+   "topic": "continent",
+   "sentence": "Liechtenstein liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Liechtenstein ?",
+    "Zu welchem Kontinent gehört Liechtenstein ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q347",
+   "fame": 315
+  },
+  {
+   "topic": "continent",
+   "sentence": "Botswana liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Botswana ?",
+    "Zu welchem Kontinent gehört Botswana ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q963",
+   "fame": 315
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Elfenbeinküste liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt die Elfenbeinküste ?",
+    "Zu welchem Kontinent gehört die Elfenbeinküste ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1008",
+   "fame": 314
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kamerun liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kamerun ?",
+    "Zu welchem Kontinent gehört Kamerun ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1009",
+   "fame": 314
+  },
+  {
+   "topic": "continent",
+   "sentence": "Nordkorea liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Nordkorea ?",
+    "Zu welchem Kontinent gehört Nordkorea ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q423",
+   "fame": 314
+  },
+  {
+   "topic": "continent",
+   "sentence": "Bolivien liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Bolivien ?",
+    "Zu welchem Kontinent gehört Bolivien ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q750",
+   "fame": 314
+  },
+  {
+   "topic": "continent",
+   "sentence": "Uganda liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Uganda ?",
+    "Zu welchem Kontinent gehört Uganda ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1036",
+   "fame": 313
+  },
+  {
+   "topic": "continent",
+   "sentence": "San Marino liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt San Marino ?",
+    "Zu welchem Kontinent gehört San Marino ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q238",
+   "fame": 313
+  },
+  {
+   "topic": "continent",
+   "sentence": "Paraguay liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Paraguay ?",
+    "Zu welchem Kontinent gehört Paraguay ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q733",
+   "fame": 313
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kuba liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kuba ?",
+    "Zu welchem Kontinent gehört Kuba ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q241",
+   "fame": 312
+  },
+  {
+   "topic": "continent",
+   "sentence": "Mali liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Mali ?",
+    "Zu welchem Kontinent gehört Mali ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q912",
+   "fame": 312
+  },
+  {
+   "topic": "continent",
+   "sentence": "Sri Lanka liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Sri Lanka ?",
+    "Zu welchem Kontinent gehört Sri Lanka ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q854",
+   "fame": 311
+  },
+  {
+   "topic": "continent",
+   "sentence": "Senegal liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Senegal ?",
+    "Zu welchem Kontinent gehört Senegal ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1041",
+   "fame": 310
+  },
+  {
+   "topic": "continent",
+   "sentence": "Usbekistan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Usbekistan ?",
+    "Zu welchem Kontinent gehört Usbekistan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q265",
+   "fame": 310
+  },
+  {
+   "topic": "continent",
+   "sentence": "Sambia liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Sambia ?",
+    "Zu welchem Kontinent gehört Sambia ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q953",
+   "fame": 310
+  },
+  {
+   "topic": "continent",
+   "sentence": "Burkina Faso liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Burkina Faso ?",
+    "Zu welchem Kontinent gehört Burkina Faso ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q965",
+   "fame": 310
+  },
+  {
+   "topic": "continent",
+   "sentence": "Eritrea liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Eritrea ?",
+    "Zu welchem Kontinent gehört Eritrea ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q986",
+   "fame": 309
+  },
+  {
+   "topic": "continent",
+   "sentence": "Tadschikistan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Tadschikistan ?",
+    "Zu welchem Kontinent gehört Tadschikistan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q863",
+   "fame": 308
+  },
+  {
+   "topic": "continent",
+   "sentence": "Benin liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Benin ?",
+    "Zu welchem Kontinent gehört Benin ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q962",
+   "fame": 308
+  },
+  {
+   "topic": "continent",
+   "sentence": "Mauretanien liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Mauretanien ?",
+    "Zu welchem Kontinent gehört Mauretanien ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1025",
+   "fame": 307
+  },
+  {
+   "topic": "continent",
+   "sentence": "Bahrain liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Bahrain ?",
+    "Zu welchem Kontinent gehört Bahrain ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q398",
+   "fame": 307
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kuwait liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kuwait ?",
+    "Zu welchem Kontinent gehört Kuwait ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q817",
+   "fame": 306
+  },
+  {
+   "topic": "continent",
+   "sentence": "Bhutan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Bhutan ?",
+    "Zu welchem Kontinent gehört Bhutan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q917",
+   "fame": 306
+  },
+  {
+   "topic": "continent",
+   "sentence": "Panama liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Panama ?",
+    "Zu welchem Kontinent gehört Panama ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q804",
+   "fame": 305
+  },
+  {
+   "topic": "continent",
+   "sentence": "Mosambik liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Mosambik ?",
+    "Zu welchem Kontinent gehört Mosambik ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1029",
+   "fame": 304
+  },
+  {
+   "topic": "continent",
+   "sentence": "Ruanda liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Ruanda ?",
+    "Zu welchem Kontinent gehört Ruanda ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1037",
+   "fame": 304
+  },
+  {
+   "topic": "continent",
+   "sentence": "Burundi liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Burundi ?",
+    "Zu welchem Kontinent gehört Burundi ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q967",
+   "fame": 304
+  },
+  {
+   "topic": "continent",
+   "sentence": "Costa Rica liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Costa Rica ?",
+    "Zu welchem Kontinent gehört Costa Rica ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q800",
+   "fame": 303
+  },
+  {
+   "topic": "continent",
+   "sentence": "Guinea liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Guinea ?",
+    "Zu welchem Kontinent gehört Guinea ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1006",
+   "fame": 302
+  },
+  {
+   "topic": "continent",
+   "sentence": "Guinea-Bissau liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Guinea-Bissau ?",
+    "Zu welchem Kontinent gehört Guinea-Bissau ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1007",
+   "fame": 302
+  },
+  {
+   "topic": "continent",
+   "sentence": "Niger liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Niger ?",
+    "Zu welchem Kontinent gehört Niger ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1032",
+   "fame": 302
+  },
+  {
+   "topic": "continent",
+   "sentence": "Togo liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Togo ?",
+    "Zu welchem Kontinent gehört Togo ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q945",
+   "fame": 302
+  },
+  {
+   "topic": "continent",
+   "sentence": "Gambia liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Gambia ?",
+    "Zu welchem Kontinent gehört Gambia ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1005",
+   "fame": 301
+  },
+  {
+   "topic": "continent",
+   "sentence": "Honduras liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Honduras ?",
+    "Zu welchem Kontinent gehört Honduras ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q783",
+   "fame": 301
+  },
+  {
+   "topic": "continent",
+   "sentence": "Dschibuti liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Dschibuti ?",
+    "Zu welchem Kontinent gehört Dschibuti ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q977",
+   "fame": 300
+  },
+  {
+   "topic": "continent",
+   "sentence": "Turkmenistan liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Turkmenistan ?",
+    "Zu welchem Kontinent gehört Turkmenistan ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q874",
+   "fame": 299
+  },
+  {
+   "topic": "continent",
+   "sentence": "Malawi liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Malawi ?",
+    "Zu welchem Kontinent gehört Malawi ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1020",
+   "fame": 298
+  },
+  {
+   "topic": "continent",
+   "sentence": "Oman liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Oman ?",
+    "Zu welchem Kontinent gehört Oman ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q842",
+   "fame": 298
+  },
+  {
+   "topic": "continent",
+   "sentence": "Brunei liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Brunei ?",
+    "Zu welchem Kontinent gehört Brunei ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q921",
+   "fame": 298
+  },
+  {
+   "topic": "continent",
+   "sentence": "Gabun liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Gabun ?",
+    "Zu welchem Kontinent gehört Gabun ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1000",
+   "fame": 296
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kap Verde liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kap Verde ?",
+    "Zu welchem Kontinent gehört Kap Verde ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1011",
+   "fame": 294
+  },
+  {
+   "topic": "continent",
+   "sentence": "Sierra Leone liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Sierra Leone ?",
+    "Zu welchem Kontinent gehört Sierra Leone ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1044",
+   "fame": 294
+  },
+  {
+   "topic": "continent",
+   "sentence": "Haiti liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Haiti ?",
+    "Zu welchem Kontinent gehört Haiti ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q790",
+   "fame": 294
+  },
+  {
+   "topic": "continent",
+   "sentence": "Liberia liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Liberia ?",
+    "Zu welchem Kontinent gehört Liberia ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1014",
+   "fame": 293
+  },
+  {
+   "topic": "continent",
+   "sentence": "Osttimor liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Osttimor ?",
+    "Zu welchem Kontinent gehört Osttimor ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q574",
+   "fame": 293
+  },
+  {
+   "topic": "continent",
+   "sentence": "Katar liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Katar ?",
+    "Zu welchem Kontinent gehört Katar ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q846",
+   "fame": 291
+  },
+  {
+   "topic": "continent",
+   "sentence": "Papua-Neuguinea liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Papua-Neuguinea ?",
+    "Zu welchem Kontinent gehört Papua-Neuguinea ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q691",
+   "fame": 290
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Malediven liegen auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Malediven ?",
+    "Zu welchem Kontinent gehören die Malediven ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q826",
+   "fame": 290
+  },
+  {
+   "topic": "continent",
+   "sentence": "Suriname liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Suriname ?",
+    "Zu welchem Kontinent gehört Suriname ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q730",
+   "fame": 289
+  },
+  {
+   "topic": "continent",
+   "sentence": "El Salvador liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt El Salvador ?",
+    "Zu welchem Kontinent gehört El Salvador ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q792",
+   "fame": 289
+  },
+  {
+   "topic": "continent",
+   "sentence": "Eswatini liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Eswatini ?",
+    "Zu welchem Kontinent gehört Eswatini ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1050",
+   "fame": 287
+  },
+  {
+   "topic": "continent",
+   "sentence": "Guyana liegt auf dem Kontinent *Südamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Guyana ?",
+    "Zu welchem Kontinent gehört Guyana ?"
+   ],
+   "answer": "Südamerika",
+   "wikidata": "Q734",
+   "fame": 287
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kosovo liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kosovo ?",
+    "Zu welchem Kontinent gehört Kosovo ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q1246",
+   "fame": 286
+  },
+  {
+   "topic": "continent",
+   "sentence": "Äquatorialguinea liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Äquatorialguinea ?",
+    "Zu welchem Kontinent gehört Äquatorialguinea ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q983",
+   "fame": 286
+  },
+  {
+   "topic": "continent",
+   "sentence": "Mauritius liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Mauritius ?",
+    "Zu welchem Kontinent gehört Mauritius ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1027",
+   "fame": 285
+  },
+  {
+   "topic": "continent",
+   "sentence": "Nicaragua liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Nicaragua ?",
+    "Zu welchem Kontinent gehört Nicaragua ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q811",
+   "fame": 284
+  },
+  {
+   "topic": "continent",
+   "sentence": "Der Südsudan liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt der Südsudan ?",
+    "Zu welchem Kontinent gehört der Südsudan ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q958",
+   "fame": 284
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Komoren liegen auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Komoren ?",
+    "Zu welchem Kontinent gehören die Komoren ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q970",
+   "fame": 284
+  },
+  {
+   "topic": "continent",
+   "sentence": "Lesotho liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Lesotho ?",
+    "Zu welchem Kontinent gehört Lesotho ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1013",
+   "fame": 283
+  },
+  {
+   "topic": "continent",
+   "sentence": "Jamaika liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Jamaika ?",
+    "Zu welchem Kontinent gehört Jamaika ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q766",
+   "fame": 283
+  },
+  {
+   "topic": "continent",
+   "sentence": "Guatemala liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Guatemala ?",
+    "Zu welchem Kontinent gehört Guatemala ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q774",
+   "fame": 283
+  },
+  {
+   "topic": "continent",
+   "sentence": "Belize liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Belize ?",
+    "Zu welchem Kontinent gehört Belize ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q242",
+   "fame": 282
+  },
+  {
+   "topic": "continent",
+   "sentence": "Fidschi liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Fidschi ?",
+    "Zu welchem Kontinent gehört Fidschi ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q712",
+   "fame": 282
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Bahamas liegen auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Bahamas ?",
+    "Zu welchem Kontinent gehören die Bahamas ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q778",
+   "fame": 281
+  },
+  {
+   "topic": "continent",
+   "sentence": "Barbados liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Barbados ?",
+    "Zu welchem Kontinent gehört Barbados ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q244",
+   "fame": 279
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Seychellen liegen auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Seychellen ?",
+    "Zu welchem Kontinent gehören die Seychellen ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1042",
+   "fame": 278
+  },
+  {
+   "topic": "continent",
+   "sentence": "São Tomé und Príncipe liegt auf dem Kontinent *Afrika .",
+   "questions": [
+    "Auf welchem Kontinent liegt São Tomé und Príncipe ?",
+    "Zu welchem Kontinent gehört São Tomé und Príncipe ?"
+   ],
+   "answer": "Afrika",
+   "wikidata": "Q1039",
+   "fame": 275
+  },
+  {
+   "topic": "continent",
+   "sentence": "Dominica liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Dominica ?",
+    "Zu welchem Kontinent gehört Dominica ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q784",
+   "fame": 268
+  },
+  {
+   "topic": "continent",
+   "sentence": "Vanuatu liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Vanuatu ?",
+    "Zu welchem Kontinent gehört Vanuatu ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q686",
+   "fame": 267
+  },
+  {
+   "topic": "continent",
+   "sentence": "Antigua und Barbuda liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Antigua und Barbuda ?",
+    "Zu welchem Kontinent gehört Antigua und Barbuda ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q781",
+   "fame": 267
+  },
+  {
+   "topic": "continent",
+   "sentence": "Naoero liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Naoero ?",
+    "Zu welchem Kontinent gehört Naoero ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q697",
+   "fame": 266
+  },
+  {
+   "topic": "continent",
+   "sentence": "Tonga liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Tonga ?",
+    "Zu welchem Kontinent gehört Tonga ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q678",
+   "fame": 264
+  },
+  {
+   "topic": "continent",
+   "sentence": "Samoa liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Samoa ?",
+    "Zu welchem Kontinent gehört Samoa ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q683",
+   "fame": 264
+  },
+  {
+   "topic": "continent",
+   "sentence": "Palau liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Palau ?",
+    "Zu welchem Kontinent gehört Palau ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q695",
+   "fame": 259
+  },
+  {
+   "topic": "continent",
+   "sentence": "Tuvalu liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Tuvalu ?",
+    "Zu welchem Kontinent gehört Tuvalu ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q672",
+   "fame": 255
+  },
+  {
+   "topic": "continent",
+   "sentence": "Grenada liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Grenada ?",
+    "Zu welchem Kontinent gehört Grenada ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q769",
+   "fame": 253
+  },
+  {
+   "topic": "continent",
+   "sentence": "Kiribati liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Kiribati ?",
+    "Zu welchem Kontinent gehört Kiribati ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q710",
+   "fame": 252
+  },
+  {
+   "topic": "continent",
+   "sentence": "Trinidad und Tobago liegt auf dem Kontinent *Nordamerika .",
+   "questions": [
+    "Auf welchem Kontinent liegt Trinidad und Tobago ?",
+    "Zu welchem Kontinent gehört Trinidad und Tobago ?"
+   ],
+   "answer": "Nordamerika",
+   "wikidata": "Q754",
+   "fame": 252
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Salomonen liegen auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Salomonen ?",
+    "Zu welchem Kontinent gehören die Salomonen ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q685",
+   "fame": 245
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Marshallinseln liegen auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Marshallinseln ?",
+    "Zu welchem Kontinent gehören die Marshallinseln ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q709",
+   "fame": 238
+  },
+  {
+   "topic": "continent",
+   "sentence": "Palästina liegt auf dem Kontinent *Asien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Palästina ?",
+    "Zu welchem Kontinent gehört Palästina ?"
+   ],
+   "answer": "Asien",
+   "wikidata": "Q219060",
+   "fame": 227
+  },
+  {
+   "topic": "continent",
+   "sentence": "Föderierte Staaten von Mikronesien liegt auf dem Kontinent *Ozeanien .",
+   "questions": [
+    "Auf welchem Kontinent liegt Föderierte Staaten von Mikronesien ?",
+    "Zu welchem Kontinent gehört Föderierte Staaten von Mikronesien ?"
+   ],
+   "answer": "Ozeanien",
+   "wikidata": "Q702",
+   "fame": 225
+  },
+  {
+   "topic": "continent",
+   "sentence": "Die Niederlande liegen auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegen die Niederlande ?",
+    "Zu welchem Kontinent gehören die Niederlande ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q29999",
+   "fame": 107
+  },
+  {
+   "topic": "continent",
+   "sentence": "Dänemark liegt auf dem Kontinent *Europa .",
+   "questions": [
+    "Auf welchem Kontinent liegt Dänemark ?",
+    "Zu welchem Kontinent gehört Dänemark ?"
+   ],
+   "answer": "Europa",
+   "wikidata": "Q756617",
+   "fame": 56
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Türkei ist türkische *Lira .",
+   "questions": [
+    "Wie heißt die Währung der Türkei ?",
+    "Welche Währung hat die Türkei ?"
+   ],
+   "answer": "Lira",
+   "wikidata": "Q43",
+   "fame": 434
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der USA ist *US-Dollar .",
+   "questions": [
+    "Wie heißt die Währung der USA ?",
+    "Welche Währung haben die USA ?"
+   ],
+   "answer": "US-Dollar",
+   "wikidata": "Q30",
+   "fame": 427
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Russland ist russischer *Rubel .",
+   "questions": [
+    "Wie heißt die Währung von Russland ?",
+    "Welche Währung hat Russland ?"
+   ],
+   "answer": "Rubel",
+   "wikidata": "Q159",
+   "fame": 421
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Japan ist *Yen .",
+   "questions": [
+    "Wie heißt die Währung von Japan ?",
+    "Welche Währung hat Japan ?"
+   ],
+   "answer": "Yen",
+   "wikidata": "Q17",
+   "fame": 419
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Italien ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Italien ?",
+    "Welche Währung hat Italien ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q38",
+   "fame": 408
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Deutschland ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Deutschland ?",
+    "Welche Währung hat Deutschland ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q183",
+   "fame": 404
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Indien ist Indische *Rupie .",
+   "questions": [
+    "Wie heißt die Währung von Indien ?",
+    "Welche Währung hat Indien ?"
+   ],
+   "answer": "Rupie",
+   "wikidata": "Q668",
+   "fame": 404
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von China ist *Renminbi .",
+   "questions": [
+    "Wie heißt die Währung von China ?",
+    "Welche Währung hat China ?"
+   ],
+   "answer": "Renminbi",
+   "wikidata": "Q148",
+   "fame": 402
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Finnland ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Finnland ?",
+    "Welche Währung hat Finnland ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q33",
+   "fame": 402
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Mexiko ist Mexikanischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung von Mexiko ?",
+    "Welche Währung hat Mexiko ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q96",
+   "fame": 402
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Australien ist Australischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Australien ?",
+    "Welche Währung hat Australien ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q408",
+   "fame": 401
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kanada ist kanadischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Kanada ?",
+    "Welche Währung hat Kanada ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q16",
+   "fame": 398
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Großbritannien ist Pfund *Sterling .",
+   "questions": [
+    "Wie heißt die Währung von Großbritannien ?",
+    "Welche Währung hat Großbritannien ?"
+   ],
+   "answer": "Sterling",
+   "wikidata": "Q145",
+   "fame": 397
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Spanien ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Spanien ?",
+    "Welche Währung hat Spanien ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q29",
+   "fame": 396
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Norwegen ist norwegische *Krone .",
+   "questions": [
+    "Wie heißt die Währung von Norwegen ?",
+    "Welche Währung hat Norwegen ?"
+   ],
+   "answer": "Krone",
+   "wikidata": "Q20",
+   "fame": 394
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Ägypten ist ägyptisches *Pfund .",
+   "questions": [
+    "Wie heißt die Währung von Ägypten ?",
+    "Welche Währung hat Ägypten ?"
+   ],
+   "answer": "Pfund",
+   "wikidata": "Q79",
+   "fame": 393
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Polen ist *Złoty .",
+   "questions": [
+    "Wie heißt die Währung von Polen ?",
+    "Welche Währung hat Polen ?"
+   ],
+   "answer": "Złoty",
+   "wikidata": "Q36",
+   "fame": 391
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Ukraine ist *Hrywnja .",
+   "questions": [
+    "Wie heißt die Währung der Ukraine ?",
+    "Welche Währung hat die Ukraine ?"
+   ],
+   "answer": "Hrywnja",
+   "wikidata": "Q212",
+   "fame": 389
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Albanien ist Albanischer *Lek .",
+   "questions": [
+    "Wie heißt die Währung von Albanien ?",
+    "Welche Währung hat Albanien ?"
+   ],
+   "answer": "Lek",
+   "wikidata": "Q222",
+   "fame": 388
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Brasilien ist brasilianischer *Real .",
+   "questions": [
+    "Wie heißt die Währung von Brasilien ?",
+    "Welche Währung hat Brasilien ?"
+   ],
+   "answer": "Real",
+   "wikidata": "Q155",
+   "fame": 387
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Schweiz ist Schweizer *Franken .",
+   "questions": [
+    "Wie heißt die Währung der Schweiz ?",
+    "Welche Währung hat die Schweiz ?"
+   ],
+   "answer": "Franken",
+   "wikidata": "Q39",
+   "fame": 386
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Belgien ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Belgien ?",
+    "Welche Währung hat Belgien ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q31",
+   "fame": 385
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Chile ist chilenischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung von Chile ?",
+    "Welche Währung hat Chile ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q298",
+   "fame": 384
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Israel ist *Schekel .",
+   "questions": [
+    "Wie heißt die Währung von Israel ?",
+    "Welche Währung hat Israel ?"
+   ],
+   "answer": "Schekel",
+   "wikidata": "Q801",
+   "fame": 380
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Iran ist iranischer *Rial .",
+   "questions": [
+    "Wie heißt die Währung des Iran ?",
+    "Welche Währung hat der Iran ?"
+   ],
+   "answer": "Rial",
+   "wikidata": "Q794",
+   "fame": 378
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Griechenland ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Griechenland ?",
+    "Welche Währung hat Griechenland ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q41",
+   "fame": 377
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Algerien ist algerischer *Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Algerien ?",
+    "Welche Währung hat Algerien ?"
+   ],
+   "answer": "Dinar",
+   "wikidata": "Q262",
+   "fame": 374
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Österreich ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Österreich ?",
+    "Welche Währung hat Österreich ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q40",
+   "fame": 372
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Argentinien ist argentinischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung von Argentinien ?",
+    "Welche Währung hat Argentinien ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q414",
+   "fame": 372
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Portugal ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Portugal ?",
+    "Welche Währung hat Portugal ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q45",
+   "fame": 372
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Vietnam ist vietnamesischer *Đồng .",
+   "questions": [
+    "Wie heißt die Währung von Vietnam ?",
+    "Welche Währung hat Vietnam ?"
+   ],
+   "answer": "Đồng",
+   "wikidata": "Q881",
+   "fame": 371
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Südafrika ist südafrikanischer *Rand .",
+   "questions": [
+    "Wie heißt die Währung von Südafrika ?",
+    "Welche Währung hat Südafrika ?"
+   ],
+   "answer": "Rand",
+   "wikidata": "Q258",
+   "fame": 369
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Schweden ist schwedische *Krone .",
+   "questions": [
+    "Wie heißt die Währung von Schweden ?",
+    "Welche Währung hat Schweden ?"
+   ],
+   "answer": "Krone",
+   "wikidata": "Q34",
+   "fame": 369
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kolumbien ist kolumbianischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung von Kolumbien ?",
+    "Welche Währung hat Kolumbien ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q739",
+   "fame": 367
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Indonesien ist indonesische *Rupiah .",
+   "questions": [
+    "Wie heißt die Währung von Indonesien ?",
+    "Welche Währung hat Indonesien ?"
+   ],
+   "answer": "Rupiah",
+   "wikidata": "Q252",
+   "fame": 366
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Aserbaidschan ist *Aserbaidschan-Manat .",
+   "questions": [
+    "Wie heißt die Währung von Aserbaidschan ?",
+    "Welche Währung hat Aserbaidschan ?"
+   ],
+   "answer": "Aserbaidschan-Manat",
+   "wikidata": "Q227",
+   "fame": 364
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Afghanistan ist *Afghani .",
+   "questions": [
+    "Wie heißt die Währung von Afghanistan ?",
+    "Welche Währung hat Afghanistan ?"
+   ],
+   "answer": "Afghani",
+   "wikidata": "Q889",
+   "fame": 364
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Bulgarien ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Bulgarien ?",
+    "Welche Währung hat Bulgarien ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q219",
+   "fame": 361
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Belarus ist Belarussischer *Rubel .",
+   "questions": [
+    "Wie heißt die Währung von Belarus ?",
+    "Welche Währung hat Belarus ?"
+   ],
+   "answer": "Rubel",
+   "wikidata": "Q184",
+   "fame": 360
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kroatien ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Kroatien ?",
+    "Welche Währung hat Kroatien ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q224",
+   "fame": 358
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Ungarn ist *Forint .",
+   "questions": [
+    "Wie heißt die Währung von Ungarn ?",
+    "Welche Währung hat Ungarn ?"
+   ],
+   "answer": "Forint",
+   "wikidata": "Q28",
+   "fame": 358
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Armenien ist *Dram .",
+   "questions": [
+    "Wie heißt die Währung von Armenien ?",
+    "Welche Währung hat Armenien ?"
+   ],
+   "answer": "Dram",
+   "wikidata": "Q399",
+   "fame": 358
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Pakistan ist pakistanische *Rupie .",
+   "questions": [
+    "Wie heißt die Währung von Pakistan ?",
+    "Welche Währung hat Pakistan ?"
+   ],
+   "answer": "Rupie",
+   "wikidata": "Q843",
+   "fame": 358
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Island ist isländische *Krone .",
+   "questions": [
+    "Wie heißt die Währung von Island ?",
+    "Welche Währung hat Island ?"
+   ],
+   "answer": "Krone",
+   "wikidata": "Q189",
+   "fame": 356
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Thailand ist *Baht .",
+   "questions": [
+    "Wie heißt die Währung von Thailand ?",
+    "Welche Währung hat Thailand ?"
+   ],
+   "answer": "Baht",
+   "wikidata": "Q869",
+   "fame": 356
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Südkorea ist südkoreanischer *Won .",
+   "questions": [
+    "Wie heißt die Währung von Südkorea ?",
+    "Welche Währung hat Südkorea ?"
+   ],
+   "answer": "Won",
+   "wikidata": "Q884",
+   "fame": 356
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Tschechien ist tschechische *Krone .",
+   "questions": [
+    "Wie heißt die Währung von Tschechien ?",
+    "Welche Währung hat Tschechien ?"
+   ],
+   "answer": "Krone",
+   "wikidata": "Q213",
+   "fame": 355
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Neuseeland ist *Neuseeland-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Neuseeland ?",
+    "Welche Währung hat Neuseeland ?"
+   ],
+   "answer": "Neuseeland-Dollar",
+   "wikidata": "Q664",
+   "fame": 354
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Estland ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Estland ?",
+    "Welche Währung hat Estland ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q191",
+   "fame": 353
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Litauen ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Litauen ?",
+    "Welche Währung hat Litauen ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q37",
+   "fame": 352
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Saudi-Arabien ist *Saudi-Rial .",
+   "questions": [
+    "Wie heißt die Währung von Saudi-Arabien ?",
+    "Welche Währung hat Saudi-Arabien ?"
+   ],
+   "answer": "Saudi-Rial",
+   "wikidata": "Q851",
+   "fame": 352
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Georgien ist georgischer *Lari .",
+   "questions": [
+    "Wie heißt die Währung von Georgien ?",
+    "Welche Währung hat Georgien ?"
+   ],
+   "answer": "Lari",
+   "wikidata": "Q230",
+   "fame": 351
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Serbien ist serbischer *Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Serbien ?",
+    "Welche Währung hat Serbien ?"
+   ],
+   "answer": "Dinar",
+   "wikidata": "Q403",
+   "fame": 351
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Irak ist irakischer *Dinar .",
+   "questions": [
+    "Wie heißt die Währung des Irak ?",
+    "Welche Währung hat der Irak ?"
+   ],
+   "answer": "Dinar",
+   "wikidata": "Q796",
+   "fame": 351
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Nigeria ist *Naira .",
+   "questions": [
+    "Wie heißt die Währung von Nigeria ?",
+    "Welche Währung hat Nigeria ?"
+   ],
+   "answer": "Naira",
+   "wikidata": "Q1033",
+   "fame": 350
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kasachstan ist *Tenge .",
+   "questions": [
+    "Wie heißt die Währung von Kasachstan ?",
+    "Welche Währung hat Kasachstan ?"
+   ],
+   "answer": "Tenge",
+   "wikidata": "Q232",
+   "fame": 350
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Äthiopien ist Äthiopischer *Birr .",
+   "questions": [
+    "Wie heißt die Währung von Äthiopien ?",
+    "Welche Währung hat Äthiopien ?"
+   ],
+   "answer": "Birr",
+   "wikidata": "Q115",
+   "fame": 349
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Bangladesch ist *Taka .",
+   "questions": [
+    "Wie heißt die Währung von Bangladesch ?",
+    "Welche Währung hat Bangladesch ?"
+   ],
+   "answer": "Taka",
+   "wikidata": "Q902",
+   "fame": 349
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Rumänien ist rumänischer *Leu .",
+   "questions": [
+    "Wie heißt die Währung von Rumänien ?",
+    "Welche Währung hat Rumänien ?"
+   ],
+   "answer": "Leu",
+   "wikidata": "Q218",
+   "fame": 348
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Vatikanstadt ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung der Vatikanstadt ?",
+    "Welche Währung hat die Vatikanstadt ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q237",
+   "fame": 345
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Irland ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Irland ?",
+    "Welche Währung hat Irland ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q27",
+   "fame": 344
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Malaysia ist *Ringgit .",
+   "questions": [
+    "Wie heißt die Währung von Malaysia ?",
+    "Welche Währung hat Malaysia ?"
+   ],
+   "answer": "Ringgit",
+   "wikidata": "Q833",
+   "fame": 343
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Slowakei ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung der Slowakei ?",
+    "Welche Währung hat die Slowakei ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q214",
+   "fame": 341
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Syrien ist syrische *Lira .",
+   "questions": [
+    "Wie heißt die Währung von Syrien ?",
+    "Welche Währung hat Syrien ?"
+   ],
+   "answer": "Lira",
+   "wikidata": "Q858",
+   "fame": 339
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kenia ist *Kenia-Schilling .",
+   "questions": [
+    "Wie heißt die Währung von Kenia ?",
+    "Welche Währung hat Kenia ?"
+   ],
+   "answer": "Kenia-Schilling",
+   "wikidata": "Q114",
+   "fame": 338
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Marokko ist Marokkanischer *Dirham .",
+   "questions": [
+    "Wie heißt die Währung von Marokko ?",
+    "Welche Währung hat Marokko ?"
+   ],
+   "answer": "Dirham",
+   "wikidata": "Q1028",
+   "fame": 336
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Sudan ist sudanesisches *Pfund .",
+   "questions": [
+    "Wie heißt die Währung des Sudan ?",
+    "Welche Währung hat der Sudan ?"
+   ],
+   "answer": "Pfund",
+   "wikidata": "Q1049",
+   "fame": 335
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Lettland ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Lettland ?",
+    "Welche Währung hat Lettland ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q211",
+   "fame": 335
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Philippinen ist philippinischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung der Philippinen ?",
+    "Welche Währung haben die Philippinen ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q928",
+   "fame": 335
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Libyen ist libyscher *Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Libyen ?",
+    "Welche Währung hat Libyen ?"
+   ],
+   "answer": "Dinar",
+   "wikidata": "Q1016",
+   "fame": 334
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Luxemburg ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Luxemburg ?",
+    "Welche Währung hat Luxemburg ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q32",
+   "fame": 334
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Singapur ist *Singapur-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Singapur ?",
+    "Welche Währung hat Singapur ?"
+   ],
+   "answer": "Singapur-Dollar",
+   "wikidata": "Q334",
+   "fame": 334
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Andorra ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Andorra ?",
+    "Welche Währung hat Andorra ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q228",
+   "fame": 333
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Peru ist Nuevo *Sol .",
+   "questions": [
+    "Wie heißt die Währung von Peru ?",
+    "Welche Währung hat Peru ?"
+   ],
+   "answer": "Sol",
+   "wikidata": "Q419",
+   "fame": 333
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kambodscha ist Kambodschanischer *Riel .",
+   "questions": [
+    "Wie heißt die Währung von Kambodscha ?",
+    "Welche Währung hat Kambodscha ?"
+   ],
+   "answer": "Riel",
+   "wikidata": "Q424",
+   "fame": 333
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Slowenien ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Slowenien ?",
+    "Welche Währung hat Slowenien ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q215",
+   "fame": 331
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Moldau ist moldauischer *Leu .",
+   "questions": [
+    "Wie heißt die Währung von Moldau ?",
+    "Welche Währung hat Moldau ?"
+   ],
+   "answer": "Leu",
+   "wikidata": "Q217",
+   "fame": 331
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Libanon ist libanesisches *Pfund .",
+   "questions": [
+    "Wie heißt die Währung des Libanon ?",
+    "Welche Währung hat der Libanon ?"
+   ],
+   "answer": "Pfund",
+   "wikidata": "Q822",
+   "fame": 330
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Tunesien ist tunesischer *Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Tunesien ?",
+    "Welche Währung hat Tunesien ?"
+   ],
+   "answer": "Dinar",
+   "wikidata": "Q948",
+   "fame": 330
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Malta ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Malta ?",
+    "Welche Währung hat Malta ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q233",
+   "fame": 328
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Somalia ist *Somalia-Schilling .",
+   "questions": [
+    "Wie heißt die Währung von Somalia ?",
+    "Welche Währung hat Somalia ?"
+   ],
+   "answer": "Somalia-Schilling",
+   "wikidata": "Q1045",
+   "fame": 327
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Nordmazedonien ist mazedonischer *Denar .",
+   "questions": [
+    "Wie heißt die Währung von Nordmazedonien ?",
+    "Welche Währung hat Nordmazedonien ?"
+   ],
+   "answer": "Denar",
+   "wikidata": "Q221",
+   "fame": 327
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Zypern ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Zypern ?",
+    "Welche Währung hat Zypern ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q229",
+   "fame": 327
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Ghana ist *Cedi .",
+   "questions": [
+    "Wie heißt die Währung von Ghana ?",
+    "Welche Währung hat Ghana ?"
+   ],
+   "answer": "Cedi",
+   "wikidata": "Q117",
+   "fame": 326
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Angola ist *Kwanza .",
+   "questions": [
+    "Wie heißt die Währung von Angola ?",
+    "Welche Währung hat Angola ?"
+   ],
+   "answer": "Kwanza",
+   "wikidata": "Q916",
+   "fame": 326
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Uruguay ist uruguayischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung von Uruguay ?",
+    "Welche Währung hat Uruguay ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q77",
+   "fame": 325
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Nepal ist Nepalesische *Rupie .",
+   "questions": [
+    "Wie heißt die Währung von Nepal ?",
+    "Welche Währung hat Nepal ?"
+   ],
+   "answer": "Rupie",
+   "wikidata": "Q837",
+   "fame": 325
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Montenegro ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Montenegro ?",
+    "Welche Währung hat Montenegro ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q236",
+   "fame": 323
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Mongolei ist *Tögrög .",
+   "questions": [
+    "Wie heißt die Währung der Mongolei ?",
+    "Welche Währung hat die Mongolei ?"
+   ],
+   "answer": "Tögrög",
+   "wikidata": "Q711",
+   "fame": 323
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kirgisistan ist *Som .",
+   "questions": [
+    "Wie heißt die Währung von Kirgisistan ?",
+    "Welche Währung hat Kirgisistan ?"
+   ],
+   "answer": "Som",
+   "wikidata": "Q813",
+   "fame": 322
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Madagaskar ist *Ariary .",
+   "questions": [
+    "Wie heißt die Währung von Madagaskar ?",
+    "Welche Währung hat Madagaskar ?"
+   ],
+   "answer": "Ariary",
+   "wikidata": "Q1019",
+   "fame": 321
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Monaco ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Monaco ?",
+    "Welche Währung hat Monaco ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q235",
+   "fame": 321
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Tansania ist *Tansania-Schilling .",
+   "questions": [
+    "Wie heißt die Währung von Tansania ?",
+    "Welche Währung hat Tansania ?"
+   ],
+   "answer": "Tansania-Schilling",
+   "wikidata": "Q924",
+   "fame": 321
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Tschad ist CFA-Franc *BEAC .",
+   "questions": [
+    "Wie heißt die Währung des Tschad ?",
+    "Welche Währung hat der Tschad ?"
+   ],
+   "answer": "BEAC",
+   "wikidata": "Q657",
+   "fame": 319
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Jemen ist *Jemen-Rial .",
+   "questions": [
+    "Wie heißt die Währung des Jemen ?",
+    "Welche Währung hat der Jemen ?"
+   ],
+   "answer": "Jemen-Rial",
+   "wikidata": "Q805",
+   "fame": 319
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Laos ist *Kip .",
+   "questions": [
+    "Wie heißt die Währung von Laos ?",
+    "Welche Währung hat Laos ?"
+   ],
+   "answer": "Kip",
+   "wikidata": "Q819",
+   "fame": 319
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Myanmar ist *Kyat .",
+   "questions": [
+    "Wie heißt die Währung von Myanmar ?",
+    "Welche Währung hat Myanmar ?"
+   ],
+   "answer": "Kyat",
+   "wikidata": "Q836",
+   "fame": 319
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Ecuador ist *US-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Ecuador ?",
+    "Welche Währung hat Ecuador ?"
+   ],
+   "answer": "US-Dollar",
+   "wikidata": "Q736",
+   "fame": 317
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Taiwan ist Neuer *Taiwan-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Taiwan ?",
+    "Welche Währung hat Taiwan ?"
+   ],
+   "answer": "Taiwan-Dollar",
+   "wikidata": "Q865",
+   "fame": 317
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Jordanien ist jordanischer *Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Jordanien ?",
+    "Welche Währung hat Jordanien ?"
+   ],
+   "answer": "Dinar",
+   "wikidata": "Q810",
+   "fame": 316
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Liechtenstein ist Schweizer *Franken .",
+   "questions": [
+    "Wie heißt die Währung von Liechtenstein ?",
+    "Welche Währung hat Liechtenstein ?"
+   ],
+   "answer": "Franken",
+   "wikidata": "Q347",
+   "fame": 315
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Botswana ist botswanischer *Pula .",
+   "questions": [
+    "Wie heißt die Währung von Botswana ?",
+    "Welche Währung hat Botswana ?"
+   ],
+   "answer": "Pula",
+   "wikidata": "Q963",
+   "fame": 315
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Elfenbeinküste ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung der Elfenbeinküste ?",
+    "Welche Währung hat die Elfenbeinküste ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q1008",
+   "fame": 314
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kamerun ist CFA-Franc *BEAC .",
+   "questions": [
+    "Wie heißt die Währung von Kamerun ?",
+    "Welche Währung hat Kamerun ?"
+   ],
+   "answer": "BEAC",
+   "wikidata": "Q1009",
+   "fame": 314
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Nordkorea ist nordkoreanischer *Won .",
+   "questions": [
+    "Wie heißt die Währung von Nordkorea ?",
+    "Welche Währung hat Nordkorea ?"
+   ],
+   "answer": "Won",
+   "wikidata": "Q423",
+   "fame": 314
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Bolivien ist *Boliviano .",
+   "questions": [
+    "Wie heißt die Währung von Bolivien ?",
+    "Welche Währung hat Bolivien ?"
+   ],
+   "answer": "Boliviano",
+   "wikidata": "Q750",
+   "fame": 314
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Uganda ist *Uganda-Schilling .",
+   "questions": [
+    "Wie heißt die Währung von Uganda ?",
+    "Welche Währung hat Uganda ?"
+   ],
+   "answer": "Uganda-Schilling",
+   "wikidata": "Q1036",
+   "fame": 313
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von San Marino ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von San Marino ?",
+    "Welche Währung hat San Marino ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q238",
+   "fame": 313
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Paraguay ist Paraguayischer *Guaraní .",
+   "questions": [
+    "Wie heißt die Währung von Paraguay ?",
+    "Welche Währung hat Paraguay ?"
+   ],
+   "answer": "Guaraní",
+   "wikidata": "Q733",
+   "fame": 313
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kuba ist kubanischer *Peso .",
+   "questions": [
+    "Wie heißt die Währung von Kuba ?",
+    "Welche Währung hat Kuba ?"
+   ],
+   "answer": "Peso",
+   "wikidata": "Q241",
+   "fame": 312
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Mali ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Mali ?",
+    "Welche Währung hat Mali ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q912",
+   "fame": 312
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Sri Lanka ist *Sri-Lanka-Rupie .",
+   "questions": [
+    "Wie heißt die Währung von Sri Lanka ?",
+    "Welche Währung hat Sri Lanka ?"
+   ],
+   "answer": "Sri-Lanka-Rupie",
+   "wikidata": "Q854",
+   "fame": 311
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Senegal ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Senegal ?",
+    "Welche Währung hat Senegal ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q1041",
+   "fame": 310
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Usbekistan ist *Soʻm .",
+   "questions": [
+    "Wie heißt die Währung von Usbekistan ?",
+    "Welche Währung hat Usbekistan ?"
+   ],
+   "answer": "Soʻm",
+   "wikidata": "Q265",
+   "fame": 310
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Sambia ist sambischer *Kwacha .",
+   "questions": [
+    "Wie heißt die Währung von Sambia ?",
+    "Welche Währung hat Sambia ?"
+   ],
+   "answer": "Kwacha",
+   "wikidata": "Q953",
+   "fame": 310
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Burkina Faso ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Burkina Faso ?",
+    "Welche Währung hat Burkina Faso ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q965",
+   "fame": 310
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Eritrea ist eritreischer *Nakfa .",
+   "questions": [
+    "Wie heißt die Währung von Eritrea ?",
+    "Welche Währung hat Eritrea ?"
+   ],
+   "answer": "Nakfa",
+   "wikidata": "Q986",
+   "fame": 309
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Tadschikistan ist *Somoni .",
+   "questions": [
+    "Wie heißt die Währung von Tadschikistan ?",
+    "Welche Währung hat Tadschikistan ?"
+   ],
+   "answer": "Somoni",
+   "wikidata": "Q863",
+   "fame": 308
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Benin ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Benin ?",
+    "Welche Währung hat Benin ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q962",
+   "fame": 308
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Mauretanien ist *Ouguiya .",
+   "questions": [
+    "Wie heißt die Währung von Mauretanien ?",
+    "Welche Währung hat Mauretanien ?"
+   ],
+   "answer": "Ouguiya",
+   "wikidata": "Q1025",
+   "fame": 307
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Bahrain ist *Bahrain-Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Bahrain ?",
+    "Welche Währung hat Bahrain ?"
+   ],
+   "answer": "Bahrain-Dinar",
+   "wikidata": "Q398",
+   "fame": 307
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kuwait ist *Kuwait-Dinar .",
+   "questions": [
+    "Wie heißt die Währung von Kuwait ?",
+    "Welche Währung hat Kuwait ?"
+   ],
+   "answer": "Kuwait-Dinar",
+   "wikidata": "Q817",
+   "fame": 306
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Bhutan ist *Ngultrum .",
+   "questions": [
+    "Wie heißt die Währung von Bhutan ?",
+    "Welche Währung hat Bhutan ?"
+   ],
+   "answer": "Ngultrum",
+   "wikidata": "Q917",
+   "fame": 306
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Mosambik ist *Metical .",
+   "questions": [
+    "Wie heißt die Währung von Mosambik ?",
+    "Welche Währung hat Mosambik ?"
+   ],
+   "answer": "Metical",
+   "wikidata": "Q1029",
+   "fame": 304
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Ruanda ist *Ruanda-Franc .",
+   "questions": [
+    "Wie heißt die Währung von Ruanda ?",
+    "Welche Währung hat Ruanda ?"
+   ],
+   "answer": "Ruanda-Franc",
+   "wikidata": "Q1037",
+   "fame": 304
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Burundi ist *Burundi-Franc .",
+   "questions": [
+    "Wie heißt die Währung von Burundi ?",
+    "Welche Währung hat Burundi ?"
+   ],
+   "answer": "Burundi-Franc",
+   "wikidata": "Q967",
+   "fame": 304
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Costa Rica ist *Costa-Rica-Colón .",
+   "questions": [
+    "Wie heißt die Währung von Costa Rica ?",
+    "Welche Währung hat Costa Rica ?"
+   ],
+   "answer": "Costa-Rica-Colón",
+   "wikidata": "Q800",
+   "fame": 303
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Guinea ist Franc *Guinéen .",
+   "questions": [
+    "Wie heißt die Währung von Guinea ?",
+    "Welche Währung hat Guinea ?"
+   ],
+   "answer": "Guinéen",
+   "wikidata": "Q1006",
+   "fame": 302
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Guinea-Bissau ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Guinea-Bissau ?",
+    "Welche Währung hat Guinea-Bissau ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q1007",
+   "fame": 302
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Niger ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Niger ?",
+    "Welche Währung hat Niger ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q1032",
+   "fame": 302
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Togo ist CFA-Franc *BCEAO .",
+   "questions": [
+    "Wie heißt die Währung von Togo ?",
+    "Welche Währung hat Togo ?"
+   ],
+   "answer": "BCEAO",
+   "wikidata": "Q945",
+   "fame": 302
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Gambia ist *Dalasi .",
+   "questions": [
+    "Wie heißt die Währung von Gambia ?",
+    "Welche Währung hat Gambia ?"
+   ],
+   "answer": "Dalasi",
+   "wikidata": "Q1005",
+   "fame": 301
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Honduras ist *Lempira .",
+   "questions": [
+    "Wie heißt die Währung von Honduras ?",
+    "Welche Währung hat Honduras ?"
+   ],
+   "answer": "Lempira",
+   "wikidata": "Q783",
+   "fame": 301
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Dschibuti ist *Dschibuti-Franc .",
+   "questions": [
+    "Wie heißt die Währung von Dschibuti ?",
+    "Welche Währung hat Dschibuti ?"
+   ],
+   "answer": "Dschibuti-Franc",
+   "wikidata": "Q977",
+   "fame": 300
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Turkmenistan ist *Turkmenistan-Manat .",
+   "questions": [
+    "Wie heißt die Währung von Turkmenistan ?",
+    "Welche Währung hat Turkmenistan ?"
+   ],
+   "answer": "Turkmenistan-Manat",
+   "wikidata": "Q874",
+   "fame": 299
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Malawi ist *Malawi-Kwacha .",
+   "questions": [
+    "Wie heißt die Währung von Malawi ?",
+    "Welche Währung hat Malawi ?"
+   ],
+   "answer": "Malawi-Kwacha",
+   "wikidata": "Q1020",
+   "fame": 298
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Oman ist Omanischer *Rial .",
+   "questions": [
+    "Wie heißt die Währung von Oman ?",
+    "Welche Währung hat Oman ?"
+   ],
+   "answer": "Rial",
+   "wikidata": "Q842",
+   "fame": 298
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Brunei ist *Brunei-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Brunei ?",
+    "Welche Währung hat Brunei ?"
+   ],
+   "answer": "Brunei-Dollar",
+   "wikidata": "Q921",
+   "fame": 298
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Gabun ist CFA-Franc *BEAC .",
+   "questions": [
+    "Wie heißt die Währung von Gabun ?",
+    "Welche Währung hat Gabun ?"
+   ],
+   "answer": "BEAC",
+   "wikidata": "Q1000",
+   "fame": 296
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kap Verde ist *Kap-Verde-Escudo .",
+   "questions": [
+    "Wie heißt die Währung von Kap Verde ?",
+    "Welche Währung hat Kap Verde ?"
+   ],
+   "answer": "Kap-Verde-Escudo",
+   "wikidata": "Q1011",
+   "fame": 294
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Sierra Leone ist Sierra-leonischer *Leone .",
+   "questions": [
+    "Wie heißt die Währung von Sierra Leone ?",
+    "Welche Währung hat Sierra Leone ?"
+   ],
+   "answer": "Leone",
+   "wikidata": "Q1044",
+   "fame": 294
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Haiti ist *Gourde .",
+   "questions": [
+    "Wie heißt die Währung von Haiti ?",
+    "Welche Währung hat Haiti ?"
+   ],
+   "answer": "Gourde",
+   "wikidata": "Q790",
+   "fame": 294
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Liberia ist Liberianischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Liberia ?",
+    "Welche Währung hat Liberia ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q1014",
+   "fame": 293
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Katar ist *Katar-Riyal .",
+   "questions": [
+    "Wie heißt die Währung von Katar ?",
+    "Welche Währung hat Katar ?"
+   ],
+   "answer": "Katar-Riyal",
+   "wikidata": "Q846",
+   "fame": 291
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Papua-Neuguinea ist *Kina .",
+   "questions": [
+    "Wie heißt die Währung von Papua-Neuguinea ?",
+    "Welche Währung hat Papua-Neuguinea ?"
+   ],
+   "answer": "Kina",
+   "wikidata": "Q691",
+   "fame": 290
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Malediven ist *Rufiyaa .",
+   "questions": [
+    "Wie heißt die Währung der Malediven ?",
+    "Welche Währung haben die Malediven ?"
+   ],
+   "answer": "Rufiyaa",
+   "wikidata": "Q826",
+   "fame": 290
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Suriname ist *Suriname-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Suriname ?",
+    "Welche Währung hat Suriname ?"
+   ],
+   "answer": "Suriname-Dollar",
+   "wikidata": "Q730",
+   "fame": 289
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von El Salvador ist *US-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von El Salvador ?",
+    "Welche Währung hat El Salvador ?"
+   ],
+   "answer": "US-Dollar",
+   "wikidata": "Q792",
+   "fame": 289
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Eswatini ist *Lilangeni .",
+   "questions": [
+    "Wie heißt die Währung von Eswatini ?",
+    "Welche Währung hat Eswatini ?"
+   ],
+   "answer": "Lilangeni",
+   "wikidata": "Q1050",
+   "fame": 287
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Guyana ist *Guyana-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Guyana ?",
+    "Welche Währung hat Guyana ?"
+   ],
+   "answer": "Guyana-Dollar",
+   "wikidata": "Q734",
+   "fame": 287
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Kosovo ist *Euro .",
+   "questions": [
+    "Wie heißt die Währung von Kosovo ?",
+    "Welche Währung hat Kosovo ?"
+   ],
+   "answer": "Euro",
+   "wikidata": "Q1246",
+   "fame": 286
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Äquatorialguinea ist CFA-Franc *BEAC .",
+   "questions": [
+    "Wie heißt die Währung von Äquatorialguinea ?",
+    "Welche Währung hat Äquatorialguinea ?"
+   ],
+   "answer": "BEAC",
+   "wikidata": "Q983",
+   "fame": 286
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Mauritius ist *Mauritius-Rupie .",
+   "questions": [
+    "Wie heißt die Währung von Mauritius ?",
+    "Welche Währung hat Mauritius ?"
+   ],
+   "answer": "Mauritius-Rupie",
+   "wikidata": "Q1027",
+   "fame": 285
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Nicaragua ist Córdoba *Oro .",
+   "questions": [
+    "Wie heißt die Währung von Nicaragua ?",
+    "Welche Währung hat Nicaragua ?"
+   ],
+   "answer": "Oro",
+   "wikidata": "Q811",
+   "fame": 284
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung des Südsudan ist südsudanesisches *Pfund .",
+   "questions": [
+    "Wie heißt die Währung des Südsudan ?",
+    "Welche Währung hat der Südsudan ?"
+   ],
+   "answer": "Pfund",
+   "wikidata": "Q958",
+   "fame": 284
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Komoren ist *Komoren-Franc .",
+   "questions": [
+    "Wie heißt die Währung der Komoren ?",
+    "Welche Währung haben die Komoren ?"
+   ],
+   "answer": "Komoren-Franc",
+   "wikidata": "Q970",
+   "fame": 284
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Jamaika ist *Jamaika-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Jamaika ?",
+    "Welche Währung hat Jamaika ?"
+   ],
+   "answer": "Jamaika-Dollar",
+   "wikidata": "Q766",
+   "fame": 283
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Guatemala ist guatemaltekischer *Quetzal .",
+   "questions": [
+    "Wie heißt die Währung von Guatemala ?",
+    "Welche Währung hat Guatemala ?"
+   ],
+   "answer": "Quetzal",
+   "wikidata": "Q774",
+   "fame": 283
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Belize ist *Belize-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Belize ?",
+    "Welche Währung hat Belize ?"
+   ],
+   "answer": "Belize-Dollar",
+   "wikidata": "Q242",
+   "fame": 282
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Fidschi ist *Fidschi-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Fidschi ?",
+    "Welche Währung hat Fidschi ?"
+   ],
+   "answer": "Fidschi-Dollar",
+   "wikidata": "Q712",
+   "fame": 282
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Bahamas ist *Bahama-Dollar .",
+   "questions": [
+    "Wie heißt die Währung der Bahamas ?",
+    "Welche Währung haben die Bahamas ?"
+   ],
+   "answer": "Bahama-Dollar",
+   "wikidata": "Q778",
+   "fame": 281
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Barbados ist *Barbados-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Barbados ?",
+    "Welche Währung hat Barbados ?"
+   ],
+   "answer": "Barbados-Dollar",
+   "wikidata": "Q244",
+   "fame": 279
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Seychellen ist *Seychellen-Rupie .",
+   "questions": [
+    "Wie heißt die Währung der Seychellen ?",
+    "Welche Währung haben die Seychellen ?"
+   ],
+   "answer": "Seychellen-Rupie",
+   "wikidata": "Q1042",
+   "fame": 278
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von São Tomé und Príncipe ist São-toméischer *Dobra .",
+   "questions": [
+    "Wie heißt die Währung von São Tomé und Príncipe ?",
+    "Welche Währung hat São Tomé und Príncipe ?"
+   ],
+   "answer": "Dobra",
+   "wikidata": "Q1039",
+   "fame": 275
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Dominica ist Ostkaribischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Dominica ?",
+    "Welche Währung hat Dominica ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q784",
+   "fame": 268
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Vanuatu ist *Vatu .",
+   "questions": [
+    "Wie heißt die Währung von Vanuatu ?",
+    "Welche Währung hat Vanuatu ?"
+   ],
+   "answer": "Vatu",
+   "wikidata": "Q686",
+   "fame": 267
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Antigua und Barbuda ist Ostkaribischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Antigua und Barbuda ?",
+    "Welche Währung hat Antigua und Barbuda ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q781",
+   "fame": 267
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Naoero ist Australischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Naoero ?",
+    "Welche Währung hat Naoero ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q697",
+   "fame": 266
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Tonga ist *Paʻanga .",
+   "questions": [
+    "Wie heißt die Währung von Tonga ?",
+    "Welche Währung hat Tonga ?"
+   ],
+   "answer": "Paʻanga",
+   "wikidata": "Q678",
+   "fame": 264
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Samoa ist samoanischer *Tala .",
+   "questions": [
+    "Wie heißt die Währung von Samoa ?",
+    "Welche Währung hat Samoa ?"
+   ],
+   "answer": "Tala",
+   "wikidata": "Q683",
+   "fame": 264
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Palau ist *US-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Palau ?",
+    "Welche Währung hat Palau ?"
+   ],
+   "answer": "US-Dollar",
+   "wikidata": "Q695",
+   "fame": 259
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Grenada ist Ostkaribischer *Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Grenada ?",
+    "Welche Währung hat Grenada ?"
+   ],
+   "answer": "Dollar",
+   "wikidata": "Q769",
+   "fame": 253
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Trinidad und Tobago ist *Trinidad-und-Tobago-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Trinidad und Tobago ?",
+    "Welche Währung hat Trinidad und Tobago ?"
+   ],
+   "answer": "Trinidad-und-Tobago-Dollar",
+   "wikidata": "Q754",
+   "fame": 252
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Salomonen ist *Salomonen-Dollar .",
+   "questions": [
+    "Wie heißt die Währung der Salomonen ?",
+    "Welche Währung haben die Salomonen ?"
+   ],
+   "answer": "Salomonen-Dollar",
+   "wikidata": "Q685",
+   "fame": 245
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung der Marshallinseln ist *US-Dollar .",
+   "questions": [
+    "Wie heißt die Währung der Marshallinseln ?",
+    "Welche Währung haben die Marshallinseln ?"
+   ],
+   "answer": "US-Dollar",
+   "wikidata": "Q709",
+   "fame": 238
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Palästina ist *Schekel .",
+   "questions": [
+    "Wie heißt die Währung von Palästina ?",
+    "Welche Währung hat Palästina ?"
+   ],
+   "answer": "Schekel",
+   "wikidata": "Q219060",
+   "fame": 227
+  },
+  {
+   "topic": "currency",
+   "sentence": "Die Währung von Föderierte Staaten von Mikronesien ist *US-Dollar .",
+   "questions": [
+    "Wie heißt die Währung von Föderierte Staaten von Mikronesien ?",
+    "Welche Währung hat Föderierte Staaten von Mikronesien ?"
+   ],
+   "answer": "US-Dollar",
+   "wikidata": "Q702",
+   "fame": 225
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Türkei ist *Türkisch .",
+   "questions": [
+    "Was ist die Amtssprache der Türkei ?",
+    "Wie heißt die Amtssprache der Türkei ?"
+   ],
+   "answer": "Türkisch",
+   "wikidata": "Q43",
+   "fame": 434
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Frankreich ist *Französisch .",
+   "questions": [
+    "Was ist die Amtssprache von Frankreich ?",
+    "Wie heißt die Amtssprache von Frankreich ?"
+   ],
+   "answer": "Französisch",
+   "wikidata": "Q142",
+   "fame": 428
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Russland ist *Russisch .",
+   "questions": [
+    "Was ist die Amtssprache von Russland ?",
+    "Wie heißt die Amtssprache von Russland ?"
+   ],
+   "answer": "Russisch",
+   "wikidata": "Q159",
+   "fame": 421
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Japan ist *Japanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Japan ?",
+    "Wie heißt die Amtssprache von Japan ?"
+   ],
+   "answer": "Japanisch",
+   "wikidata": "Q17",
+   "fame": 419
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Italien ist *Italienisch .",
+   "questions": [
+    "Was ist die Amtssprache von Italien ?",
+    "Wie heißt die Amtssprache von Italien ?"
+   ],
+   "answer": "Italienisch",
+   "wikidata": "Q38",
+   "fame": 408
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Deutschland ist *Deutsch .",
+   "questions": [
+    "Was ist die Amtssprache von Deutschland ?",
+    "Wie heißt die Amtssprache von Deutschland ?"
+   ],
+   "answer": "Deutsch",
+   "wikidata": "Q183",
+   "fame": 404
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von China ist *Hochchinesisch .",
+   "questions": [
+    "Was ist die Amtssprache von China ?",
+    "Wie heißt die Amtssprache von China ?"
+   ],
+   "answer": "Hochchinesisch",
+   "wikidata": "Q148",
+   "fame": 402
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Australien ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Australien ?",
+    "Wie heißt die Amtssprache von Australien ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q408",
+   "fame": 401
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Großbritannien ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Großbritannien ?",
+    "Wie heißt die Amtssprache von Großbritannien ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q145",
+   "fame": 397
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Spanien ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Spanien ?",
+    "Wie heißt die Amtssprache von Spanien ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q29",
+   "fame": 396
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Ägypten ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Ägypten ?",
+    "Wie heißt die Amtssprache von Ägypten ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q79",
+   "fame": 393
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Polen ist *Polnisch .",
+   "questions": [
+    "Was ist die Amtssprache von Polen ?",
+    "Wie heißt die Amtssprache von Polen ?"
+   ],
+   "answer": "Polnisch",
+   "wikidata": "Q36",
+   "fame": 391
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Ukraine ist *Ukrainisch .",
+   "questions": [
+    "Was ist die Amtssprache der Ukraine ?",
+    "Wie heißt die Amtssprache der Ukraine ?"
+   ],
+   "answer": "Ukrainisch",
+   "wikidata": "Q212",
+   "fame": 389
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Albanien ist *Albanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Albanien ?",
+    "Wie heißt die Amtssprache von Albanien ?"
+   ],
+   "answer": "Albanisch",
+   "wikidata": "Q222",
+   "fame": 388
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Brasilien ist *Portugiesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Brasilien ?",
+    "Wie heißt die Amtssprache von Brasilien ?"
+   ],
+   "answer": "Portugiesisch",
+   "wikidata": "Q155",
+   "fame": 387
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Chile ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Chile ?",
+    "Wie heißt die Amtssprache von Chile ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q298",
+   "fame": 384
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Israel ist *Hebräisch .",
+   "questions": [
+    "Was ist die Amtssprache von Israel ?",
+    "Wie heißt die Amtssprache von Israel ?"
+   ],
+   "answer": "Hebräisch",
+   "wikidata": "Q801",
+   "fame": 380
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache des Iran ist *Persisch .",
+   "questions": [
+    "Was ist die Amtssprache des Iran ?",
+    "Wie heißt die Amtssprache des Iran ?"
+   ],
+   "answer": "Persisch",
+   "wikidata": "Q794",
+   "fame": 378
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Griechenland ist *Griechisch .",
+   "questions": [
+    "Was ist die Amtssprache von Griechenland ?",
+    "Wie heißt die Amtssprache von Griechenland ?"
+   ],
+   "answer": "Griechisch",
+   "wikidata": "Q41",
+   "fame": 377
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Argentinien ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Argentinien ?",
+    "Wie heißt die Amtssprache von Argentinien ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q414",
+   "fame": 372
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Portugal ist *Portugiesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Portugal ?",
+    "Wie heißt die Amtssprache von Portugal ?"
+   ],
+   "answer": "Portugiesisch",
+   "wikidata": "Q45",
+   "fame": 372
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Vietnam ist *Vietnamesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Vietnam ?",
+    "Wie heißt die Amtssprache von Vietnam ?"
+   ],
+   "answer": "Vietnamesisch",
+   "wikidata": "Q881",
+   "fame": 371
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Schweden ist *Schwedisch .",
+   "questions": [
+    "Was ist die Amtssprache von Schweden ?",
+    "Wie heißt die Amtssprache von Schweden ?"
+   ],
+   "answer": "Schwedisch",
+   "wikidata": "Q34",
+   "fame": 369
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Kolumbien ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Kolumbien ?",
+    "Wie heißt die Amtssprache von Kolumbien ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q739",
+   "fame": 367
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Indonesien ist *Indonesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Indonesien ?",
+    "Wie heißt die Amtssprache von Indonesien ?"
+   ],
+   "answer": "Indonesisch",
+   "wikidata": "Q252",
+   "fame": 366
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Aserbaidschan ist *Aserbaidschanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Aserbaidschan ?",
+    "Wie heißt die Amtssprache von Aserbaidschan ?"
+   ],
+   "answer": "Aserbaidschanisch",
+   "wikidata": "Q227",
+   "fame": 364
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Bulgarien ist *Bulgarisch .",
+   "questions": [
+    "Was ist die Amtssprache von Bulgarien ?",
+    "Wie heißt die Amtssprache von Bulgarien ?"
+   ],
+   "answer": "Bulgarisch",
+   "wikidata": "Q219",
+   "fame": 361
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Kroatien ist *Kroatisch .",
+   "questions": [
+    "Was ist die Amtssprache von Kroatien ?",
+    "Wie heißt die Amtssprache von Kroatien ?"
+   ],
+   "answer": "Kroatisch",
+   "wikidata": "Q224",
+   "fame": 358
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Ungarn ist *Ungarisch .",
+   "questions": [
+    "Was ist die Amtssprache von Ungarn ?",
+    "Wie heißt die Amtssprache von Ungarn ?"
+   ],
+   "answer": "Ungarisch",
+   "wikidata": "Q28",
+   "fame": 358
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Armenien ist *Armenisch .",
+   "questions": [
+    "Was ist die Amtssprache von Armenien ?",
+    "Wie heißt die Amtssprache von Armenien ?"
+   ],
+   "answer": "Armenisch",
+   "wikidata": "Q399",
+   "fame": 358
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Island ist *Isländisch .",
+   "questions": [
+    "Was ist die Amtssprache von Island ?",
+    "Wie heißt die Amtssprache von Island ?"
+   ],
+   "answer": "Isländisch",
+   "wikidata": "Q189",
+   "fame": 356
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Thailand ist *Thailändisch .",
+   "questions": [
+    "Was ist die Amtssprache von Thailand ?",
+    "Wie heißt die Amtssprache von Thailand ?"
+   ],
+   "answer": "Thailändisch",
+   "wikidata": "Q869",
+   "fame": 356
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Tschechien ist *Tschechisch .",
+   "questions": [
+    "Was ist die Amtssprache von Tschechien ?",
+    "Wie heißt die Amtssprache von Tschechien ?"
+   ],
+   "answer": "Tschechisch",
+   "wikidata": "Q213",
+   "fame": 355
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Estland ist *Estnisch .",
+   "questions": [
+    "Was ist die Amtssprache von Estland ?",
+    "Wie heißt die Amtssprache von Estland ?"
+   ],
+   "answer": "Estnisch",
+   "wikidata": "Q191",
+   "fame": 353
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Litauen ist *Litauisch .",
+   "questions": [
+    "Was ist die Amtssprache von Litauen ?",
+    "Wie heißt die Amtssprache von Litauen ?"
+   ],
+   "answer": "Litauisch",
+   "wikidata": "Q37",
+   "fame": 352
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Saudi-Arabien ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Saudi-Arabien ?",
+    "Wie heißt die Amtssprache von Saudi-Arabien ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q851",
+   "fame": 352
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Georgien ist *Georgisch .",
+   "questions": [
+    "Was ist die Amtssprache von Georgien ?",
+    "Wie heißt die Amtssprache von Georgien ?"
+   ],
+   "answer": "Georgisch",
+   "wikidata": "Q230",
+   "fame": 351
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Serbien ist *Serbisch .",
+   "questions": [
+    "Was ist die Amtssprache von Serbien ?",
+    "Wie heißt die Amtssprache von Serbien ?"
+   ],
+   "answer": "Serbisch",
+   "wikidata": "Q403",
+   "fame": 351
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Nigeria ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Nigeria ?",
+    "Wie heißt die Amtssprache von Nigeria ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q1033",
+   "fame": 350
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Äthiopien ist *Amharisch .",
+   "questions": [
+    "Was ist die Amtssprache von Äthiopien ?",
+    "Wie heißt die Amtssprache von Äthiopien ?"
+   ],
+   "answer": "Amharisch",
+   "wikidata": "Q115",
+   "fame": 349
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Bangladesch ist *Bengalisch .",
+   "questions": [
+    "Was ist die Amtssprache von Bangladesch ?",
+    "Wie heißt die Amtssprache von Bangladesch ?"
+   ],
+   "answer": "Bengalisch",
+   "wikidata": "Q902",
+   "fame": 349
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Rumänien ist *Rumänisch .",
+   "questions": [
+    "Was ist die Amtssprache von Rumänien ?",
+    "Wie heißt die Amtssprache von Rumänien ?"
+   ],
+   "answer": "Rumänisch",
+   "wikidata": "Q218",
+   "fame": 348
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Malaysia ist *Malaiisch .",
+   "questions": [
+    "Was ist die Amtssprache von Malaysia ?",
+    "Wie heißt die Amtssprache von Malaysia ?"
+   ],
+   "answer": "Malaiisch",
+   "wikidata": "Q833",
+   "fame": 343
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Slowakei ist *Slowakisch .",
+   "questions": [
+    "Was ist die Amtssprache der Slowakei ?",
+    "Wie heißt die Amtssprache der Slowakei ?"
+   ],
+   "answer": "Slowakisch",
+   "wikidata": "Q214",
+   "fame": 341
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Syrien ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Syrien ?",
+    "Wie heißt die Amtssprache von Syrien ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q858",
+   "fame": 339
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Lettland ist *Lettisch .",
+   "questions": [
+    "Was ist die Amtssprache von Lettland ?",
+    "Wie heißt die Amtssprache von Lettland ?"
+   ],
+   "answer": "Lettisch",
+   "wikidata": "Q211",
+   "fame": 335
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Libyen ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Libyen ?",
+    "Wie heißt die Amtssprache von Libyen ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q1016",
+   "fame": 334
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Andorra ist *Katalanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Andorra ?",
+    "Wie heißt die Amtssprache von Andorra ?"
+   ],
+   "answer": "Katalanisch",
+   "wikidata": "Q228",
+   "fame": 333
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Kambodscha ist *Khmer .",
+   "questions": [
+    "Was ist die Amtssprache von Kambodscha ?",
+    "Wie heißt die Amtssprache von Kambodscha ?"
+   ],
+   "answer": "Khmer",
+   "wikidata": "Q424",
+   "fame": 333
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Slowenien ist *Slowenisch .",
+   "questions": [
+    "Was ist die Amtssprache von Slowenien ?",
+    "Wie heißt die Amtssprache von Slowenien ?"
+   ],
+   "answer": "Slowenisch",
+   "wikidata": "Q215",
+   "fame": 331
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Moldau ist *Rumänisch .",
+   "questions": [
+    "Was ist die Amtssprache von Moldau ?",
+    "Wie heißt die Amtssprache von Moldau ?"
+   ],
+   "answer": "Rumänisch",
+   "wikidata": "Q217",
+   "fame": 331
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache des Libanon ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache des Libanon ?",
+    "Wie heißt die Amtssprache des Libanon ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q822",
+   "fame": 330
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Tunesien ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Tunesien ?",
+    "Wie heißt die Amtssprache von Tunesien ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q948",
+   "fame": 330
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Ghana ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Ghana ?",
+    "Wie heißt die Amtssprache von Ghana ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q117",
+   "fame": 326
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Angola ist *Portugiesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Angola ?",
+    "Wie heißt die Amtssprache von Angola ?"
+   ],
+   "answer": "Portugiesisch",
+   "wikidata": "Q916",
+   "fame": 326
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Nepal ist *Nepali .",
+   "questions": [
+    "Was ist die Amtssprache von Nepal ?",
+    "Wie heißt die Amtssprache von Nepal ?"
+   ],
+   "answer": "Nepali",
+   "wikidata": "Q837",
+   "fame": 325
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Montenegro ist *Montenegrinisch .",
+   "questions": [
+    "Was ist die Amtssprache von Montenegro ?",
+    "Wie heißt die Amtssprache von Montenegro ?"
+   ],
+   "answer": "Montenegrinisch",
+   "wikidata": "Q236",
+   "fame": 323
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Mongolei ist *Mongolisch .",
+   "questions": [
+    "Was ist die Amtssprache der Mongolei ?",
+    "Wie heißt die Amtssprache der Mongolei ?"
+   ],
+   "answer": "Mongolisch",
+   "wikidata": "Q711",
+   "fame": 323
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Kirgisistan ist *Kirgisisch .",
+   "questions": [
+    "Was ist die Amtssprache von Kirgisistan ?",
+    "Wie heißt die Amtssprache von Kirgisistan ?"
+   ],
+   "answer": "Kirgisisch",
+   "wikidata": "Q813",
+   "fame": 322
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Monaco ist *Französisch .",
+   "questions": [
+    "Was ist die Amtssprache von Monaco ?",
+    "Wie heißt die Amtssprache von Monaco ?"
+   ],
+   "answer": "Französisch",
+   "wikidata": "Q235",
+   "fame": 321
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache des Jemen ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache des Jemen ?",
+    "Wie heißt die Amtssprache des Jemen ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q805",
+   "fame": 319
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Laos ist *Laotisch .",
+   "questions": [
+    "Was ist die Amtssprache von Laos ?",
+    "Wie heißt die Amtssprache von Laos ?"
+   ],
+   "answer": "Laotisch",
+   "wikidata": "Q819",
+   "fame": 319
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Myanmar ist *Birmanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Myanmar ?",
+    "Wie heißt die Amtssprache von Myanmar ?"
+   ],
+   "answer": "Birmanisch",
+   "wikidata": "Q836",
+   "fame": 319
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Namibia ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Namibia ?",
+    "Wie heißt die Amtssprache von Namibia ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q1030",
+   "fame": 318
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Jordanien ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Jordanien ?",
+    "Wie heißt die Amtssprache von Jordanien ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q810",
+   "fame": 316
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Liechtenstein ist *Deutsch .",
+   "questions": [
+    "Was ist die Amtssprache von Liechtenstein ?",
+    "Wie heißt die Amtssprache von Liechtenstein ?"
+   ],
+   "answer": "Deutsch",
+   "wikidata": "Q347",
+   "fame": 315
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Botswana ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Botswana ?",
+    "Wie heißt die Amtssprache von Botswana ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q963",
+   "fame": 315
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Elfenbeinküste ist *Französisch .",
+   "questions": [
+    "Was ist die Amtssprache der Elfenbeinküste ?",
+    "Wie heißt die Amtssprache der Elfenbeinküste ?"
+   ],
+   "answer": "Französisch",
+   "wikidata": "Q1008",
+   "fame": 314
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von San Marino ist *Italienisch .",
+   "questions": [
+    "Was ist die Amtssprache von San Marino ?",
+    "Wie heißt die Amtssprache von San Marino ?"
+   ],
+   "answer": "Italienisch",
+   "wikidata": "Q238",
+   "fame": 313
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Kuba ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Kuba ?",
+    "Wie heißt die Amtssprache von Kuba ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q241",
+   "fame": 312
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Sambia ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Sambia ?",
+    "Wie heißt die Amtssprache von Sambia ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q953",
+   "fame": 310
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Tadschikistan ist *Tadschikisch .",
+   "questions": [
+    "Was ist die Amtssprache von Tadschikistan ?",
+    "Wie heißt die Amtssprache von Tadschikistan ?"
+   ],
+   "answer": "Tadschikisch",
+   "wikidata": "Q863",
+   "fame": 308
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Benin ist *Französisch .",
+   "questions": [
+    "Was ist die Amtssprache von Benin ?",
+    "Wie heißt die Amtssprache von Benin ?"
+   ],
+   "answer": "Französisch",
+   "wikidata": "Q962",
+   "fame": 308
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Bahrain ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Bahrain ?",
+    "Wie heißt die Amtssprache von Bahrain ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q398",
+   "fame": 307
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Kuwait ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Kuwait ?",
+    "Wie heißt die Amtssprache von Kuwait ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q817",
+   "fame": 306
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Bhutan ist *Dzongkha .",
+   "questions": [
+    "Was ist die Amtssprache von Bhutan ?",
+    "Wie heißt die Amtssprache von Bhutan ?"
+   ],
+   "answer": "Dzongkha",
+   "wikidata": "Q917",
+   "fame": 306
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Panama ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Panama ?",
+    "Wie heißt die Amtssprache von Panama ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q804",
+   "fame": 305
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Mosambik ist *Portugiesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Mosambik ?",
+    "Wie heißt die Amtssprache von Mosambik ?"
+   ],
+   "answer": "Portugiesisch",
+   "wikidata": "Q1029",
+   "fame": 304
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Costa Rica ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Costa Rica ?",
+    "Wie heißt die Amtssprache von Costa Rica ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q800",
+   "fame": 303
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Guinea-Bissau ist *Portugiesisch .",
+   "questions": [
+    "Was ist die Amtssprache von Guinea-Bissau ?",
+    "Wie heißt die Amtssprache von Guinea-Bissau ?"
+   ],
+   "answer": "Portugiesisch",
+   "wikidata": "Q1007",
+   "fame": 302
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Niger ist *Hausa .",
+   "questions": [
+    "Was ist die Amtssprache von Niger ?",
+    "Wie heißt die Amtssprache von Niger ?"
+   ],
+   "answer": "Hausa",
+   "wikidata": "Q1032",
+   "fame": 302
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Togo ist *Französisch .",
+   "questions": [
+    "Was ist die Amtssprache von Togo ?",
+    "Wie heißt die Amtssprache von Togo ?"
+   ],
+   "answer": "Französisch",
+   "wikidata": "Q945",
+   "fame": 302
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Gambia ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Gambia ?",
+    "Wie heißt die Amtssprache von Gambia ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q1005",
+   "fame": 301
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Honduras ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Honduras ?",
+    "Wie heißt die Amtssprache von Honduras ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q783",
+   "fame": 301
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Turkmenistan ist *Turkmenisch .",
+   "questions": [
+    "Was ist die Amtssprache von Turkmenistan ?",
+    "Wie heißt die Amtssprache von Turkmenistan ?"
+   ],
+   "answer": "Turkmenisch",
+   "wikidata": "Q874",
+   "fame": 299
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Oman ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Oman ?",
+    "Wie heißt die Amtssprache von Oman ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q842",
+   "fame": 298
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Gabun ist *Französisch .",
+   "questions": [
+    "Was ist die Amtssprache von Gabun ?",
+    "Wie heißt die Amtssprache von Gabun ?"
+   ],
+   "answer": "Französisch",
+   "wikidata": "Q1000",
+   "fame": 296
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Liberia ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Liberia ?",
+    "Wie heißt die Amtssprache von Liberia ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q1014",
+   "fame": 293
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Katar ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Katar ?",
+    "Wie heißt die Amtssprache von Katar ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q846",
+   "fame": 291
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Malediven ist *Dhivehi .",
+   "questions": [
+    "Was ist die Amtssprache der Malediven ?",
+    "Wie heißt die Amtssprache der Malediven ?"
+   ],
+   "answer": "Dhivehi",
+   "wikidata": "Q826",
+   "fame": 290
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Suriname ist *Niederländisch .",
+   "questions": [
+    "Was ist die Amtssprache von Suriname ?",
+    "Wie heißt die Amtssprache von Suriname ?"
+   ],
+   "answer": "Niederländisch",
+   "wikidata": "Q730",
+   "fame": 289
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von El Salvador ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von El Salvador ?",
+    "Wie heißt die Amtssprache von El Salvador ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q792",
+   "fame": 289
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Guyana ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Guyana ?",
+    "Wie heißt die Amtssprache von Guyana ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q734",
+   "fame": 287
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Nicaragua ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Nicaragua ?",
+    "Wie heißt die Amtssprache von Nicaragua ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q811",
+   "fame": 284
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache des Südsudan ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache des Südsudan ?",
+    "Wie heißt die Amtssprache des Südsudan ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q958",
+   "fame": 284
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Guatemala ist *Spanisch .",
+   "questions": [
+    "Was ist die Amtssprache von Guatemala ?",
+    "Wie heißt die Amtssprache von Guatemala ?"
+   ],
+   "answer": "Spanisch",
+   "wikidata": "Q774",
+   "fame": 283
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Belize ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Belize ?",
+    "Wie heißt die Amtssprache von Belize ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q242",
+   "fame": 282
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Bahamas ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache der Bahamas ?",
+    "Wie heißt die Amtssprache der Bahamas ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q778",
+   "fame": 281
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Barbados ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Barbados ?",
+    "Wie heißt die Amtssprache von Barbados ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q244",
+   "fame": 279
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von São Tomé und Príncipe ist *Portugiesisch .",
+   "questions": [
+    "Was ist die Amtssprache von São Tomé und Príncipe ?",
+    "Wie heißt die Amtssprache von São Tomé und Príncipe ?"
+   ],
+   "answer": "Portugiesisch",
+   "wikidata": "Q1039",
+   "fame": 275
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Dominica ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Dominica ?",
+    "Wie heißt die Amtssprache von Dominica ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q784",
+   "fame": 268
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Trinidad und Tobago ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Trinidad und Tobago ?",
+    "Wie heißt die Amtssprache von Trinidad und Tobago ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q754",
+   "fame": 252
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Salomonen ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache der Salomonen ?",
+    "Wie heißt die Amtssprache der Salomonen ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q685",
+   "fame": 245
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Palästina ist *Arabisch .",
+   "questions": [
+    "Was ist die Amtssprache von Palästina ?",
+    "Wie heißt die Amtssprache von Palästina ?"
+   ],
+   "answer": "Arabisch",
+   "wikidata": "Q219060",
+   "fame": 227
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache von Föderierte Staaten von Mikronesien ist *Englisch .",
+   "questions": [
+    "Was ist die Amtssprache von Föderierte Staaten von Mikronesien ?",
+    "Wie heißt die Amtssprache von Föderierte Staaten von Mikronesien ?"
+   ],
+   "answer": "Englisch",
+   "wikidata": "Q702",
+   "fame": 225
+  },
+  {
+   "topic": "language",
+   "sentence": "Die Amtssprache der Niederlande ist *Niederländisch .",
+   "questions": [
+    "Was ist die Amtssprache der Niederlande ?",
+    "Wie heißt die Amtssprache der Niederlande ?"
+   ],
+   "answer": "Niederländisch",
+   "wikidata": "Q29999",
+   "fame": 107
+  }
+ ]
+}

@@ -1,0 +1,2558 @@
+{
+ "title": "Chemie",
+ "source": "Wikidata (CC0)",
+ "facts": [
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Gold ist *Au .",
+   "questions": [
+    "Was ist das chemische Symbol für Gold ?",
+    "Welches chemische Symbol hat Gold ?"
+   ],
+   "answer": "Au",
+   "wikidata": "Q897",
+   "fame": 277
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Eisen ist *Fe .",
+   "questions": [
+    "Was ist das chemische Symbol für Eisen ?",
+    "Welches chemische Symbol hat Eisen ?"
+   ],
+   "answer": "Fe",
+   "wikidata": "Q677",
+   "fame": 255
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Silber ist *Ag .",
+   "questions": [
+    "Was ist das chemische Symbol für Silber ?",
+    "Welches chemische Symbol hat Silber ?"
+   ],
+   "answer": "Ag",
+   "wikidata": "Q1090",
+   "fame": 239
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Wasserstoff ist *H .",
+   "questions": [
+    "Was ist das chemische Symbol für Wasserstoff ?",
+    "Welches chemische Symbol hat Wasserstoff ?"
+   ],
+   "answer": "H",
+   "wikidata": "Q556",
+   "fame": 238
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Sauerstoff ist *O .",
+   "questions": [
+    "Was ist das chemische Symbol für Sauerstoff ?",
+    "Welches chemische Symbol hat Sauerstoff ?"
+   ],
+   "answer": "O",
+   "wikidata": "Q629",
+   "fame": 236
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Kupfer ist *Cu .",
+   "questions": [
+    "Was ist das chemische Symbol für Kupfer ?",
+    "Welches chemische Symbol hat Kupfer ?"
+   ],
+   "answer": "Cu",
+   "wikidata": "Q753",
+   "fame": 232
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Kohlenstoff ist *C .",
+   "questions": [
+    "Was ist das chemische Symbol für Kohlenstoff ?",
+    "Welches chemische Symbol hat Kohlenstoff ?"
+   ],
+   "answer": "C",
+   "wikidata": "Q623",
+   "fame": 220
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Aluminium ist *Al .",
+   "questions": [
+    "Was ist das chemische Symbol für Aluminium ?",
+    "Welches chemische Symbol hat Aluminium ?"
+   ],
+   "answer": "Al",
+   "wikidata": "Q663",
+   "fame": 211
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Helium ist *He .",
+   "questions": [
+    "Was ist das chemische Symbol für Helium ?",
+    "Welches chemische Symbol hat Helium ?"
+   ],
+   "answer": "He",
+   "wikidata": "Q560",
+   "fame": 209
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Stickstoff ist *N .",
+   "questions": [
+    "Was ist das chemische Symbol für Stickstoff ?",
+    "Welches chemische Symbol hat Stickstoff ?"
+   ],
+   "answer": "N",
+   "wikidata": "Q627",
+   "fame": 207
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Schwefel ist *S .",
+   "questions": [
+    "Was ist das chemische Symbol für Schwefel ?",
+    "Welches chemische Symbol hat Schwefel ?"
+   ],
+   "answer": "S",
+   "wikidata": "Q682",
+   "fame": 199
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Lithium ist *Li .",
+   "questions": [
+    "Was ist das chemische Symbol für Lithium ?",
+    "Welches chemische Symbol hat Lithium ?"
+   ],
+   "answer": "Li",
+   "wikidata": "Q568",
+   "fame": 196
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Blei ist *Pb .",
+   "questions": [
+    "Was ist das chemische Symbol für Blei ?",
+    "Welches chemische Symbol hat Blei ?"
+   ],
+   "answer": "Pb",
+   "wikidata": "Q708",
+   "fame": 194
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Zinn ist *Sn .",
+   "questions": [
+    "Was ist das chemische Symbol für Zinn ?",
+    "Welches chemische Symbol hat Zinn ?"
+   ],
+   "answer": "Sn",
+   "wikidata": "Q1096",
+   "fame": 193
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Natrium ist *Na .",
+   "questions": [
+    "Was ist das chemische Symbol für Natrium ?",
+    "Welches chemische Symbol hat Natrium ?"
+   ],
+   "answer": "Na",
+   "wikidata": "Q658",
+   "fame": 188
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Quecksilber ist *Hg .",
+   "questions": [
+    "Was ist das chemische Symbol für Quecksilber ?",
+    "Welches chemische Symbol hat Quecksilber ?"
+   ],
+   "answer": "Hg",
+   "wikidata": "Q925",
+   "fame": 187
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Beryllium ist *Be .",
+   "questions": [
+    "Was ist das chemische Symbol für Beryllium ?",
+    "Welches chemische Symbol hat Beryllium ?"
+   ],
+   "answer": "Be",
+   "wikidata": "Q569",
+   "fame": 184
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Calcium ist *Ca .",
+   "questions": [
+    "Was ist das chemische Symbol für Calcium ?",
+    "Welches chemische Symbol hat Calcium ?"
+   ],
+   "answer": "Ca",
+   "wikidata": "Q706",
+   "fame": 184
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Neon ist *Ne .",
+   "questions": [
+    "Was ist das chemische Symbol für Neon ?",
+    "Welches chemische Symbol hat Neon ?"
+   ],
+   "answer": "Ne",
+   "wikidata": "Q654",
+   "fame": 182
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Zink ist *Zn .",
+   "questions": [
+    "Was ist das chemische Symbol für Zink ?",
+    "Welches chemische Symbol hat Zink ?"
+   ],
+   "answer": "Zn",
+   "wikidata": "Q758",
+   "fame": 182
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Magnesium ist *Mg .",
+   "questions": [
+    "Was ist das chemische Symbol für Magnesium ?",
+    "Welches chemische Symbol hat Magnesium ?"
+   ],
+   "answer": "Mg",
+   "wikidata": "Q660",
+   "fame": 179
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Silicium ist *Si .",
+   "questions": [
+    "Was ist das chemische Symbol für Silicium ?",
+    "Welches chemische Symbol hat Silicium ?"
+   ],
+   "answer": "Si",
+   "wikidata": "Q670",
+   "fame": 179
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Uran ist *U .",
+   "questions": [
+    "Was ist das chemische Symbol für Uran ?",
+    "Welches chemische Symbol hat Uran ?"
+   ],
+   "answer": "U",
+   "wikidata": "Q1098",
+   "fame": 178
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Kalium ist *K .",
+   "questions": [
+    "Was ist das chemische Symbol für Kalium ?",
+    "Welches chemische Symbol hat Kalium ?"
+   ],
+   "answer": "K",
+   "wikidata": "Q703",
+   "fame": 178
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Fluor ist *F .",
+   "questions": [
+    "Was ist das chemische Symbol für Fluor ?",
+    "Welches chemische Symbol hat Fluor ?"
+   ],
+   "answer": "F",
+   "wikidata": "Q650",
+   "fame": 177
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Phosphor ist *P .",
+   "questions": [
+    "Was ist das chemische Symbol für Phosphor ?",
+    "Welches chemische Symbol hat Phosphor ?"
+   ],
+   "answer": "P",
+   "wikidata": "Q674",
+   "fame": 177
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Chlor ist *Cl .",
+   "questions": [
+    "Was ist das chemische Symbol für Chlor ?",
+    "Welches chemische Symbol hat Chlor ?"
+   ],
+   "answer": "Cl",
+   "wikidata": "Q688",
+   "fame": 176
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Bor ist *B .",
+   "questions": [
+    "Was ist das chemische Symbol für Bor ?",
+    "Welches chemische Symbol hat Bor ?"
+   ],
+   "answer": "B",
+   "wikidata": "Q618",
+   "fame": 174
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Argon ist *Ar .",
+   "questions": [
+    "Was ist das chemische Symbol für Argon ?",
+    "Welches chemische Symbol hat Argon ?"
+   ],
+   "answer": "Ar",
+   "wikidata": "Q696",
+   "fame": 169
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Titan ist *Ti .",
+   "questions": [
+    "Was ist das chemische Symbol für Titan ?",
+    "Welches chemische Symbol hat Titan ?"
+   ],
+   "answer": "Ti",
+   "wikidata": "Q716",
+   "fame": 168
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Iod ist *I .",
+   "questions": [
+    "Was ist das chemische Symbol für Iod ?",
+    "Welches chemische Symbol hat Iod ?"
+   ],
+   "answer": "I",
+   "wikidata": "Q1103",
+   "fame": 165
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Chrom ist *Cr .",
+   "questions": [
+    "Was ist das chemische Symbol für Chrom ?",
+    "Welches chemische Symbol hat Chrom ?"
+   ],
+   "answer": "Cr",
+   "wikidata": "Q725",
+   "fame": 165
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Cobalt ist *Co .",
+   "questions": [
+    "Was ist das chemische Symbol für Cobalt ?",
+    "Welches chemische Symbol hat Cobalt ?"
+   ],
+   "answer": "Co",
+   "wikidata": "Q740",
+   "fame": 164
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Arsen ist *As .",
+   "questions": [
+    "Was ist das chemische Symbol für Arsen ?",
+    "Welches chemische Symbol hat Arsen ?"
+   ],
+   "answer": "As",
+   "wikidata": "Q871",
+   "fame": 164
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Mangan ist *Mn .",
+   "questions": [
+    "Was ist das chemische Symbol für Mangan ?",
+    "Welches chemische Symbol hat Mangan ?"
+   ],
+   "answer": "Mn",
+   "wikidata": "Q731",
+   "fame": 163
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Nickel ist *Ni .",
+   "questions": [
+    "Was ist das chemische Symbol für Nickel ?",
+    "Welches chemische Symbol hat Nickel ?"
+   ],
+   "answer": "Ni",
+   "wikidata": "Q744",
+   "fame": 162
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Platin ist *Pt .",
+   "questions": [
+    "Was ist das chemische Symbol für Platin ?",
+    "Welches chemische Symbol hat Platin ?"
+   ],
+   "answer": "Pt",
+   "wikidata": "Q880",
+   "fame": 162
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Krypton ist *Kr .",
+   "questions": [
+    "Was ist das chemische Symbol für Krypton ?",
+    "Welches chemische Symbol hat Krypton ?"
+   ],
+   "answer": "Kr",
+   "wikidata": "Q888",
+   "fame": 160
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Vanadium ist *V .",
+   "questions": [
+    "Was ist das chemische Symbol für Vanadium ?",
+    "Welches chemische Symbol hat Vanadium ?"
+   ],
+   "answer": "V",
+   "wikidata": "Q722",
+   "fame": 159
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Gallium ist *Ga .",
+   "questions": [
+    "Was ist das chemische Symbol für Gallium ?",
+    "Welches chemische Symbol hat Gallium ?"
+   ],
+   "answer": "Ga",
+   "wikidata": "Q861",
+   "fame": 159
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Barium ist *Ba .",
+   "questions": [
+    "Was ist das chemische Symbol für Barium ?",
+    "Welches chemische Symbol hat Barium ?"
+   ],
+   "answer": "Ba",
+   "wikidata": "Q1112",
+   "fame": 158
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Radium ist *Ra .",
+   "questions": [
+    "Was ist das chemische Symbol für Radium ?",
+    "Welches chemische Symbol hat Radium ?"
+   ],
+   "answer": "Ra",
+   "wikidata": "Q1128",
+   "fame": 158
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Francium ist *Fr .",
+   "questions": [
+    "Was ist das chemische Symbol für Francium ?",
+    "Welches chemische Symbol hat Francium ?"
+   ],
+   "answer": "Fr",
+   "wikidata": "Q671",
+   "fame": 157
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Brom ist *Br .",
+   "questions": [
+    "Was ist das chemische Symbol für Brom ?",
+    "Welches chemische Symbol hat Brom ?"
+   ],
+   "answer": "Br",
+   "wikidata": "Q879",
+   "fame": 157
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Radon ist *Rn .",
+   "questions": [
+    "Was ist das chemische Symbol für Radon ?",
+    "Welches chemische Symbol hat Radon ?"
+   ],
+   "answer": "Rn",
+   "wikidata": "Q1133",
+   "fame": 156
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Selen ist *Se .",
+   "questions": [
+    "Was ist das chemische Symbol für Selen ?",
+    "Welches chemische Symbol hat Selen ?"
+   ],
+   "answer": "Se",
+   "wikidata": "Q876",
+   "fame": 156
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Cadmium ist *Cd .",
+   "questions": [
+    "Was ist das chemische Symbol für Cadmium ?",
+    "Welches chemische Symbol hat Cadmium ?"
+   ],
+   "answer": "Cd",
+   "wikidata": "Q1091",
+   "fame": 154
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Scandium ist *Sc .",
+   "questions": [
+    "Was ist das chemische Symbol für Scandium ?",
+    "Welches chemische Symbol hat Scandium ?"
+   ],
+   "answer": "Sc",
+   "wikidata": "Q713",
+   "fame": 154
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Strontium ist *Sr .",
+   "questions": [
+    "Was ist das chemische Symbol für Strontium ?",
+    "Welches chemische Symbol hat Strontium ?"
+   ],
+   "answer": "Sr",
+   "wikidata": "Q938",
+   "fame": 154
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Antimon ist *Sb .",
+   "questions": [
+    "Was ist das chemische Symbol für Antimon ?",
+    "Welches chemische Symbol hat Antimon ?"
+   ],
+   "answer": "Sb",
+   "wikidata": "Q1099",
+   "fame": 153
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Xenon ist *Xe .",
+   "questions": [
+    "Was ist das chemische Symbol für Xenon ?",
+    "Welches chemische Symbol hat Xenon ?"
+   ],
+   "answer": "Xe",
+   "wikidata": "Q1106",
+   "fame": 153
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Caesium ist *Cs .",
+   "questions": [
+    "Was ist das chemische Symbol für Caesium ?",
+    "Welches chemische Symbol hat Caesium ?"
+   ],
+   "answer": "Cs",
+   "wikidata": "Q1108",
+   "fame": 153
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Germanium ist *Ge .",
+   "questions": [
+    "Was ist das chemische Symbol für Germanium ?",
+    "Welches chemische Symbol hat Germanium ?"
+   ],
+   "answer": "Ge",
+   "wikidata": "Q867",
+   "fame": 153
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Rubidium ist *Rb .",
+   "questions": [
+    "Was ist das chemische Symbol für Rubidium ?",
+    "Welches chemische Symbol hat Rubidium ?"
+   ],
+   "answer": "Rb",
+   "wikidata": "Q895",
+   "fame": 153
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Bismut ist *Bi .",
+   "questions": [
+    "Was ist das chemische Symbol für Bismut ?",
+    "Welches chemische Symbol hat Bismut ?"
+   ],
+   "answer": "Bi",
+   "wikidata": "Q942",
+   "fame": 152
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Plutonium ist *Pu .",
+   "questions": [
+    "Was ist das chemische Symbol für Plutonium ?",
+    "Welches chemische Symbol hat Plutonium ?"
+   ],
+   "answer": "Pu",
+   "wikidata": "Q1102",
+   "fame": 151
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Wolfram ist *W .",
+   "questions": [
+    "Was ist das chemische Symbol für Wolfram ?",
+    "Welches chemische Symbol hat Wolfram ?"
+   ],
+   "answer": "W",
+   "wikidata": "Q743",
+   "fame": 151
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Niob ist *Nb .",
+   "questions": [
+    "Was ist das chemische Symbol für Niob ?",
+    "Welches chemische Symbol hat Niob ?"
+   ],
+   "answer": "Nb",
+   "wikidata": "Q1046",
+   "fame": 150
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Iridium ist *Ir .",
+   "questions": [
+    "Was ist das chemische Symbol für Iridium ?",
+    "Welches chemische Symbol hat Iridium ?"
+   ],
+   "answer": "Ir",
+   "wikidata": "Q877",
+   "fame": 150
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Polonium ist *Po .",
+   "questions": [
+    "Was ist das chemische Symbol für Polonium ?",
+    "Welches chemische Symbol hat Polonium ?"
+   ],
+   "answer": "Po",
+   "wikidata": "Q979",
+   "fame": 150
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Palladium ist *Pd .",
+   "questions": [
+    "Was ist das chemische Symbol für Palladium ?",
+    "Welches chemische Symbol hat Palladium ?"
+   ],
+   "answer": "Pd",
+   "wikidata": "Q1089",
+   "fame": 149
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Molybdän ist *Mo .",
+   "questions": [
+    "Was ist das chemische Symbol für Molybdän ?",
+    "Welches chemische Symbol hat Molybdän ?"
+   ],
+   "answer": "Mo",
+   "wikidata": "Q1053",
+   "fame": 148
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Osmium ist *Os .",
+   "questions": [
+    "Was ist das chemische Symbol für Osmium ?",
+    "Welches chemische Symbol hat Osmium ?"
+   ],
+   "answer": "Os",
+   "wikidata": "Q751",
+   "fame": 148
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Tellur ist *Te .",
+   "questions": [
+    "Was ist das chemische Symbol für Tellur ?",
+    "Welches chemische Symbol hat Tellur ?"
+   ],
+   "answer": "Te",
+   "wikidata": "Q1100",
+   "fame": 147
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Hafnium ist *Hf .",
+   "questions": [
+    "Was ist das chemische Symbol für Hafnium ?",
+    "Welches chemische Symbol hat Hafnium ?"
+   ],
+   "answer": "Hf",
+   "wikidata": "Q1119",
+   "fame": 147
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Tantal ist *Ta .",
+   "questions": [
+    "Was ist das chemische Symbol für Tantal ?",
+    "Welches chemische Symbol hat Tantal ?"
+   ],
+   "answer": "Ta",
+   "wikidata": "Q1123",
+   "fame": 147
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Yttrium ist *Y .",
+   "questions": [
+    "Was ist das chemische Symbol für Yttrium ?",
+    "Welches chemische Symbol hat Yttrium ?"
+   ],
+   "answer": "Y",
+   "wikidata": "Q941",
+   "fame": 147
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Technetium ist *Tc .",
+   "questions": [
+    "Was ist das chemische Symbol für Technetium ?",
+    "Welches chemische Symbol hat Technetium ?"
+   ],
+   "answer": "Tc",
+   "wikidata": "Q1054",
+   "fame": 146
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Astat ist *At .",
+   "questions": [
+    "Was ist das chemische Symbol für Astat ?",
+    "Welches chemische Symbol hat Astat ?"
+   ],
+   "answer": "At",
+   "wikidata": "Q999",
+   "fame": 146
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Zirconium ist *Zr .",
+   "questions": [
+    "Was ist das chemische Symbol für Zirconium ?",
+    "Welches chemische Symbol hat Zirconium ?"
+   ],
+   "answer": "Zr",
+   "wikidata": "Q1038",
+   "fame": 145
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Ruthenium ist *Ru .",
+   "questions": [
+    "Was ist das chemische Symbol für Ruthenium ?",
+    "Welches chemische Symbol hat Ruthenium ?"
+   ],
+   "answer": "Ru",
+   "wikidata": "Q1086",
+   "fame": 145
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Rhodium ist *Rh .",
+   "questions": [
+    "Was ist das chemische Symbol für Rhodium ?",
+    "Welches chemische Symbol hat Rhodium ?"
+   ],
+   "answer": "Rh",
+   "wikidata": "Q1087",
+   "fame": 145
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Thorium ist *Th .",
+   "questions": [
+    "Was ist das chemische Symbol für Thorium ?",
+    "Welches chemische Symbol hat Thorium ?"
+   ],
+   "answer": "Th",
+   "wikidata": "Q1115",
+   "fame": 145
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Neptunium ist *Np .",
+   "questions": [
+    "Was ist das chemische Symbol für Neptunium ?",
+    "Welches chemische Symbol hat Neptunium ?"
+   ],
+   "answer": "Np",
+   "wikidata": "Q1105",
+   "fame": 144
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Actinium ist *Ac .",
+   "questions": [
+    "Was ist das chemische Symbol für Actinium ?",
+    "Welches chemische Symbol hat Actinium ?"
+   ],
+   "answer": "Ac",
+   "wikidata": "Q1121",
+   "fame": 144
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Lanthan ist *La .",
+   "questions": [
+    "Was ist das chemische Symbol für Lanthan ?",
+    "Welches chemische Symbol hat Lanthan ?"
+   ],
+   "answer": "La",
+   "wikidata": "Q1801",
+   "fame": 143
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Rhenium ist *Re .",
+   "questions": [
+    "Was ist das chemische Symbol für Rhenium ?",
+    "Welches chemische Symbol hat Rhenium ?"
+   ],
+   "answer": "Re",
+   "wikidata": "Q737",
+   "fame": 143
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Thallium ist *Tl .",
+   "questions": [
+    "Was ist das chemische Symbol für Thallium ?",
+    "Welches chemische Symbol hat Thallium ?"
+   ],
+   "answer": "Tl",
+   "wikidata": "Q932",
+   "fame": 143
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Europium ist *Eu .",
+   "questions": [
+    "Was ist das chemische Symbol für Europium ?",
+    "Welches chemische Symbol hat Europium ?"
+   ],
+   "answer": "Eu",
+   "wikidata": "Q1396",
+   "fame": 142
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Rutherfordium ist *Rf .",
+   "questions": [
+    "Was ist das chemische Symbol für Rutherfordium ?",
+    "Welches chemische Symbol hat Rutherfordium ?"
+   ],
+   "answer": "Rf",
+   "wikidata": "Q1226",
+   "fame": 141
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Hassium ist *Hs .",
+   "questions": [
+    "Was ist das chemische Symbol für Hassium ?",
+    "Welches chemische Symbol hat Hassium ?"
+   ],
+   "answer": "Hs",
+   "wikidata": "Q1252",
+   "fame": 140
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Cer ist *Ce .",
+   "questions": [
+    "Was ist das chemische Symbol für Cer ?",
+    "Welches chemische Symbol hat Cer ?"
+   ],
+   "answer": "Ce",
+   "wikidata": "Q1385",
+   "fame": 140
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Seaborgium ist *Sg .",
+   "questions": [
+    "Was ist das chemische Symbol für Seaborgium ?",
+    "Welches chemische Symbol hat Seaborgium ?"
+   ],
+   "answer": "Sg",
+   "wikidata": "Q1234",
+   "fame": 139
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Samarium ist *Sm .",
+   "questions": [
+    "Was ist das chemische Symbol für Samarium ?",
+    "Welches chemische Symbol hat Samarium ?"
+   ],
+   "answer": "Sm",
+   "wikidata": "Q1819",
+   "fame": 139
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Dubnium ist *Db .",
+   "questions": [
+    "Was ist das chemische Symbol für Dubnium ?",
+    "Welches chemische Symbol hat Dubnium ?"
+   ],
+   "answer": "Db",
+   "wikidata": "Q1232",
+   "fame": 138
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Lutetium ist *Lu .",
+   "questions": [
+    "Was ist das chemische Symbol für Lutetium ?",
+    "Welches chemische Symbol hat Lutetium ?"
+   ],
+   "answer": "Lu",
+   "wikidata": "Q1857",
+   "fame": 138
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Californium ist *Cf .",
+   "questions": [
+    "Was ist das chemische Symbol für Californium ?",
+    "Welches chemische Symbol hat Californium ?"
+   ],
+   "answer": "Cf",
+   "wikidata": "Q1888",
+   "fame": 138
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Protactinium ist *Pa .",
+   "questions": [
+    "Was ist das chemische Symbol für Protactinium ?",
+    "Welches chemische Symbol hat Protactinium ?"
+   ],
+   "answer": "Pa",
+   "wikidata": "Q1109",
+   "fame": 137
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Bohrium ist *Bh .",
+   "questions": [
+    "Was ist das chemische Symbol für Bohrium ?",
+    "Welches chemische Symbol hat Bohrium ?"
+   ],
+   "answer": "Bh",
+   "wikidata": "Q1249",
+   "fame": 137
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Meitnerium ist *Mt .",
+   "questions": [
+    "Was ist das chemische Symbol für Meitnerium ?",
+    "Welches chemische Symbol hat Meitnerium ?"
+   ],
+   "answer": "Mt",
+   "wikidata": "Q1258",
+   "fame": 137
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Promethium ist *Pm .",
+   "questions": [
+    "Was ist das chemische Symbol für Promethium ?",
+    "Welches chemische Symbol hat Promethium ?"
+   ],
+   "answer": "Pm",
+   "wikidata": "Q1809",
+   "fame": 137
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Gadolinium ist *Gd .",
+   "questions": [
+    "Was ist das chemische Symbol für Gadolinium ?",
+    "Welches chemische Symbol hat Gadolinium ?"
+   ],
+   "answer": "Gd",
+   "wikidata": "Q1832",
+   "fame": 137
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Oganesson ist *Og .",
+   "questions": [
+    "Was ist das chemische Symbol für Oganesson ?",
+    "Welches chemische Symbol hat Oganesson ?"
+   ],
+   "answer": "Og",
+   "wikidata": "Q1307",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Praseodym ist *Pr .",
+   "questions": [
+    "Was ist das chemische Symbol für Praseodym ?",
+    "Welches chemische Symbol hat Praseodym ?"
+   ],
+   "answer": "Pr",
+   "wikidata": "Q1386",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Neodym ist *Nd .",
+   "questions": [
+    "Was ist das chemische Symbol für Neodym ?",
+    "Welches chemische Symbol hat Neodym ?"
+   ],
+   "answer": "Nd",
+   "wikidata": "Q1388",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Dysprosium ist *Dy .",
+   "questions": [
+    "Was ist das chemische Symbol für Dysprosium ?",
+    "Welches chemische Symbol hat Dysprosium ?"
+   ],
+   "answer": "Dy",
+   "wikidata": "Q1843",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Curium ist *Cm .",
+   "questions": [
+    "Was ist das chemische Symbol für Curium ?",
+    "Welches chemische Symbol hat Curium ?"
+   ],
+   "answer": "Cm",
+   "wikidata": "Q1876",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Fermium ist *Fm .",
+   "questions": [
+    "Was ist das chemische Symbol für Fermium ?",
+    "Welches chemische Symbol hat Fermium ?"
+   ],
+   "answer": "Fm",
+   "wikidata": "Q1896",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Nobelium ist *No .",
+   "questions": [
+    "Was ist das chemische Symbol für Nobelium ?",
+    "Welches chemische Symbol hat Nobelium ?"
+   ],
+   "answer": "No",
+   "wikidata": "Q1901",
+   "fame": 136
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Darmstadtium ist *Ds .",
+   "questions": [
+    "Was ist das chemische Symbol für Darmstadtium ?",
+    "Welches chemische Symbol hat Darmstadtium ?"
+   ],
+   "answer": "Ds",
+   "wikidata": "Q1266",
+   "fame": 135
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Terbium ist *Tb .",
+   "questions": [
+    "Was ist das chemische Symbol für Terbium ?",
+    "Welches chemische Symbol hat Terbium ?"
+   ],
+   "answer": "Tb",
+   "wikidata": "Q1838",
+   "fame": 135
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Berkelium ist *Bk .",
+   "questions": [
+    "Was ist das chemische Symbol für Berkelium ?",
+    "Welches chemische Symbol hat Berkelium ?"
+   ],
+   "answer": "Bk",
+   "wikidata": "Q1882",
+   "fame": 135
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Roentgenium ist *Rg .",
+   "questions": [
+    "Was ist das chemische Symbol für Roentgenium ?",
+    "Welches chemische Symbol hat Roentgenium ?"
+   ],
+   "answer": "Rg",
+   "wikidata": "Q1272",
+   "fame": 134
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Mendelevium ist *Md .",
+   "questions": [
+    "Was ist das chemische Symbol für Mendelevium ?",
+    "Welches chemische Symbol hat Mendelevium ?"
+   ],
+   "answer": "Md",
+   "wikidata": "Q1898",
+   "fame": 134
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Lawrencium ist *Lr .",
+   "questions": [
+    "Was ist das chemische Symbol für Lawrencium ?",
+    "Welches chemische Symbol hat Lawrencium ?"
+   ],
+   "answer": "Lr",
+   "wikidata": "Q1905",
+   "fame": 134
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Holmium ist *Ho .",
+   "questions": [
+    "Was ist das chemische Symbol für Holmium ?",
+    "Welches chemische Symbol hat Holmium ?"
+   ],
+   "answer": "Ho",
+   "wikidata": "Q1846",
+   "fame": 133
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Ytterbium ist *Yb .",
+   "questions": [
+    "Was ist das chemische Symbol für Ytterbium ?",
+    "Welches chemische Symbol hat Ytterbium ?"
+   ],
+   "answer": "Yb",
+   "wikidata": "Q1855",
+   "fame": 133
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Copernicium ist *Cn .",
+   "questions": [
+    "Was ist das chemische Symbol für Copernicium ?",
+    "Welches chemische Symbol hat Copernicium ?"
+   ],
+   "answer": "Cn",
+   "wikidata": "Q1278",
+   "fame": 132
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Nihonium ist *Nh .",
+   "questions": [
+    "Was ist das chemische Symbol für Nihonium ?",
+    "Welches chemische Symbol hat Nihonium ?"
+   ],
+   "answer": "Nh",
+   "wikidata": "Q1301",
+   "fame": 132
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Moscovium ist *Mc .",
+   "questions": [
+    "Was ist das chemische Symbol für Moscovium ?",
+    "Welches chemische Symbol hat Moscovium ?"
+   ],
+   "answer": "Mc",
+   "wikidata": "Q1303",
+   "fame": 131
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Thulium ist *Tm .",
+   "questions": [
+    "Was ist das chemische Symbol für Thulium ?",
+    "Welches chemische Symbol hat Thulium ?"
+   ],
+   "answer": "Tm",
+   "wikidata": "Q1853",
+   "fame": 130
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Livermorium ist *Lv .",
+   "questions": [
+    "Was ist das chemische Symbol für Livermorium ?",
+    "Welches chemische Symbol hat Livermorium ?"
+   ],
+   "answer": "Lv",
+   "wikidata": "Q1304",
+   "fame": 129
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Flerovium ist *Fl .",
+   "questions": [
+    "Was ist das chemische Symbol für Flerovium ?",
+    "Welches chemische Symbol hat Flerovium ?"
+   ],
+   "answer": "Fl",
+   "wikidata": "Q1302",
+   "fame": 128
+  },
+  {
+   "topic": "symbol",
+   "sentence": "Das chemische Symbol für Tenness ist *Ts .",
+   "questions": [
+    "Was ist das chemische Symbol für Tenness ?",
+    "Welches chemische Symbol hat Tenness ?"
+   ],
+   "answer": "Ts",
+   "wikidata": "Q1306",
+   "fame": 126
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Gold ist *79 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Gold ?",
+    "Welche Ordnungszahl hat Gold ?"
+   ],
+   "answer": "79",
+   "wikidata": "Q897",
+   "fame": 277
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Eisen ist *26 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Eisen ?",
+    "Welche Ordnungszahl hat Eisen ?"
+   ],
+   "answer": "26",
+   "wikidata": "Q677",
+   "fame": 255
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Silber ist *47 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Silber ?",
+    "Welche Ordnungszahl hat Silber ?"
+   ],
+   "answer": "47",
+   "wikidata": "Q1090",
+   "fame": 239
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Wasserstoff ist *1 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Wasserstoff ?",
+    "Welche Ordnungszahl hat Wasserstoff ?"
+   ],
+   "answer": "1",
+   "wikidata": "Q556",
+   "fame": 238
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Sauerstoff ist *8 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Sauerstoff ?",
+    "Welche Ordnungszahl hat Sauerstoff ?"
+   ],
+   "answer": "8",
+   "wikidata": "Q629",
+   "fame": 236
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Kupfer ist *29 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Kupfer ?",
+    "Welche Ordnungszahl hat Kupfer ?"
+   ],
+   "answer": "29",
+   "wikidata": "Q753",
+   "fame": 232
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Kohlenstoff ist *6 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Kohlenstoff ?",
+    "Welche Ordnungszahl hat Kohlenstoff ?"
+   ],
+   "answer": "6",
+   "wikidata": "Q623",
+   "fame": 220
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Aluminium ist *13 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Aluminium ?",
+    "Welche Ordnungszahl hat Aluminium ?"
+   ],
+   "answer": "13",
+   "wikidata": "Q663",
+   "fame": 211
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Helium ist *2 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Helium ?",
+    "Welche Ordnungszahl hat Helium ?"
+   ],
+   "answer": "2",
+   "wikidata": "Q560",
+   "fame": 209
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Stickstoff ist *7 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Stickstoff ?",
+    "Welche Ordnungszahl hat Stickstoff ?"
+   ],
+   "answer": "7",
+   "wikidata": "Q627",
+   "fame": 207
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Schwefel ist *16 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Schwefel ?",
+    "Welche Ordnungszahl hat Schwefel ?"
+   ],
+   "answer": "16",
+   "wikidata": "Q682",
+   "fame": 199
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Lithium ist *3 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Lithium ?",
+    "Welche Ordnungszahl hat Lithium ?"
+   ],
+   "answer": "3",
+   "wikidata": "Q568",
+   "fame": 196
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Blei ist *82 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Blei ?",
+    "Welche Ordnungszahl hat Blei ?"
+   ],
+   "answer": "82",
+   "wikidata": "Q708",
+   "fame": 194
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Zinn ist *50 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Zinn ?",
+    "Welche Ordnungszahl hat Zinn ?"
+   ],
+   "answer": "50",
+   "wikidata": "Q1096",
+   "fame": 193
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Natrium ist *11 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Natrium ?",
+    "Welche Ordnungszahl hat Natrium ?"
+   ],
+   "answer": "11",
+   "wikidata": "Q658",
+   "fame": 188
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Quecksilber ist *80 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Quecksilber ?",
+    "Welche Ordnungszahl hat Quecksilber ?"
+   ],
+   "answer": "80",
+   "wikidata": "Q925",
+   "fame": 187
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Beryllium ist *4 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Beryllium ?",
+    "Welche Ordnungszahl hat Beryllium ?"
+   ],
+   "answer": "4",
+   "wikidata": "Q569",
+   "fame": 184
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Calcium ist *20 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Calcium ?",
+    "Welche Ordnungszahl hat Calcium ?"
+   ],
+   "answer": "20",
+   "wikidata": "Q706",
+   "fame": 184
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Neon ist *10 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Neon ?",
+    "Welche Ordnungszahl hat Neon ?"
+   ],
+   "answer": "10",
+   "wikidata": "Q654",
+   "fame": 182
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Zink ist *30 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Zink ?",
+    "Welche Ordnungszahl hat Zink ?"
+   ],
+   "answer": "30",
+   "wikidata": "Q758",
+   "fame": 182
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Magnesium ist *12 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Magnesium ?",
+    "Welche Ordnungszahl hat Magnesium ?"
+   ],
+   "answer": "12",
+   "wikidata": "Q660",
+   "fame": 179
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Silicium ist *14 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Silicium ?",
+    "Welche Ordnungszahl hat Silicium ?"
+   ],
+   "answer": "14",
+   "wikidata": "Q670",
+   "fame": 179
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Uran ist *92 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Uran ?",
+    "Welche Ordnungszahl hat Uran ?"
+   ],
+   "answer": "92",
+   "wikidata": "Q1098",
+   "fame": 178
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Kalium ist *19 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Kalium ?",
+    "Welche Ordnungszahl hat Kalium ?"
+   ],
+   "answer": "19",
+   "wikidata": "Q703",
+   "fame": 178
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Fluor ist *9 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Fluor ?",
+    "Welche Ordnungszahl hat Fluor ?"
+   ],
+   "answer": "9",
+   "wikidata": "Q650",
+   "fame": 177
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Phosphor ist *15 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Phosphor ?",
+    "Welche Ordnungszahl hat Phosphor ?"
+   ],
+   "answer": "15",
+   "wikidata": "Q674",
+   "fame": 177
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Chlor ist *17 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Chlor ?",
+    "Welche Ordnungszahl hat Chlor ?"
+   ],
+   "answer": "17",
+   "wikidata": "Q688",
+   "fame": 176
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Bor ist *5 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Bor ?",
+    "Welche Ordnungszahl hat Bor ?"
+   ],
+   "answer": "5",
+   "wikidata": "Q618",
+   "fame": 174
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Argon ist *18 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Argon ?",
+    "Welche Ordnungszahl hat Argon ?"
+   ],
+   "answer": "18",
+   "wikidata": "Q696",
+   "fame": 169
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Titan ist *22 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Titan ?",
+    "Welche Ordnungszahl hat Titan ?"
+   ],
+   "answer": "22",
+   "wikidata": "Q716",
+   "fame": 168
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Iod ist *53 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Iod ?",
+    "Welche Ordnungszahl hat Iod ?"
+   ],
+   "answer": "53",
+   "wikidata": "Q1103",
+   "fame": 165
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Chrom ist *24 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Chrom ?",
+    "Welche Ordnungszahl hat Chrom ?"
+   ],
+   "answer": "24",
+   "wikidata": "Q725",
+   "fame": 165
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Cobalt ist *27 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Cobalt ?",
+    "Welche Ordnungszahl hat Cobalt ?"
+   ],
+   "answer": "27",
+   "wikidata": "Q740",
+   "fame": 164
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Arsen ist *33 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Arsen ?",
+    "Welche Ordnungszahl hat Arsen ?"
+   ],
+   "answer": "33",
+   "wikidata": "Q871",
+   "fame": 164
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Mangan ist *25 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Mangan ?",
+    "Welche Ordnungszahl hat Mangan ?"
+   ],
+   "answer": "25",
+   "wikidata": "Q731",
+   "fame": 163
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Nickel ist *28 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Nickel ?",
+    "Welche Ordnungszahl hat Nickel ?"
+   ],
+   "answer": "28",
+   "wikidata": "Q744",
+   "fame": 162
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Platin ist *78 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Platin ?",
+    "Welche Ordnungszahl hat Platin ?"
+   ],
+   "answer": "78",
+   "wikidata": "Q880",
+   "fame": 162
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Krypton ist *36 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Krypton ?",
+    "Welche Ordnungszahl hat Krypton ?"
+   ],
+   "answer": "36",
+   "wikidata": "Q888",
+   "fame": 160
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Vanadium ist *23 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Vanadium ?",
+    "Welche Ordnungszahl hat Vanadium ?"
+   ],
+   "answer": "23",
+   "wikidata": "Q722",
+   "fame": 159
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Gallium ist *31 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Gallium ?",
+    "Welche Ordnungszahl hat Gallium ?"
+   ],
+   "answer": "31",
+   "wikidata": "Q861",
+   "fame": 159
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Barium ist *56 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Barium ?",
+    "Welche Ordnungszahl hat Barium ?"
+   ],
+   "answer": "56",
+   "wikidata": "Q1112",
+   "fame": 158
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Radium ist *88 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Radium ?",
+    "Welche Ordnungszahl hat Radium ?"
+   ],
+   "answer": "88",
+   "wikidata": "Q1128",
+   "fame": 158
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Francium ist *87 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Francium ?",
+    "Welche Ordnungszahl hat Francium ?"
+   ],
+   "answer": "87",
+   "wikidata": "Q671",
+   "fame": 157
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Brom ist *35 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Brom ?",
+    "Welche Ordnungszahl hat Brom ?"
+   ],
+   "answer": "35",
+   "wikidata": "Q879",
+   "fame": 157
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Radon ist *86 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Radon ?",
+    "Welche Ordnungszahl hat Radon ?"
+   ],
+   "answer": "86",
+   "wikidata": "Q1133",
+   "fame": 156
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Selen ist *34 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Selen ?",
+    "Welche Ordnungszahl hat Selen ?"
+   ],
+   "answer": "34",
+   "wikidata": "Q876",
+   "fame": 156
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Cadmium ist *48 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Cadmium ?",
+    "Welche Ordnungszahl hat Cadmium ?"
+   ],
+   "answer": "48",
+   "wikidata": "Q1091",
+   "fame": 154
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Scandium ist *21 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Scandium ?",
+    "Welche Ordnungszahl hat Scandium ?"
+   ],
+   "answer": "21",
+   "wikidata": "Q713",
+   "fame": 154
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Strontium ist *38 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Strontium ?",
+    "Welche Ordnungszahl hat Strontium ?"
+   ],
+   "answer": "38",
+   "wikidata": "Q938",
+   "fame": 154
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Antimon ist *51 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Antimon ?",
+    "Welche Ordnungszahl hat Antimon ?"
+   ],
+   "answer": "51",
+   "wikidata": "Q1099",
+   "fame": 153
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Xenon ist *54 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Xenon ?",
+    "Welche Ordnungszahl hat Xenon ?"
+   ],
+   "answer": "54",
+   "wikidata": "Q1106",
+   "fame": 153
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Caesium ist *55 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Caesium ?",
+    "Welche Ordnungszahl hat Caesium ?"
+   ],
+   "answer": "55",
+   "wikidata": "Q1108",
+   "fame": 153
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Germanium ist *32 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Germanium ?",
+    "Welche Ordnungszahl hat Germanium ?"
+   ],
+   "answer": "32",
+   "wikidata": "Q867",
+   "fame": 153
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Rubidium ist *37 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Rubidium ?",
+    "Welche Ordnungszahl hat Rubidium ?"
+   ],
+   "answer": "37",
+   "wikidata": "Q895",
+   "fame": 153
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Bismut ist *83 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Bismut ?",
+    "Welche Ordnungszahl hat Bismut ?"
+   ],
+   "answer": "83",
+   "wikidata": "Q942",
+   "fame": 152
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Plutonium ist *94 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Plutonium ?",
+    "Welche Ordnungszahl hat Plutonium ?"
+   ],
+   "answer": "94",
+   "wikidata": "Q1102",
+   "fame": 151
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Wolfram ist *74 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Wolfram ?",
+    "Welche Ordnungszahl hat Wolfram ?"
+   ],
+   "answer": "74",
+   "wikidata": "Q743",
+   "fame": 151
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Niob ist *41 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Niob ?",
+    "Welche Ordnungszahl hat Niob ?"
+   ],
+   "answer": "41",
+   "wikidata": "Q1046",
+   "fame": 150
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Iridium ist *77 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Iridium ?",
+    "Welche Ordnungszahl hat Iridium ?"
+   ],
+   "answer": "77",
+   "wikidata": "Q877",
+   "fame": 150
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Polonium ist *84 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Polonium ?",
+    "Welche Ordnungszahl hat Polonium ?"
+   ],
+   "answer": "84",
+   "wikidata": "Q979",
+   "fame": 150
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Palladium ist *46 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Palladium ?",
+    "Welche Ordnungszahl hat Palladium ?"
+   ],
+   "answer": "46",
+   "wikidata": "Q1089",
+   "fame": 149
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Molybdän ist *42 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Molybdän ?",
+    "Welche Ordnungszahl hat Molybdän ?"
+   ],
+   "answer": "42",
+   "wikidata": "Q1053",
+   "fame": 148
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Osmium ist *76 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Osmium ?",
+    "Welche Ordnungszahl hat Osmium ?"
+   ],
+   "answer": "76",
+   "wikidata": "Q751",
+   "fame": 148
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Tellur ist *52 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Tellur ?",
+    "Welche Ordnungszahl hat Tellur ?"
+   ],
+   "answer": "52",
+   "wikidata": "Q1100",
+   "fame": 147
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Hafnium ist *72 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Hafnium ?",
+    "Welche Ordnungszahl hat Hafnium ?"
+   ],
+   "answer": "72",
+   "wikidata": "Q1119",
+   "fame": 147
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Tantal ist *73 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Tantal ?",
+    "Welche Ordnungszahl hat Tantal ?"
+   ],
+   "answer": "73",
+   "wikidata": "Q1123",
+   "fame": 147
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Yttrium ist *39 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Yttrium ?",
+    "Welche Ordnungszahl hat Yttrium ?"
+   ],
+   "answer": "39",
+   "wikidata": "Q941",
+   "fame": 147
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Technetium ist *43 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Technetium ?",
+    "Welche Ordnungszahl hat Technetium ?"
+   ],
+   "answer": "43",
+   "wikidata": "Q1054",
+   "fame": 146
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Astat ist *85 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Astat ?",
+    "Welche Ordnungszahl hat Astat ?"
+   ],
+   "answer": "85",
+   "wikidata": "Q999",
+   "fame": 146
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Zirconium ist *40 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Zirconium ?",
+    "Welche Ordnungszahl hat Zirconium ?"
+   ],
+   "answer": "40",
+   "wikidata": "Q1038",
+   "fame": 145
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Ruthenium ist *44 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Ruthenium ?",
+    "Welche Ordnungszahl hat Ruthenium ?"
+   ],
+   "answer": "44",
+   "wikidata": "Q1086",
+   "fame": 145
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Rhodium ist *45 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Rhodium ?",
+    "Welche Ordnungszahl hat Rhodium ?"
+   ],
+   "answer": "45",
+   "wikidata": "Q1087",
+   "fame": 145
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Indium ist *49 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Indium ?",
+    "Welche Ordnungszahl hat Indium ?"
+   ],
+   "answer": "49",
+   "wikidata": "Q1094",
+   "fame": 145
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Thorium ist *90 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Thorium ?",
+    "Welche Ordnungszahl hat Thorium ?"
+   ],
+   "answer": "90",
+   "wikidata": "Q1115",
+   "fame": 145
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Neptunium ist *93 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Neptunium ?",
+    "Welche Ordnungszahl hat Neptunium ?"
+   ],
+   "answer": "93",
+   "wikidata": "Q1105",
+   "fame": 144
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Actinium ist *89 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Actinium ?",
+    "Welche Ordnungszahl hat Actinium ?"
+   ],
+   "answer": "89",
+   "wikidata": "Q1121",
+   "fame": 144
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Lanthan ist *57 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Lanthan ?",
+    "Welche Ordnungszahl hat Lanthan ?"
+   ],
+   "answer": "57",
+   "wikidata": "Q1801",
+   "fame": 143
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Rhenium ist *75 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Rhenium ?",
+    "Welche Ordnungszahl hat Rhenium ?"
+   ],
+   "answer": "75",
+   "wikidata": "Q737",
+   "fame": 143
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Thallium ist *81 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Thallium ?",
+    "Welche Ordnungszahl hat Thallium ?"
+   ],
+   "answer": "81",
+   "wikidata": "Q932",
+   "fame": 143
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Europium ist *63 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Europium ?",
+    "Welche Ordnungszahl hat Europium ?"
+   ],
+   "answer": "63",
+   "wikidata": "Q1396",
+   "fame": 142
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Rutherfordium ist *104 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Rutherfordium ?",
+    "Welche Ordnungszahl hat Rutherfordium ?"
+   ],
+   "answer": "104",
+   "wikidata": "Q1226",
+   "fame": 141
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Hassium ist *108 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Hassium ?",
+    "Welche Ordnungszahl hat Hassium ?"
+   ],
+   "answer": "108",
+   "wikidata": "Q1252",
+   "fame": 140
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Cer ist *58 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Cer ?",
+    "Welche Ordnungszahl hat Cer ?"
+   ],
+   "answer": "58",
+   "wikidata": "Q1385",
+   "fame": 140
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Seaborgium ist *106 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Seaborgium ?",
+    "Welche Ordnungszahl hat Seaborgium ?"
+   ],
+   "answer": "106",
+   "wikidata": "Q1234",
+   "fame": 139
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Samarium ist *62 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Samarium ?",
+    "Welche Ordnungszahl hat Samarium ?"
+   ],
+   "answer": "62",
+   "wikidata": "Q1819",
+   "fame": 139
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Dubnium ist *105 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Dubnium ?",
+    "Welche Ordnungszahl hat Dubnium ?"
+   ],
+   "answer": "105",
+   "wikidata": "Q1232",
+   "fame": 138
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Lutetium ist *71 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Lutetium ?",
+    "Welche Ordnungszahl hat Lutetium ?"
+   ],
+   "answer": "71",
+   "wikidata": "Q1857",
+   "fame": 138
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Californium ist *98 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Californium ?",
+    "Welche Ordnungszahl hat Californium ?"
+   ],
+   "answer": "98",
+   "wikidata": "Q1888",
+   "fame": 138
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Einsteinium ist *99 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Einsteinium ?",
+    "Welche Ordnungszahl hat Einsteinium ?"
+   ],
+   "answer": "99",
+   "wikidata": "Q1892",
+   "fame": 138
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Protactinium ist *91 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Protactinium ?",
+    "Welche Ordnungszahl hat Protactinium ?"
+   ],
+   "answer": "91",
+   "wikidata": "Q1109",
+   "fame": 137
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Bohrium ist *107 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Bohrium ?",
+    "Welche Ordnungszahl hat Bohrium ?"
+   ],
+   "answer": "107",
+   "wikidata": "Q1249",
+   "fame": 137
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Meitnerium ist *109 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Meitnerium ?",
+    "Welche Ordnungszahl hat Meitnerium ?"
+   ],
+   "answer": "109",
+   "wikidata": "Q1258",
+   "fame": 137
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Promethium ist *61 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Promethium ?",
+    "Welche Ordnungszahl hat Promethium ?"
+   ],
+   "answer": "61",
+   "wikidata": "Q1809",
+   "fame": 137
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Gadolinium ist *64 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Gadolinium ?",
+    "Welche Ordnungszahl hat Gadolinium ?"
+   ],
+   "answer": "64",
+   "wikidata": "Q1832",
+   "fame": 137
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Americium ist *95 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Americium ?",
+    "Welche Ordnungszahl hat Americium ?"
+   ],
+   "answer": "95",
+   "wikidata": "Q1872",
+   "fame": 137
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Oganesson ist *118 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Oganesson ?",
+    "Welche Ordnungszahl hat Oganesson ?"
+   ],
+   "answer": "118",
+   "wikidata": "Q1307",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Praseodym ist *59 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Praseodym ?",
+    "Welche Ordnungszahl hat Praseodym ?"
+   ],
+   "answer": "59",
+   "wikidata": "Q1386",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Neodym ist *60 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Neodym ?",
+    "Welche Ordnungszahl hat Neodym ?"
+   ],
+   "answer": "60",
+   "wikidata": "Q1388",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Dysprosium ist *66 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Dysprosium ?",
+    "Welche Ordnungszahl hat Dysprosium ?"
+   ],
+   "answer": "66",
+   "wikidata": "Q1843",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Curium ist *96 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Curium ?",
+    "Welche Ordnungszahl hat Curium ?"
+   ],
+   "answer": "96",
+   "wikidata": "Q1876",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Fermium ist *100 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Fermium ?",
+    "Welche Ordnungszahl hat Fermium ?"
+   ],
+   "answer": "100",
+   "wikidata": "Q1896",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Nobelium ist *102 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Nobelium ?",
+    "Welche Ordnungszahl hat Nobelium ?"
+   ],
+   "answer": "102",
+   "wikidata": "Q1901",
+   "fame": 136
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Darmstadtium ist *110 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Darmstadtium ?",
+    "Welche Ordnungszahl hat Darmstadtium ?"
+   ],
+   "answer": "110",
+   "wikidata": "Q1266",
+   "fame": 135
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Terbium ist *65 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Terbium ?",
+    "Welche Ordnungszahl hat Terbium ?"
+   ],
+   "answer": "65",
+   "wikidata": "Q1838",
+   "fame": 135
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Berkelium ist *97 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Berkelium ?",
+    "Welche Ordnungszahl hat Berkelium ?"
+   ],
+   "answer": "97",
+   "wikidata": "Q1882",
+   "fame": 135
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Roentgenium ist *111 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Roentgenium ?",
+    "Welche Ordnungszahl hat Roentgenium ?"
+   ],
+   "answer": "111",
+   "wikidata": "Q1272",
+   "fame": 134
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Erbium ist *68 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Erbium ?",
+    "Welche Ordnungszahl hat Erbium ?"
+   ],
+   "answer": "68",
+   "wikidata": "Q1849",
+   "fame": 134
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Mendelevium ist *101 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Mendelevium ?",
+    "Welche Ordnungszahl hat Mendelevium ?"
+   ],
+   "answer": "101",
+   "wikidata": "Q1898",
+   "fame": 134
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Lawrencium ist *103 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Lawrencium ?",
+    "Welche Ordnungszahl hat Lawrencium ?"
+   ],
+   "answer": "103",
+   "wikidata": "Q1905",
+   "fame": 134
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Holmium ist *67 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Holmium ?",
+    "Welche Ordnungszahl hat Holmium ?"
+   ],
+   "answer": "67",
+   "wikidata": "Q1846",
+   "fame": 133
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Ytterbium ist *70 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Ytterbium ?",
+    "Welche Ordnungszahl hat Ytterbium ?"
+   ],
+   "answer": "70",
+   "wikidata": "Q1855",
+   "fame": 133
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Copernicium ist *112 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Copernicium ?",
+    "Welche Ordnungszahl hat Copernicium ?"
+   ],
+   "answer": "112",
+   "wikidata": "Q1278",
+   "fame": 132
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Nihonium ist *113 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Nihonium ?",
+    "Welche Ordnungszahl hat Nihonium ?"
+   ],
+   "answer": "113",
+   "wikidata": "Q1301",
+   "fame": 132
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Moscovium ist *115 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Moscovium ?",
+    "Welche Ordnungszahl hat Moscovium ?"
+   ],
+   "answer": "115",
+   "wikidata": "Q1303",
+   "fame": 131
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Thulium ist *69 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Thulium ?",
+    "Welche Ordnungszahl hat Thulium ?"
+   ],
+   "answer": "69",
+   "wikidata": "Q1853",
+   "fame": 130
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Livermorium ist *116 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Livermorium ?",
+    "Welche Ordnungszahl hat Livermorium ?"
+   ],
+   "answer": "116",
+   "wikidata": "Q1304",
+   "fame": 129
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Flerovium ist *114 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Flerovium ?",
+    "Welche Ordnungszahl hat Flerovium ?"
+   ],
+   "answer": "114",
+   "wikidata": "Q1302",
+   "fame": 128
+  },
+  {
+   "topic": "atomic_number",
+   "sentence": "Die Ordnungszahl von Tenness ist *117 .",
+   "questions": [
+    "Was ist die Ordnungszahl von Tenness ?",
+    "Welche Ordnungszahl hat Tenness ?"
+   ],
+   "answer": "117",
+   "wikidata": "Q1306",
+   "fame": 126
+  }
+ ]
+}

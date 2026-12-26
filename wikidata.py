@@ -1,4 +1,4 @@
-"""Fetch general-knowledge facts from Wikidata (CC0) into ``knowledge/raw.json``.
+"""Fetch general-knowledge facts from Wikidata (CC0) into ``knowledge/raw/wikidata.json``.
 
     .venv/bin/python wikidata.py
 
@@ -15,7 +15,7 @@ import urllib.request
 from pathlib import Path
 
 ENDPOINT = "https://query.wikidata.org/sparql"
-RAW = Path(__file__).resolve().parent / "knowledge" / "raw.json"
+RAW = Path(__file__).resolve().parent / "knowledge" / "raw" / "wikidata.json"
 COUNTRY = "?s wdt:P31 wd:Q3624078 . FILTER NOT EXISTS {?s wdt:P576 ?gone}"
 
 
@@ -81,7 +81,7 @@ def fetch(topic: str) -> list[dict]:
 
 
 if __name__ == "__main__":
-    RAW.parent.mkdir(exist_ok=True)
+    RAW.parent.mkdir(parents=True, exist_ok=True)
     raw = json.loads(RAW.read_text(encoding="utf-8")) if RAW.exists() else {}
     for name in QUERIES:
         if name in raw:  # a rerun fetches only what is missing

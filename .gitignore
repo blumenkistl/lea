@@ -1,5 +1,6 @@
 # Lea's personal state
 life/
+life-old-*/
 __pycache__/
 .venv/
 .pytest_cache/
