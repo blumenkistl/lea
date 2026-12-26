@@ -1,0 +1,8 @@
+# Lea's personal state
+life/
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# word vectors extracted from fastText (vektoren.py makes them)
+research/leser/vektoren.npz

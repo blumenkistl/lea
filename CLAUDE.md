@@ -1,0 +1,162 @@
+# Arbeiten an Lea
+
+@vendor/cadence/AGENTS.md
+
+- Dieses Repo gehört zu Lea. Cadence liegt als Fork unter `vendor/cadence` (git-Submodul, `upstream` ist
+  das Original). Verweise in dessen AGENTS.md gelten relativ zu `vendor/cadence`.
+- Cadence nur erweitern, wenn vorhandene Teile, Erfahrung und Einstellungen nicht reichen, und nur nach
+  seinen Regeln (Abschnitt Regelprüfung). Änderungen kommen auf einen eigenen Branch des Forks.
+- Code, Dateinamen und Bezeichner auf Englisch, sichtbare Texte der Seite auf Deutsch.
+- `life/` ist Leas persönliches Leben: nie einchecken, nie löschen, für Versuche eine Kopie nehmen.
+- `research/` ist die Vorgeschichte (deutsch benannt); nur die Pfade wurden an dieses Repo angepasst.
+
+# Notizen der Forschung (24. bis 26.12.2026)
+
+Der Nutzer erforscht die Python-Bibliothek Cadence (https://github.com/muellerberndt/cadence) und will
+sie gegebenenfalls erweitern. Kommunikation auf Deutsch.
+
+## Stand
+
+- Cadence lernt lokal per Equilibrium Propagation (freie und angestupste Phase), Ratenneuronen,
+  fester Connectome. Lernen ändert nur `efficacy` und `bias`, es entstehen keine neuen Synapsen.
+- Text/LLM-Ziel (32B-ähnlich) mit Cadence heute unrealistisch; Forschungsweg: Skalierungsstudie
+  Brain gegen gleich großen Transformer (Repo-Benchmarks `vocabulary`, `grammar`, `long_context`).
+- Go-Port verworfen: Kernels laufen schon in Numba/BLAS, Python-Anteil nur ~20 % bei kleinen Brains.
+
+## Prototyp strukturelle Plastizität (`research/rewire/`)
+
+- `rewire.py`: `Rewirer` hält von verwalteten Synapsen genau `budget` aktiv; alle `every` Lektionen
+  Abbau der schwächsten `prune`-Anteile (Gewicht 0, `plastic_synapses=False`), Neubildung gleich vieler
+  mit Gewicht 0, nach größtem gesammelten Kontrast (`regrow="contrast"`) oder zufällig. Bibliothek
+  unverändert; reziproke Paare gemeinsam.
+- `experiment.py`: 64 Eingänge (12 informativ), 4 Klassen, `cd.layered(64, 64, 4, density=1.0)`,
+  verwaltet nur Eingang -> verborgen (4.096 mögliche Synapsen), 10 Epochen, 6 Seeds.
+- Ergebnisse (Test-Genauigkeit, Mittel über 6 Seeds), Rohdaten in `results*.jsonl`:
+  - Budget 512: fest 68,3 %, zufällig 69,2 %, Kontrast 69,1 % (dicht 69,2 %)
+  - Budget 128: fest 52,6 %, zufällig 62,5 %, Kontrast 65,1 %
+  - Budget 64: fest 46,1 %, zufällig 57,1 %, Kontrast 63,5 %
+  - Anteil Synapsen an informativen Eingängen bei 64: 19 % -> 40 % (Kontrast)
+- Speichern/Laden von Learner und komponiertem Brain mit geänderter Maske getestet: identisch.
+- Grenzen: Aufgabe begünstigt Umverdrahtung, nur einfacher `Learner`, nur eine Projektion,
+  kein Tempogewinn (Nullen werden in dichten Blöcken mitgerechnet).
+
+## Nächste Schritte (vorgeschlagen)
+
+1. Skalierungsreihe: 64/256/1.024 verborgene Neuronen bei gleicher Synapsenzahl pro Neuron.
+2. Billigere Kandidatenwahl: nur Paare der Neuronen mit stärkster Aktivitätsänderung prüfen.
+3. Sparse-Kernel im Fork: Dicht/CSR-Wahl pro Block in `BlockTransport`, CSR-Kernel in Numba in die
+   kompilierte Settle-Schleife (`_moment.py`), später Synapsen-Pool statt Maske, dünner Kontrast,
+   neues Checkpoint-Format, Opt-in mit Toleranztests.
+   Messung (1 CPU-Kern, 4.096x4.096, Batch 16): dicht 33,3 ms; CSR bei 12,5 % 9,3 ms, 1/32 2,3 ms,
+   1/64 1,2 ms.
+4. Danach am komponierten Brain auf `benchmarks/vocabulary` (200 Wörter) testen.
+
+## Hinweise
+
+- Pro Worker `NUMBA_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1` setzen.
+- `mini_leser.py`: Miniversion des Encyclopedia-Rezepts auf Deutsch; aus dem Repo-Wurzelordner starten.
+
+## Skalierungsreihe und sparsame Aktivität (25.12.2026)
+
+- Skalierung (`results_scale.jsonl`, `auswertung.py`; 64/256/1.024 verborgene, 1/2/8 Synapsen je
+  Neuron, 6 Seeds): Der Vorteil der Kontrast-Neubildung gegen feste Verdrahtung schwindet (bei 1
+  Synapse je Neuron +17,4 / +6,2 / +1,1 Punkte). Die Aufgabe sättigt bei rund 70 %, und bei 64
+  Eingängen deckt Zufall die informativen von selbst ab; über die Methode bei vielen Eingängen sagt
+  das nichts. Die Eingangsreihe (`--inputs`) hat der Nutzer abgelehnt.
+- Sparsame Aktivität (`sparse_aktiv.py`, `results_sparse.jsonl`): nur die aktivsten 10 % der
+  verborgenen Neuronen: Mittel aus Aufgabe A und B nach Nacheinanderlernen +2,5 (schwacher
+  Kontext) und +3,2 Punkte (starker). Echt, aber klein; feste Zuteilung je Aufgabe +9 bis +12.
+- Beides ist zurückgestellt. Vorrang hat das Lesen, siehe unten.
+
+## Leser-Prototyp (`research/leser/`, 25./26.12.2026)
+
+Ausgangsfrage: Kann ein größeres Cadence-Brain Texte lesen und verstehen, und muss man
+Cadence dafür erweitern? Weg: Prototyp auf dem Rezept von `benchmarks/encyclopedia`, Bibliothek
+unverändert, Erweiterungen als Module davor. Die Runden 1 bis 3 sind mit Code und Ergebnissen in
+`runde1/` bis `runde3/` eingefroren.
+
+- Aufbau: erfundene Personen mit fünf Angaben, 2.000 Lektionen, 1.024 Angaben einmal lesen, dann
+  Fragen; 78 mögliche Antworten; Merkzeichen vor der wichtigen Angabe (bis Runde 3).
+- `texte.py` Welt und Fragen, `leser.py` Brain, `vergleich.py` Textsuche und Transformer (torch nur
+  in `research/leser/.venv`), `bedeutung.py`, `bezug.py`, `vektoren.py` (fastText-Auszug).
+- Runde 1: Neue Formulierungen 40 %, weil in den Lektionen nur Land-Fragen auf ein Verb endeten.
+  Mit vielfältigeren Lektionen und wechselnden Einleitungen 99 % (Cadence hält Wörter nach Stelle).
+- Runde 2: Die Langzeiteinträge (`longterm_distinct`) vergleichen Wörter exakt; ähnliche Codes am
+  Eingang helfen beim Nachschlagen nicht. `bedeutung.weiches_nachschlagen`: ein in den Lektionen
+  nie gehörtes Wort zählt wie das ähnlichste Wort eines Eintrags. Synonyme 16 -> 70 %.
+- Runde 3 (`runde3/ergebnisse3.jsonl`, 6 Seeds): Gleichstand-Regel (Bedeutung nur unter exakt gleich guten
+  Einträgen) und gelernter Personenbezug (Zählen aus beantworteten Lektionsfragen, 98 % richtig).
+  Zwei Personen gemischt mit "er/sie": Fakten 20 -> 97,5 %, neue Formulierung 97 %, frische
+  Synonyme 61 %, zwei Sätze verknüpfen 48 % ("der Ort, wo") bzw. 14 % ("die Stadt, in der").
+- Ehrlich dazu: Den Fortschritt tragen Zusatzmodule mit Regeln und Zählungen, nicht die Synapsen;
+  das Brain lernt, aus dem gefundenen Eintrag zu antworten. Wortbedeutung ist mitgegeben.
+- Offen: Verknüpfen; Namen, die auch andere Wörter sind ("lang"); zwei Personen gleichen
+  Geschlechts; Namen, die in keiner Lektion vorkamen; echte, von Menschen geschriebene Texte.
+- Runde 4 (Texte ohne Merkzeichen: Modus `frei`, `merken.py`) wurde gebaut, aber nie mit dem Brain
+  gemessen und auf Vorgabe des Nutzers gestoppt, siehe Regelprüfung.
+- Arbeitsweise: einstellen nur auf den Foundern 100 und 101; frische Prüfungen vor dem Umbau
+  festlegen und erst im Schlusslauf (Founder 0 bis 5) auswerten.
+
+## Regelprüfung (26.12.2026): was vom Leser als Cadence-Erweiterung zählt
+
+Vorgabe des Nutzers: Cadence nur so erweitern, wie es die Regeln erlauben (MANIFESTO.md, AGENTS.md,
+CONTRIBUTING.md "Preserve the capable foundation"). Maßstab: Jeder Mechanismus wirkt durch lokale
+Reparatur im selben gekoppelten Gleichgewicht; kein Adapter wählt den passenden Eintrag aus; die
+Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontrolle.
+
+| Teil | Urteil |
+|---|---|
+| Lektionen mit mehr Vielfalt (Runde 2) | erlaubt: nur andere Erfahrung, Cadence unverändert |
+| `bedeutung.py` | Verstoß: fertige Vektoren, Eintrag wird außerhalb des Gleichgewichts gewählt |
+| `bezug.py` | Verstoß: Zählmodul vor dem Brain schreibt den Text um |
+| `merken.py` | Verstoß: eigener Lerner außerhalb des Brains bestimmt, was gemerkt wird |
+
+- Die drei Module bleiben nur als Kontrollen: Sie zeigen, was mit der Hilfe erreichbar wäre. Ihre
+  Zahlen belegen keine Cadence-Fähigkeit.
+- Belegt für unverändertes Cadence (Merkzeichen, Name in jedem Satz, 6 Seeds, Runde 3): gemerkte
+  Fakten 99 %, neue Formulierung 99 %, "der Ort, wo" 46 %, Synonyme 15 bis 20 % (etwa Raten unter
+  den fünf Angaben einer Person). Mit "er/sie" fallen die Fakten auf 20 bis 24 %.
+- Vor jedem neuen Mechanismus: erst vorhandene Teile, Erfahrung und Einstellungen prüfen, dann den
+  Mechanismus gegen diese Regeln halten, erst danach bauen.
+
+## Lea (Wurzelordner, 26.12.2026)
+
+- Prototyp nach Vorgabe des Nutzers: ein weiterlebendes Brain aus unverändertem Cadence, Bedienung im
+  Browser (Texte hochladen, fragen, korrigieren, belohnen). Keine Zusatzmodule aus `leser/`.
+  Automatisches Training kommt erst später. Start: `.venv/bin/python server.py`, Port 8765.
+- Vorgaben: Code, Dateinamen und Bezeichner auf Englisch, sichtbare Texte der Seite auf Deutsch;
+  Aussehen wie cadence.floatingpragma.ai.
+- Größe: 3.142 Neuronen, 408.384 Synapsen, bis 50.000 Wörter, 20.000 Langzeiteinträge.
+  `Brain.grow` lehnt Brains mit `message` ab ("not grown in this version").
+- 5.000 Wörter (Vorgabe des Nutzers): Ein Motorplatz je Wort muss jedes Wort einzeln lernen. Stattdessen
+  wird ein Wort in 8 Teilen zu je 4 gesagt (`slots=(4,)*8`, zufällige Schreibweise, dieselben Kanäle
+  auch beim Hören) und das Gedächtnis hat mit `longterm_motor=0.05` einen eigenen lernbaren Weg zu den
+  Motoren. So sagt Lea auch nie korrigierte Wörter. 5 Teile zu 51 lernten fast nichts, 6 zu 8
+  langsamer; ohne `longterm_motor` (bei 6 zu 8) brauchte es deutlich mehr Korrekturen.
+- Ein Eintrag wird nur über Wörter vor dem Merkzeichen gefunden. Der Vorleser sagt darum den ganzen
+  Satz, dann das Merkzeichen, dann das markierte Wort noch einmal (Finden 65-85 % -> 100 %).
+- `practice` lehrt mit `targets=`: Eine Lektion mit Label entfällt, sobald die beste Antwort stimmt,
+  auch wenn sie noch unsicher ist (`learning_surprise`).
+- Training Stufe 1 (`trainer.py`, `curriculum.py`): erzeugte Sätze; Prüfung an einer Kopie mit
+  zurückgehaltenen Wörtern, Personen und Frageformen. 8 von 8 Seeds bestehen (zweimal >= 95 %) nach
+  846 bis 1.446 Fragen mit 202 bis 227 Korrekturen.
+- Mit 5.000 verschiedenen Angaben im Gedächtnis: 96 bis 98 % richtig (3 Seeds, je 200 Stichproben).
+- Zwölf gewöhnliche Sätze mit überwiegend untrainierten Verben: 92 von 96 richtig (8 Seeds). Bei
+  den Fehlern war der gefundene Satz richtig, nur das Aussprechen misslang.
+- Tadel allein ändert eine feste falsche Antwort fast nie; Lob brachte keinen messbaren Vorteil.
+- Nachfragen (`Lea.doubt`): Leas Sicherheit trennt Wissen nicht von Raten; über Fremde sagt sie zu 95
+  bis 99 % ein falsches Wort, so sicher wie bei Bekanntem. Darum prüft das Programm neben dem Brain,
+  ob der gefundene Satz alle Fragewörter enthält, außer Hilfswörtern (kurze Liste, wächst durch
+  bestätigte Antworten). 8 Seeds: fragt bei nie Erzähltem zu 100 % nach, bei Bekanntem 3 %; neue
+  Frageform erst 100 %, nach acht bestätigten Antworten 7 % (dann rutschen bei "nie erzählt" 2,7 %
+  durch). Das ist eine Anzeige der Anwendung, keine gelernte Fähigkeit des Brains.
+- Fehlt eine Tatsache, wird sie erzählt und nicht korrigiert: Eine Korrektur lehrte ein falsches Wort
+  zu einem fremden Satz.
+- Wissen (`wikidata.py`, `knowledge.py`): 2.780 Fakten aus Wikidata, 1.469 verschiedene Antworten. Vier
+  trainierte Leas, je 500 Fakten, Formulierungen nie geübt: 92 % (88 bis 96) und 89 % (86 bis 93) der zwei
+  Frageformen richtig, rund 6 % Gebrabbel. Der Text zählt: Als nur die Währungssätze "heißt" enthielten,
+  fand "Wie heißt die Hauptstadt ..." die Währung (Hauptstädte 49 %, insgesamt 85 %). Die Texte wurden
+  nach dieser ersten Messung geändert; eine frische Prüfung steht aus.
+- `Lea.doubt` fragt bei diesen Fragen noch viel zu oft nach (34 und 62 %), weil neue Hilfswörter
+  ("welchem", "in") fehlen und nur der erste der zwei gelesenen Sätze verglichen wird.
+- Offen: Stufe 2 (eigene Texte mit Lückenfragen), automatisches Markieren, "er/sie", Synonyme.

@@ -1,0 +1,2780 @@
+Die Hauptstadt der Türkei ist *Ankara.
+Die Hauptstadt von Frankreich ist *Paris.
+Die Hauptstadt von Russland ist *Moskau.
+Die Hauptstadt von Japan ist *Tokio.
+Die Hauptstadt von Italien ist *Rom.
+Die Hauptstadt von Deutschland ist *Berlin.
+Die Hauptstadt von Indien ist *Neu-Delhi.
+Die Hauptstadt von China ist *Peking.
+Die Hauptstadt von Finnland ist *Helsinki.
+Die Hauptstadt von Mexiko ist *Mexiko-Stadt.
+Die Hauptstadt von Australien ist *Canberra.
+Die Hauptstadt von Kanada ist *Ottawa.
+Die Hauptstadt von Großbritannien ist *London.
+Die Hauptstadt von Spanien ist *Madrid.
+Die Hauptstadt von Norwegen ist *Oslo.
+Die Hauptstadt von Ägypten ist *Kairo.
+Die Hauptstadt von Polen ist *Warschau.
+Die Hauptstadt der Ukraine ist *Kiew.
+Die Hauptstadt von Albanien ist *Tirana.
+Die Hauptstadt von Brasilien ist *Brasília.
+Die Hauptstadt der Schweiz ist *Bern.
+Die Hauptstadt von Belgien ist *Brüssel.
+Die Hauptstadt von Israel ist *Jerusalem.
+Die Hauptstadt des Iran ist *Teheran.
+Die Hauptstadt von Griechenland ist *Athen.
+Die Hauptstadt von Algerien ist *Algier.
+Die Hauptstadt von Österreich ist *Wien.
+Die Hauptstadt von Portugal ist *Lissabon.
+Die Hauptstadt von Vietnam ist *Hanoi.
+Die Hauptstadt von Schweden ist *Stockholm.
+Die Hauptstadt von Kolumbien ist *Bogotá.
+Die Hauptstadt von Indonesien ist *Jakarta.
+Die Hauptstadt von Aserbaidschan ist *Baku.
+Die Hauptstadt von Afghanistan ist *Kabul.
+Die Hauptstadt von Bulgarien ist *Sofia.
+Die Hauptstadt von Belarus ist *Minsk.
+Die Hauptstadt von Kroatien ist *Zagreb.
+Die Hauptstadt von Ungarn ist *Budapest.
+Die Hauptstadt von Armenien ist *Jerewan.
+Die Hauptstadt von Pakistan ist *Islamabad.
+Die Hauptstadt von Island ist *Reykjavík.
+Die Hauptstadt von Thailand ist *Bangkok.
+Die Hauptstadt von Südkorea ist *Seoul.
+Die Hauptstadt von Tschechien ist *Prag.
+Die Hauptstadt von Neuseeland ist *Wellington.
+Die Hauptstadt von Estland ist *Tallinn.
+Die Hauptstadt von Litauen ist *Vilnius.
+Die Hauptstadt von Saudi-Arabien ist *Riad.
+Die Hauptstadt von Georgien ist *Tiflis.
+Die Hauptstadt von Serbien ist *Belgrad.
+Die Hauptstadt des Irak ist *Bagdad.
+Die Hauptstadt von Kasachstan ist *Astana.
+Die Hauptstadt von Bangladesch ist *Dhaka.
+Die Hauptstadt von Rumänien ist *Bukarest.
+Die Hauptstadt von Venezuela ist *Caracas.
+Die Hauptstadt der Vatikanstadt ist *Vatikanstadt.
+Die Hauptstadt von Irland ist *Dublin.
+Die Hauptstadt von Bosnien und Herzegowina ist *Sarajevo.
+Die Hauptstadt der Slowakei ist *Bratislava.
+Die Hauptstadt von Syrien ist *Damaskus.
+Die Hauptstadt von Kenia ist *Nairobi.
+Die Hauptstadt von Marokko ist *Rabat.
+Die Hauptstadt des Sudan ist *Chartum.
+Die Hauptstadt von Lettland ist *Riga.
+Die Hauptstadt der Philippinen ist *Manila.
+Die Hauptstadt von Libyen ist *Tripolis.
+Die Hauptstadt von Luxemburg ist *Luxemburg.
+Die Hauptstadt von Singapur ist *Singapur.
+Die Hauptstadt von Peru ist *Lima.
+Die Hauptstadt von Slowenien ist *Ljubljana.
+Die Hauptstadt von Moldau ist *Kischinau.
+Die Hauptstadt des Libanon ist *Beirut.
+Die Hauptstadt von Tunesien ist *Tunis.
+Die Hauptstadt von Malta ist *Valletta.
+Die Hauptstadt von Somalia ist *Mogadischu.
+Die Hauptstadt von Nordmazedonien ist *Skopje.
+Die Hauptstadt von Zypern ist *Nikosia.
+Die Hauptstadt von Ghana ist *Accra.
+Die Hauptstadt von Angola ist *Luanda.
+Die Hauptstadt von Uruguay ist *Montevideo.
+Die Hauptstadt von Nepal ist *Kathmandu.
+Die Hauptstadt von Montenegro ist *Podgorica.
+Die Hauptstadt der Mongolei ist *Ulaanbaatar.
+Die Hauptstadt von Kirgisistan ist *Bischkek.
+Die Hauptstadt von Simbabwe ist *Harare.
+Die Hauptstadt von Madagaskar ist *Antananarivo.
+Die Hauptstadt von Monaco ist *Monaco.
+Die Hauptstadt von Tansania ist *Dodoma.
+Die Hauptstadt von Laos ist *Vientiane.
+Die Hauptstadt von Myanmar ist *Naypyidaw.
+Die Hauptstadt von Namibia ist *Windhoek.
+Die Hauptstadt von Ecuador ist *Quito.
+Die Hauptstadt von Taiwan ist *Taipeh.
+Die Hauptstadt von Jordanien ist *Amman.
+Die Hauptstadt von Liechtenstein ist *Vaduz.
+Die Hauptstadt von Botswana ist *Gaborone.
+Die Hauptstadt der Elfenbeinküste ist *Yamoussoukro.
+Die Hauptstadt von Kamerun ist *Yaoundé.
+Die Hauptstadt von Nordkorea ist *Pjöngjang.
+Die Hauptstadt von Uganda ist *Kampala.
+Die Hauptstadt von Paraguay ist *Asunción.
+Die Hauptstadt von Kuba ist *Havanna.
+Die Hauptstadt von Mali ist *Bamako.
+Die Hauptstadt von Senegal ist *Dakar.
+Die Hauptstadt von Usbekistan ist *Taschkent.
+Die Hauptstadt von Sambia ist *Lusaka.
+Die Hauptstadt von Burkina Faso ist *Ouagadougou.
+Die Hauptstadt von Eritrea ist *Asmara.
+Die Hauptstadt von Tadschikistan ist *Duschanbe.
+Die Hauptstadt von Benin ist *Porto-Novo.
+Die Hauptstadt von Mauretanien ist *Nouakchott.
+Die Hauptstadt von Bahrain ist *Manama.
+Die Hauptstadt von Kuwait ist *Kuweit-Stadt.
+Die Hauptstadt von Bhutan ist *Thimphu.
+Die Hauptstadt von Panama ist *Panama-Stadt.
+Die Hauptstadt von Mosambik ist *Maputo.
+Die Hauptstadt von Ruanda ist *Kigali.
+Die Hauptstadt von Burundi ist *Gitega.
+Die Hauptstadt von Guinea ist *Conakry.
+Die Hauptstadt von Guinea-Bissau ist *Bissau.
+Die Hauptstadt von Niger ist *Niamey.
+Die Hauptstadt von Togo ist *Lomé.
+Die Hauptstadt von Gambia ist *Banjul.
+Die Hauptstadt von Honduras ist *Tegucigalpa.
+Die Hauptstadt von Dschibuti ist *Dschibuti.
+Die Hauptstadt von Turkmenistan ist *Aschgabat.
+Die Hauptstadt von Malawi ist *Lilongwe.
+Die Hauptstadt von Oman ist *Maskat.
+Die Hauptstadt von Gabun ist *Libreville.
+Die Hauptstadt von Kap Verde ist *Praia.
+Die Hauptstadt von Sierra Leone ist *Freetown.
+Die Hauptstadt von Haiti ist *Port-au-Prince.
+Die Hauptstadt von Liberia ist *Monrovia.
+Die Hauptstadt von Osttimor ist *Dili.
+Die Hauptstadt von Katar ist *Doha.
+Die Hauptstadt der Malediven ist *Malé.
+Die Hauptstadt von Suriname ist *Paramaribo.
+Die Hauptstadt von Guyana ist *Georgetown.
+Die Hauptstadt von Kosovo ist *Pristina.
+Die Hauptstadt von Nicaragua ist *Managua.
+Die Hauptstadt des Südsudan ist *Juba.
+Die Hauptstadt der Komoren ist *Moroni.
+Die Hauptstadt von Lesotho ist *Maseru.
+Die Hauptstadt von Jamaika ist *Kingston.
+Die Hauptstadt von Guatemala ist *Guatemala-Stadt.
+Die Hauptstadt von Belize ist *Belmopan.
+Die Hauptstadt von Fidschi ist *Suva.
+Die Hauptstadt der Bahamas ist *Nassau.
+Die Hauptstadt von Barbados ist *Bridgetown.
+Die Hauptstadt der Seychellen ist *Victoria.
+Die Hauptstadt von Dominica ist *Roseau.
+Die Hauptstadt von Naoero ist *Yaren.
+Die Hauptstadt von Tonga ist *Nukuʻalofa.
+Die Hauptstadt von Samoa ist *Apia.
+Die Hauptstadt von Palau ist *Ngerulmud.
+Die Hauptstadt von Tuvalu ist *Funafuti.
+Die Hauptstadt der Salomonen ist *Honiara.
+Die Hauptstadt der Marshallinseln ist *Majuro.
+Die Hauptstadt von Föderierte Staaten von Mikronesien ist *Palikir.
+Die Hauptstadt der Niederlande ist *Amsterdam.
+Die Hauptstadt von Dänemark ist *Kopenhagen.
+Frankreich liegt auf dem Kontinent *Europa.
+Die USA liegen auf dem Kontinent *Nordamerika.
+Japan liegt auf dem Kontinent *Asien.
+Italien liegt auf dem Kontinent *Europa.
+Deutschland liegt auf dem Kontinent *Europa.
+Indien liegt auf dem Kontinent *Asien.
+China liegt auf dem Kontinent *Asien.
+Finnland liegt auf dem Kontinent *Europa.
+Mexiko liegt auf dem Kontinent *Nordamerika.
+Australien liegt auf dem Kontinent *Ozeanien.
+Kanada liegt auf dem Kontinent *Nordamerika.
+Großbritannien liegt auf dem Kontinent *Europa.
+Spanien liegt auf dem Kontinent *Europa.
+Norwegen liegt auf dem Kontinent *Europa.
+Ägypten liegt auf dem Kontinent *Afrika.
+Polen liegt auf dem Kontinent *Europa.
+Die Ukraine liegt auf dem Kontinent *Europa.
+Albanien liegt auf dem Kontinent *Europa.
+Brasilien liegt auf dem Kontinent *Südamerika.
+Die Schweiz liegt auf dem Kontinent *Europa.
+Belgien liegt auf dem Kontinent *Europa.
+Chile liegt auf dem Kontinent *Südamerika.
+Israel liegt auf dem Kontinent *Asien.
+Der Iran liegt auf dem Kontinent *Asien.
+Griechenland liegt auf dem Kontinent *Europa.
+Algerien liegt auf dem Kontinent *Afrika.
+Österreich liegt auf dem Kontinent *Europa.
+Argentinien liegt auf dem Kontinent *Südamerika.
+Portugal liegt auf dem Kontinent *Europa.
+Vietnam liegt auf dem Kontinent *Asien.
+Südafrika liegt auf dem Kontinent *Afrika.
+Schweden liegt auf dem Kontinent *Europa.
+Kolumbien liegt auf dem Kontinent *Südamerika.
+Indonesien liegt auf dem Kontinent *Asien.
+Aserbaidschan liegt auf dem Kontinent *Asien.
+Afghanistan liegt auf dem Kontinent *Asien.
+Bulgarien liegt auf dem Kontinent *Europa.
+Belarus liegt auf dem Kontinent *Europa.
+Kroatien liegt auf dem Kontinent *Europa.
+Ungarn liegt auf dem Kontinent *Europa.
+Armenien liegt auf dem Kontinent *Asien.
+Pakistan liegt auf dem Kontinent *Asien.
+Island liegt auf dem Kontinent *Europa.
+Thailand liegt auf dem Kontinent *Asien.
+Südkorea liegt auf dem Kontinent *Asien.
+Tschechien liegt auf dem Kontinent *Europa.
+Neuseeland liegt auf dem Kontinent *Ozeanien.
+Estland liegt auf dem Kontinent *Europa.
+Litauen liegt auf dem Kontinent *Europa.
+Saudi-Arabien liegt auf dem Kontinent *Asien.
+Georgien liegt auf dem Kontinent *Europa.
+Serbien liegt auf dem Kontinent *Europa.
+Der Irak liegt auf dem Kontinent *Asien.
+Nigeria liegt auf dem Kontinent *Afrika.
+Äthiopien liegt auf dem Kontinent *Afrika.
+Bangladesch liegt auf dem Kontinent *Asien.
+Rumänien liegt auf dem Kontinent *Europa.
+Venezuela liegt auf dem Kontinent *Südamerika.
+Die Vatikanstadt liegt auf dem Kontinent *Europa.
+Irland liegt auf dem Kontinent *Europa.
+Malaysia liegt auf dem Kontinent *Asien.
+Bosnien und Herzegowina liegt auf dem Kontinent *Europa.
+Die Slowakei liegt auf dem Kontinent *Europa.
+Syrien liegt auf dem Kontinent *Asien.
+Kenia liegt auf dem Kontinent *Afrika.
+Marokko liegt auf dem Kontinent *Afrika.
+Der Sudan liegt auf dem Kontinent *Afrika.
+Lettland liegt auf dem Kontinent *Europa.
+Die Philippinen liegen auf dem Kontinent *Asien.
+Libyen liegt auf dem Kontinent *Afrika.
+Luxemburg liegt auf dem Kontinent *Europa.
+Singapur liegt auf dem Kontinent *Asien.
+Andorra liegt auf dem Kontinent *Europa.
+Peru liegt auf dem Kontinent *Südamerika.
+Kambodscha liegt auf dem Kontinent *Asien.
+Slowenien liegt auf dem Kontinent *Europa.
+Moldau liegt auf dem Kontinent *Europa.
+Der Libanon liegt auf dem Kontinent *Asien.
+Tunesien liegt auf dem Kontinent *Afrika.
+Malta liegt auf dem Kontinent *Europa.
+Somalia liegt auf dem Kontinent *Afrika.
+Nordmazedonien liegt auf dem Kontinent *Europa.
+Zypern liegt auf dem Kontinent *Europa.
+Ghana liegt auf dem Kontinent *Afrika.
+Angola liegt auf dem Kontinent *Afrika.
+Uruguay liegt auf dem Kontinent *Südamerika.
+Nepal liegt auf dem Kontinent *Asien.
+Montenegro liegt auf dem Kontinent *Europa.
+Die Mongolei liegt auf dem Kontinent *Asien.
+Kirgisistan liegt auf dem Kontinent *Asien.
+Simbabwe liegt auf dem Kontinent *Afrika.
+Madagaskar liegt auf dem Kontinent *Afrika.
+Monaco liegt auf dem Kontinent *Europa.
+Tansania liegt auf dem Kontinent *Afrika.
+Der Tschad liegt auf dem Kontinent *Afrika.
+Der Jemen liegt auf dem Kontinent *Asien.
+Laos liegt auf dem Kontinent *Asien.
+Myanmar liegt auf dem Kontinent *Asien.
+Namibia liegt auf dem Kontinent *Afrika.
+Ecuador liegt auf dem Kontinent *Südamerika.
+Taiwan liegt auf dem Kontinent *Asien.
+Jordanien liegt auf dem Kontinent *Asien.
+Liechtenstein liegt auf dem Kontinent *Europa.
+Botswana liegt auf dem Kontinent *Afrika.
+Die Elfenbeinküste liegt auf dem Kontinent *Afrika.
+Kamerun liegt auf dem Kontinent *Afrika.
+Nordkorea liegt auf dem Kontinent *Asien.
+Bolivien liegt auf dem Kontinent *Südamerika.
+Uganda liegt auf dem Kontinent *Afrika.
+San Marino liegt auf dem Kontinent *Europa.
+Paraguay liegt auf dem Kontinent *Südamerika.
+Kuba liegt auf dem Kontinent *Nordamerika.
+Mali liegt auf dem Kontinent *Afrika.
+Sri Lanka liegt auf dem Kontinent *Asien.
+Senegal liegt auf dem Kontinent *Afrika.
+Usbekistan liegt auf dem Kontinent *Asien.
+Sambia liegt auf dem Kontinent *Afrika.
+Burkina Faso liegt auf dem Kontinent *Afrika.
+Eritrea liegt auf dem Kontinent *Afrika.
+Tadschikistan liegt auf dem Kontinent *Asien.
+Benin liegt auf dem Kontinent *Afrika.
+Mauretanien liegt auf dem Kontinent *Afrika.
+Bahrain liegt auf dem Kontinent *Asien.
+Kuwait liegt auf dem Kontinent *Asien.
+Bhutan liegt auf dem Kontinent *Asien.
+Panama liegt auf dem Kontinent *Nordamerika.
+Mosambik liegt auf dem Kontinent *Afrika.
+Ruanda liegt auf dem Kontinent *Afrika.
+Burundi liegt auf dem Kontinent *Afrika.
+Costa Rica liegt auf dem Kontinent *Nordamerika.
+Guinea liegt auf dem Kontinent *Afrika.
+Guinea-Bissau liegt auf dem Kontinent *Afrika.
+Niger liegt auf dem Kontinent *Afrika.
+Togo liegt auf dem Kontinent *Afrika.
+Gambia liegt auf dem Kontinent *Afrika.
+Honduras liegt auf dem Kontinent *Nordamerika.
+Dschibuti liegt auf dem Kontinent *Afrika.
+Turkmenistan liegt auf dem Kontinent *Asien.
+Malawi liegt auf dem Kontinent *Afrika.
+Oman liegt auf dem Kontinent *Asien.
+Brunei liegt auf dem Kontinent *Asien.
+Gabun liegt auf dem Kontinent *Afrika.
+Kap Verde liegt auf dem Kontinent *Afrika.
+Sierra Leone liegt auf dem Kontinent *Afrika.
+Haiti liegt auf dem Kontinent *Nordamerika.
+Liberia liegt auf dem Kontinent *Afrika.
+Osttimor liegt auf dem Kontinent *Asien.
+Katar liegt auf dem Kontinent *Asien.
+Papua-Neuguinea liegt auf dem Kontinent *Ozeanien.
+Die Malediven liegen auf dem Kontinent *Asien.
+Suriname liegt auf dem Kontinent *Südamerika.
+El Salvador liegt auf dem Kontinent *Nordamerika.
+Eswatini liegt auf dem Kontinent *Afrika.
+Guyana liegt auf dem Kontinent *Südamerika.
+Kosovo liegt auf dem Kontinent *Europa.
+Äquatorialguinea liegt auf dem Kontinent *Afrika.
+Mauritius liegt auf dem Kontinent *Afrika.
+Nicaragua liegt auf dem Kontinent *Nordamerika.
+Der Südsudan liegt auf dem Kontinent *Afrika.
+Die Komoren liegen auf dem Kontinent *Afrika.
+Lesotho liegt auf dem Kontinent *Afrika.
+Jamaika liegt auf dem Kontinent *Nordamerika.
+Guatemala liegt auf dem Kontinent *Nordamerika.
+Belize liegt auf dem Kontinent *Nordamerika.
+Fidschi liegt auf dem Kontinent *Ozeanien.
+Die Bahamas liegen auf dem Kontinent *Nordamerika.
+Barbados liegt auf dem Kontinent *Nordamerika.
+Die Seychellen liegen auf dem Kontinent *Afrika.
+São Tomé und Príncipe liegt auf dem Kontinent *Afrika.
+Dominica liegt auf dem Kontinent *Nordamerika.
+Vanuatu liegt auf dem Kontinent *Ozeanien.
+Antigua und Barbuda liegt auf dem Kontinent *Nordamerika.
+Naoero liegt auf dem Kontinent *Ozeanien.
+Tonga liegt auf dem Kontinent *Ozeanien.
+Samoa liegt auf dem Kontinent *Ozeanien.
+Palau liegt auf dem Kontinent *Ozeanien.
+Tuvalu liegt auf dem Kontinent *Ozeanien.
+Grenada liegt auf dem Kontinent *Nordamerika.
+Kiribati liegt auf dem Kontinent *Ozeanien.
+Trinidad und Tobago liegt auf dem Kontinent *Nordamerika.
+Die Salomonen liegen auf dem Kontinent *Ozeanien.
+Die Marshallinseln liegen auf dem Kontinent *Ozeanien.
+Palästina liegt auf dem Kontinent *Asien.
+Föderierte Staaten von Mikronesien liegt auf dem Kontinent *Ozeanien.
+Die Niederlande liegen auf dem Kontinent *Europa.
+Dänemark liegt auf dem Kontinent *Europa.
+Die Währung der Türkei ist türkische *Lira.
+Die Währung der USA ist *US-Dollar.
+Die Währung von Russland ist russischer *Rubel.
+Die Währung von Japan ist *Yen.
+Die Währung von Italien ist *Euro.
+Die Währung von Deutschland ist *Euro.
+Die Währung von Indien ist Indische *Rupie.
+Die Währung von China ist *Renminbi.
+Die Währung von Finnland ist *Euro.
+Die Währung von Mexiko ist Mexikanischer *Peso.
+Die Währung von Australien ist Australischer *Dollar.
+Die Währung von Kanada ist kanadischer *Dollar.
+Die Währung von Großbritannien ist Pfund *Sterling.
+Die Währung von Spanien ist *Euro.
+Die Währung von Norwegen ist norwegische *Krone.
+Die Währung von Ägypten ist ägyptisches *Pfund.
+Die Währung von Polen ist *Złoty.
+Die Währung der Ukraine ist *Hrywnja.
+Die Währung von Albanien ist Albanischer *Lek.
+Die Währung von Brasilien ist brasilianischer *Real.
+Die Währung der Schweiz ist Schweizer *Franken.
+Die Währung von Belgien ist *Euro.
+Die Währung von Chile ist chilenischer *Peso.
+Die Währung von Israel ist *Schekel.
+Die Währung des Iran ist iranischer *Rial.
+Die Währung von Griechenland ist *Euro.
+Die Währung von Algerien ist algerischer *Dinar.
+Die Währung von Österreich ist *Euro.
+Die Währung von Argentinien ist argentinischer *Peso.
+Die Währung von Portugal ist *Euro.
+Die Währung von Vietnam ist vietnamesischer *Đồng.
+Die Währung von Südafrika ist südafrikanischer *Rand.
+Die Währung von Schweden ist schwedische *Krone.
+Die Währung von Kolumbien ist kolumbianischer *Peso.
+Die Währung von Indonesien ist indonesische *Rupiah.
+Die Währung von Aserbaidschan ist *Aserbaidschan-Manat.
+Die Währung von Afghanistan ist *Afghani.
+Die Währung von Bulgarien ist *Euro.
+Die Währung von Belarus ist Belarussischer *Rubel.
+Die Währung von Kroatien ist *Euro.
+Die Währung von Ungarn ist *Forint.
+Die Währung von Armenien ist *Dram.
+Die Währung von Pakistan ist pakistanische *Rupie.
+Die Währung von Island ist isländische *Krone.
+Die Währung von Thailand ist *Baht.
+Die Währung von Südkorea ist südkoreanischer *Won.
+Die Währung von Tschechien ist tschechische *Krone.
+Die Währung von Neuseeland ist *Neuseeland-Dollar.
+Die Währung von Estland ist *Euro.
+Die Währung von Litauen ist *Euro.
+Die Währung von Saudi-Arabien ist *Saudi-Rial.
+Die Währung von Georgien ist georgischer *Lari.
+Die Währung von Serbien ist serbischer *Dinar.
+Die Währung des Irak ist irakischer *Dinar.
+Die Währung von Nigeria ist *Naira.
+Die Währung von Kasachstan ist *Tenge.
+Die Währung von Äthiopien ist Äthiopischer *Birr.
+Die Währung von Bangladesch ist *Taka.
+Die Währung von Rumänien ist rumänischer *Leu.
+Die Währung der Vatikanstadt ist *Euro.
+Die Währung von Irland ist *Euro.
+Die Währung von Malaysia ist *Ringgit.
+Die Währung der Slowakei ist *Euro.
+Die Währung von Syrien ist syrische *Lira.
+Die Währung von Kenia ist *Kenia-Schilling.
+Die Währung von Marokko ist Marokkanischer *Dirham.
+Die Währung des Sudan ist sudanesisches *Pfund.
+Die Währung von Lettland ist *Euro.
+Die Währung der Philippinen ist philippinischer *Peso.
+Die Währung von Libyen ist libyscher *Dinar.
+Die Währung von Luxemburg ist *Euro.
+Die Währung von Singapur ist *Singapur-Dollar.
+Die Währung von Andorra ist *Euro.
+Die Währung von Peru ist Nuevo *Sol.
+Die Währung von Kambodscha ist Kambodschanischer *Riel.
+Die Währung von Slowenien ist *Euro.
+Die Währung von Moldau ist moldauischer *Leu.
+Die Währung des Libanon ist libanesisches *Pfund.
+Die Währung von Tunesien ist tunesischer *Dinar.
+Die Währung von Malta ist *Euro.
+Die Währung von Somalia ist *Somalia-Schilling.
+Die Währung von Nordmazedonien ist mazedonischer *Denar.
+Die Währung von Zypern ist *Euro.
+Die Währung von Ghana ist *Cedi.
+Die Währung von Angola ist *Kwanza.
+Die Währung von Uruguay ist uruguayischer *Peso.
+Die Währung von Nepal ist Nepalesische *Rupie.
+Die Währung von Montenegro ist *Euro.
+Die Währung der Mongolei ist *Tögrög.
+Die Währung von Kirgisistan ist *Som.
+Die Währung von Madagaskar ist *Ariary.
+Die Währung von Monaco ist *Euro.
+Die Währung von Tansania ist *Tansania-Schilling.
+Die Währung des Tschad ist CFA-Franc *BEAC.
+Die Währung des Jemen ist *Jemen-Rial.
+Die Währung von Laos ist *Kip.
+Die Währung von Myanmar ist *Kyat.
+Die Währung von Ecuador ist *US-Dollar.
+Die Währung von Taiwan ist Neuer *Taiwan-Dollar.
+Die Währung von Jordanien ist jordanischer *Dinar.
+Die Währung von Liechtenstein ist Schweizer *Franken.
+Die Währung von Botswana ist botswanischer *Pula.
+Die Währung der Elfenbeinküste ist CFA-Franc *BCEAO.
+Die Währung von Kamerun ist CFA-Franc *BEAC.
+Die Währung von Nordkorea ist nordkoreanischer *Won.
+Die Währung von Bolivien ist *Boliviano.
+Die Währung von Uganda ist *Uganda-Schilling.
+Die Währung von San Marino ist *Euro.
+Die Währung von Paraguay ist Paraguayischer *Guaraní.
+Die Währung von Kuba ist kubanischer *Peso.
+Die Währung von Mali ist CFA-Franc *BCEAO.
+Die Währung von Sri Lanka ist *Sri-Lanka-Rupie.
+Die Währung von Senegal ist CFA-Franc *BCEAO.
+Die Währung von Usbekistan ist *Soʻm.
+Die Währung von Sambia ist sambischer *Kwacha.
+Die Währung von Burkina Faso ist CFA-Franc *BCEAO.
+Die Währung von Eritrea ist eritreischer *Nakfa.
+Die Währung von Tadschikistan ist *Somoni.
+Die Währung von Benin ist CFA-Franc *BCEAO.
+Die Währung von Mauretanien ist *Ouguiya.
+Die Währung von Bahrain ist *Bahrain-Dinar.
+Die Währung von Kuwait ist *Kuwait-Dinar.
+Die Währung von Bhutan ist *Ngultrum.
+Die Währung von Mosambik ist *Metical.
+Die Währung von Ruanda ist *Ruanda-Franc.
+Die Währung von Burundi ist *Burundi-Franc.
+Die Währung von Costa Rica ist *Costa-Rica-Colón.
+Die Währung von Guinea ist Franc *Guinéen.
+Die Währung von Guinea-Bissau ist CFA-Franc *BCEAO.
+Die Währung von Niger ist CFA-Franc *BCEAO.
+Die Währung von Togo ist CFA-Franc *BCEAO.
+Die Währung von Gambia ist *Dalasi.
+Die Währung von Honduras ist *Lempira.
+Die Währung von Dschibuti ist *Dschibuti-Franc.
+Die Währung von Turkmenistan ist *Turkmenistan-Manat.
+Die Währung von Malawi ist *Malawi-Kwacha.
+Die Währung von Oman ist Omanischer *Rial.
+Die Währung von Brunei ist *Brunei-Dollar.
+Die Währung von Gabun ist CFA-Franc *BEAC.
+Die Währung von Kap Verde ist *Kap-Verde-Escudo.
+Die Währung von Sierra Leone ist Sierra-leonischer *Leone.
+Die Währung von Haiti ist *Gourde.
+Die Währung von Liberia ist Liberianischer *Dollar.
+Die Währung von Katar ist *Katar-Riyal.
+Die Währung von Papua-Neuguinea ist *Kina.
+Die Währung der Malediven ist *Rufiyaa.
+Die Währung von Suriname ist *Suriname-Dollar.
+Die Währung von El Salvador ist *US-Dollar.
+Die Währung von Eswatini ist *Lilangeni.
+Die Währung von Guyana ist *Guyana-Dollar.
+Die Währung von Kosovo ist *Euro.
+Die Währung von Äquatorialguinea ist CFA-Franc *BEAC.
+Die Währung von Mauritius ist *Mauritius-Rupie.
+Die Währung von Nicaragua ist Córdoba *Oro.
+Die Währung des Südsudan ist südsudanesisches *Pfund.
+Die Währung der Komoren ist *Komoren-Franc.
+Die Währung von Jamaika ist *Jamaika-Dollar.
+Die Währung von Guatemala ist guatemaltekischer *Quetzal.
+Die Währung von Belize ist *Belize-Dollar.
+Die Währung von Fidschi ist *Fidschi-Dollar.
+Die Währung der Bahamas ist *Bahama-Dollar.
+Die Währung von Barbados ist *Barbados-Dollar.
+Die Währung der Seychellen ist *Seychellen-Rupie.
+Die Währung von São Tomé und Príncipe ist São-toméischer *Dobra.
+Die Währung von Dominica ist Ostkaribischer *Dollar.
+Die Währung von Vanuatu ist *Vatu.
+Die Währung von Antigua und Barbuda ist Ostkaribischer *Dollar.
+Die Währung von Naoero ist Australischer *Dollar.
+Die Währung von Tonga ist *Paʻanga.
+Die Währung von Samoa ist samoanischer *Tala.
+Die Währung von Palau ist *US-Dollar.
+Die Währung von Grenada ist Ostkaribischer *Dollar.
+Die Währung von Trinidad und Tobago ist *Trinidad-und-Tobago-Dollar.
+Die Währung der Salomonen ist *Salomonen-Dollar.
+Die Währung der Marshallinseln ist *US-Dollar.
+Die Währung von Palästina ist *Schekel.
+Die Währung von Föderierte Staaten von Mikronesien ist *US-Dollar.
+Die Amtssprache der Türkei ist *Türkisch.
+Die Amtssprache von Frankreich ist *Französisch.
+Die Amtssprache von Russland ist *Russisch.
+Die Amtssprache von Japan ist *Japanisch.
+Die Amtssprache von Italien ist *Italienisch.
+Die Amtssprache von Deutschland ist *Deutsch.
+Die Amtssprache von China ist *Hochchinesisch.
+Die Amtssprache von Australien ist *Englisch.
+Die Amtssprache von Großbritannien ist *Englisch.
+Die Amtssprache von Spanien ist *Spanisch.
+Die Amtssprache von Ägypten ist *Arabisch.
+Die Amtssprache von Polen ist *Polnisch.
+Die Amtssprache der Ukraine ist *Ukrainisch.
+Die Amtssprache von Albanien ist *Albanisch.
+Die Amtssprache von Brasilien ist *Portugiesisch.
+Die Amtssprache von Chile ist *Spanisch.
+Die Amtssprache von Israel ist *Hebräisch.
+Die Amtssprache des Iran ist *Persisch.
+Die Amtssprache von Griechenland ist *Griechisch.
+Die Amtssprache von Argentinien ist *Spanisch.
+Die Amtssprache von Portugal ist *Portugiesisch.
+Die Amtssprache von Vietnam ist *Vietnamesisch.
+Die Amtssprache von Schweden ist *Schwedisch.
+Die Amtssprache von Kolumbien ist *Spanisch.
+Die Amtssprache von Indonesien ist *Indonesisch.
+Die Amtssprache von Aserbaidschan ist *Aserbaidschanisch.
+Die Amtssprache von Bulgarien ist *Bulgarisch.
+Die Amtssprache von Kroatien ist *Kroatisch.
+Die Amtssprache von Ungarn ist *Ungarisch.
+Die Amtssprache von Armenien ist *Armenisch.
+Die Amtssprache von Island ist *Isländisch.
+Die Amtssprache von Thailand ist *Thailändisch.
+Die Amtssprache von Tschechien ist *Tschechisch.
+Die Amtssprache von Estland ist *Estnisch.
+Die Amtssprache von Litauen ist *Litauisch.
+Die Amtssprache von Saudi-Arabien ist *Arabisch.
+Die Amtssprache von Georgien ist *Georgisch.
+Die Amtssprache von Serbien ist *Serbisch.
+Die Amtssprache von Nigeria ist *Englisch.
+Die Amtssprache von Äthiopien ist *Amharisch.
+Die Amtssprache von Bangladesch ist *Bengalisch.
+Die Amtssprache von Rumänien ist *Rumänisch.
+Die Amtssprache von Malaysia ist *Malaiisch.
+Die Amtssprache der Slowakei ist *Slowakisch.
+Die Amtssprache von Syrien ist *Arabisch.
+Die Amtssprache von Lettland ist *Lettisch.
+Die Amtssprache von Libyen ist *Arabisch.
+Die Amtssprache von Andorra ist *Katalanisch.
+Die Amtssprache von Kambodscha ist *Khmer.
+Die Amtssprache von Slowenien ist *Slowenisch.
+Die Amtssprache von Moldau ist *Rumänisch.
+Die Amtssprache des Libanon ist *Arabisch.
+Die Amtssprache von Tunesien ist *Arabisch.
+Die Amtssprache von Ghana ist *Englisch.
+Die Amtssprache von Angola ist *Portugiesisch.
+Die Amtssprache von Nepal ist *Nepali.
+Die Amtssprache von Montenegro ist *Montenegrinisch.
+Die Amtssprache der Mongolei ist *Mongolisch.
+Die Amtssprache von Kirgisistan ist *Kirgisisch.
+Die Amtssprache von Monaco ist *Französisch.
+Die Amtssprache des Jemen ist *Arabisch.
+Die Amtssprache von Laos ist *Laotisch.
+Die Amtssprache von Myanmar ist *Birmanisch.
+Die Amtssprache von Namibia ist *Englisch.
+Die Amtssprache von Jordanien ist *Arabisch.
+Die Amtssprache von Liechtenstein ist *Deutsch.
+Die Amtssprache von Botswana ist *Englisch.
+Die Amtssprache der Elfenbeinküste ist *Französisch.
+Die Amtssprache von San Marino ist *Italienisch.
+Die Amtssprache von Kuba ist *Spanisch.
+Die Amtssprache von Sambia ist *Englisch.
+Die Amtssprache von Tadschikistan ist *Tadschikisch.
+Die Amtssprache von Benin ist *Französisch.
+Die Amtssprache von Bahrain ist *Arabisch.
+Die Amtssprache von Kuwait ist *Arabisch.
+Die Amtssprache von Bhutan ist *Dzongkha.
+Die Amtssprache von Panama ist *Spanisch.
+Die Amtssprache von Mosambik ist *Portugiesisch.
+Die Amtssprache von Costa Rica ist *Spanisch.
+Die Amtssprache von Guinea-Bissau ist *Portugiesisch.
+Die Amtssprache von Niger ist *Hausa.
+Die Amtssprache von Togo ist *Französisch.
+Die Amtssprache von Gambia ist *Englisch.
+Die Amtssprache von Honduras ist *Spanisch.
+Die Amtssprache von Turkmenistan ist *Turkmenisch.
+Die Amtssprache von Oman ist *Arabisch.
+Die Amtssprache von Gabun ist *Französisch.
+Die Amtssprache von Liberia ist *Englisch.
+Die Amtssprache von Katar ist *Arabisch.
+Die Amtssprache der Malediven ist *Dhivehi.
+Die Amtssprache von Suriname ist *Niederländisch.
+Die Amtssprache von El Salvador ist *Spanisch.
+Die Amtssprache von Guyana ist *Englisch.
+Die Amtssprache von Nicaragua ist *Spanisch.
+Die Amtssprache des Südsudan ist *Englisch.
+Die Amtssprache von Guatemala ist *Spanisch.
+Die Amtssprache von Belize ist *Englisch.
+Die Amtssprache der Bahamas ist *Englisch.
+Die Amtssprache von Barbados ist *Englisch.
+Die Amtssprache von São Tomé und Príncipe ist *Portugiesisch.
+Die Amtssprache von Dominica ist *Englisch.
+Die Amtssprache von Trinidad und Tobago ist *Englisch.
+Die Amtssprache der Salomonen ist *Englisch.
+Die Amtssprache von Palästina ist *Arabisch.
+Die Amtssprache von Föderierte Staaten von Mikronesien ist *Englisch.
+Die Amtssprache der Niederlande ist *Niederländisch.
+Die Hauptstadt von Bayern ist *München.
+Die Hauptstadt von Nordrhein-Westfalen ist *Düsseldorf.
+Die Hauptstadt von Baden-Württemberg ist *Stuttgart.
+Die Hauptstadt von Hessen ist *Wiesbaden.
+Die Hauptstadt von Sachsen ist *Dresden.
+Die Hauptstadt von Brandenburg ist *Potsdam.
+Die Hauptstadt von Thüringen ist *Erfurt.
+Die Hauptstadt von Rheinland-Pfalz ist *Mainz.
+Die Hauptstadt von Saarland ist *Saarbrücken.
+Die Hauptstadt von Niedersachsen ist *Hannover.
+Die Hauptstadt von Schleswig-Holstein ist *Kiel.
+Die Hauptstadt von Mecklenburg-Vorpommern ist *Schwerin.
+Die Hauptstadt von Sachsen-Anhalt ist *Magdeburg.
+Die Hauptstadt von Tirol ist *Innsbruck.
+Die Hauptstadt von Steiermark ist *Graz.
+Die Hauptstadt von Vorarlberg ist *Bregenz.
+Die Hauptstadt von Burgenland ist *Eisenstadt.
+Die Hauptstadt von Oberösterreich ist *Linz.
+Die Hauptstadt von Salzburg ist *Salzburg.
+Das chemische Symbol für Gold ist *Au.
+Das chemische Symbol für Eisen ist *Fe.
+Das chemische Symbol für Silber ist *Ag.
+Das chemische Symbol für Wasserstoff ist *H.
+Das chemische Symbol für Sauerstoff ist *O.
+Das chemische Symbol für Kupfer ist *Cu.
+Das chemische Symbol für Kohlenstoff ist *C.
+Das chemische Symbol für Aluminium ist *Al.
+Das chemische Symbol für Helium ist *He.
+Das chemische Symbol für Stickstoff ist *N.
+Das chemische Symbol für Schwefel ist *S.
+Das chemische Symbol für Lithium ist *Li.
+Das chemische Symbol für Blei ist *Pb.
+Das chemische Symbol für Zinn ist *Sn.
+Das chemische Symbol für Natrium ist *Na.
+Das chemische Symbol für Quecksilber ist *Hg.
+Das chemische Symbol für Beryllium ist *Be.
+Das chemische Symbol für Calcium ist *Ca.
+Das chemische Symbol für Neon ist *Ne.
+Das chemische Symbol für Zink ist *Zn.
+Das chemische Symbol für Magnesium ist *Mg.
+Das chemische Symbol für Silicium ist *Si.
+Das chemische Symbol für Uran ist *U.
+Das chemische Symbol für Kalium ist *K.
+Das chemische Symbol für Fluor ist *F.
+Das chemische Symbol für Phosphor ist *P.
+Das chemische Symbol für Chlor ist *Cl.
+Das chemische Symbol für Bor ist *B.
+Das chemische Symbol für Argon ist *Ar.
+Das chemische Symbol für Titan ist *Ti.
+Das chemische Symbol für Iod ist *I.
+Das chemische Symbol für Chrom ist *Cr.
+Das chemische Symbol für Cobalt ist *Co.
+Das chemische Symbol für Arsen ist *As.
+Das chemische Symbol für Mangan ist *Mn.
+Das chemische Symbol für Nickel ist *Ni.
+Das chemische Symbol für Platin ist *Pt.
+Das chemische Symbol für Krypton ist *Kr.
+Das chemische Symbol für Vanadium ist *V.
+Das chemische Symbol für Gallium ist *Ga.
+Das chemische Symbol für Barium ist *Ba.
+Das chemische Symbol für Radium ist *Ra.
+Das chemische Symbol für Francium ist *Fr.
+Das chemische Symbol für Brom ist *Br.
+Das chemische Symbol für Radon ist *Rn.
+Das chemische Symbol für Selen ist *Se.
+Das chemische Symbol für Cadmium ist *Cd.
+Das chemische Symbol für Scandium ist *Sc.
+Das chemische Symbol für Strontium ist *Sr.
+Das chemische Symbol für Antimon ist *Sb.
+Das chemische Symbol für Xenon ist *Xe.
+Das chemische Symbol für Caesium ist *Cs.
+Das chemische Symbol für Germanium ist *Ge.
+Das chemische Symbol für Rubidium ist *Rb.
+Das chemische Symbol für Bismut ist *Bi.
+Das chemische Symbol für Plutonium ist *Pu.
+Das chemische Symbol für Wolfram ist *W.
+Das chemische Symbol für Niob ist *Nb.
+Das chemische Symbol für Iridium ist *Ir.
+Das chemische Symbol für Polonium ist *Po.
+Das chemische Symbol für Palladium ist *Pd.
+Das chemische Symbol für Molybdän ist *Mo.
+Das chemische Symbol für Osmium ist *Os.
+Das chemische Symbol für Tellur ist *Te.
+Das chemische Symbol für Hafnium ist *Hf.
+Das chemische Symbol für Tantal ist *Ta.
+Das chemische Symbol für Yttrium ist *Y.
+Das chemische Symbol für Technetium ist *Tc.
+Das chemische Symbol für Astat ist *At.
+Das chemische Symbol für Zirconium ist *Zr.
+Das chemische Symbol für Ruthenium ist *Ru.
+Das chemische Symbol für Rhodium ist *Rh.
+Das chemische Symbol für Thorium ist *Th.
+Das chemische Symbol für Neptunium ist *Np.
+Das chemische Symbol für Actinium ist *Ac.
+Das chemische Symbol für Lanthan ist *La.
+Das chemische Symbol für Rhenium ist *Re.
+Das chemische Symbol für Thallium ist *Tl.
+Das chemische Symbol für Europium ist *Eu.
+Das chemische Symbol für Rutherfordium ist *Rf.
+Das chemische Symbol für Hassium ist *Hs.
+Das chemische Symbol für Cer ist *Ce.
+Das chemische Symbol für Seaborgium ist *Sg.
+Das chemische Symbol für Samarium ist *Sm.
+Das chemische Symbol für Dubnium ist *Db.
+Das chemische Symbol für Lutetium ist *Lu.
+Das chemische Symbol für Californium ist *Cf.
+Das chemische Symbol für Protactinium ist *Pa.
+Das chemische Symbol für Bohrium ist *Bh.
+Das chemische Symbol für Meitnerium ist *Mt.
+Das chemische Symbol für Promethium ist *Pm.
+Das chemische Symbol für Gadolinium ist *Gd.
+Das chemische Symbol für Oganesson ist *Og.
+Das chemische Symbol für Praseodym ist *Pr.
+Das chemische Symbol für Neodym ist *Nd.
+Das chemische Symbol für Dysprosium ist *Dy.
+Das chemische Symbol für Curium ist *Cm.
+Das chemische Symbol für Fermium ist *Fm.
+Das chemische Symbol für Nobelium ist *No.
+Das chemische Symbol für Darmstadtium ist *Ds.
+Das chemische Symbol für Terbium ist *Tb.
+Das chemische Symbol für Berkelium ist *Bk.
+Das chemische Symbol für Roentgenium ist *Rg.
+Das chemische Symbol für Mendelevium ist *Md.
+Das chemische Symbol für Lawrencium ist *Lr.
+Das chemische Symbol für Holmium ist *Ho.
+Das chemische Symbol für Ytterbium ist *Yb.
+Das chemische Symbol für Copernicium ist *Cn.
+Das chemische Symbol für Nihonium ist *Nh.
+Das chemische Symbol für Moscovium ist *Mc.
+Das chemische Symbol für Thulium ist *Tm.
+Das chemische Symbol für Livermorium ist *Lv.
+Das chemische Symbol für Flerovium ist *Fl.
+Das chemische Symbol für Tenness ist *Ts.
+Die Ordnungszahl von Gold ist *79.
+Die Ordnungszahl von Eisen ist *26.
+Die Ordnungszahl von Silber ist *47.
+Die Ordnungszahl von Wasserstoff ist *1.
+Die Ordnungszahl von Sauerstoff ist *8.
+Die Ordnungszahl von Kupfer ist *29.
+Die Ordnungszahl von Kohlenstoff ist *6.
+Die Ordnungszahl von Aluminium ist *13.
+Die Ordnungszahl von Helium ist *2.
+Die Ordnungszahl von Stickstoff ist *7.
+Die Ordnungszahl von Schwefel ist *16.
+Die Ordnungszahl von Lithium ist *3.
+Die Ordnungszahl von Blei ist *82.
+Die Ordnungszahl von Zinn ist *50.
+Die Ordnungszahl von Natrium ist *11.
+Die Ordnungszahl von Quecksilber ist *80.
+Die Ordnungszahl von Beryllium ist *4.
+Die Ordnungszahl von Calcium ist *20.
+Die Ordnungszahl von Neon ist *10.
+Die Ordnungszahl von Zink ist *30.
+Die Ordnungszahl von Magnesium ist *12.
+Die Ordnungszahl von Silicium ist *14.
+Die Ordnungszahl von Uran ist *92.
+Die Ordnungszahl von Kalium ist *19.
+Die Ordnungszahl von Fluor ist *9.
+Die Ordnungszahl von Phosphor ist *15.
+Die Ordnungszahl von Chlor ist *17.
+Die Ordnungszahl von Bor ist *5.
+Die Ordnungszahl von Argon ist *18.
+Die Ordnungszahl von Titan ist *22.
+Die Ordnungszahl von Iod ist *53.
+Die Ordnungszahl von Chrom ist *24.
+Die Ordnungszahl von Cobalt ist *27.
+Die Ordnungszahl von Arsen ist *33.
+Die Ordnungszahl von Mangan ist *25.
+Die Ordnungszahl von Nickel ist *28.
+Die Ordnungszahl von Platin ist *78.
+Die Ordnungszahl von Krypton ist *36.
+Die Ordnungszahl von Vanadium ist *23.
+Die Ordnungszahl von Gallium ist *31.
+Die Ordnungszahl von Barium ist *56.
+Die Ordnungszahl von Radium ist *88.
+Die Ordnungszahl von Francium ist *87.
+Die Ordnungszahl von Brom ist *35.
+Die Ordnungszahl von Radon ist *86.
+Die Ordnungszahl von Selen ist *34.
+Die Ordnungszahl von Cadmium ist *48.
+Die Ordnungszahl von Scandium ist *21.
+Die Ordnungszahl von Strontium ist *38.
+Die Ordnungszahl von Antimon ist *51.
+Die Ordnungszahl von Xenon ist *54.
+Die Ordnungszahl von Caesium ist *55.
+Die Ordnungszahl von Germanium ist *32.
+Die Ordnungszahl von Rubidium ist *37.
+Die Ordnungszahl von Bismut ist *83.
+Die Ordnungszahl von Plutonium ist *94.
+Die Ordnungszahl von Wolfram ist *74.
+Die Ordnungszahl von Niob ist *41.
+Die Ordnungszahl von Iridium ist *77.
+Die Ordnungszahl von Polonium ist *84.
+Die Ordnungszahl von Palladium ist *46.
+Die Ordnungszahl von Molybdän ist *42.
+Die Ordnungszahl von Osmium ist *76.
+Die Ordnungszahl von Tellur ist *52.
+Die Ordnungszahl von Hafnium ist *72.
+Die Ordnungszahl von Tantal ist *73.
+Die Ordnungszahl von Yttrium ist *39.
+Die Ordnungszahl von Technetium ist *43.
+Die Ordnungszahl von Astat ist *85.
+Die Ordnungszahl von Zirconium ist *40.
+Die Ordnungszahl von Ruthenium ist *44.
+Die Ordnungszahl von Rhodium ist *45.
+Die Ordnungszahl von Indium ist *49.
+Die Ordnungszahl von Thorium ist *90.
+Die Ordnungszahl von Neptunium ist *93.
+Die Ordnungszahl von Actinium ist *89.
+Die Ordnungszahl von Lanthan ist *57.
+Die Ordnungszahl von Rhenium ist *75.
+Die Ordnungszahl von Thallium ist *81.
+Die Ordnungszahl von Europium ist *63.
+Die Ordnungszahl von Rutherfordium ist *104.
+Die Ordnungszahl von Hassium ist *108.
+Die Ordnungszahl von Cer ist *58.
+Die Ordnungszahl von Seaborgium ist *106.
+Die Ordnungszahl von Samarium ist *62.
+Die Ordnungszahl von Dubnium ist *105.
+Die Ordnungszahl von Lutetium ist *71.
+Die Ordnungszahl von Californium ist *98.
+Die Ordnungszahl von Einsteinium ist *99.
+Die Ordnungszahl von Protactinium ist *91.
+Die Ordnungszahl von Bohrium ist *107.
+Die Ordnungszahl von Meitnerium ist *109.
+Die Ordnungszahl von Promethium ist *61.
+Die Ordnungszahl von Gadolinium ist *64.
+Die Ordnungszahl von Americium ist *95.
+Die Ordnungszahl von Oganesson ist *118.
+Die Ordnungszahl von Praseodym ist *59.
+Die Ordnungszahl von Neodym ist *60.
+Die Ordnungszahl von Dysprosium ist *66.
+Die Ordnungszahl von Curium ist *96.
+Die Ordnungszahl von Fermium ist *100.
+Die Ordnungszahl von Nobelium ist *102.
+Die Ordnungszahl von Darmstadtium ist *110.
+Die Ordnungszahl von Terbium ist *65.
+Die Ordnungszahl von Berkelium ist *97.
+Die Ordnungszahl von Roentgenium ist *111.
+Die Ordnungszahl von Erbium ist *68.
+Die Ordnungszahl von Mendelevium ist *101.
+Die Ordnungszahl von Lawrencium ist *103.
+Die Ordnungszahl von Holmium ist *67.
+Die Ordnungszahl von Ytterbium ist *70.
+Die Ordnungszahl von Copernicium ist *112.
+Die Ordnungszahl von Nihonium ist *113.
+Die Ordnungszahl von Moscovium ist *115.
+Die Ordnungszahl von Thulium ist *69.
+Die Ordnungszahl von Livermorium ist *116.
+Die Ordnungszahl von Flerovium ist *114.
+Die Ordnungszahl von Tenness ist *117.
+Der Fluss Nil mündet in das *Mittelmeer.
+Der Fluss Rhein mündet in die *Nordsee.
+Der Fluss Themse mündet in die *Nordsee.
+Der Fluss Brahmaputra mündet in den *Ganges.
+Der Fluss Ob mündet in die *Karasee.
+Der Fluss Lena mündet in die *Laptewsee.
+Der Fluss Missouri mündet in den *Mississippi.
+Der Fluss Rhone mündet in das *Mittelmeer.
+Der Fluss Yamuna mündet in den *Ganges.
+Der Fluss Irtysch mündet in den *Ob.
+Der Fluss Blauer Nil mündet in den *Nil.
+Der Fluss Maas mündet in die *Nordsee.
+Der Fluss Ebro mündet in das *Mittelmeer.
+Der Fluss Main mündet in den *Rhein.
+Der Fluss Theiß mündet in die *Donau.
+Der Fluss Mosel mündet in den *Rhein.
+Der Fluss Weißer Nil mündet in den *Nil.
+Der Fluss Ohio mündet in den *Mississippi.
+Der Fluss Moldau mündet in die *Elbe.
+Der Fluss Moskwa mündet in die *Oka.
+Der Fluss Save mündet in die *Donau.
+Der Fluss Kama mündet in die *Wolga.
+Der Fluss Rio Negro mündet in den *Amazonas.
+Der Fluss Oka mündet in die *Wolga.
+Der Fluss Rio Madeira mündet in den *Amazonas.
+Der Fluss Inn mündet in die *Donau.
+Der Fluss Memel mündet in die *Ostsee.
+Der Fluss Neckar mündet in den *Rhein.
+Der Fluss Schelde mündet in die *Nordsee.
+Der Fluss Drau mündet in die *Donau.
+Der Fluss Ubangi mündet in den *Kongo.
+Der Fluss Spree mündet in die *Havel.
+Der Fluss Aare mündet in den *Rhein.
+Der Fluss Kasai mündet in den *Kongo.
+Der Fluss Arkansas mündet in den *Mississippi.
+Der Fluss Isar mündet in die *Donau.
+Der Fluss Weser mündet in die *Nordsee.
+Der Fluss Pruth mündet in die *Donau.
+Der Fluss Warthe mündet in die *Oder.
+Der Fluss Benue mündet in den *Niger.
+Der Fluss Siwerskyj Donez mündet in den *Don.
+Der Fluss Lahn mündet in den *Rhein.
+Der Fluss Ruhr mündet in den *Rhein.
+Der Fluss March mündet in die *Donau.
+Der Fluss Saône mündet in die *Rhone.
+Der Fluss Havel mündet in die *Elbe.
+Der Fluss Ischim mündet in den *Irtysch.
+Der Fluss Drina mündet in die *Save.
+Der Fluss Argun mündet in den *Amur.
+Der Fluss Songhua Jiang mündet in den *Amur.
+Der Fluss Marne mündet in die *Seine.
+Der Fluss Kabul mündet in den *Indus.
+Der Fluss Tessin mündet in den *Po.
+Der Fluss Saale mündet in die *Elbe.
+Der Fluss Belaja mündet in die *Kama.
+Der Fluss Sura mündet in die *Wolga.
+Der Fluss Wjatka mündet in die *Kama.
+Der Fluss Marañón mündet in den *Amazonas.
+Der Fluss Ucayali mündet in den *Amazonas.
+Der Fluss Adda mündet in den *Po.
+Der Fluss Tobol mündet in den *Irtysch.
+Der Fluss Orontes mündet in das *Mittelmeer.
+Der Fluss Lausitzer Neiße mündet in die *Oder.
+Der Fluss Kali Gandaki mündet in den *Ganges.
+Der Fluss Oise mündet in die *Seine.
+Der Fluss Mur mündet in die *Drau.
+Der Fluss Ussuri mündet in den *Amur.
+Der Fluss Neris mündet in die *Memel.
+Der Fluss Olt mündet in die *Donau.
+Der Fluss Bosna mündet in die *Save.
+Der Fluss Schilka mündet in den *Amur.
+Der Fluss Rio Japurá mündet in den *Amazonas.
+Der Fluss Waag mündet in die *Donau.
+Der Fluss Sereth mündet in die *Donau.
+Der Fluss River Tweed mündet in die *Nordsee.
+Der Fluss Iller mündet in die *Donau.
+Der Fluss Isère mündet in die *Rhone.
+Der Fluss Rio Xingu mündet in den *Amazonas.
+Der Fluss Narew mündet in die *Weichsel.
+Der Fluss Saar mündet in die *Mosel.
+Der Fluss Mureș mündet in die *Theiß.
+Der Fluss Enns mündet in die *Donau.
+Der Fluss Ghaghara mündet in den *Ganges.
+Der Fluss Platte mündet in den *Missouri.
+Der Fluss Rio Juruá mündet in den *Amazonas.
+Der Fluss Salzach mündet in den *Inn.
+Der Fluss Argeș mündet in die *Donau.
+Der Fluss San mündet in die *Weichsel.
+Der Fluss Yellowstone mündet in den *Missouri.
+Der Fluss Doubs mündet in die *Saône.
+Der Fluss Leie mündet in die *Schelde.
+Der Fluss Seja mündet in den *Amur.
+Der Fluss Temesch mündet in die *Donau.
+Der Fluss River Tyne mündet in die *Nordsee.
+Der Fluss Litani mündet in das *Mittelmeer.
+Der Fluss Samara mündet in die *Wolga.
+Der Fluss Chabur mündet in den *Euphrat.
+Der Fluss Sambre mündet in die *Maas.
+Der Fluss Morava mündet in die *Donau.
+Der Fluss Hron mündet in die *Donau.
+Der Fluss Río Putumayo mündet in den *Amazonas.
+Der Fluss Iskar mündet in die *Donau.
+Der Fluss Eider mündet in die *Nordsee.
+Der Fluss Fulda mündet in die *Weser.
+Der Fluss Koshi mündet in den *Ganges.
+Der Fluss Rio Tapajós mündet in den *Amazonas.
+Der Fluss Vrbas mündet in die *Save.
+Der Fluss Tom mündet in den *Ob.
+Der Fluss Wetluga mündet in die *Wolga.
+Der Fluss Atbara mündet in den *Nil.
+Der Fluss Werra mündet in die *Weser.
+Der Fluss Moulouya mündet in das *Mittelmeer.
+Der Fluss Rur mündet in die *Maas.
+Der Fluss Raab mündet in die *Donau.
+Der Fluss Río Segura mündet in das *Mittelmeer.
+Der Fluss Kupa mündet in die *Save.
+Der Fluss Yonne mündet in die *Seine.
+Der Fluss Windau mündet in die *Ostsee.
+Der Fluss Durance mündet in die *Rhone.
+Der Fluss Anabar mündet in die *Laptewsee.
+Der Fluss Kljasma mündet in die *Oka.
+Der Fluss Eger mündet in die *Elbe.
+Der Fluss Una mündet in die *Save.
+Der Fluss Tarn mündet in die *Garonne.
+Der Fluss Yser mündet in die *Nordsee.
+Der Fluss Jantra mündet in die *Donau.
+Der Fluss Allier mündet in die *Loire.
+Der Fluss Jiu mündet in die *Donau.
+Der Fluss Aube mündet in die *Seine.
+Der Fluss Mokscha mündet in die *Oka.
+Der Fluss Katun mündet in den *Ob.
+Der Fluss Tschussowaja mündet in die *Kama.
+Der Fluss Illinois mündet in den *Mississippi.
+Der Berg Fuji liegt in *Japan.
+Der Berg Vesuv liegt in *Italien.
+Der Berg Aconcagua liegt in *Argentinien.
+Der Berg Elbrus liegt in *Russland.
+Der Berg Ararat liegt in der *Türkei.
+Der Berg K2 liegt in *Pakistan.
+Der Berg Olymp liegt in *Griechenland.
+Der Berg Denali liegt in den *USA.
+Der Berg Mount Rushmore liegt in den *USA.
+Der Berg Kailash liegt in *China.
+Der Berg Nanga Parbat liegt in *Pakistan.
+Der Berg Dhaulagiri liegt in *Nepal.
+Der Berg Sinai liegt in *Ägypten.
+Der Berg Mount-Kenya-Massiv liegt in *Kenia.
+Der Berg Athos liegt in *Griechenland.
+Der Berg Mauna Kea liegt in den *USA.
+Der Berg Mount Kosciuszko liegt in *Australien.
+Der Berg Chimborazo liegt in *Ecuador.
+Der Berg Manaslu liegt in *Nepal.
+Der Berg Damavand liegt im *Iran.
+Der Berg Ben Nevis liegt in *Großbritannien.
+Der Berg Shishapangma liegt in *China.
+Der Berg Carstensz-Pyramide liegt in *Indonesien.
+Der Berg Mount Logan liegt in *Kanada.
+Der Berg Tambora liegt in *Indonesien.
+Der Berg Tai Shan liegt in *China.
+Der Berg Tafelberg liegt in *Südafrika.
+Der Berg Mayon liegt in den *Philippinen.
+Der Berg Kinabalu liegt in *Malaysia.
+Der Berg Pinatubo liegt in den *Philippinen.
+Der Berg Mount Rainier liegt in den *USA.
+Der Berg Aragaz liegt in *Armenien.
+Der Berg Mount Cook liegt in *Neuseeland.
+Der Berg Ölberg liegt in *Israel.
+Der Berg Parnass liegt in *Griechenland.
+Der Berg Cotopaxi liegt in *Ecuador.
+Der Berg Hermon liegt in Israelisch besetzte *Gebiete.
+Der Berg Citlaltépetl liegt in *Mexiko.
+Der Berg Triglav liegt in *Slowenien.
+Der Berg Gangkhar Puensum liegt in *Bhutan.
+Der Berg Kasbek liegt in *Russland.
+Der Berg Mount Whitney liegt in den *USA.
+Der Berg Großglockner liegt in *Österreich.
+Der Berg Nemrut Dağı liegt in der *Türkei.
+Der Berg Kljutschewskaja Sopka liegt in *Russland.
+Der Berg Montagne Pelée liegt in *Frankreich.
+Der Berg Arafat liegt in *Saudi-Arabien.
+Der Berg Kamerunberg liegt in *Kamerun.
+Der Berg Nanda Devi liegt in *Indien.
+Der Berg Tabor liegt in *Israel.
+Der Berg Tirich Mir liegt in *Pakistan.
+Der Berg Vulcano liegt in *Italien.
+Der Berg Howerla liegt in der *Ukraine.
+Der Berg Agung liegt in *Indonesien.
+Der Berg Eiger liegt in der *Schweiz.
+Der Berg Zuckerhut liegt in *Brasilien.
+Der Berg Paricutín liegt in *Mexiko.
+Der Berg Apo liegt in den *Philippinen.
+Der Berg Emei Shan liegt in *China.
+Der Berg Jungfrau liegt in der *Schweiz.
+Der Berg Kebnekaise liegt in *Schweden.
+Der Berg Pik Kommunisma liegt in *Tadschikistan.
+Der Berg Sri Pada liegt in Sri *Lanka.
+Der Berg Gerlsdorfer Spitze liegt in der *Slowakei.
+Der Berg Musala liegt in *Bulgarien.
+Der Berg Mount Abu liegt in *Indien.
+Der Berg Titano liegt in San *Marino.
+Der Berg Tubqal liegt in *Marokko.
+Der Berg Belucha liegt in *Russland.
+Der Berg Galdhøpiggen liegt in *Norwegen.
+Der Berg Ruapehu liegt in *Neuseeland.
+Der Berg Aneto liegt in *Spanien.
+Der Berg Mulhacén liegt in *Spanien.
+Der Berg Yu Shan liegt in *Taiwan.
+Der Berg Grímsvötn liegt in *Island.
+Der Berg Sajama liegt in *Bolivien.
+Der Berg Devils Tower liegt in den *USA.
+Der Berg Dufourspitze liegt in der *Schweiz.
+Der Berg Erciyes liegt in der *Türkei.
+Der Berg Huascarán liegt in *Peru.
+Der Berg Mont Ventoux liegt in *Frankreich.
+Der Berg Snowdon liegt in *Großbritannien.
+Der Berg Wutai Shan liegt in *China.
+Der Berg Herzlberg liegt in *Israel.
+Der Berg Dychtau liegt in *Russland.
+Der Berg Volcán de Fuego liegt in *Guatemala.
+Der Berg Mönch liegt in der *Schweiz.
+Der Berg Pico Bolívar liegt in *Venezuela.
+Der Berg Loreley liegt in *Deutschland.
+Der Berg Carrantuohill liegt in *Irland.
+Der Berg Lu Shan liegt in *China.
+Der Berg Bromo liegt in *Indonesien.
+Der Berg Moldoveanu liegt in *Rumänien.
+Der Berg Rinjani liegt in *Indonesien.
+Der Berg Burchan Chaldun liegt in der *Mongolei.
+Der Berg Snæfellsjökull liegt in *Island.
+Der Berg Jamantau liegt in *Russland.
+Der Berg Monte San Giorgio liegt in der *Schweiz.
+Der Berg Tungurahua liegt in *Ecuador.
+Der Berg Galeras liegt in *Kolumbien.
+Der Berg Ras Daschän liegt in *Äthiopien.
+Der Berg Barkal liegt im *Sudan.
+Der Berg Corcovado liegt in *Brasilien.
+Der Berg Ol Doinyo Lengai liegt in *Tansania.
+Der Berg Awatschinskaja Sopka liegt in *Russland.
+Der Berg Sanqing Shan liegt in *China.
+Der Berg Fansipan liegt in *Vietnam.
+Der Berg Montserrat liegt in *Spanien.
+Der Berg Suleiman-Too liegt in *Kirgisistan.
+Der Berg Colima liegt in *Mexiko.
+Der Berg Pilatus liegt in der *Schweiz.
+Der Berg Mount Meru liegt in *Tansania.
+Der Berg Muztagata liegt in *China.
+Das Gemälde Mona Lisa malte Leonardo da *Vinci.
+Das Gemälde Sternennacht malte Vincent van *Gogh.
+Das Gemälde Das Mädchen mit dem Perlenohrring malte Jan *Vermeer.
+Das Gemälde Die Freiheit führt das Volk malte Eugène *Delacroix.
+Das Gemälde Die Nachtwache malte Rembrandt van *Rijn.
+Das Gemälde Las Meninas malte Diego *Velázquez.
+Das Gemälde Die Kartoffelesser malte Vincent van *Gogh.
+Das Gemälde Der Tod des Sokrates malte Jacques-Louis *David.
+Das Gemälde Der Ursprung der Welt malte Gustave *Courbet.
+Das Gemälde Der Kuss malte Gustav *Klimt.
+Das Gemälde Salvator Mundi malte Leonardo da *Vinci.
+Das Gemälde Dame mit dem Hermelin malte Leonardo da *Vinci.
+Das Gemälde Der Garten der Lüste malte Hieronymus *Bosch.
+Das Gemälde Die Beständigkeit der Erinnerung malte Salvador *Dalí.
+Das Gemälde Wanderer über dem Nebelmeer malte Caspar David *Friedrich.
+Das Gemälde Das Floß der Medusa malte Théodore *Géricault.
+Das Gemälde Die Erschießung der Aufständischen malte Francisco de *Goya.
+Das Gemälde Das Frühstück im Grünen malte Édouard *Manet.
+Das Gemälde Die nackte Maja malte Francisco de *Goya.
+Das Gemälde American Gothic malte Grant *Wood.
+Das Gemälde Dienstmagd mit Milchkrug malte Jan *Vermeer.
+Das Gemälde Bal du moulin de la Galette malte Pierre-Auguste *Renoir.
+Das Gemälde Arnolfini-Porträt malte Jan van *Eyck.
+Das Gemälde Schwertlilien malte Vincent van *Gogh.
+Das Gemälde Krähen über Weizenfeld malte Vincent van *Gogh.
+Das Gemälde Olympia malte Édouard *Manet.
+Das Gemälde Der Schwur der Horatier malte Jacques-Louis *David.
+Das Gemälde Primavera malte Sandro *Botticelli.
+Das Gemälde Caféterrasse am Abend malte Vincent van *Gogh.
+Das Gemälde Ansicht von Delft malte Jan *Vermeer.
+Das Gemälde Der Tod des Marat malte Jacques-Louis *David.
+Das Gemälde Venus von Urbino malte *Tizian.
+Das Gemälde Bar in den Folies-Bergère malte Édouard *Manet.
+Das Gemälde Anna Selbdritt malte Leonardo da *Vinci.
+Das Gemälde Knabe in Blau malte Thomas *Gainsborough.
+Das Gemälde Die Übergabe von Breda malte Diego *Velázquez.
+Das Gemälde Madonna Benois malte Leonardo da *Vinci.
+Das Gemälde Le Sacre de Napoléon malte Jacques-Louis *David.
+Das Gemälde Sternennacht über der Rhone malte Vincent van *Gogh.
+Das Gemälde Sixtinische Madonna malte *Raffael.
+Das Gemälde Das Nachtcafé malte Vincent van *Gogh.
+Das Gemälde Nighthawks malte Edward *Hopper.
+Das Gemälde Die neunte Welle malte Iwan Konstantinowitsch *Aiwasowski.
+Das Gemälde Saturn verschlingt seinen Sohn malte Francisco de *Goya.
+Das Gemälde Das Schwarze Quadrat malte Kasimir Sewerinowitsch *Malewitsch.
+Das Gemälde Die Kirche von Auvers malte Vincent van *Gogh.
+Das Gemälde Roter Weinberg malte Vincent van *Gogh.
+Das Gemälde Das gelbe Haus malte Vincent van *Gogh.
+Das Gemälde Die Wolgatreidler malte Ilja Jefimowitsch *Repin.
+Das Gemälde Adele Bloch-Bauer I malte Gustav *Klimt.
+Das Gemälde Porträt einer Dame malte Leonardo da *Vinci.
+Das Gemälde Johannes der Täufer malte Leonardo da *Vinci.
+Das Gemälde Das Gewitter malte *Giorgione.
+Das Gemälde Anbetung der Könige malte Leonardo da *Vinci.
+Das Gemälde Die große Odaliske malte Jean-Auguste-Dominique *Ingres.
+Das Gemälde Die Schaukel malte Jean-Honoré *Fragonard.
+Das Gemälde Ein Begräbnis in Ornans malte Gustave *Courbet.
+Das Gemälde Ophelia malte John Everett *Millais.
+Das Gemälde Le Sommeil malte Gustave *Courbet.
+Das Gemälde Der Astronom malte Jan *Vermeer.
+Das Gemälde Die Malkunst malte Jan *Vermeer.
+Das Gemälde Die Judenbraut malte Rembrandt van *Rijn.
+Das Gemälde La trahison des images malte René *Magritte.
+Das Gemälde Die Hochzeit zu Kana malte Paolo *Veronese.
+Das Gemälde Der Sturm auf dem See Genesareth malte Rembrandt van *Rijn.
+Das Gemälde Der gelbe Christus malte Paul *Gauguin.
+Das Gemälde Beweinung Christi malte Andrea *Mantegna.
+Das Gemälde Verkündigung malte Leonardo da *Vinci.
+Das Gemälde Tondo Doni malte *Michelangelo.
+Das Gemälde Sonnenuntergang bei Montmajour malte Vincent van *Gogh.
+Das Gemälde La Fornarina malte *Raffael.
+Das Gemälde Venus vor dem Spiegel malte Diego *Velázquez.
+Das Gemälde Nafea faa ipoipo malte Paul *Gauguin.
+Das Gemälde Straße in Delft malte Jan *Vermeer.
+Das Gemälde Madonna mit der Nelke malte Leonardo da *Vinci.
+Das Gemälde Der Tod des Sardanapal malte Eugène *Delacroix.
+Das Gemälde Das Atelier des Künstlers malte Gustave *Courbet.
+Das Gemälde Das Frühstück der Ruderer malte Pierre-Auguste *Renoir.
+Das Gemälde Der Absinth malte Edgar *Degas.
+Das Gemälde Madonna Litta malte Leonardo da *Vinci.
+Das Gemälde The Hay Wain malte John *Constable.
+Das Gemälde Die Enthauptung Johannes des Täufers malte Michelangelo Merisi da *Caravaggio.
+Das Gemälde Der verwundete Engel malte Hugo *Simberg.
+Das Gemälde Die Rückkehr des verlorenen Sohnes malte Rembrandt van *Rijn.
+Das Gemälde Die Spinnerinnen malte Diego *Velázquez.
+Das Buch Ilias schrieb *Homer.
+Das Buch Mahabharata schrieb *Vyasa.
+Das Buch Odyssee schrieb *Homer.
+Das Buch Markusevangelium schrieb *Markus.
+Das Buch Der kleine Prinz schrieb Antoine de *Saint-Exupéry.
+Das Buch Lukas schrieb Lukas der *Evangelist.
+Das Buch Don Quijote schrieb Miguel de *Cervantes.
+Das Buch Tora schrieb *Mose.
+Das Buch Offenbarung schrieb Johannes von *Patmos.
+Das Buch Ramayana schrieb *Walmiki.
+Das Buch Apostelgeschichte schrieb Lukas der *Evangelist.
+Das Buch Bhagavad Gita schrieb *Vyasa.
+Das Buch Göttliche Komödie schrieb Dante *Alighieri.
+Das Buch Alice im Wunderland schrieb Lewis *Carroll.
+Das Buch Farm der Tiere schrieb George *Orwell.
+Das Buch Der Traum der Roten Kammer schrieb Cao *Xueqin.
+Das Buch Genji Monogatari schrieb Murasaki *Shikibu.
+Das Buch Aeneis schrieb *Vergil.
+Das Buch Sprüche schrieb *Salomo.
+Das Buch Anna Karenina schrieb Lew Nikolajewitsch *Tolstoi.
+Das Buch Schuld und Sühne schrieb Fjodor Michailowitsch *Dostojewski.
+Das Buch Die kleine Meerjungfrau schrieb Hans Christian *Andersen.
+Das Buch Politeia schrieb *Platon.
+Das Buch Mein Kampf schrieb *Hitler.
+Das Buch Hundert Jahre Einsamkeit schrieb Gabriel García *Márquez.
+Das Buch Der Fürst schrieb Niccolò *Machiavelli.
+Das Buch Kamasutra schrieb Vatsyayana *Mallanaga.
+Das Buch Robinson Crusoe schrieb Daniel *Defoe.
+Das Buch Kalevala schrieb Elias *Lönnrot.
+Das Buch Die Elenden schrieb Victor *Hugo.
+Das Buch Schneewittchen schrieb Brüder *Grimm.
+Das Buch Krieg und Frieden schrieb Lew Nikolajewitsch *Tolstoi.
+Das Buch Daodejing schrieb *Laozi.
+Das Buch Der Alchimist schrieb Paulo *Coelho.
+Das Buch Die Brüder Karamasow schrieb Fjodor Michailowitsch *Dostojewski.
+Das Buch Der alte Mann und das Meer schrieb Ernest *Hemingway.
+Das Buch Moby-Dick schrieb Herman *Melville.
+Das Buch Das Kapital schrieb Karl *Marx.
+Das Buch Frankenstein schrieb Mary *Shelley.
+Das Buch Jesus Sirach schrieb Ben *Sira.
+Das Buch Der Fremde schrieb Albert *Camus.
+Das Buch Gullivers Reisen schrieb Jonathan *Swift.
+Das Buch Die Verwandlung schrieb Franz *Kafka.
+Das Buch Die Schatzinsel schrieb Robert Louis *Stevenson.
+Das Buch Faust schrieb Johann Wolfgang von *Goethe.
+Das Buch Die Abenteuer des Pinocchio schrieb Carlo *Collodi.
+Das Buch Sakrileg schrieb Dan *Brown.
+Das Buch Ulysses schrieb James *Joyce.
+Das Buch Oliver Twist schrieb Charles *Dickens.
+Das Buch Wilbur und Charlotte schrieb Elwyn Brooks *White.
+Das Buch Das Bildnis des Dorian Gray schrieb Oscar *Wilde.
+Das Buch Sturmhöhe schrieb Emily *Brontë.
+Das Buch Das Tagebuch der Anne Frank schrieb Anne *Frank.
+Das Buch Reise um die Erde in 80 Tagen schrieb Jules *Verne.
+Das Buch Der Meister und Margarita schrieb Michail *Bulgakow.
+Das Buch Warten auf Godot schrieb Samuel *Beckett.
+Das Buch I Ging schrieb Fu *Xi.
+Das Buch Metamorphosen schrieb *Ovid.
+Das Buch Der Wüstenplanet schrieb Frank *Herbert.
+Das Buch Lolita schrieb Vladimir *Nabokov.
+Das Buch Der Glöckner von Notre-Dame schrieb Victor *Hugo.
+Das Buch Die Abenteuer des Tom Sawyer schrieb Mark *Twain.
+Das Buch Dracula schrieb Bram *Stoker.
+Das Buch Decamerone schrieb Giovanni *Boccaccio.
+Das Buch Die Geschichte der Drei Reiche schrieb Luo *Guanzhong.
+Das Buch Theogonie schrieb *Hesiod.
+Das Buch Rolandslied schrieb *Turold.
+Das Buch Schöne neue Welt schrieb Aldous *Huxley.
+Das Buch Madame Bovary schrieb Gustave *Flaubert.
+Das Buch Paradise Lost schrieb John *Milton.
+Das Buch Der Process schrieb Franz *Kafka.
+Das Buch Die Abenteuer des Huckleberry Finn schrieb Mark *Twain.
+Das Buch Der Rabe schrieb Edgar Allan *Poe.
+Das Buch Äsops Fabeln schrieb *Äsop.
+Das Buch Canterbury-Erzählungen schrieb Geoffrey *Chaucer.
+Das Buch Onkel Toms Hütte schrieb Harriet Beecher *Stowe.
+Das Buch Eugen Onegin schrieb Alexander Sergejewitsch *Puschkin.
+Das Buch Jane Eyre schrieb Charlotte *Brontë.
+Das Buch Der Idiot schrieb Fjodor Michailowitsch *Dostojewski.
+Das Buch Große Erwartungen schrieb Charles *Dickens.
+Das Buch David Copperfield schrieb Charles *Dickens.
+Das Buch Der Zauberer von Oz schrieb Lyman Frank *Baum.
+Das Buch Fahrenheit 451 schrieb Ray *Bradbury.
+Das Buch Im Westen nichts Neues schrieb Erich Maria *Remarque.
+Das Buch Panchatantra schrieb Vishnu *Sharma.
+Das Buch Eine Geschichte aus zwei Städten schrieb Charles *Dickens.
+Das Buch Der Name der Rose schrieb Umberto *Eco.
+Das Buch Gespräche des Konfuzius schrieb *Anonymus.
+Das Buch Früchte des Zorns schrieb John *Steinbeck.
+Das Buch De bello Gallico schrieb Gaius Iulius *Caesar.
+Das Buch Die Leiden des jungen Werthers schrieb Johann Wolfgang von *Goethe.
+Das Buch Die satanischen Verse schrieb Salman *Rushdie.
+Das Buch Die Reise zum Mittelpunkt der Erde schrieb Jules *Verne.
+Das Buch Höhlengleichnis schrieb *Platon.
+Das Buch Vom Winde verweht schrieb Margaret *Mitchell.
+Das Buch Almagest schrieb Claudius *Ptolemäus.
+Das Buch Illuminati schrieb Dan *Brown.
+Das Buch Nestorchronik schrieb Nestor von *Kiew.
+Das Buch Herr der Fliegen schrieb William *Golding.
+Das Buch Die Pest schrieb Albert *Camus.
+Das Buch Die toten Seelen schrieb Nikolai Wassiljewitsch *Gogol.
+Das Buch Das hässliche Entlein schrieb Hans Christian *Andersen.
+Das Buch Die Schneekönigin schrieb Hans Christian *Andersen.
+Das Buch Alice hinter den Spiegeln schrieb Lewis *Carroll.
+Das Buch Vater Goriot schrieb Honoré de *Balzac.
+Das Buch Drachenläufer schrieb Khaled *Hosseini.
+Das Buch Des Kaisers neue Kleider schrieb Hans Christian *Andersen.
+Das Buch Siddhartha schrieb Hermann *Hesse.
+Donald Trump wurde im Jahr *1946 geboren.
+Michael Jackson wurde im Jahr *1958 geboren.
+Albert Einstein wurde im Jahr *1879 geboren.
+Karl Marx wurde im Jahr *1818 geboren.
+Leonardo da Vinci wurde im Jahr *1452 geboren.
+Ronald Reagan wurde im Jahr *1911 geboren.
+Isaac Newton wurde im Jahr *1643 geboren.
+Abraham Lincoln wurde im Jahr *1809 geboren.
+Mohandas Karamchand Gandhi wurde im Jahr *1869 geboren.
+Lew Nikolajewitsch Tolstoi wurde im Jahr *1828 geboren.
+Charles Darwin wurde im Jahr *1809 geboren.
+Johann Wolfgang von Goethe wurde im Jahr *1749 geboren.
+Joe Biden wurde im Jahr *1942 geboren.
+George Washington wurde im Jahr *1732 geboren.
+Wolfgang Amadeus Mozart wurde im Jahr *1756 geboren.
+Ludwig van Beethoven wurde im Jahr *1770 geboren.
+Dante Alighieri wurde im Jahr *1265 geboren.
+Galileo Galilei wurde im Jahr *1564 geboren.
+Victor Hugo wurde im Jahr *1802 geboren.
+Vincent van Gogh wurde im Jahr *1853 geboren.
+Charlie Chaplin wurde im Jahr *1889 geboren.
+Michelangelo wurde im Jahr *1475 geboren.
+Johann Sebastian Bach wurde im Jahr *1685 geboren.
+Fjodor Michailowitsch Dostojewski wurde im Jahr *1821 geboren.
+Thomas Alva Edison wurde im Jahr *1847 geboren.
+Immanuel Kant wurde im Jahr *1724 geboren.
+Friedrich Nietzsche wurde im Jahr *1844 geboren.
+Martin Luther King wurde im Jahr *1929 geboren.
+Mustafa Kemal Atatürk wurde im Jahr *1881 geboren.
+Mark Twain wurde im Jahr *1835 geboren.
+Charles Dickens wurde im Jahr *1812 geboren.
+Miguel de Cervantes wurde im Jahr *1547 geboren.
+Rabindranath Tagore wurde im Jahr *1861 geboren.
+Salvador Dalí wurde im Jahr *1904 geboren.
+Hans Christian Andersen wurde im Jahr *1805 geboren.
+Alexander Sergejewitsch Puschkin wurde im Jahr *1799 geboren.
+Christoph Kolumbus wurde im Jahr *1451 geboren.
+Marilyn Monroe wurde im Jahr *1926 geboren.
+Franz Kafka wurde im Jahr *1883 geboren.
+Franziskus wurde im Jahr *1936 geboren.
+Anton Pawlowitsch Tschechow wurde im Jahr *1860 geboren.
+Mao Zedong wurde im Jahr *1893 geboren.
+Steve Jobs wurde im Jahr *1955 geboren.
+Niccolò Machiavelli wurde im Jahr *1469 geboren.
+Molière wurde im Jahr *1622 geboren.
+Corbin Bleu wurde im Jahr *1989 geboren.
+Bill Clinton wurde im Jahr *1946 geboren.
+Thomas Jefferson wurde im Jahr *1743 geboren.
+Edgar Allan Poe wurde im Jahr *1809 geboren.
+Oscar Wilde wurde im Jahr *1854 geboren.
+Angela Merkel wurde im Jahr *1954 geboren.
+Basshunter wurde im Jahr *1984 geboren.
+George Gordon Byron wurde im Jahr *1788 geboren.
+Otto von Bismarck wurde im Jahr *1815 geboren.
+Nikola Tesla wurde im Jahr *1856 geboren.
+Walt Disney wurde im Jahr *1901 geboren.
+Elvis Presley wurde im Jahr *1935 geboren.
+Benjamin Franklin wurde im Jahr *1706 geboren.
+Louis Pasteur wurde im Jahr *1822 geboren.
+Cristiano Ronaldo wurde im Jahr *1985 geboren.
+George Orwell wurde im Jahr *1903 geboren.
+Marco Polo wurde im Jahr *1254 geboren.
+Nikolaus Kopernikus wurde im Jahr *1473 geboren.
+Margaret Thatcher wurde im Jahr *1925 geboren.
+Ernest Hemingway wurde im Jahr *1899 geboren.
+Gabriel García Márquez wurde im Jahr *1927 geboren.
+James Joyce wurde im Jahr *1882 geboren.
+Thomas von Aquin wurde im Jahr *1225 geboren.
+Rembrandt van Rijn wurde im Jahr *1606 geboren.
+Gottfried Wilhelm Leibniz wurde im Jahr *1646 geboren.
+Richard Wagner wurde im Jahr *1813 geboren.
+Albert Camus wurde im Jahr *1913 geboren.
+Juri Alexejewitsch Gagarin wurde im Jahr *1934 geboren.
+Henry Ford wurde im Jahr *1863 geboren.
+Stephen Hawking wurde im Jahr *1942 geboren.
+Emmanuel Macron wurde im Jahr *1977 geboren.
+Marlene Dietrich wurde im Jahr *1901 geboren.
+Matsuo Bashō wurde im Jahr *1644 geboren.
+Carl Friedrich Gauß wurde im Jahr *1777 geboren.
+Jimmy Carter wurde im Jahr *1924 geboren.
+Friedrich Engels wurde im Jahr *1820 geboren.
+Frida Kahlo wurde im Jahr *1907 geboren.
+Frédéric Chopin wurde im Jahr *1810 geboren.
+Le Corbusier wurde im Jahr *1887 geboren.
+Ferdinand Magellan wurde im Jahr *1480 geboren.
+Blaise Pascal wurde im Jahr *1623 geboren.
+Theodore Roosevelt wurde im Jahr *1858 geboren.
+Madonna wurde im Jahr *1958 geboren.
+Sarah Bernhardt wurde im Jahr *1844 geboren.
+Rosa Luxemburg wurde im Jahr *1871 geboren.
+Jorge Luis Borges wurde im Jahr *1899 geboren.
+Kamala Harris wurde im Jahr *1964 geboren.
+Marcel Proust wurde im Jahr *1871 geboren.
+Richard Nixon wurde im Jahr *1913 geboren.
+Alfred Nobel wurde im Jahr *1833 geboren.
+Pjotr Iljitsch Tschaikowski wurde im Jahr *1840 geboren.
+Leonhard Euler wurde im Jahr *1707 geboren.
+Woodrow Wilson wurde im Jahr *1856 geboren.
+Noam Chomsky wurde im Jahr *1928 geboren.
+Roald Amundsen wurde im Jahr *1872 geboren.
+Jules Verne wurde im Jahr *1828 geboren.
+Alfred Hitchcock wurde im Jahr *1899 geboren.
+Francisco de Goya wurde im Jahr *1746 geboren.
+Francis Bacon wurde im Jahr *1561 geboren.
+Johannes Kepler wurde im Jahr *1572 geboren.
+John Adams wurde im Jahr *1735 geboren.
+Leo Trotzki wurde im Jahr *1879 geboren.
+Bertrand Russell wurde im Jahr *1872 geboren.
+John Lennon wurde im Jahr *1940 geboren.
+James Cook wurde im Jahr *1728 geboren.
+Pelé wurde im Jahr *1940 geboren.
+Max Planck wurde im Jahr *1858 geboren.
+Friedrich Schiller wurde im Jahr *1759 geboren.
+Johannes Gutenberg wurde im Jahr *1400 geboren.
+Henri Matisse wurde im Jahr *1869 geboren.
+Geoffrey Chaucer wurde im Jahr *1343 geboren.
+Maxim Gorki wurde im Jahr *1868 geboren.
+Louis Armstrong wurde im Jahr *1901 geboren.
+Michael Faraday wurde im Jahr *1791 geboren.
+Andy Warhol wurde im Jahr *1928 geboren.
+Giuseppe Verdi wurde im Jahr *1813 geboren.
+Dmitri Iwanowitsch Mendelejew wurde im Jahr *1834 geboren.
+Frank Lloyd Wright wurde im Jahr *1867 geboren.
+Baruch de Spinoza wurde im Jahr *1632 geboren.
+Charles Baudelaire wurde im Jahr *1821 geboren.
+Virginia Woolf wurde im Jahr *1882 geboren.
+Katsushika Hokusai wurde im Jahr *1760 geboren.
+Akira Kurosawa wurde im Jahr *1910 geboren.
+Honoré de Balzac wurde im Jahr *1799 geboren.
+James Madison wurde im Jahr *1751 geboren.
+Freddie Mercury wurde im Jahr *1946 geboren.
+Diego Maradona wurde im Jahr *1960 geboren.
+Arthur Schopenhauer wurde im Jahr *1788 geboren.
+Peter Paul Rubens wurde im Jahr *1577 geboren.
+Ludwig Wittgenstein wurde im Jahr *1889 geboren.
+Indira Gandhi wurde im Jahr *1917 geboren.
+Alexandre Dumas der Ältere wurde im Jahr *1802 geboren.
+Franz Schubert wurde im Jahr *1797 geboren.
+Ernest Rutherford wurde im Jahr *1871 geboren.
+Nagib Mahfuz wurde im Jahr *1911 geboren.
+Enrico Fermi wurde im Jahr *1901 geboren.
+Aung San Suu Kyi wurde im Jahr *1945 geboren.
+Søren Kierkegaard wurde im Jahr *1813 geboren.
+Hernán Cortés wurde im Jahr *1485 geboren.
+Saddam Hussein wurde im Jahr *1937 geboren.
+Antoine de Saint-Exupéry wurde im Jahr *1900 geboren.
+Henrik Ibsen wurde im Jahr *1828 geboren.
+Steven Spielberg wurde im Jahr *1946 geboren.
+Antonio Vivaldi wurde im Jahr *1678 geboren.
+Bruce Lee wurde im Jahr *1940 geboren.
+Diego Velázquez wurde im Jahr *1599 geboren.
+Helen Keller wurde im Jahr *1880 geboren.
+Igor Strawinsky wurde im Jahr *1882 geboren.
+Heinrich Heine wurde im Jahr *1797 geboren.
+Anna Jurjewna Netrebko wurde im Jahr *1971 geboren.
+Ibn Chaldūn wurde im Jahr *1332 geboren.
+Pablo Neruda wurde im Jahr *1904 geboren.
+Ibn Battuta wurde im Jahr *1304 geboren.
+John Quincy Adams wurde im Jahr *1767 geboren.
+Thomas Mann wurde im Jahr *1875 geboren.
+Émile Zola wurde im Jahr *1840 geboren.
+Ingmar Bergman wurde im Jahr *1918 geboren.
+Bob Marley wurde im Jahr *1945 geboren.
+David Hilbert wurde im Jahr *1862 geboren.
+James Clerk Maxwell wurde im Jahr *1831 geboren.
+Erwin Schrödinger wurde im Jahr *1887 geboren.
+Francesco Petrarca wurde im Jahr *1304 geboren.
+Federico Fellini wurde im Jahr *1920 geboren.
+Tim Berners-Lee wurde im Jahr *1955 geboren.
+Hermann Hesse wurde im Jahr *1877 geboren.
+Herbert Hoover wurde im Jahr *1874 geboren.
+Jackie Chan wurde im Jahr *1954 geboren.
+Hafis wurde im Jahr *1325 geboren.
+Georg Friedrich Händel wurde im Jahr *1685 geboren.
+Mahathir Mohamad wurde im Jahr *1925 geboren.
+Isaac Asimov wurde im Jahr *1920 geboren.
+Jonathan Swift wurde im Jahr *1667 geboren.
+William Blake wurde im Jahr *1757 geboren.
+Céline Dion wurde im Jahr *1968 geboren.
+Johannes Brahms wurde im Jahr *1833 geboren.
+Jacques Cartier wurde im Jahr *1492 geboren.
+Robin Williams wurde im Jahr *1951 geboren.
+Kwame Nkrumah wurde im Jahr *1909 geboren.
+Alexander Graham Bell wurde im Jahr *1847 geboren.
+Anatole France wurde im Jahr *1844 geboren.
+Ali Chamenei wurde im Jahr *1939 geboren.
+James Watt wurde im Jahr *1736 geboren.
+Stanley Kubrick wurde im Jahr *1928 geboren.
+Octave Mirbeau wurde im Jahr *1848 geboren.
+Thomas Hobbes wurde im Jahr *1588 geboren.
+Dschalal ad-Din ar-Rumi wurde im Jahr *1207 geboren.
+Joseph Haydn wurde im Jahr *1732 geboren.
+Neymar wurde im Jahr *1992 geboren.
+Claude Monet wurde im Jahr *1840 geboren.
+Alexander Issajewitsch Solschenizyn wurde im Jahr *1918 geboren.
+Gustave Flaubert wurde im Jahr *1821 geboren.
+James Monroe wurde im Jahr *1758 geboren.
+Malala Yousafzai wurde im Jahr *1997 geboren.
+Marlon Brando wurde im Jahr *1924 geboren.
+Rihanna wurde im Jahr *1988 geboren.
+David Hume wurde im Jahr *1711 geboren.
+Richard Feynman wurde im Jahr *1918 geboren.
+Woody Allen wurde im Jahr *1935 geboren.
+Scarlett Johansson wurde im Jahr *1984 geboren.
+Wilhelm Conrad Röntgen wurde im Jahr *1845 geboren.
+Khalil Gibran wurde im Jahr *1883 geboren.
+Sun Yat-sen wurde im Jahr *1866 geboren.
+Lewis Carroll wurde im Jahr *1832 geboren.
+Bertolt Brecht wurde im Jahr *1898 geboren.
+Selma Lagerlöf wurde im Jahr *1858 geboren.
+Ralph Waldo Emerson wurde im Jahr *1803 geboren.
+Guy de Maupassant wurde im Jahr *1850 geboren.
+Robert Louis Stevenson wurde im Jahr *1850 geboren.
+Erasmus von Rotterdam wurde im Jahr *1466 geboren.
+Arnold Schwarzenegger wurde im Jahr *1947 geboren.
+Linus Torvalds wurde im Jahr *1969 geboren.
+William Butler Yeats wurde im Jahr *1865 geboren.
+Vladimir Nabokov wurde im Jahr *1899 geboren.
+Carl Gustav Jung wurde im Jahr *1875 geboren.
+Audrey Hepburn wurde im Jahr *1929 geboren.
+Gustav Mahler wurde im Jahr *1860 geboren.
+Zheng He wurde im Jahr *1371 geboren.
+Judy Garland wurde im Jahr *1922 geboren.
+Ban Ki-moon wurde im Jahr *1944 geboren.
+Brigitte Bardot wurde im Jahr *1934 geboren.
+Florence Nightingale wurde im Jahr *1820 geboren.
+Iwan Sergejewitsch Turgenew wurde im Jahr *1818 geboren.
+Antonín Dvořák wurde im Jahr *1841 geboren.
+John Stuart Mill wurde im Jahr *1806 geboren.
+Walt Whitman wurde im Jahr *1819 geboren.
+Umberto Eco wurde im Jahr *1932 geboren.
+Giovanni Boccaccio wurde im Jahr *1313 geboren.
+Anggun wurde im Jahr *1974 geboren.
+Giordano Bruno wurde im Jahr *1548 geboren.
+John Steinbeck wurde im Jahr *1902 geboren.
+Hebe Camargo wurde im Jahr *1929 geboren.
+Eleanor Roosevelt wurde im Jahr *1884 geboren.
+Leonardo DiCaprio wurde im Jahr *1974 geboren.
+Jim Morrison wurde im Jahr *1943 geboren.
+Denis Diderot wurde im Jahr *1713 geboren.
+Sergei Michailowitsch Eisenstein wurde im Jahr *1898 geboren.
+Britney Spears wurde im Jahr *1981 geboren.
+Agnez Mo wurde im Jahr *1986 geboren.
+Bhimrao Ramji Ambedkar wurde im Jahr *1891 geboren.
+Paul McCartney wurde im Jahr *1942 geboren.
+Brad Pitt wurde im Jahr *1963 geboren.
+Johnny Depp wurde im Jahr *1963 geboren.
+William Faulkner wurde im Jahr *1897 geboren.
+Giacomo Puccini wurde im Jahr *1858 geboren.
+Henry David Thoreau wurde im Jahr *1817 geboren.
+Zinédine Zidane wurde im Jahr *1972 geboren.
+Maya Angelou wurde im Jahr *1928 geboren.
+Elizabeth Taylor wurde im Jahr *1932 geboren.
+William Howard Taft wurde im Jahr *1857 geboren.
+Stephen King wurde im Jahr *1947 geboren.
+Martin Van Buren wurde im Jahr *1782 geboren.
+Édith Piaf wurde im Jahr *1915 geboren.
+Grover Cleveland wurde im Jahr *1837 geboren.
+Emily Dickinson wurde im Jahr *1830 geboren.
+Jack London wurde im Jahr *1876 geboren.
+Daniel Defoe wurde im Jahr *1660 geboren.
+Carl Sagan wurde im Jahr *1934 geboren.
+Sean Connery wurde im Jahr *1930 geboren.
+Jean de La Fontaine wurde im Jahr *1621 geboren.
+John Keats wurde im Jahr *1795 geboren.
+Satyajit Ray wurde im Jahr *1921 geboren.
+Václav Havel wurde im Jahr *1936 geboren.
+André Gide wurde im Jahr *1869 geboren.
+Henry Kissinger wurde im Jahr *1923 geboren.
+Bhumibol Adulyadej wurde im Jahr *1927 geboren.
+Michail Alexandrowitsch Bakunin wurde im Jahr *1814 geboren.
+Paul Cézanne wurde im Jahr *1839 geboren.
+Boris Leonidowitsch Pasternak wurde im Jahr *1890 geboren.
+Federico García Lorca wurde im Jahr *1898 geboren.
+Clint Eastwood wurde im Jahr *1930 geboren.
+Aldous Huxley wurde im Jahr *1894 geboren.
+Percy Bysshe Shelley wurde im Jahr *1792 geboren.
+Justin Trudeau wurde im Jahr *1971 geboren.
+Ludwik Lejzer Zamenhof wurde im Jahr *1859 geboren.
+Robert De Niro wurde im Jahr *1943 geboren.
+Frank Sinatra wurde im Jahr *1915 geboren.
+Michel de Montaigne wurde im Jahr *1533 geboren.
+William Wordsworth wurde im Jahr *1770 geboren.
+Romain Rolland wurde im Jahr *1866 geboren.
+Alexander von Humboldt wurde im Jahr *1769 geboren.
+David Beckham wurde im Jahr *1975 geboren.
+Alain Delon wurde im Jahr *1935 geboren.
+George Eliot wurde im Jahr *1819 geboren.
+Orhan Pamuk wurde im Jahr *1952 geboren.
+Samuel Beckett wurde im Jahr *1906 geboren.
+Jennifer Lopez wurde im Jahr *1969 geboren.
+Henryk Sienkiewicz wurde im Jahr *1846 geboren.
+Taras Schewtschenko wurde im Jahr *1814 geboren.
+Natalie Portman wurde im Jahr *1981 geboren.
+Henri Bergson wurde im Jahr *1859 geboren.
+Katy Perry wurde im Jahr *1984 geboren.
+Vivekananda wurde im Jahr *1863 geboren.
+Adele wurde im Jahr *1988 geboren.
+Avril Lavigne wurde im Jahr *1984 geboren.
+Paul Gauguin wurde im Jahr *1848 geboren.
+Die Stadt London liegt in *Großbritannien.
+Die Stadt Rom liegt in *Italien.
+Die Stadt Moskau liegt in *Russland.
+Die Stadt New York City liegt in den *USA.
+Die Stadt Peking liegt in *China.
+Die Stadt Tokio liegt in *Japan.
+Die Stadt Hongkong liegt in *China.
+Die Stadt Rio de Janeiro liegt in *Brasilien.
+Die Stadt Helsinki liegt in *Finnland.
+Die Stadt Istanbul liegt in der *Türkei.
+Die Stadt Athen liegt in *Griechenland.
+Die Stadt Warschau liegt in *Polen.
+Die Stadt Bogotá liegt in *Kolumbien.
+Die Stadt Amsterdam liegt in den *Niederlanden.
+Die Stadt Edirne liegt in der *Türkei.
+Die Stadt Chicago liegt in den *USA.
+Die Stadt Tirana liegt in *Albanien.
+Die Stadt Stockholm liegt in *Schweden.
+Die Stadt Santiago de Chile liegt in *Chile.
+Die Stadt Sankt Petersburg liegt in *Russland.
+Die Stadt Prag liegt in *Tschechien.
+Die Stadt Sydney liegt in *Australien.
+Die Stadt Kairo liegt in *Ägypten.
+Die Stadt Mexiko-Stadt liegt in *Mexiko.
+Die Stadt Kyōto liegt in *Japan.
+Die Stadt Seoul liegt in *Südkorea.
+Die Stadt Curitiba liegt in *Brasilien.
+Die Stadt Ho-Chi-Minh-Stadt liegt in *Vietnam.
+Die Stadt São Paulo liegt in *Brasilien.
+Die Stadt Bagdad liegt im *Irak.
+Die Stadt Shanghai liegt in *China.
+Die Stadt Baku liegt in *Aserbaidschan.
+Die Stadt Kopenhagen liegt in *Dänemark.
+Die Stadt Barcelona liegt in *Spanien.
+Die Stadt Ankara liegt in der *Türkei.
+Die Stadt Oslo liegt in *Norwegen.
+Die Stadt Damaskus liegt in *Syrien.
+Die Stadt München liegt in *Deutschland.
+Die Stadt Brüssel liegt in *Belgien.
+Die Stadt Valparaíso liegt in *Chile.
+Die Stadt San Francisco liegt in den *USA.
+Die Stadt Dublin liegt in *Irland.
+Die Stadt Nairobi liegt in *Kenia.
+Die Stadt Bukarest liegt in *Rumänien.
+Die Stadt Ottawa liegt in *Kanada.
+Die Stadt Mumbai liegt in *Indien.
+Die Stadt Minsk liegt in *Belarus.
+Die Stadt Venedig liegt in *Italien.
+Die Stadt Tallinn liegt in *Estland.
+Die Stadt Đồng Hới liegt in *Vietnam.
+Die Stadt Vilnius liegt in *Litauen.
+Die Stadt Belgrad liegt in *Serbien.
+Die Stadt Hamburg liegt in *Deutschland.
+Die Stadt Tiflis liegt in *Georgien.
+Die Stadt Concepción liegt in *Chile.
+Die Stadt Kabul liegt in *Afghanistan.
+Die Stadt Macau liegt in *China.
+Die Stadt Riga liegt in *Lettland.
+Die Stadt Bratislava liegt in der *Slowakei.
+Die Stadt Brasília liegt in *Brasilien.
+Die Stadt Mailand liegt in *Italien.
+Die Stadt Toronto liegt in *Kanada.
+Die Stadt Gibraltar liegt in *Großbritannien.
+Die Stadt Sarajevo liegt in Bosnien und *Herzegowina.
+Die Stadt Astana liegt in *Kasachstan.
+Die Stadt Lima liegt in *Peru.
+Die Stadt Kapstadt liegt in *Südafrika.
+Die Stadt Boston liegt in den *USA.
+Die Stadt Zagreb liegt in *Kroatien.
+Die Stadt Reykjavík liegt in *Island.
+Die Stadt Algier liegt in *Algerien.
+Die Stadt Caracas liegt in *Venezuela.
+Die Stadt Florenz liegt in *Italien.
+Die Stadt Kuala Lumpur liegt in *Malaysia.
+Die Stadt Jerewan liegt in *Armenien.
+Die Stadt Beirut liegt im *Libanon.
+Die Stadt Canberra liegt in *Australien.
+Die Stadt Melbourne liegt in *Australien.
+Die Stadt Manila liegt in den *Philippinen.
+Die Stadt Atlanta liegt in den *USA.
+Die Stadt Neapel liegt in *Italien.
+Die Stadt Ljubljana liegt in *Slowenien.
+Die Stadt Bern liegt in der *Schweiz.
+Die Stadt Karatschi liegt in *Pakistan.
+Die Stadt Nikosia liegt in *Zypern.
+Die Stadt Hanoi liegt in *Vietnam.
+Die Stadt Pjöngjang liegt in *Nordkorea.
+Die Stadt Accra liegt in *Ghana.
+Die Stadt Taipeh liegt in *Taiwan.
+Die Stadt Genf liegt in der *Schweiz.
+Die Stadt Havanna liegt in *Kuba.
+Die Stadt Kathmandu liegt in *Nepal.
+Die Stadt Las Vegas liegt in den *USA.
+Die Stadt Islamabad liegt in *Pakistan.
+Die Stadt Skopje liegt in *Nordmazedonien.
+Die Stadt Lyon liegt in *Frankreich.
+Die Stadt Kischinau liegt in *Moldau.
+Die Stadt Taschkent liegt in *Usbekistan.
+Die Stadt Amman liegt in *Jordanien.
+Die Stadt Andorra la Vella liegt in *Andorra.
+Die Stadt Pretoria liegt in *Südafrika.
+Die Stadt Straßburg liegt in *Frankreich.
+Die Stadt Honolulu liegt in den *USA.
+Die Stadt Edinburgh liegt in *Großbritannien.
+Die Stadt Houston liegt in den *USA.
+Die Stadt Podgorica liegt in *Montenegro.
+Die Stadt Tel Aviv-Jaffa liegt in *Israel.
+Die Stadt Seattle liegt in den *USA.
+Die Stadt Lagos liegt in *Nigeria.
+Die Stadt Rabat liegt in *Marokko.
+Die Stadt Köln liegt in *Deutschland.
+Die Stadt Aschgabat liegt in *Turkmenistan.
+Die Stadt Johannesburg liegt in *Südafrika.
+Die Stadt Bischkek liegt in *Kirgisistan.
+Die Stadt Denver liegt in den *USA.
+Die Stadt Chartum liegt im *Sudan.
+Die Stadt Wellington liegt in *Neuseeland.
+Die Stadt Roubaix liegt in *Frankreich.
+Die Stadt Luanda liegt in *Angola.
+Die Stadt Bordeaux liegt in *Frankreich.
+Die Stadt Krakau liegt in *Polen.
+Die Stadt Tunis liegt in *Tunesien.
+Die Stadt Dresden liegt in *Deutschland.
+Die Stadt Vancouver liegt in *Kanada.
+Die Stadt Liverpool liegt in *Großbritannien.
+Die Stadt Den Haag liegt in den *Niederlanden.
+Die Stadt Kampala liegt in *Uganda.
+Die Stadt Guadalajara liegt in *Mexiko.
+Die Stadt Stuttgart liegt in *Deutschland.
+Die Stadt Phoenix liegt in den *USA.
+Die Stadt Phnom Penh liegt in *Kambodscha.
+Die Stadt Wuhan liegt in *China.
+Die Stadt Valletta liegt in *Malta.
+Die Stadt Quito liegt in *Ecuador.
+Die Stadt Genua liegt in *Italien.
+Die Stadt Turin liegt in *Italien.
+Die Stadt Sacramento liegt in den *USA.
+Die Stadt Perth liegt in *Australien.
+Die Stadt Lwiw liegt in der *Ukraine.
+Die Stadt Bamako liegt in *Mali.
+Die Stadt Alexandria liegt in *Ägypten.
+Die Stadt Dallas liegt in den *USA.
+Die Stadt Asunción liegt in *Paraguay.
+Die Stadt Dakar liegt in *Senegal.
+Die Stadt Glasgow liegt in *Großbritannien.
+Die Stadt Toulouse liegt in *Frankreich.
+Die Stadt Durrës liegt in *Albanien.
+Die Stadt Nizza liegt in *Frankreich.
+Die Stadt Harare liegt in *Simbabwe.
+Die Stadt Detroit liegt in den *USA.
+Die Stadt Palermo liegt in *Italien.
+Die Stadt New Orleans liegt in den *USA.
+Die Stadt Vientiane liegt in *Laos.
+Die Stadt Düsseldorf liegt in *Deutschland.
+Die Stadt Sanaa liegt im *Jemen.
+Die Stadt Windhoek liegt in *Namibia.
+Die Stadt Guangzhou liegt in *China.
+Die Stadt Hannover liegt in *Deutschland.
+Die Stadt Danzig liegt in *Polen.
+Die Stadt Mogadischu liegt in *Somalia.
+Die Stadt Ouagadougou liegt in Burkina *Faso.
+Die Stadt Austin liegt in den *USA.
+Die Stadt Tampere liegt in *Finnland.
+Die Stadt Rotterdam liegt in den *Niederlanden.
+Die Stadt Bissau liegt in *Guinea-Bissau.
+Die Stadt Manama liegt in *Bahrain.
+Die Stadt Thimphu liegt in *Bhutan.
+Die Stadt Leipzig liegt in *Deutschland.
+Die Stadt Kuweit-Stadt liegt in *Kuwait.
+Die Stadt Brisbane liegt in *Australien.
+Die Stadt Asmara liegt in *Eritrea.
+Die Stadt Bengaluru liegt in *Indien.
+Die Stadt Bremen liegt in *Deutschland.
+Die Stadt Banjul liegt in *Gambia.
+Die Stadt Yaoundé liegt in *Kamerun.
+Die Stadt Lusaka liegt in *Sambia.
+Die Stadt Maputo liegt in *Mosambik.
+Die Stadt Bethlehem liegt in *Palästina.
+Die Stadt Indianapolis liegt in den *USA.
+Die Stadt San Diego liegt in den *USA.
+Die Stadt Niamey liegt in *Niger.
+Die Stadt Lomé liegt in *Togo.
+Die Stadt Kigali liegt in *Ruanda.
+Die Stadt Antananarivo liegt in *Madagaskar.
+Die Stadt Belfast liegt in *Großbritannien.
+Die Stadt Cardiff liegt in *Großbritannien.
+Die Stadt Medina liegt in *Saudi-Arabien.
+Die Stadt Conakry liegt in *Guinea.
+Die Stadt Dschidda liegt in *Saudi-Arabien.
+Die Stadt Monrovia liegt in *Liberia.
+Die Stadt Gaborone liegt in *Botswana.
+Die Stadt Kasan liegt in *Russland.
+Die Stadt Nha Trang liegt in *Vietnam.
+Die Stadt Göteborg liegt in *Schweden.
+Die Stadt Auckland liegt in *Neuseeland.
+Die Stadt Sapporo liegt in *Japan.
+Die Stadt Bonn liegt in *Deutschland.
+Die Stadt Katowice liegt in *Polen.
+Die Stadt Columbus liegt in den *USA.
+Die Stadt Libreville liegt in *Gabun.
+Die Stadt Lille liegt in *Frankreich.
+Die Stadt Wladiwostok liegt in *Russland.
+Die Stadt Paramaribo liegt in *Suriname.
+Die Stadt Salzburg liegt in *Österreich.
+Die Stadt Adelaide liegt in *Australien.
+Die Stadt Thessaloniki liegt in *Griechenland.
+Die Stadt Kaliningrad liegt in *Russland.
+Die Stadt Panama-Stadt liegt in *Panama.
+Die Stadt Kingston liegt in *Jamaika.
+Die Stadt Porto-Novo liegt in *Benin.
+Die Stadt Maskat liegt in *Oman.
+Die Stadt Pristina liegt in *Kosovo.
+Die Stadt Tegucigalpa liegt in *Honduras.
+Die Stadt Hiroshima liegt in *Japan.
+Die Stadt Dodoma liegt in *Tansania.
+Die Stadt Nowosibirsk liegt in *Russland.
+Die Stadt Wolgograd liegt in *Russland.
+Die Stadt La Paz liegt in *Bolivien.
+Die Stadt Abidjan liegt in der *Elfenbeinküste.
+Die Stadt Nürnberg liegt in *Deutschland.
+Die Stadt Port-au-Prince liegt in *Haiti.
+Die Stadt Nouakchott liegt in *Mauretanien.
+Die Stadt Naypyidaw liegt in *Myanmar.
+Die Stadt Praia liegt in Kap *Verde.
+Die Stadt Malabo liegt in *Äquatorialguinea.
+Die Stadt Tianjin liegt in *China.
+Die Stadt Pisa liegt in *Italien.
+Die Stadt Oklahoma City liegt in den *USA.
+Die Stadt Freetown liegt in Sierra *Leone.
+Die Stadt Lilongwe liegt in *Malawi.
+Die Stadt Guatemala-Stadt liegt in *Guatemala.
+Die Stadt Nashville liegt in den *USA.
+Die Stadt Rouen liegt in *Frankreich.
+Die Stadt Yamoussoukro liegt in der *Elfenbeinküste.
+Die Stadt Bujumbura liegt in *Burundi.
+Die Stadt Graz liegt in *Österreich.
+Die Stadt Port Moresby liegt in *Papua-Neuguinea.
+Die Stadt Port Louis liegt in *Mauritius.
+Die Stadt Malé liegt in den *Malediven.
+Die Stadt Dortmund liegt in *Deutschland.
+Die Stadt Almaty liegt in *Kasachstan.
+Die Stadt Maseru liegt in *Lesotho.
+Die Stadt Juba liegt im *Südsudan.
+Die Stadt Colombo liegt in Sri *Lanka.
+Die Stadt Casablanca liegt in *Marokko.
+Die Stadt Potsdam liegt in *Deutschland.
+Die Stadt Sucre liegt in *Bolivien.
+Die Stadt Sewastopol liegt in der *Ukraine.
+Die Stadt Bergen liegt in *Norwegen.
+Die Stadt San José liegt in Costa *Rica.
+Die Stadt San Salvador liegt in El *Salvador.
+Die Stadt Oxford liegt in *Großbritannien.
+Die Stadt Turku liegt in *Finnland.
+Die Stadt Aleppo liegt in *Syrien.
+Die Stadt Medellín liegt in *Kolumbien.
+Die Stadt Pittsburgh liegt in den *USA.
+Die Stadt Mainz liegt in *Deutschland.
+Die Stadt Innsbruck liegt in *Österreich.
+Die Stadt Québec liegt in *Kanada.
+Die Stadt Malmö liegt in *Schweden.
+Die Stadt Basel liegt in der *Schweiz.
+Die Stadt Jekaterinburg liegt in *Russland.
+Die Stadt Nuuk liegt in *Grönland.
+Die Stadt Donezk liegt in der *Ukraine.
+Die Stadt Samarqand liegt in *Usbekistan.
+Die Stadt Málaga liegt in *Spanien.
+Die Stadt Gent liegt in *Belgien.
+Die Stadt Belmopan liegt in *Belize.
+Die Stadt Saratow liegt in *Russland.
+Die Stadt Montpellier liegt in *Frankreich.
+Die Stadt Georgetown liegt in *Guyana.
+Die Stadt Brünn liegt in *Tschechien.
+Die Stadt Heidelberg liegt in *Deutschland.
+Die Stadt Little Rock liegt in den *USA.
+Die Stadt Minneapolis liegt in den *USA.
+Die Stadt Calgary liegt in *Kanada.
+Die Stadt Stettin liegt in *Polen.
+Die Stadt Des Moines liegt in den *USA.
+Die Stadt Bridgetown liegt in *Barbados.
+Die Stadt Kaunas liegt in *Litauen.
+Die Stadt Dnipro liegt in der *Ukraine.
+Die Stadt Jaipur liegt in *Indien.
+Die Stadt Nischni Nowgorod liegt in *Russland.
+Die Stadt Ahmedabad liegt in *Indien.
+Die Stadt Busan liegt in *Südkorea.
+Die Stadt Bristol liegt in *Großbritannien.
+Die Stadt Montgomery liegt in den *USA.
+Die Stadt Moroni liegt in den *Komoren.
+Die Stadt Aachen liegt in *Deutschland.
+Die Stadt Lahore liegt in *Pakistan.
+Die Stadt Grenoble liegt in *Frankreich.
+Die Stadt Nanjing liegt in *China.
+Die Stadt Vũng Tàu liegt in *Vietnam.
+Die Stadt Porto liegt in *Portugal.
+Die Stadt Tallahassee liegt in den *USA.
+Die Stadt Chittagong liegt in *Bangladesch.
+Die Stadt Bloemfontein liegt in *Südafrika.
+Die Stadt Mbabane liegt in *Eswatini.
+Die Stadt Linz liegt in *Österreich.
+Die Stadt Erfurt liegt in *Deutschland.
+Die Stadt Magdeburg liegt in *Deutschland.
+Die Stadt Nassau liegt in den *Bahamas.
+Die Stadt Đà Nẵng liegt in *Vietnam.
+Die Stadt Posen liegt in *Polen.
+Die Stadt Hartford liegt in den *USA.
+Die Stadt Boise liegt in den *USA.
+Die Stadt Apia liegt in *Samoa.
+Die Stadt Isfahan liegt im *Iran.
+Die Stadt Marrakesch liegt in *Marokko.
+Die Stadt Kiel liegt in *Deutschland.
+Die Stadt Daressalam liegt in *Tansania.
+Die Stadt Verona liegt in *Italien.
+Die Stadt Suva liegt in *Fidschi.
+Die Stadt Agra liegt in *Indien.
+Die Stadt Shenzhen liegt in *China.
+Die Stadt Memphis liegt in den *USA.
+Die Stadt Milwaukee liegt in den *USA.
+Die Stadt São Tomé liegt in São Tomé und *Príncipe.
+Die Stadt Portland liegt in den *USA.
+Die Stadt Jacksonville liegt in den *USA.
+Die Stadt Zhengzhou liegt in *China.
+Die Stadt Port of Spain liegt in Trinidad und *Tobago.
+Die Stadt Łódź liegt in *Polen.
+Die Stadt Lausanne liegt in der *Schweiz.
+Die Stadt Messina liegt in *Italien.
+Die Stadt Catania liegt in *Italien.
+Die Stadt Uppsala liegt in *Schweden.
+Die Stadt Cleveland liegt in den *USA.
+Die Stadt Anchorage liegt in den *USA.
+Die Stadt Edmonton liegt in *Kanada.
+Die Stadt Albuquerque liegt in den *USA.
+Die Stadt Bursa liegt in der *Türkei.
+Die Stadt Belo Horizonte liegt in *Brasilien.
+Die Stadt Triest liegt in *Italien.
+Die Stadt Omsk liegt in *Russland.
+Die Stadt Vlora liegt in *Albanien.
+Die Stadt Jackson liegt in den *USA.
+Die Stadt Saint Paul liegt in den *USA.
+Die Stadt Port Vila liegt in *Vanuatu.
+Die Stadt Raleigh liegt in den *USA.
+Die Stadt Durban liegt in *Südafrika.
+Die Stadt Samara liegt in *Russland.
+Die Stadt Essen liegt in *Deutschland.
+Die Stadt Albany liegt in den *USA.
+Die Stadt Lübeck liegt in *Deutschland.
+Die Stadt Leeds liegt in *Großbritannien.
+Die Stadt Topeka liegt in den *USA.
+Die Stadt Cincinnati liegt in den *USA.
+Die Stadt Lhasa liegt in *China.
+Die Stadt Antalya liegt in der *Türkei.
+Die Insel Guam liegt in den *USA.
+Die Insel Réunion liegt in *Frankreich.
+Die Insel Java liegt in *Indonesien.
+Die Insel Osterinsel liegt in *Chile.
+Die Insel Sumatra liegt in *Indonesien.
+Die Insel Montserrat liegt in *Großbritannien.
+Die Insel Kreta liegt in *Griechenland.
+Die Insel Weihnachtsinsel liegt in *Australien.
+Die Insel Kyūshū liegt in *Japan.
+Die Insel Shikoku liegt in *Japan.
+Die Insel Sulawesi liegt in *Indonesien.
+Die Insel Mallorca liegt in *Spanien.
+Die Insel Tahiti liegt in *Frankreich.
+Die Insel Luzon liegt in den *Philippinen.
+Die Insel Sachalin liegt in *Russland.
+Die Insel Rhodos liegt in *Griechenland.
+Die Insel Jan Mayen liegt in *Norwegen.
+Die Insel Mindanao liegt in den *Philippinen.
+Die Insel Gotland liegt in *Schweden.
+Die Insel Sint Eustatius liegt in den *Niederlanden.
+Die Insel Bali liegt in *Indonesien.
+Die Insel Ibiza liegt in *Spanien.
+Die Insel Saba liegt in den *Niederlanden.
+Die Insel Nordinsel liegt in *Neuseeland.
+Die Insel Bouvetinsel liegt in *Norwegen.
+Die Insel Navassa liegt in den *USA.
+Die Insel Neufundland liegt in *Kanada.
+Die Insel Korfu liegt in *Griechenland.
+Die Insel Elba liegt in *Italien.
+Die Insel Wight liegt in *Großbritannien.
+Die Insel Südinsel liegt in *Neuseeland.
+Die Insel Seeland liegt in *Dänemark.
+Die Insel Bornholm liegt in *Dänemark.
+Die Insel Baffininsel liegt in *Kanada.
+Die Insel Lesbos liegt in *Griechenland.
+Die Insel Sokotra liegt im *Jemen.
+Die Insel Capri liegt in *Italien.
+Die Insel Gran Canaria liegt in *Spanien.
+Die Insel Menorca liegt in *Spanien.
+Die Insel Okinawa Hontō liegt in *Japan.
+Die Insel Santorin liegt in *Griechenland.
+Die Insel Clipperton-Insel liegt in *Frankreich.
+Die Insel Long Island liegt in den *USA.
+Die Insel Ellesmere-Insel liegt in *Kanada.
+Die Insel Rügen liegt in *Deutschland.
+Die Insel Stromboli liegt in *Italien.
+Die Insel Vancouver Island liegt in *Kanada.
+Die Insel Saipan liegt in den *USA.
+Die Insel Jarvisinsel liegt in den *USA.
+Die Insel Saaremaa liegt in *Estland.
+Die Insel Trinidad liegt in Trinidad und *Tobago.
+Die Insel Howlandinsel liegt in den *USA.
+Die Insel Jejudo liegt in *Südkorea.
+Die Insel Oʻahu liegt in den *USA.
+Die Insel Samos liegt in *Griechenland.
+Die Insel Anglesey liegt in *Großbritannien.
+Die Insel Lombok liegt in *Indonesien.
+Die Insel Victoria-Insel liegt in *Kanada.
+Die Insel Chios liegt in *Griechenland.
+Die Insel Lanzarote liegt in *Spanien.
+Die Insel Neubritannien liegt in *Papua-Neuguinea.
+Die Insel Flores liegt in *Indonesien.
+Die Insel Delos liegt in *Griechenland.
+Die Insel Naxos liegt in *Griechenland.
+Die Insel Fuerteventura liegt in *Spanien.
+Die Insel Fünen liegt in *Dänemark.
+Die Insel Sark liegt in *Großbritannien.
+Die Insel Gozo liegt in *Malta.
+Die Insel Euböa liegt in *Griechenland.
+Die Insel Kos liegt in *Griechenland.
+Die Insel Barbuda liegt in Antigua und *Barbuda.
+Die Insel Öland liegt in *Schweden.
+Die Insel Hiiumaa liegt in *Estland.
+Die Insel Kefalonia liegt in *Griechenland.
+Die Insel Lampedusa liegt in *Italien.
+Die Insel Ithaka liegt in *Griechenland.
+Die Insel Wrangelinsel liegt in *Russland.
+Die Insel Spitzbergen liegt in *Norwegen.
+Die Insel Lord-Howe-Insel liegt in *Australien.
+Die Insel Zakynthos liegt in *Griechenland.
+Die Insel Phú Quốc liegt in *Vietnam.
+Die Insel Skye liegt in *Großbritannien.
+Die Insel Maui liegt in den *USA.
+Die Insel Patmos liegt in *Griechenland.
+Die Insel Robben Island liegt in *Südafrika.
+Die Insel Kap-Breton-Insel liegt in *Kanada.
+Die Insel Mykonos liegt in *Griechenland.
+Die Insel Banksinsel liegt in *Kanada.
+Die Insel Kauaʻi liegt in den *USA.
+Die Insel Ko Samui liegt in *Thailand.
+Die Insel Sumbawa liegt in *Indonesien.
+Die Insel Djerba liegt in *Tunesien.
+Die Insel Marajó liegt in *Brasilien.
+Die Insel Bioko liegt in *Äquatorialguinea.
+Die Insel Antigua liegt in Antigua und *Barbuda.
+Die Insel Tobago liegt in Trinidad und *Tobago.
+Die Insel Devon Island liegt in *Kanada.
+Die Insel Ägina liegt in *Griechenland.
+Die Insel Kiritimati liegt in *Kiribati.
+Die Insel Madura liegt in *Indonesien.
+Die Insel Alderney liegt in *Großbritannien.
+Die Insel Limnos liegt in *Griechenland.
+Die Insel Paros liegt in *Griechenland.
+Die Insel Sylt liegt in *Deutschland.
+Die Insel North Sentinel Island liegt in *Indien.
+Die Insel Comino liegt in *Malta.
+Die Insel Borkum liegt in *Deutschland.
+Die Insel Macquarieinsel liegt in *Australien.
+Die Insel Komodo liegt in *Indonesien.
+Die Insel Isla de la Juventud liegt in *Kuba.
+Die Insel Schlangeninsel liegt in der *Ukraine.
+Die Insel Guadalcanal liegt in den *Salomonen.
+Die Insel Hong Kong Island liegt in *China.
+Die Insel Bougainville liegt in *Papua-Neuguinea.
+Die Insel Mindoro liegt in den *Philippinen.
+Die Insel Kavaratti liegt in *Indien.
+Die Insel Nantucket liegt in den *USA.
+Die Insel Krk liegt in *Kroatien.
+Die Insel Alcatraz liegt in den *USA.
+Die Insel Amsterdam-Insel liegt in *Frankreich.
+Die Insel Halmahera liegt in *Indonesien.
+Die Insel Milos liegt in *Griechenland.
+Die Insel Leyte liegt in den *Philippinen.
+Die Insel Bäreninsel liegt in *Norwegen.
+Die Insel Salamis liegt in *Griechenland.
+Die Insel Sumba liegt in *Indonesien.
+Die Insel Schiermonnikoog liegt in den *Niederlanden.
+Die Insel Andros liegt in *Griechenland.
+Die Insel Surtsey liegt in *Island.
+Die Insel Seram liegt in *Indonesien.
+Die Insel Karpathos liegt in *Griechenland.
+Die Insel Rodrigues liegt in *Mauritius.
+Die Insel São Miguel liegt in *Portugal.
+Die Insel Samar liegt in den *Philippinen.
+Die Insel Upolu liegt in *Samoa.
+Die Insel Hvar liegt in *Kroatien.
+Die Insel Samothraki liegt in *Griechenland.
+Die Insel Viti Levu liegt in *Fidschi.
+Die Insel Ambon liegt in *Indonesien.
+Die Insel Yakushima liegt in *Japan.
+Die Insel Melville Island liegt in *Kanada.
+Die Insel Terschelling liegt in den *Niederlanden.
+Die Insel Axel-Heiberg-Insel liegt in *Kanada.
+Die Insel Vlieland liegt in den *Niederlanden.
+Die Insel Ikaria liegt in *Griechenland.
+Die Insel Negros liegt in den *Philippinen.
+Die Insel Kokos-Insel liegt in Costa *Rica.
+Die Insel Mahé liegt in den *Seychellen.
+Die Insel West Island liegt in *Australien.
+Die Insel Brač liegt in *Kroatien.
+Die Insel Lefkada liegt in *Griechenland.
+Die Insel Känguru-Insel liegt in *Australien.
+Die Insel Neuirland liegt in *Papua-Neuguinea.
+Die Insel Qeschm liegt im *Iran.
+Die Insel Lolland liegt in *Dänemark.
+Der See Baikalsee liegt in *Russland.
+Der See Michigansee liegt in den *USA.
+Der See Ladogasee liegt in *Russland.
+Der See Balaton liegt in *Ungarn.
+Der See Balchaschsee liegt in *Kasachstan.
+Der See Yssykköl liegt in *Kirgisistan.
+Der See Gardasee liegt in *Italien.
+Der See Onegasee liegt in *Russland.
+Der See Loch Ness liegt in *Großbritannien.
+Der See Vänern liegt in *Schweden.
+Der See Nicaraguasee liegt in *Nicaragua.
+Der See Tanasee liegt in *Äthiopien.
+Der See Saimaa liegt in *Finnland.
+Der See Sewansee liegt in *Armenien.
+Der See Winnipegsee liegt in *Kanada.
+Der See Großer Bärensee liegt in *Kanada.
+Der See Maracaibo-See liegt in *Venezuela.
+Der See Qinghai-See liegt in *China.
+Der See Poyang-See liegt in *China.
+Der See Vättern liegt in *Schweden.
+Der See Zürichsee liegt in der *Schweiz.
+Der See Mälaren liegt in *Schweden.
+Der See Tonle Sap liegt in *Kambodscha.
+Der See Manasarovar liegt in *China.
+Der See Vierwaldstättersee liegt in der *Schweiz.
+Der See Inarijärvi liegt in *Finnland.
+Der See Lago Trasimeno liegt in *Italien.
+Der See Athabascasee liegt in *Kanada.
+Der See Westsee liegt in *China.
+Der See Chiemsee liegt in *Deutschland.
+Der See Neuenburgersee liegt in der *Schweiz.
+Der See Loch Lomond liegt in *Großbritannien.
+Der See Bleder See liegt in *Slowenien.
+Der See Lough Neagh liegt in *Großbritannien.
+Der See Dongting-See liegt in *China.
+Der See Crater Lake liegt in den *USA.
+Der See Poopó-See liegt in *Bolivien.
+Der See Tai Hu liegt in *China.
+Der See Ilmensee liegt in *Russland.
+Der See Iseosee liegt in *Italien.
+Der See Võrtsjärv liegt in *Estland.
+Der See Managuasee liegt in *Nicaragua.
+Der See Nyos-See liegt in *Kamerun.
+Der See Nam Co liegt in *China.
+Der See Starnberger See liegt in *Deutschland.
+Der See Königssee liegt in *Deutschland.
+Der See Mývatn liegt in *Island.
+Der See Saissansee liegt in *Kasachstan.
+Der See Ülemiste-See liegt in *Estland.
+Der See Taimyrsee liegt in *Russland.
+Der See Bielersee liegt in der *Schweiz.
+Der See Telezker See liegt in *Russland.
+Der See Bangweulusee liegt in *Sambia.
+Der See Thunersee liegt in der *Schweiz.
+Der See Mjøsa liegt in *Norwegen.
+Der See Lake Chaubunagungamaug liegt in den *USA.
+Der See Śniardwy liegt in *Polen.
+Adolf Hitler starb im Jahr *1945.
+Michael Jackson starb im Jahr *2009.
+Albert Einstein starb im Jahr *1955.
+Karl Marx starb im Jahr *1883.
+Leonardo da Vinci starb im Jahr *1519.
+Ronald Reagan starb im Jahr *2004.
+Isaac Newton starb im Jahr *1727.
+Abraham Lincoln starb im Jahr *1865.
+Nelson Mandela starb im Jahr *2013.
+Wladimir Iljitsch Lenin starb im Jahr *1924.
+Napoleon Bonaparte starb im Jahr *1821.
+Mohandas Karamchand Gandhi starb im Jahr *1948.
+Lew Nikolajewitsch Tolstoi starb im Jahr *1910.
+Charles Darwin starb im Jahr *1882.
+Johann Wolfgang von Goethe starb im Jahr *1832.
+Josef Stalin starb im Jahr *1953.
+George Washington starb im Jahr *1799.
+Wolfgang Amadeus Mozart starb im Jahr *1791.
+Ludwig van Beethoven starb im Jahr *1827.
+Dante Alighieri starb im Jahr *1321.
+Galileo Galilei starb im Jahr *1642.
+Victor Hugo starb im Jahr *1885.
+Vincent van Gogh starb im Jahr *1890.
+Winston Churchill starb im Jahr *1965.
+Charlie Chaplin starb im Jahr *1977.
+Michelangelo starb im Jahr *1564.
+Johann Sebastian Bach starb im Jahr *1750.
+Fjodor Michailowitsch Dostojewski starb im Jahr *1881.
+Thomas Alva Edison starb im Jahr *1931.
+Immanuel Kant starb im Jahr *1804.
+Friedrich Nietzsche starb im Jahr *1900.
+Martin Luther King starb im Jahr *1968.
+Mustafa Kemal Atatürk starb im Jahr *1938.
+Mark Twain starb im Jahr *1910.
+Charles Dickens starb im Jahr *1870.
+Miguel de Cervantes starb im Jahr *1616.
+Rabindranath Tagore starb im Jahr *1941.
+Salvador Dalí starb im Jahr *1989.
+Hans Christian Andersen starb im Jahr *1875.
+Alexander Sergejewitsch Puschkin starb im Jahr *1837.
+Christoph Kolumbus starb im Jahr *1506.
+Franz Kafka starb im Jahr *1924.
+Franziskus starb im Jahr *2025.
+Anton Pawlowitsch Tschechow starb im Jahr *1904.
+Mao Zedong starb im Jahr *1976.
+Steve Jobs starb im Jahr *2011.
+Niccolò Machiavelli starb im Jahr *1527.
+Molière starb im Jahr *1673.
+Thomas Jefferson starb im Jahr *1826.
+Edgar Allan Poe starb im Jahr *1849.
+Oscar Wilde starb im Jahr *1900.
+Charles de Gaulle starb im Jahr *1970.
+George Gordon Byron starb im Jahr *1824.
+Otto von Bismarck starb im Jahr *1898.
+Nikola Tesla starb im Jahr *1943.
+Walt Disney starb im Jahr *1966.
+Elvis Presley starb im Jahr *1977.
+Benjamin Franklin starb im Jahr *1790.
+Louis Pasteur starb im Jahr *1895.
+George Orwell starb im Jahr *1950.
+Marco Polo starb im Jahr *1324.
+Nikolaus Kopernikus starb im Jahr *1543.
+Margaret Thatcher starb im Jahr *2013.
+Ernest Hemingway starb im Jahr *1961.
+Gabriel García Márquez starb im Jahr *2014.
+James Joyce starb im Jahr *1941.
+Thomas von Aquin starb im Jahr *1274.
+Fidel Castro starb im Jahr *2016.
+Rembrandt van Rijn starb im Jahr *1669.
+Gottfried Wilhelm Leibniz starb im Jahr *1716.
+Richard Wagner starb im Jahr *1883.
+Albert Camus starb im Jahr *1960.
+Juri Alexejewitsch Gagarin starb im Jahr *1968.
+Henry Ford starb im Jahr *1947.
+Stephen Hawking starb im Jahr *2018.
+Michail Sergejewitsch Gorbatschow starb im Jahr *2022.
+Marlene Dietrich starb im Jahr *1992.
+Matsuo Bashō starb im Jahr *1694.
+Carl Friedrich Gauß starb im Jahr *1855.
+Jimmy Carter starb im Jahr *2024.
+Friedrich Engels starb im Jahr *1895.
+Frida Kahlo starb im Jahr *1954.
+Frédéric Chopin starb im Jahr *1849.
+Le Corbusier starb im Jahr *1965.
+Blaise Pascal starb im Jahr *1662.
+Theodore Roosevelt starb im Jahr *1919.
+Sarah Bernhardt starb im Jahr *1923.
+Rosa Luxemburg starb im Jahr *1919.
+Avicenna starb im Jahr *1037.
+Jorge Luis Borges starb im Jahr *1986.
+Marcel Proust starb im Jahr *1922.
+Richard Nixon starb im Jahr *1994.
+Alfred Nobel starb im Jahr *1896.
+Pjotr Iljitsch Tschaikowski starb im Jahr *1893.
+Leonhard Euler starb im Jahr *1783.
+Woodrow Wilson starb im Jahr *1924.
+Roald Amundsen starb im Jahr *1928.
+Jules Verne starb im Jahr *1905.
+Alfred Hitchcock starb im Jahr *1980.
+Francisco de Goya starb im Jahr *1828.
+Francis Bacon starb im Jahr *1626.
+Johannes Kepler starb im Jahr *1630.
+John Adams starb im Jahr *1826.
+Leo Trotzki starb im Jahr *1940.
+Bertrand Russell starb im Jahr *1970.
+Hugo Chávez starb im Jahr *2013.
+John Lennon starb im Jahr *1980.
+Muammar al-Gaddafi starb im Jahr *2011.
+James Cook starb im Jahr *1779.
+Pelé starb im Jahr *2022.
+Vasco da Gama starb im Jahr *1525.
+Max Planck starb im Jahr *1947.
+Friedrich Schiller starb im Jahr *1805.
+Johannes Gutenberg starb im Jahr *1468.
+Henri Matisse starb im Jahr *1954.
+Geoffrey Chaucer starb im Jahr *1400.
+Maxim Gorki starb im Jahr *1936.
+Louis Armstrong starb im Jahr *1971.
+Michael Faraday starb im Jahr *1867.
+Andy Warhol starb im Jahr *1987.
+Giuseppe Verdi starb im Jahr *1901.
+Dmitri Iwanowitsch Mendelejew starb im Jahr *1907.
+Frank Lloyd Wright starb im Jahr *1959.
+Baruch de Spinoza starb im Jahr *1677.
+Charles Baudelaire starb im Jahr *1867.
+Kofi Annan starb im Jahr *2018.
+Virginia Woolf starb im Jahr *1941.
+Katsushika Hokusai starb im Jahr *1849.
+Akira Kurosawa starb im Jahr *1998.
+Honoré de Balzac starb im Jahr *1850.
+James Madison starb im Jahr *1836.
+Freddie Mercury starb im Jahr *1991.
+Diego Maradona starb im Jahr *2020.
+Arthur Schopenhauer starb im Jahr *1860.
+Simón Bolívar starb im Jahr *1830.
+Peter Paul Rubens starb im Jahr *1640.
+Ludwig Wittgenstein starb im Jahr *1951.
+Indira Gandhi starb im Jahr *1984.
+Alexandre Dumas der Ältere starb im Jahr *1870.
+Franz Schubert starb im Jahr *1828.
+Ernest Rutherford starb im Jahr *1937.
+Gerald Ford starb im Jahr *2006.
+Nagib Mahfuz starb im Jahr *2006.
+Enrico Fermi starb im Jahr *1954.
+Søren Kierkegaard starb im Jahr *1855.
+Hernán Cortés starb im Jahr *1547.
+Saddam Hussein starb im Jahr *2006.
+Antoine de Saint-Exupéry starb im Jahr *1944.
+Henrik Ibsen starb im Jahr *1906.
+Huang Xianfan starb im Jahr *1982.
+Antonio Vivaldi starb im Jahr *1741.
+Nikita Sergejewitsch Chruschtschow starb im Jahr *1971.
+Bruce Lee starb im Jahr *1973.
+Diego Velázquez starb im Jahr *1660.
+Helen Keller starb im Jahr *1968.
+Igor Strawinsky starb im Jahr *1971.
+Omar Khayyām starb im Jahr *1131.
+Heinrich Heine starb im Jahr *1856.
+Pablo Neruda starb im Jahr *1973.
+Ibn Battuta starb im Jahr *1368.
+John Quincy Adams starb im Jahr *1848.
+Thomas Mann starb im Jahr *1955.
+Émile Zola starb im Jahr *1902.
+Ingmar Bergman starb im Jahr *2007.
+Bob Marley starb im Jahr *1981.
+David Hilbert starb im Jahr *1943.
+James Clerk Maxwell starb im Jahr *1879.
+Erwin Schrödinger starb im Jahr *1961.
+Francesco Petrarca starb im Jahr *1374.
+Federico Fellini starb im Jahr *1993.
+Hermann Hesse starb im Jahr *1962.
+Herbert Hoover starb im Jahr *1964.
+Hafis starb im Jahr *1389.
+Georg Friedrich Händel starb im Jahr *1759.
+Isaac Asimov starb im Jahr *1992.
+Jonathan Swift starb im Jahr *1745.
+William Blake starb im Jahr *1827.
+Johannes Brahms starb im Jahr *1897.
+Jacques Cartier starb im Jahr *1557.
+Murasaki Shikibu starb im Jahr *1100.
+Robin Williams starb im Jahr *2014.
+Kwame Nkrumah starb im Jahr *1972.
+Alexander Graham Bell starb im Jahr *1922.
+Anatole France starb im Jahr *1924.
+Ali Chamenei starb im Jahr *2026.
+James Watt starb im Jahr *1819.
+Stanley Kubrick starb im Jahr *1999.
+Octave Mirbeau starb im Jahr *1917.
+Thomas Hobbes starb im Jahr *1679.
+Dschalal ad-Din ar-Rumi starb im Jahr *1273.
+Joseph Haydn starb im Jahr *1809.
+Claude Monet starb im Jahr *1926.
+Alexander Issajewitsch Solschenizyn starb im Jahr *2008.
+Gustave Flaubert starb im Jahr *1880.
+James Monroe starb im Jahr *1831.
+Marlon Brando starb im Jahr *2004.
+David Hume starb im Jahr *1776.
+Richard Feynman starb im Jahr *1988.
+Wilhelm Conrad Röntgen starb im Jahr *1923.
+Khalil Gibran starb im Jahr *1931.
+Sun Yat-sen starb im Jahr *1925.
+Lewis Carroll starb im Jahr *1898.
+Bertolt Brecht starb im Jahr *1956.
+Selma Lagerlöf starb im Jahr *1940.
+Ralph Waldo Emerson starb im Jahr *1882.
+Guy de Maupassant starb im Jahr *1893.
+Robert Louis Stevenson starb im Jahr *1894.
+Erasmus von Rotterdam starb im Jahr *1536.
+William Butler Yeats starb im Jahr *1939.
+Vladimir Nabokov starb im Jahr *1977.
+Carl Gustav Jung starb im Jahr *1961.
+Audrey Hepburn starb im Jahr *1993.
+Gustav Mahler starb im Jahr *1911.
+Judy Garland starb im Jahr *1969.
+Brigitte Bardot starb im Jahr *2025.
+Florence Nightingale starb im Jahr *1910.
+Iwan Sergejewitsch Turgenew starb im Jahr *1883.
+Antonín Dvořák starb im Jahr *1904.
+John Stuart Mill starb im Jahr *1873.
+Walt Whitman starb im Jahr *1892.
+Umberto Eco starb im Jahr *2016.
+Giovanni Boccaccio starb im Jahr *1375.
+Giordano Bruno starb im Jahr *1600.
+John Steinbeck starb im Jahr *1968.
+Hebe Camargo starb im Jahr *2012.
+Eleanor Roosevelt starb im Jahr *1962.
+Jim Morrison starb im Jahr *1971.
+Denis Diderot starb im Jahr *1784.
+Sergei Michailowitsch Eisenstein starb im Jahr *1948.
+Bhimrao Ramji Ambedkar starb im Jahr *1956.
+William Faulkner starb im Jahr *1962.
+Giacomo Puccini starb im Jahr *1924.
+Al-Ghazali starb im Jahr *1111.
+Henry David Thoreau starb im Jahr *1862.
+Maya Angelou starb im Jahr *2014.
+Elizabeth Taylor starb im Jahr *2011.
+William Howard Taft starb im Jahr *1930.
+Martin Van Buren starb im Jahr *1862.
+Édith Piaf starb im Jahr *1963.
+Grover Cleveland starb im Jahr *1908.
+Emily Dickinson starb im Jahr *1886.
+Jack London starb im Jahr *1916.
+Daniel Defoe starb im Jahr *1731.
+Carl Sagan starb im Jahr *1996.
+Sean Connery starb im Jahr *2020.
+Jean de La Fontaine starb im Jahr *1695.
+John Keats starb im Jahr *1821.
+Satyajit Ray starb im Jahr *1992.
+Václav Havel starb im Jahr *2011.
+André Gide starb im Jahr *1951.
+Den Film Titanic drehte James *Cameron.
+Den Film Der Pate drehte Francis Ford *Coppola.
+Den Film Matrix drehte Lilly *Wachowski.
+Den Film Casablanca drehte Michael *Curtiz.
+Den Film Die Verurteilten drehte Frank *Darabont.
+Den Film Das Schweigen der Lämmer drehte Jonathan *Demme.
+Den Film Zurück in die Zukunft drehte Robert *Zemeckis.
+Den Film Schindlers Liste drehte Steven *Spielberg.
+Den Film Terminator drehte James *Cameron.
+Den Film Harry Potter und der Stein der Weisen drehte Chris *Columbus.
+Den Film Interstellar drehte Christopher *Nolan.
+Den Film V wie Vendetta drehte James *McTeigue.
+Den Film Krieg der Sterne drehte George *Lucas.
+Den Film Inception drehte Christopher *Nolan.
+Den Film Zwei glorreiche Halunken drehte Sergio *Leone.
+Den Film Harry Potter und die Kammer des Schreckens drehte Chris *Columbus.
+Den Film Fluch der Karibik drehte Gore *Verbinski.
+Den Film Harry Potter und der Feuerkelch drehte Mike *Newell.
+Den Film Harry Potter und der Gefangene von Askaban drehte Alfonso *Cuarón.
+Den Film Slumdog Millionär drehte Danny *Boyle.
+Den Film Harry Potter und der Orden des Phönix drehte David *Yates.
+Den Film Harry Potter und der Halbblutprinz drehte David *Yates.
+Den Film Der Soldat James Ryan drehte Steven *Spielberg.
+Den Film Der Club der toten Dichter drehte Peter *Weir.
+Den Film Brokeback Mountain drehte Ang *Lee.
+Den Film Blade Runner drehte Ridley *Scott.
+Den Film Das Imperium schlägt zurück drehte Irvin *Kershner.
+Den Film Spider-Man drehte Sam *Raimi.
+Den Film Die Rückkehr der Jedi-Ritter drehte Richard *Marquand.
+Den Film Parasite drehte Bong *Joon-ho.
+Den Film Der große Diktator drehte Charlie *Chaplin.
+Den Film Jäger des verlorenen Schatzes drehte Steven *Spielberg.
+Den Film Das Leben ist schön drehte Roberto *Benigni.
+Den Film The Green Mile drehte Frank *Darabont.
+Den Film Der Pianist drehte Roman *Polański.
+Den Film Psycho drehte Alfred *Hitchcock.
+Den Film Einer flog über das Kuckucksnest drehte Miloš *Forman.
+Den Film Ben Hur drehte William *Wyler.
+Den Film Lawrence von Arabien drehte David *Lean.
+Den Film Die fabelhafte Welt der Amélie drehte Jean-Pierre *Jeunet.
+Den Film Die zwölf Geschworenen drehte Sidney *Lumet.
+Den Film Joker drehte Todd *Phillips.
+Den Film Der Pate III drehte Francis Ford *Coppola.
+Den Film Shining drehte Stanley *Kubrick.
+Den Film Troja drehte Wolfgang *Petersen.
+Den Film Black Swan drehte Darren *Aronofsky.
+Den Film The Social Network drehte David *Fincher.
+Den Film Die sieben Samurai drehte Akira *Kurosawa.
+Den Film Iron Man 2 drehte Jon *Favreau.
+Den Film Sieben drehte David *Fincher.
+Den Film Die Truman Show drehte Peter *Weir.
+Den Film Zurück in die Zukunft II drehte Robert *Zemeckis.
+Den Film Alice im Wunderland drehte Tim *Burton.
+Den Film Uhrwerk Orange drehte Stanley *Kubrick.
+Den Film Die Brücke am Kwai drehte David *Lean.
+Den Film Der weiße Hai drehte Steven *Spielberg.
+Den Film Deadpool drehte Tim *Miller.
+Den Film Scarface drehte Brian De *Palma.
+Den Film Der englische Patient drehte Anthony *Minghella.
+Den Film Panzerkreuzer Potemkin drehte Sergei Michailowitsch *Eisenstein.
+Den Film Die Mumie drehte Stephen *Sommers.
+Den Film Iron Man 3 drehte Shane *Black.
+Den Film Barbie drehte Greta *Gerwig.
+Den Film Indiana Jones und der Tempel des Todes drehte Steven *Spielberg.
+Den Film Spider-Man 2 drehte Sam *Raimi.
+Den Film Ein Herz und eine Krone drehte William *Wyler.
+Den Film Der mit dem Wolf tanzt drehte Kevin *Costner.
+Den Film Lost in Translation drehte Sofia *Coppola.
+Den Film Die üblichen Verdächtigen drehte Bryan *Singer.
+Den Film Metropolis drehte Fritz *Lang.
+Den Film Spider-Man 3 drehte Sam *Raimi.
+Den Film Indiana Jones und der letzte Kreuzzug drehte Steven *Spielberg.
+Den Film Spartacus drehte Stanley *Kubrick.
+Den Film The Fast and the Furious drehte Rob *Cohen.
+Den Film Sherlock Holmes drehte Guy *Ritchie.
+Den Film Königreich der Himmel drehte Ridley *Scott.
+Den Film The Amazing Spider-Man drehte Marc *Webb.
+Den Film Saw drehte James *Wan.
+Den Film The Day After Tomorrow drehte Roland *Emmerich.
+Den Film Fahrraddiebe drehte Vittorio De *Sica.
+Den Film Apocalypto drehte Mel *Gibson.
+Den Film Matrix Reloaded drehte Lilly *Wachowski.
+Den Film Arrival drehte Denis *Villeneuve.
+Den Film Der letzte Kaiser drehte Bernardo *Bertolucci.
+Den Film Das siebente Siegel drehte Ingmar *Bergman.
+Den Film Charlie und die Schokoladenfabrik drehte Tim *Burton.
+Den Film Die Maske drehte Chuck *Russell.
+Den Film Zurück in die Zukunft III drehte Robert *Zemeckis.
+Den Film Der Stadtneurotiker drehte Woody *Allen.
+Den Film Tiger and Dragon drehte Ang *Lee.
+Den Film Erbarmungslos drehte Clint *Eastwood.
+Den Film Die Entdeckung der Unendlichkeit drehte James *Marsh.
+Den Film Indiana Jones und das Königreich des Kristallschädels drehte Steven *Spielberg.
+Den Film Aviator drehte Martin *Scorsese.
+Den Film Last Samurai drehte Edward *Zwick.
+Den Film Matrix Revolutions drehte Lilly *Wachowski.
+Den Film 3 Idiots drehte Rajkumar *Hirani.
+Den Film Terminal drehte Steven *Spielberg.
+Albert Einstein kam in *Ulm zur Welt.
+Aristoteles kam in *Stagira zur Welt.
+Konfuzius kam in *Qufu zur Welt.
+Karl Marx kam in *Trier zur Welt.
+Leonardo da Vinci kam in *Anchiano zur Welt.
+Platon kam in *Athen zur Welt.
+Nelson Mandela kam in *Mvezo zur Welt.
+Wladimir Iljitsch Lenin kam in *Uljanowsk zur Welt.
+Napoleon Bonaparte kam in *Ajaccio zur Welt.
+Mohandas Karamchand Gandhi kam in *Porbandar zur Welt.
+Gaius Iulius Caesar kam in *Subura zur Welt.
+Josef Stalin kam in *Gori zur Welt.
+Siddhartha Gautama kam in *Lumbini zur Welt.
+Wolfgang Amadeus Mozart kam in *Salzburg zur Welt.
+Ludwig van Beethoven kam in *Bonn zur Welt.
+Dante Alighieri kam in *Florenz zur Welt.
+Galileo Galilei kam in *Pisa zur Welt.
+Vincent van Gogh kam in *Zundert zur Welt.
+Alexander der Große kam in *Pella zur Welt.
+Charlie Chaplin kam in *Walworth zur Welt.
+Johann Sebastian Bach kam in *Eisenach zur Welt.
+Thomas Alva Edison kam in *Milan zur Welt.
+Immanuel Kant kam in *Königsberg zur Welt.
+Friedrich Nietzsche kam in *Röcken zur Welt.
+Martin Luther King kam in *Atlanta zur Welt.
+Mustafa Kemal Atatürk kam in *Thessaloniki zur Welt.
+Rabindranath Tagore kam in *Kolkata zur Welt.
+Augustus kam in *Rom zur Welt.
+Salvador Dalí kam in *Figueres zur Welt.
+Archimedes kam in *Syrakus zur Welt.
+Christoph Kolumbus kam in *Genua zur Welt.
+Franziskus kam in *Flores zur Welt.
+Mao Zedong kam in *Shaoshan zur Welt.
+Niccolò Machiavelli kam in *Florenz zur Welt.
+Molière kam in *Paris zur Welt.
+Corbin Bleu kam in *Brooklyn zur Welt.
+Charles de Gaulle kam in *Lille zur Welt.
+Basshunter kam in *Halmstad zur Welt.
+Nikola Tesla kam in *Nikola-Tesla-Gedenkmuseum zur Welt.
+Walt Disney kam in *Chicago zur Welt.
+Sophokles kam in *Kolonos zur Welt.
+François Hollande kam in *Rouen zur Welt.
+Elvis Presley kam in *Tupelo zur Welt.
+Benjamin Franklin kam in *Boston zur Welt.
+Louis Pasteur kam in *Dole zur Welt.
+Marco Polo kam in *Venedig zur Welt.
+Nikolaus Kopernikus kam in *Toruń zur Welt.
+Pythagoras kam in *Samos zur Welt.
+Fidel Castro kam in *Birán zur Welt.
+Rembrandt van Rijn kam in *Leiden zur Welt.
+Gottfried Wilhelm Leibniz kam in *Leipzig zur Welt.
+Richard Wagner kam in *Leipzig zur Welt.
+Albert Camus kam in *Dréan zur Welt.
+Juri Alexejewitsch Gagarin kam in *Kluschino zur Welt.
+Emmanuel Macron kam in *Amiens zur Welt.
+Elon Musk kam in *Pretoria zur Welt.
+Marcus Tullius Cicero kam in *Arpino zur Welt.
+Michail Sergejewitsch Gorbatschow kam in *Priwolnoje zur Welt.
+Carl Friedrich Gauß kam in *Braunschweig zur Welt.
+Friedrich Engels kam in *Barmen zur Welt.
+Frida Kahlo kam in *Coyoacán zur Welt.
+Qin Shihuangdi kam in *Handan zur Welt.
+Raffael kam in *Urbino zur Welt.
+Theodore Roosevelt kam in *Manhattan zur Welt.
+Sarah Bernhardt kam in *Paris zur Welt.
+Rosa Luxemburg kam in *Zamość zur Welt.
+Nicolas Sarkozy kam in *Paris zur Welt.
+Pjotr Iljitsch Tschaikowski kam in *Wotkinsk zur Welt.
+Xi Jinping kam in *Peking zur Welt.
+Leonhard Euler kam in *Basel zur Welt.
+Woodrow Wilson kam in *Staunton zur Welt.
+Francisco de Goya kam in *Fuendetodos zur Welt.
+Francis Bacon kam in *London zur Welt.
+John Adams kam in *Braintree zur Welt.
+Leo Trotzki kam in *Bereslawka zur Welt.
+Bertrand Russell kam in *Trellech zur Welt.
+Hugo Chávez kam in *Sabaneta zur Welt.
+Recep Tayyip Erdoğan kam in *Istanbul zur Welt.
+James Cook kam in *Marton zur Welt.
+Vasco da Gama kam in *Sines zur Welt.
+Max Planck kam in *Kiel zur Welt.
+Johannes Gutenberg kam in *Mainz zur Welt.
+Geoffrey Chaucer kam in *London zur Welt.
+Andy Warhol kam in *Pittsburgh zur Welt.
+Dmitri Iwanowitsch Mendelejew kam in *Tobolsk zur Welt.
+Ashoka kam in *Patna zur Welt.
+Baruch de Spinoza kam in *Amsterdam zur Welt.
+Kim Jong-un kam in *Wŏnsan zur Welt.
+Kofi Annan kam in *Kumasi zur Welt.
+Mark Aurel kam in *Rom zur Welt.
+Akira Kurosawa kam in *Tokio zur Welt.
+Diego Maradona kam in *Lanús zur Welt.
+Arthur Schopenhauer kam in *Danzig zur Welt.
+Hippokrates von Kos kam in *Kos zur Welt.
+Simón Bolívar kam in *Caracas zur Welt.
+Peter Paul Rubens kam in *Siegen zur Welt.
+Ludwig Wittgenstein kam in *Neuwaldegg zur Welt.
+Indira Gandhi kam in *Prayagraj zur Welt.
+Franz Schubert kam in *Himmelpfortgrund zur Welt.
+Enrico Fermi kam in *Rom zur Welt.
+Rafael Correa kam in *Guayaquil zur Welt.
+Aung San Suu Kyi kam in *Rangun zur Welt.
+Horaz kam in *Venosa zur Welt.
+Søren Kierkegaard kam in *Kopenhagen zur Welt.
+Hernán Cortés kam in *Medellín zur Welt.
+Saddam Hussein kam in *Tikrit zur Welt.
+Huang Xianfan kam in *Fusui zur Welt.
+Steven Spielberg kam in *Cincinnati zur Welt.
+Antonio Vivaldi kam in *Venedig zur Welt.
+Tenzin Gyatso kam in *Taktser zur Welt.
+Diego Velázquez kam in *Sevilla zur Welt.
+Igor Strawinsky kam in *Lomonossow zur Welt.
+Heinrich Heine kam in *Düsseldorf zur Welt.
+Anna Jurjewna Netrebko kam in *Krasnodar zur Welt.
+Ibn Chaldūn kam in *Tunis zur Welt.
+Ibn Battuta kam in *Tanger zur Welt.
+Al-Chwarizmi kam in *Choresmien zur Welt.
+Ingmar Bergman kam in *Uppsala zur Welt.
+Sunzi kam in *Qi zur Welt.
+David Hilbert kam in *Kaliningrad zur Welt.
+James Clerk Maxwell kam in *Edinburgh zur Welt.
+Erwin Schrödinger kam in *Wien zur Welt.
+Francesco Petrarca kam in *Arezzo zur Welt.
+Tim Berners-Lee kam in *London zur Welt.
+Hermann Hesse kam in *Calw zur Welt.
+Jonathan Swift kam in *Dublin zur Welt.
+William Blake kam in *London zur Welt.
+Plutarch kam in *Chaironeia zur Welt.
+Céline Dion kam in *Charlemagne zur Welt.
+Johannes Brahms kam in *Hamburg zur Welt.
+Jacques Cartier kam in *Rothéneuf zur Welt.
+Murasaki Shikibu kam in *Heian-kyō zur Welt.
+Robin Williams kam in *Chicago zur Welt.
+Kwame Nkrumah kam in *Nkroful zur Welt.
+Alexander Graham Bell kam in *Edinburgh zur Welt.
+Thales kam in *Milet zur Welt.
+Lana Del Rey kam in *Manhattan zur Welt.
+James Watt kam in *Greenock zur Welt.
+Dschalal ad-Din ar-Rumi kam in *Wachsch zur Welt.
+Joseph Haydn kam in *Rohrau zur Welt.
+Seneca kam in *Corduba zur Welt.
+Claude Monet kam in *Paris zur Welt.
+Marlon Brando kam in *Omaha zur Welt.
+David Hume kam in *Edinburgh zur Welt.
+Euripides kam in *Salamis zur Welt.
+Woody Allen kam in *Bronx zur Welt.
+Scarlett Johansson kam in *Manhattan zur Welt.
+Wilhelm Conrad Röntgen kam in *Lennep zur Welt.
+Khalil Gibran kam in *Bischarri zur Welt.
+Sun Yat-sen kam in *Cuiheng zur Welt.
+Lewis Carroll kam in *Daresbury zur Welt.
+Bertolt Brecht kam in *Augsburg zur Welt.
+Ralph Waldo Emerson kam in *Boston zur Welt.
+Erasmus von Rotterdam kam in *Rotterdam zur Welt.
+Arnold Schwarzenegger kam in *Thal zur Welt.
+Linus Torvalds kam in *Helsinki zur Welt.
+Carl Gustav Jung kam in *Kesswil zur Welt.
+Audrey Hepburn kam in *Brüssel zur Welt.
+Zheng He kam in *Kunming zur Welt.
+Antonín Dvořák kam in *Nelahozeves zur Welt.
+Sappho kam in *Lesbos zur Welt.
+Epikur kam in *Samos zur Welt.
+Umberto Eco kam in *Alessandria zur Welt.
+Anggun kam in *Jakarta zur Welt.
+Giordano Bruno kam in *Nola zur Welt.
+Hebe Camargo kam in *Taubaté zur Welt.
+Leonardo DiCaprio kam in *Hollywood zur Welt.
+Jim Morrison kam in *Melbourne zur Welt.
+Denis Diderot kam in *Langres zur Welt.
+Sergei Michailowitsch Eisenstein kam in *Riga zur Welt.
+Britney Spears kam in *McComb zur Welt.
+Agnez Mo kam in *Jakarta zur Welt.
+Paul McCartney kam in *Liverpool zur Welt.
+Brad Pitt kam in *Shawnee zur Welt.
+Johnny Depp kam in *Owensboro zur Welt.
+Giacomo Puccini kam in *Lucca zur Welt.
+Al-Ghazali kam in *Tūs zur Welt.
+Elizabeth Taylor kam in *London zur Welt.
+Stephen King kam in *Portland zur Welt.
+Édith Piaf kam in *Paris zur Welt.
+Heraklit kam in *Ephesos zur Welt.
+Satyajit Ray kam in *Kolkata zur Welt.
+Chanakya kam in *Taxila zur Welt.
+Sima Qian kam in *Hejin zur Welt.
+Václav Havel kam in *Prag zur Welt.
+Michail Alexandrowitsch Bakunin kam in *Prjamuchino zur Welt.
+Paul Cézanne kam in *Aix-en-Provence zur Welt.
+Boris Leonidowitsch Pasternak kam in *Moskau zur Welt.
+Aldous Huxley kam in *Godalming zur Welt.
+Justin Trudeau kam in *Ottawa zur Welt.
+Ludwik Lejzer Zamenhof kam in *Białystok zur Welt.
+Frank Sinatra kam in *Hoboken zur Welt.
+Alexander von Humboldt kam in *Berlin zur Welt.
+Alain Delon kam in *Sceaux zur Welt.
+George Eliot kam in *Nuneaton zur Welt.
+Jennifer Lopez kam in *Bronx zur Welt.
+Taras Schewtschenko kam in *Morynzi zur Welt.
+Natalie Portman kam in *Westjerusalem zur Welt.
+Henri Bergson kam in *Paris zur Welt.
+Vivekananda kam in *Kolkata zur Welt.
+Avril Lavigne kam in *Belleville zur Welt.
+Paul Gauguin kam in *Paris zur Welt.
+Oprah Winfrey kam in *Kosciusko zur Welt.
+Ada Lovelace kam in *London zur Welt.
+James Prescott Joule kam in *Salford zur Welt.
+Thomas Paine kam in *Thetford zur Welt.
+Tom Hanks kam in *Concord zur Welt.
+Whitney Houston kam in *Newark zur Welt.
+Alexander Fleming kam in *Darvel zur Welt.
+Will Smith kam in *Philadelphia zur Welt.
+Meryl Streep kam in *Summit zur Welt.
+Galenos kam in *Pergamon zur Welt.
+Shah Rukh Khan kam in *Neu-Delhi zur Welt.
+Gregor Mendel kam in *Hynčice zur Welt.
+Richard Dawkins kam in *Nairobi zur Welt.
+Jimi Hendrix kam in *Seattle zur Welt.
+Bradley Cooper kam in *Philadelphia zur Welt.
+Jean-Auguste-Dominique Ingres kam in *Montauban zur Welt.
+Edmund Hillary kam in *Auckland zur Welt.
+Nicole Kidman kam in *Honolulu zur Welt.
+George Lucas kam in *Modesto zur Welt.
+Al Pacino kam in *Manhattan zur Welt.
+Auguste Comte kam in *Montpellier zur Welt.
+Ruhollah Chomeini kam in *Chomein zur Welt.
+Demi Lovato kam in *Albuquerque zur Welt.
+Katharine Hepburn kam in *Hartford zur Welt.
+Cate Blanchett kam in *Melbourne zur Welt.
+Julia Roberts kam in *Atlanta zur Welt.
+Thomas Morus kam in *London zur Welt.
+Sophia Loren kam in *Rom zur Welt.
+Joseph Fourier kam in *Auxerre zur Welt.
+Averroës kam in *Córdoba zur Welt.
+Claude Debussy kam in *Saint-Germain-en-Laye zur Welt.
+Maurice Maeterlinck kam in *Gent zur Welt.
+Zhu Xi kam in *Youxi zur Welt.
+Leonard Cohen kam in *Montreal zur Welt.
+Auguste Rodin kam in *Paris zur Welt.
+Mario Vargas Llosa kam in *Arequipa zur Welt.
+Robert Schumann kam in *Zwickau zur Welt.
+Robert Oppenheimer kam in *Manhattan zur Welt.
+Guglielmo Marconi kam in *Bologna zur Welt.
+Salman Rushdie kam in *Mumbai zur Welt.
+Brahmagupta kam in *Bhinmal zur Welt.
+Michail Jurjewitsch Lermontow kam in *Moskau zur Welt.
+Kurt Cobain kam in *Aberdeen zur Welt.
+Xenophon kam in *Erchia zur Welt.
+Waleri Jakowlewitsch Leontjew kam in *Ust-Ussa zur Welt.
+Pierre-Simon Laplace kam in *Beaumont-en-Auge zur Welt.
+Spider-Man kam in *Queens zur Welt.
+Emma Goldman kam in *Kaunas zur Welt.

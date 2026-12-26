@@ -1,0 +1,2 @@
+extend = "vendor/cadence/pyproject.toml"
+extend-exclude = ["research", "vendor"]

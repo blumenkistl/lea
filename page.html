@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lea</title><link rel="icon" href="data:,">
+<style>
+/* The look of cadence.floatingpragma.ai: near-black, cyan, monospace, square, corner marks. */
+:root{color-scheme:dark;--bg:#080c0d;--panel:#0b1414;--line:#1d4a48;--ink:#e4f6f3;--muted:#7fb5ae;--cyan:#3ef5ee;--amber:#ffb648;--error:#ff8f7d}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.65 "IBM Plex Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  background:repeating-linear-gradient(0deg,#ffffff05 0 1px,transparent 1px 4px),radial-gradient(900px 420px at 50% 0,#0d2422,transparent) var(--bg)}
+.bar{border-bottom:1px solid var(--line);padding:16px 24px;color:var(--cyan);font-size:13px;letter-spacing:.3em}
+header,main{max-width:1240px;margin:auto;padding:0 24px}
+header{padding-top:36px;padding-bottom:28px;text-align:center}
+h1{margin:0 0 6px;font-size:clamp(2.6rem,7vw,3.8rem);font-weight:400;line-height:1.1;letter-spacing:.35em;text-indent:.35em;color:var(--cyan);text-shadow:0 0 18px #3ef5ee80}
+h2{margin:0 0 10px;font-size:1rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+#stats{color:var(--muted);font-size:.87rem}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding-bottom:48px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}header,main{padding-left:16px;padding-right:16px}}
+section{position:relative;min-width:0;padding:22px;background:var(--panel);border:1px solid var(--line)}
+section::before,section::after{content:"";position:absolute;width:9px;height:9px;pointer-events:none}
+section::before{top:-1px;left:-1px;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+section::after{bottom:-1px;right:-1px;border-bottom:1px solid var(--ink);border-right:1px solid var(--ink)}
+p{margin:0 0 12px}.muted{color:var(--muted);font-size:.87rem}
+textarea,input[type=text]{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:0;padding:9px 12px}
+textarea{min-height:130px;resize:vertical}::placeholder{color:var(--muted);opacity:.75}
+button,.upload{display:inline-block;font:inherit;font-size:.87rem;border:1px solid var(--cyan);border-radius:0;background:transparent;color:var(--cyan);padding:8px 14px;cursor:pointer}
+button:hover:not(:disabled),.upload:hover{background:#3ef5ee1f}
+button.primary{background:var(--cyan);color:#041110;font-weight:600}button.primary:hover:not(:disabled){background:#8bfbf6}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible,.upload:focus-within{outline:2px solid var(--amber);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:stretch}.row input[type=text]{flex:1;width:auto;min-width:150px}
+.upload input{position:absolute;opacity:0;width:1px;height:1px}
+.sentences{list-style:none;margin:14px 0 0;padding:0;max-height:380px;overflow:auto}
+.sentences li{padding:5px 0;border-bottom:1px solid #14302f;overflow-wrap:anywhere}
+.sentences button{border:0;padding:1px 3px;font-size:inherit;color:inherit}
+mark,.sentences button[aria-pressed=true]{background:#ffb64826;color:var(--amber);padding:1px 4px;box-shadow:inset 0 -1px var(--amber)}
+.unmarked{color:var(--muted)}
+#conversation{margin-top:16px}.entry{border-top:1px solid var(--line);padding:14px 0;overflow-wrap:anywhere}
+.answer{font-size:1.3rem;color:var(--cyan)}.answer.none{font-size:1rem;color:var(--muted)}.outcome{margin-top:8px}
+.asks{margin:6px 0;padding:8px 12px;border-left:2px solid var(--amber);background:#ffb64812}
+#message{min-height:1.6em;margin-top:10px;font-size:.87rem}.error,#message.error{color:var(--error)}
+.wide{grid-column:1/-1}
+.row label{align-self:center;font-size:.87rem}.row input[type=number]{width:7rem;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);padding:8px 10px}
+#training-status{margin-top:12px;font-size:.87rem}
+#curve{position:relative;margin-top:14px}#curve svg{display:block;width:100%;height:auto}#curve text{fill:var(--muted);font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.87rem;margin-top:14px}.legend i{display:inline-block;width:18px;height:2px;vertical-align:middle;margin-right:8px}
+#tip{position:absolute;top:0;pointer-events:none;background:var(--bg);border:1px solid var(--line);padding:6px 10px;font-size:.8rem;white-space:nowrap}
+table{border-collapse:collapse;font-size:.87rem;margin-top:10px}th,td{text-align:left;font-weight:400;padding:4px 20px 4px 0;border-bottom:1px solid #14302f}
+details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87rem}
+</style></head><body>
+<div class="bar">Λ CADENCE</div>
+<header><h1>LEA</h1><div id="stats">wacht auf …</div></header>
+<main>
+<section class="wide"><h2>Training</h2>
+<p class="muted">Der Trainer liest Lea erfundene Sätze vor, fragt danach, lobt und korrigiert. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Wörtern und Personen, die im Training nie vorkommen. Er hört von selbst auf, wenn zwei Prüfungen hintereinander mindestens 95 % erreichen.</p>
+<div class="row"><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="5000" value="1500"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button></div>
+<div id="training-status" role="status"></div>
+<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span></div><div id="curve"></div>
+<details><summary>Prüfungen als Tabelle</summary><table id="exam-table"></table></details>
+<details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
+</section>
+<section><h2>Vorlesen</h2>
+<p class="muted">Text schreiben oder als Textdatei (.txt) hochladen. Danach in jedem Satz das Wort anklicken, das Lea sich merken soll. Ein * vor dem Wort markiert es gleich im Text.</p>
+<label for="text" class="muted">Text</label>
+<textarea id="text" placeholder="Anna Gruber wohnt in *Seeburg."></textarea>
+<div class="row"><label class="upload">Datei hochladen<input type="file" id="file" accept=".txt,.md,text/plain"></label><button id="preview-button">Sätze anzeigen</button></div>
+<ul class="sentences" id="preview"></ul>
+<div class="row"><button class="primary" id="read-button" hidden>Lea vorlesen</button></div>
+<div id="message" role="status"></div>
+<details><summary>Was Lea sich gemerkt hat</summary><ul class="sentences" id="remembered"></ul></details>
+</section>
+<section><h2>Fragen</h2>
+<p class="muted">Lea antwortet mit einem Wort. Nenne den vollen Namen, „er“ und „sie“ versteht sie noch nicht.</p>
+<form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wo wohnt Anna Gruber?" autocomplete="off"><button class="primary">Fragen</button></form>
+<div id="question-error" class="error" role="alert"></div>
+<datalist id="vocabulary"></datalist><div id="conversation" aria-live="polite"></div>
+</section></main>
+<script>
+// Identifiers are English; every string shown to the user is German.
+const $ = id => document.getElementById(id);
+const PUNCTUATION = /^[.,!?;:]$/;
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+async function api(route, data) {
+  let response;
+  try {
+    response = await fetch('/api/' + route, data ? {method: 'POST',
+      headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)} : {});
+  } catch { throw Error('Lea ist nicht erreichbar. Läuft server.py noch?'); }
+  const result = await response.json();
+  if (!response.ok) throw Error(result.error);
+  return result;
+}
+const gap = (word, i) => i && !PUNCTUATION.test(word) ? ' ' : '';
+function renderSentence(target, sentence) {
+  sentence.words.forEach((word, i) =>
+    target.append(gap(word, i), i === sentence.marked ? el('mark', word) : word));
+}
+
+// --- reading -------------------------------------------------------------------------------
+let preview = [], busy = false;
+function showMessage(text, isError) {
+  $('message').textContent = text;
+  $('message').className = isError ? 'error' : '';
+}
+function splitSentences(text) {
+  // a full stop after a digit ("3. Mai") does not end a sentence
+  return text.split(/\n+|(?<=[!?]|[^\d\s]\.)\s+/).map(part => {
+    const tokens = [...part.matchAll(/(\*?)([\p{L}\p{N}_]+(?:-[\p{L}\p{N}_]+)*|[.,!?;:])/gu)];
+    const at = tokens.findIndex(t => t[1] && !PUNCTUATION.test(t[2]));
+    return {words: tokens.map(t => t[2]), marked: at < 0 ? null : at};
+  }).filter(s => s.words.some(w => !PUNCTUATION.test(w)));
+}
+function renderPreview() {
+  $('preview').replaceChildren(...preview.map(sentence => {
+    const item = el('li', null, sentence.marked == null ? 'unmarked' : '');
+    sentence.words.forEach((word, i) => {
+      item.append(gap(word, i));
+      if (PUNCTUATION.test(word)) return item.append(word);
+      const button = el('button', word);
+      button.type = 'button';
+      button.setAttribute('aria-pressed', i === sentence.marked);
+      button.onclick = () => {
+        sentence.marked = sentence.marked === i ? null : i;
+        item.className = sentence.marked == null ? 'unmarked' : '';
+        item.querySelectorAll('button').forEach(b =>
+          b.setAttribute('aria-pressed', b === button && sentence.marked != null));
+        updateCount();
+      };
+      item.append(button);
+    });
+    return item;
+  }));
+  updateCount();
+}
+function updateCount() {
+  const marked = preview.filter(s => s.marked != null).length;
+  $('read-button').hidden = !preview.length;
+  $('read-button').disabled = !marked || busy;
+  if (preview.length) showMessage(marked === preview.length
+    ? `${marked} ${marked === 1 ? 'Satz' : 'Sätze'} bereit.`
+    : `${marked} von ${preview.length} Sätzen markiert. Sätze ohne Markierung liest Lea nicht.`);
+}
+$('preview-button').onclick = () => {
+  if (busy) return;
+  preview = splitSentences($('text').value);
+  renderPreview();
+  if (!preview.length) showMessage('Da steht noch kein Satz.', true);
+};
+$('file').onchange = async event => {
+  const file = event.target.files[0];
+  if (!file || busy) return;
+  if (file.size > 1e6) return showMessage('Die Datei ist größer als 1 MB. Bitte teilen.', true);
+  const bytes = await file.arrayBuffer();
+  event.target.value = '';
+  let text;
+  try { text = new TextDecoder('utf-8', {fatal: true}).decode(bytes); }
+  catch { text = new TextDecoder('windows-1252').decode(bytes); }
+  if (text.includes('\0')) return showMessage('Das ist keine Textdatei. Bitte als .txt speichern.', true);
+  $('text').value = text;
+  $('preview-button').onclick();
+};
+$('read-button').onclick = async () => {
+  const marked = preview.filter(s => s.marked != null);
+  let done = 0;
+  busy = true;
+  updateCount();
+  try {
+    while (done < marked.length) {
+      showMessage(`Lea liest … ${done} von ${marked.length}`);
+      const batch = marked.slice(done, done + 25);
+      await api('read', {sentences: batch});
+      done += batch.length;
+      preview = preview.filter(s => !batch.includes(s));  // a retry must not read these twice
+    }
+    preview = [];
+    $('text').value = '';
+    busy = false;
+    renderPreview();
+    showMessage(`Lea hat ${done} ${done === 1 ? 'Satz' : 'Sätze'} gelesen und gemerkt.`);
+  } catch (error) {
+    busy = false;
+    renderPreview();
+    showMessage(`${done} Sätze gelesen, dann: ${error.message}`, true);
+  }
+  refresh();
+};
+
+// --- asking and feedback -------------------------------------------------------------------
+function renderEntry(entry, isLatest, pending) {
+  const box = el('div', null, 'entry');
+  const question = el('div');
+  renderSentence(question, {words: entry.question});
+  box.append(question);
+  if (entry.doubt) box.append(el('div', followUp(entry.doubt), 'asks'));
+  if (entry.answer == null) box.append(el('div', '… Lea brabbelt, noch kein echtes Wort', 'answer none'));
+  else if (entry.doubt) box.append(el('div', `Geraten hätte sie: ${entry.answer}`, 'muted'));
+  else box.append(el('div', entry.answer, 'answer'));
+  const recalled = el('div', null, 'muted');
+  if (entry.recalled.length) {
+    recalled.append(entry.doubt && entry.doubt.kind !== 'babble' ? 'Am ehesten passt: ' : 'Erinnert sich an: ');
+    entry.recalled.forEach((s, i) => { if (i) recalled.append(' · '); renderSentence(recalled, s); });
+  } else recalled.append('Erinnert sich an keinen passenden Satz.');
+  box.append(recalled);
+  if (entry.reward) box.append(el('div', entry.reward > 0 ? 'Gelobt.' : 'Getadelt.', 'outcome muted'));
+  if (entry.correction) {
+    const {word, practice, learned} = entry.correction;
+    box.append(el('div', `Korrigiert zu „${word}“ nach ${practice}× Üben. ` + (learned
+      ? 'Lea sagt es jetzt richtig.' : 'Es sitzt noch nicht, korrigiere noch einmal.'), 'outcome'));
+  }
+  if (isLatest) box.append(...feedbackControls(entry, box, pending));
+  return box;
+}
+// The wording of these questions is fixed here; Lea's memory only decides whether one is asked.
+function followUp({kind, words}) {
+  const list = words.map(w => `„${w}“`).join(', ').replace(/, ([^,]*)$/, ' und $1');
+  if (kind === 'nothing') return 'Dazu habe ich nichts gelesen. Erzählst du es mir?';
+  if (kind === 'unknown') return `${list} ${words.length > 1 ? 'kommen' : 'kommt'} in keinem Satz vor, `
+    + 'den ich mir gemerkt habe. Erzählst du es mir?';
+  if (kind === 'apart') return `${list} ${words.length > 1 ? 'stehen' : 'steht'} nicht in dem Satz, `
+    + 'der am besten passt. Erzählst du es mir?';
+  return 'Ich finde das passende Wort nicht. Wie heißt es?';
+}
+function tellForm(entry, box, problem) {
+  const form = el('form', null, 'row'), input = el('input');
+  input.type = 'text';
+  input.placeholder = 'Maria wohnt in *Graz.';
+  input.autocomplete = 'off';
+  input.setAttribute('aria-label', 'Lea den fehlenden Satz erzählen');
+  form.append(input, el('button', 'Erzählen und noch einmal fragen'));
+  form.onsubmit = async event => {
+    event.preventDefault();
+    const sentences = splitSentences(input.value);
+    if (!sentences.length || sentences.some(s => s.marked == null)) {
+      problem.textContent = 'Bitte in jedem Satz ein * vor das wichtige Wort setzen, zum Beispiel: Maria wohnt in *Graz.';
+      return;
+    }
+    const controls = box.querySelectorAll('button, input');
+    controls.forEach(c => c.disabled = true);
+    try {
+      await api('read', {sentences});
+      await api('ask', {text: entry.question.join(' ')});
+    } catch (error) { problem.textContent = error.message; controls.forEach(c => c.disabled = false); return; }
+    await refresh();
+  };
+  return form;
+}
+function feedbackControls(entry, box, pending) {
+  const nodes = [], problem = el('div', null, 'error');
+  problem.setAttribute('role', 'alert');
+  const send = async (route, data) => {
+    const controls = box.querySelectorAll('button, input');
+    controls.forEach(c => c.disabled = true);
+    try { await api(route, {id: entry.id, ...data}); await refresh(); }
+    catch (error) { problem.textContent = error.message; controls.forEach(c => c.disabled = false); }
+  };
+  if (entry.id === pending) {
+    const row = el('div', null, 'row');
+    const lacksFact = entry.doubt && entry.doubt.kind !== 'babble';
+    const praise = el('button', lacksFact ? 'Geraten stimmt' : 'Richtig, loben'), scold = el('button', 'Falsch, tadeln');
+    praise.onclick = () => send('reward', {good: true});
+    scold.onclick = () => send('reward', {good: false});
+    if (entry.answer != null) row.append(praise);  // babble is never the right answer
+    if (!lacksFact) row.append(scold);
+    nodes.push(row);
+  }
+  if (entry.doubt && entry.doubt.kind !== 'babble') {
+    // a correction would teach a wrong word for another sentence; a missing fact has to be told
+    if (!entry.reward) nodes.push(tellForm(entry, box, problem));
+  } else if (!(entry.reward > 0) && !entry.correction?.learned) {
+    const form = el('form', null, 'row'), input = el('input');
+    input.type = 'text';
+    input.placeholder = 'Richtige Antwort (ein Wort)';
+    input.autocomplete = 'off';
+    input.setAttribute('aria-label', 'Richtige Antwort');
+    input.setAttribute('list', 'vocabulary');
+    form.append(input, el('button', 'Korrigieren'));
+    form.onsubmit = event => {
+      event.preventDefault();
+      if (input.value.trim()) send('correct', {word: input.value});
+    };
+    nodes.push(form, el('div', 'Korrigieren lehrt viel mehr als Tadeln.', 'muted outcome'));
+  }
+  return [...nodes, problem];
+}
+async function refresh() {
+  let status;
+  try { status = await api('status'); }
+  catch (error) { $('stats').textContent = error.message; return; }
+  $('stats').textContent = `geboren ${status.born} · ${status.sentence_count} Sätze gemerkt · `
+    + `kennt ${status.words} Wörter · `
+    + `${status.questions} Fragen, ${status.corrections} Korrekturen`;
+  $('vocabulary').replaceChildren(...status.suggestions.map(word => {
+    const option = el('option');
+    option.value = word;
+    return option;
+  }));
+  $('remembered').replaceChildren(...status.sentences.reverse().map(s => {
+    const item = el('li');
+    renderSentence(item, s);
+    return item;
+  }));
+  $('conversation').replaceChildren(...status.conversation.reverse().map((e, i) => renderEntry(e, i === 0, status.pending)));
+  if (!status.questions) $('conversation').append(el('p', status.trained_count ? 'Noch keine Frage.' : 'Noch keine Frage. Lea ist neugeboren: '
+    + 'Anfangs brabbelt sie nur. Am schnellsten lernt sie mit dem Training oben.', 'muted'));
+}
+$('question-form').onsubmit = async event => {
+  event.preventDefault();
+  const button = event.target.querySelector('button');
+  if (button.disabled || !$('question').value.trim()) return;
+  button.disabled = true;
+  $('question-error').textContent = '';
+  try { await api('ask', {text: $('question').value}); $('question').value = ''; await refresh(); }
+  catch (error) { $('question-error').textContent = error.message; }
+  button.disabled = false;
+  $('question').focus();
+};
+
+// --- training ------------------------------------------------------------------------------
+const SERIES = [['known_wording', 'vertraute Frageform', '#1fa39e'], ['new_wording', 'neue Frageform', '#c9791f']];
+const percent = share => Math.round(share * 100) + ' %';
+function svg(tag, attributes, text) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  if (text != null) node.textContent = text;
+  return node;
+}
+function renderCurve(exams) {
+  const width = Math.max(300, $('curve').clientWidth), height = 230;
+  const left = 48, right = 14, top = 12, bottom = 40, last = Math.max(1, exams.at(-1).asked);
+  const x = asked => left + (width - left - right) * asked / last;
+  const y = share => top + (height - top - bottom) * (1 - share);
+  const chart = svg('svg', {viewBox: `0 0 ${width} ${height}`, role: 'img',
+    'aria-label': 'Anteil richtiger Antworten je Prüfung, Werte in der Tabelle darunter'});
+  for (const share of [0, .5, 1]) chart.append(
+    svg('line', {x1: left, x2: width - right, y1: y(share), y2: y(share), stroke: '#1a3534'}),
+    svg('text', {x: left - 8, y: y(share) + 4, 'text-anchor': 'end'}, percent(share)));
+  chart.append(svg('text', {x: left, y: height - 20}, '0'),
+    svg('text', {x: width - right, y: height - 20, 'text-anchor': 'end'}, exams.at(-1).asked),
+    svg('text', {x: (left + width - right) / 2, y: height - 4, 'text-anchor': 'middle'}, 'Fragen im Training'));
+  const cross = svg('line', {y1: top, y2: height - bottom, stroke: '#7fb5ae', visibility: 'hidden'});
+  chart.append(cross);
+  for (const [key, , color] of SERIES) {
+    chart.append(svg('polyline', {points: exams.map(e => `${x(e.asked)},${y(e[key])}`).join(' '),
+      fill: 'none', stroke: color, 'stroke-width': 2, 'stroke-linejoin': 'round'}));
+    for (const e of exams) chart.append(svg('circle',
+      {cx: x(e.asked), cy: y(e[key]), r: 4, fill: color, stroke: '#0b1414', 'stroke-width': 2}));
+  }
+  const tip = el('div'); tip.id = 'tip'; tip.hidden = true;
+  chart.onpointermove = event => {
+    const box = chart.getBoundingClientRect(), at = (event.clientX - box.left) * width / box.width;
+    const e = exams.reduce((a, b) => Math.abs(x(b.asked) - at) < Math.abs(x(a.asked) - at) ? b : a);
+    cross.setAttribute('x1', x(e.asked)); cross.setAttribute('x2', x(e.asked));
+    cross.setAttribute('visibility', 'visible');
+    tip.replaceChildren(el('div', `nach ${e.asked} Fragen`),
+      ...SERIES.map(([key, name]) => el('div', `${name}: ${percent(e[key])}`)));
+    tip.hidden = false;
+    const px = x(e.asked) * box.width / width;
+    tip.style.left = Math.max(0, px > box.width / 2 ? px - tip.offsetWidth - 10 : px + 10) + 'px';
+  };
+  chart.onpointerleave = () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); };
+  $('curve').replaceChildren(chart, tip);
+}
+const ENDINGS = {passed: 'Bestanden: zwei Prüfungen mit mindestens 95 %.', stopped: 'Angehalten.',
+  done: 'Alle Fragen gestellt.'};
+let shownExams = '', wasRunning = false, pollTimer;
+function renderTraining(training) {
+  const {running, run} = training;
+  $('train-button').disabled = $('goal').disabled = running;
+  $('stop-button').hidden = !running;
+  $('stop-button').disabled = training.stopping;
+  $('undo-button').hidden = running || !training.can_undo;
+  $('training-status').className = training.problem ? 'error' : 'muted';
+  $('results').hidden = !run;
+  if (training.problem) $('training-status').textContent = training.problem;
+  else if (!run) $('training-status').textContent = running ? 'Erste Prüfung läuft …' : 'Lea hat noch nie trainiert.';
+  else {
+    const exam = run.exams.at(-1);
+    $('training-status').textContent = `${running ? (training.stopping ? 'Wird angehalten …' : 'Lea trainiert …')
+      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen. `
+      + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform.`;
+    $('mistakes').replaceChildren(...run.mistakes.toReversed().map(m => {
+      const item = el('li');
+      renderSentence(item, {words: m.question});
+      item.append(` ${m.said ?? '(gebrabbelt)'} → richtig: `, el('mark', m.right));
+      return item;
+    }));
+    const key = run.started + run.exams.length;
+    if (key !== shownExams) {
+      shownExams = key;
+      renderCurve(run.exams);
+      const row = (tag, cells) => { const r = el('tr'); r.append(...cells.map(c => el(tag, c))); return r; };
+      $('exam-table').replaceChildren(row('th', ['Fragen', ...SERIES.map(s => s[1])]),
+        ...run.exams.map(e => row('td', [e.asked, ...SERIES.map(s => percent(e[s[0]]))])));
+    }
+  }
+  for (const id of ['read-button', 'preview-button']) if (running) $(id).disabled = true;
+  if (!running) { $('preview-button').disabled = false; if (preview.length) updateCount(); }
+  $('question-form').querySelector('button').disabled = running;
+  if (wasRunning && !running) refresh();
+  wasRunning = running;
+  clearTimeout(pollTimer);
+  if (running) pollTimer = setTimeout(pollTraining, 1500);
+}
+async function trainingCall(route, data) {
+  try { renderTraining(await api(route, data)); }
+  catch (error) { $('training-status').className = 'error'; $('training-status').textContent = error.message;
+    if (wasRunning) pollTimer = setTimeout(pollTraining, 5000); }
+}
+const pollTraining = () => trainingCall('training');
+$('train-button').onclick = () => { shownExams = ''; trainingCall('train', {questions: $('goal').valueAsNumber || 0}); };
+$('stop-button').onclick = () => trainingCall('stop-training', {});
+$('undo-button').onclick = async () => {
+  if (!confirm('Lea auf den Stand vor dem letzten Training zurücksetzen? Alles, was sie seitdem gelesen oder gelernt hat, geht verloren.')) return;
+  shownExams = ''; await trainingCall('undo-training', {}); refresh();
+};
+addEventListener('resize', () => { shownExams = ''; if (!wasRunning) pollTraining(); });
+refresh();
+pollTraining();
+</script></body></html>
