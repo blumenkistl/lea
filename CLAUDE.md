@@ -185,4 +185,21 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   nachtrainiert: 2/4 bestanden, die Prüfung sank teils auf 54 %. Also immer alle Gebiete anhaken.
   Alte Leben kennen noch "Einer flog über ..." und "Winkel über 90 Grad"; "über den Mond" führt dort hin.
 - Messläufe: Thread-Variablen vor `import numpy` setzen, sonst bremsen sich die Prozesse aus.
-- Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme und Wortformen, eigene Sätze.
+- Berufe und handgeschriebene Listen berühmter Personen (27.12.): 4 trainierte Leas, Berufe 97 %, Listen 92 %.
+  Berühmtheit nach Artikelzahl taugte nicht für die Listen.
+- Wortstücke (27.12., eingebaut, Format 4; `experiments/pieces.txt`): zu jedem Wort hört sie jedes zweite
+  5-Buchstaben-Stück als eigenen Moment. Cadence unverändert, keine Formentabelle, die Frage wird nicht
+  umgeschrieben. Je 4 Seeds, richtig gesagt mit ganzen Wörtern -> mit Stücken: normal 96 -> 96 %, Tippfehler
+  59 -> 84 %, Wortform 71 -> 94 %. Etwas mehr Übung nötig (726-1.326 statt 606-846 Fragen).
+- Ob ein Fragewort eine andere Form oder ein Tippfehler ist, prüft `related` neben dem Brain (nur für die
+  Nachfrage). Ein bekanntes Wort gilt nie als Tippfehler. Reine Stückzählung hielt "Esttland" für "Lettland".
+- Erzählen (eingebaut): Sätze zu einem Thema werden im Ring noch einmal vorgelesen; der vorige Satz klingt
+  als eigene Stimme mit. 4 Seeds, je 80 Themen mit mehreren Sätzen: 86-90 % alles richtig und beim Thema, im
+  Mittel 2,3 von 3,0 Sätzen, 6-14 % Nachfragen. Bei Ländern vermischt sie Sätze ("Die Währung von Kosovo ist
+  Pristina"), weil ihre letzten zwei Wörter "Kosovo ist" zu mehreren passen; das fällt auf, sie fragt nach.
+- `go_on` hält sie an, wenn der gelesene Eintrag nicht als Folge erzählt wurde: eine Regel des Programms.
+- Der Zustand nach der Frage wird aufgehoben (`stream_state`/`resume`): rund dreimal schneller, Synapsen,
+  Einträge und Antworten bitgleich zum Neuhören. Greift auf Interna von `Brain` zu; bei neuem Cadence prüfen.
+- `experiments/telling.py`, `pieces.py`, `pieces_search.py`, `rephrasing.py` setzen auf `lea.py` von Commit 03eb5a2 auf.
+- Wikidata liefert alte Daten gregorianisch: Kepler steht mit 1572 statt 1571 im Wissen.
+- Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

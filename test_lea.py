@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
-from lea import Lea, LeaError, tokenize
+from lea import CHOICES, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
 from server import make_handler
 from trainer import Trainer
 
@@ -38,7 +38,7 @@ def test_correction_teaches_her_to_say_the_whole_sentence(lea):
     entry = taught_to_say(lea, "Wo wohnt Anna Gruber?", "anna gruber wohnt in seeburg")
     assert not entry["correction"]["told"]
     assert lea.ask("Wo wohnt Anna Gruber?")["answer"] == "Anna Gruber wohnt in Seeburg."
-    assert len(lea.state["sentences"]) == 2 and lea.brain.longterm.counts["writes"] == 12
+    assert len(lea.state["sentences"]) == 2 and lea.brain.longterm.counts["writes"] == 19
     assert lea.read([tokenize("Anna Gruber wohnt in Seeburg.")]) == {"read": 0, "known": 1}
 
 
@@ -83,7 +83,7 @@ def test_a_failed_change_returns_to_the_saved_life(lea, monkeypatch):
     monkeypatch.setattr(lea, "_listen", lambda *a: (next(calls), listen(*a)))
     with pytest.raises(StopIteration):
         lea.read([tokenize("Eva Lang isst Brot."), tokenize("Eva Lang spielt Geige.")])
-    assert json.dumps(lea.state) == before and lea.brain.longterm.counts["writes"] == 12
+    assert json.dumps(lea.state) == before and lea.brain.longterm.counts["writes"] == 19
 
 
 def test_a_little_word_loses_the_capital_of_a_title(lea):
@@ -91,6 +91,38 @@ def test_a_little_word_loses_the_capital_of_a_title(lea):
         lea.hear_sentence([*tokenize(text)], "user")
     assert lea._written("der") == "der" and lea._written("buch") == "Buch"
     assert lea.twin()._cases == lea._cases
+
+
+def test_she_tells_one_sentence_after_another(tmp_path):
+    lea = Lea(tmp_path / "life")
+    text = ["Anna Gruber wohnt in Seeburg.", "Anna Gruber trinkt gern Tee.", "Anna Gruber spielt Geige."]
+    lea.read([tokenize(x) for x in text])
+    first, *rest = [tokenize(x) for x in text]
+    question = tokenize("Erzähl mir etwas über Anna Gruber.")
+    for _ in range(25):  # she learns to speak
+        wrong = 0
+        for before, words in zip([None, first, rest[0]], [first, *rest], strict=True):
+            for i, word in enumerate(words):
+                said = lea._next_word(question, words[:i], before)
+                if said is None or said.lower() != word.lower():
+                    wrong += 1
+                    target = np.eye(CHOICES)[spelling(lea._spell(word))].reshape(1, -1)
+                    lea._listen(question, words[:i], told=before)
+                    lea.brain.lesson(SILENCE, targets=target)
+        if not wrong:
+            break
+    assert [written(x) for x in lea.go_on(question, first)] == text[1:]
+    assert lea.go_on(question, tokenize("Eva Lang isst Brot.")) == []  # nothing was told after it
+    assert Lea(lea.directory)._links == lea._links
+
+
+def test_word_forms_and_slips_of_the_pen_are_no_reason_to_ask_back(lea):
+    for asked, held in (("Hauptstädte", "Hauptstadt"), ("Haupstadt", "Hauptstadt"), ("Flüsse", "Fluss"),
+                        ("berühmtesten", "berühmte"), ("Bundesändern", "Bundesländer")):
+        assert related(asked, held, known=False)
+        assert set(pieces(asked)) & set(pieces(held))
+    assert not related("Gruber", "Huber", known=False) and not related("Estland", "Lettland", known=True)
+    assert lea.missing(["Grubers", "Lang"], ["Anna", "Gruber"]) == ["Lang"]
 
 
 def test_an_older_life_is_kept_and_a_new_one_begins(tmp_path):
@@ -142,10 +174,10 @@ def test_training_exams_leave_no_trace_and_training_can_be_undone(lea, monkeypat
     status = trainer.status()
     assert status["problem"] is None and status["run"]["ended"] == "done"
     assert {s["source"] for s in lea.state["sentences"]} == {"user", "training"}
-    assert lea.brain.longterm.counts["writes"] == sum(len(s["words"]) for s in lea.state["sentences"])
+    assert lea.brain.longterm.counts["writes"] == sum(n for _, n, _ in lea.state["spans"])
     lea.undo_training()
     assert json.dumps(lea.state["sentences"]) == before
-    assert lea.brain.longterm.counts["writes"] == 12
+    assert lea.brain.longterm.counts["writes"] == 19
     assert Lea(lea.directory).state == lea.state
 
 
@@ -178,7 +210,7 @@ def test_the_page_gets_the_readings_of_the_latest_answer(lea):
     assert lea.vitals()["latest"] is None
     lea.ask("Wo wohnt Anna Gruber?")
     vitals = json.loads(json.dumps(lea.vitals()))
-    assert vitals["neurons"] > 3000 and vitals["records"] == 12 and vitals["sentences"] == 2
+    assert vitals["neurons"] > 3000 and vitals["records"] == 19 and vitals["sentences"] == 2
     assert vitals["latest"]["settled"] and 0 <= vitals["latest"]["certainty"] <= 1
     assert len(vitals["latest"]["cells"]["association"]) == 128
     assert lea.twin().latest is None

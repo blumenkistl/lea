@@ -4,6 +4,7 @@
  "facts": [
   {
    "topic": "subjects",
+   "subject": "Mathematik",
    "sentence": "*Mathematik ist die Wissenschaft von Zahlen , Formen und Mustern .",
    "questions": [
     "Was ist Mathematik ?",
@@ -15,6 +16,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Physik",
    "sentence": "*Physik ist die Wissenschaft von Kräften , Bewegung und Materie .",
    "questions": [
     "Was ist Physik ?",
@@ -26,6 +28,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Chemie",
    "sentence": "*Chemie ist die Wissenschaft von den Stoffen und ihren Reaktionen .",
    "questions": [
     "Was ist Chemie ?",
@@ -37,6 +40,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Biologie",
    "sentence": "*Biologie ist die Wissenschaft von den Lebewesen .",
    "questions": [
     "Was ist Biologie ?",
@@ -48,6 +52,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Astronomie",
    "sentence": "*Astronomie ist die Wissenschaft von den Himmelskörpern .",
    "questions": [
     "Was ist Astronomie ?",
@@ -59,6 +64,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Geografie",
    "sentence": "*Geografie ist die Wissenschaft von der Erdoberfläche .",
    "questions": [
     "Was ist Geografie ?",
@@ -70,6 +76,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Medizin",
    "sentence": "*Medizin ist die Wissenschaft von Krankheiten und ihrer Heilung .",
    "questions": [
     "Was ist Medizin ?",
@@ -81,6 +88,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Informatik",
    "sentence": "*Informatik ist die Wissenschaft von der Verarbeitung von Daten .",
    "questions": [
     "Was ist Informatik ?",
@@ -92,6 +100,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Philosophie",
    "sentence": "*Philosophie ist die Suche nach dem Sinn des Daseins .",
    "questions": [
     "Was ist Philosophie ?",
@@ -103,6 +112,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Psychologie",
    "sentence": "*Psychologie ist die Wissenschaft vom Erleben und Verhalten .",
    "questions": [
     "Was ist Psychologie ?",
@@ -114,6 +124,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Statistik",
    "sentence": "*Statistik ist das Sammeln und Auswerten von Daten .",
    "questions": [
     "Was ist Statistik ?",
@@ -125,6 +136,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Archäologie",
    "sentence": "*Archäologie ist die Erforschung alter Kulturen durch Ausgrabungen .",
    "questions": [
     "Was ist Archäologie ?",
@@ -136,6 +148,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Kunst",
    "sentence": "*Kunst ist das schöpferische Gestalten von Werken .",
    "questions": [
     "Was ist Kunst ?",
@@ -147,6 +160,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Musik",
    "sentence": "*Musik ist das Gestalten mit Tönen und Klängen .",
    "questions": [
     "Was ist Musik ?",
@@ -158,6 +172,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Literatur",
    "sentence": "*Literatur ist die Gesamtheit geschriebener Werke .",
    "questions": [
     "Was ist Literatur ?",
@@ -169,6 +184,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Malerei",
    "sentence": "*Malerei ist das Schaffen von Bildern mit Farben .",
    "questions": [
     "Was ist Malerei ?",
@@ -180,6 +196,7 @@
   },
   {
    "topic": "subjects",
+   "subject": "Architektur",
    "sentence": "*Architektur ist die Lehre vom Entwerfen von Gebäuden .",
    "questions": [
     "Was ist Architektur ?",
@@ -191,6 +208,7 @@
   },
   {
    "topic": "space",
+   "subject": "Planeten",
    "sentence": "*Planeten sind große Himmelskörper , die einen Stern umkreisen .",
    "questions": [
     "Was sind Planeten ?",
@@ -202,6 +220,7 @@
   },
   {
    "topic": "space",
+   "subject": "die Sonne",
    "sentence": "Die *Sonne ist der Stern im Zentrum unseres Sonnensystems .",
    "questions": [
     "Was ist die Sonne ?",
@@ -213,6 +232,7 @@
   },
   {
    "topic": "space",
+   "subject": "der Mond",
    "sentence": "Der *Mond ist der natürliche Begleiter der Erde .",
    "questions": [
     "Was ist der Mond ?",
@@ -224,6 +244,7 @@
   },
   {
    "topic": "space",
+   "subject": "die Erde",
    "sentence": "Die *Erde ist der dritte Planet des Sonnensystems .",
    "questions": [
     "Was ist die Erde ?",
@@ -235,6 +256,7 @@
   },
   {
    "topic": "space",
+   "subject": "Galaxien",
    "sentence": "*Galaxien sind riesige Ansammlungen von Sternen .",
    "questions": [
     "Was sind Galaxien ?",
@@ -246,6 +268,7 @@
   },
   {
    "topic": "space",
+   "subject": "die Milchstraße",
    "sentence": "Die *Milchstraße ist unsere Heimatgalaxie .",
    "questions": [
     "Was ist die Milchstraße ?",
@@ -257,6 +280,7 @@
   },
   {
    "topic": "space",
+   "subject": "Kometen",
    "sentence": "*Kometen sind Himmelskörper aus gefrorenem Gas und Staub .",
    "questions": [
     "Was sind Kometen ?",
@@ -268,6 +292,7 @@
   },
   {
    "topic": "space",
+   "subject": "das Universum",
    "sentence": "Das *Universum ist die Gesamtheit von Raum , Zeit und Materie .",
    "questions": [
     "Was ist das Universum ?",
@@ -279,6 +304,7 @@
   },
   {
    "topic": "space",
+   "subject": "Satelliten",
    "sentence": "*Satelliten sind künstliche Flugkörper in einer Umlaufbahn .",
    "questions": [
     "Was sind Satelliten ?",
@@ -290,6 +316,7 @@
   },
   {
    "topic": "space",
+   "subject": "Astronauten",
    "sentence": "*Astronauten sind Menschen , die in den Weltraum fliegen .",
    "questions": [
     "Was sind Astronauten ?",
@@ -301,6 +328,7 @@
   },
   {
    "topic": "space",
+   "subject": "Raketen",
    "sentence": "*Raketen sind Flugkörper mit eigenem Antrieb durch Rückstoß .",
    "questions": [
     "Was sind Raketen ?",
@@ -312,6 +340,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Vulkane",
    "sentence": "*Vulkane sind Berge , aus denen Lava austreten kann .",
    "questions": [
     "Was sind Vulkane ?",
@@ -323,6 +352,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Erdbeben",
    "sentence": "*Erdbeben sind plötzliche Erschütterungen des Bodens .",
    "questions": [
     "Was sind Erdbeben ?",
@@ -334,6 +364,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Gletscher",
    "sentence": "*Gletscher sind große Eismassen , die langsam fließen .",
    "questions": [
     "Was sind Gletscher ?",
@@ -345,6 +376,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Wüsten",
    "sentence": "*Wüsten sind sehr trockene Gebiete mit wenig Niederschlag .",
    "questions": [
     "Was sind Wüsten ?",
@@ -356,6 +388,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Inseln",
    "sentence": "*Inseln sind Landflächen , die ganz von Wasser umgeben sind .",
    "questions": [
     "Was sind Inseln ?",
@@ -367,6 +400,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Ozeane",
    "sentence": "*Ozeane sind die größten Gewässer der Welt .",
    "questions": [
     "Was sind Ozeane ?",
@@ -378,6 +412,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Gebirge",
    "sentence": "*Gebirge sind zusammenhängende Gebiete aus hohen Bergen .",
    "questions": [
     "Was sind Gebirge ?",
@@ -389,6 +424,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Regen",
    "sentence": "*Regen ist Niederschlag in flüssiger Form .",
    "questions": [
     "Was ist Regen ?",
@@ -400,6 +436,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Schnee",
    "sentence": "*Schnee ist Niederschlag aus kleinen Eiskristallen .",
    "questions": [
     "Was ist Schnee ?",
@@ -411,6 +448,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Wolken",
    "sentence": "*Wolken sind Ansammlungen feiner Wassertröpfchen am Himmel .",
    "questions": [
     "Was sind Wolken ?",
@@ -422,6 +460,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Wind",
    "sentence": "*Wind ist bewegte Luft .",
    "questions": [
     "Was ist Wind ?",
@@ -433,6 +472,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Gewitter",
    "sentence": "*Gewitter sind Unwetter mit Blitz und Donner .",
    "questions": [
     "Was sind Gewitter ?",
@@ -444,6 +484,7 @@
   },
   {
    "topic": "nature",
+   "subject": "der Regenbogen",
    "sentence": "Der *Regenbogen entsteht durch Sonnenlicht in Wassertropfen .",
    "questions": [
     "Wie entsteht der Regenbogen ?",
@@ -455,6 +496,7 @@
   },
   {
    "topic": "nature",
+   "subject": "das Klima",
    "sentence": "Das *Klima ist der typische Verlauf der Witterung in vielen Jahren .",
    "questions": [
     "Was ist das Klima ?",
@@ -466,6 +508,7 @@
   },
   {
    "topic": "nature",
+   "subject": "das Wetter",
    "sentence": "Das *Wetter ist der Zustand der Luft an einem bestimmten Ort .",
    "questions": [
     "Was ist das Wetter ?",
@@ -477,6 +520,7 @@
   },
   {
    "topic": "nature",
+   "subject": "der Klimawandel",
    "sentence": "Der *Klimawandel ist die langfristige Erwärmung der Welt durch Treibhausgase .",
    "questions": [
     "Was ist der Klimawandel ?",
@@ -488,6 +532,7 @@
   },
   {
    "topic": "nature",
+   "subject": "die Atmosphäre",
    "sentence": "Die *Atmosphäre ist die schützende Hülle aus Luft .",
    "questions": [
     "Was ist die Atmosphäre ?",
@@ -499,6 +544,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Ebbe",
    "sentence": "*Ebbe ist das Sinken des Wassers am Meer .",
    "questions": [
     "Was ist Ebbe ?",
@@ -510,6 +556,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Flut",
    "sentence": "*Flut ist das Steigen des Wassers am Meer .",
    "questions": [
     "Was ist Flut ?",
@@ -521,6 +568,7 @@
   },
   {
    "topic": "nature",
+   "subject": "Wälder",
    "sentence": "*Wälder sind große Flächen mit vielen Bäumen .",
    "questions": [
     "Was sind Wälder ?",
@@ -532,6 +580,7 @@
   },
   {
    "topic": "life",
+   "subject": "Tiere",
    "sentence": "*Tiere sind Lebewesen , die sich von anderen Lebewesen ernähren .",
    "questions": [
     "Was sind Tiere ?",
@@ -543,6 +592,7 @@
   },
   {
    "topic": "life",
+   "subject": "Pflanzen",
    "sentence": "*Pflanzen sind Lebewesen , die mit Sonnenlicht wachsen .",
    "questions": [
     "Was sind Pflanzen ?",
@@ -554,6 +604,7 @@
   },
   {
    "topic": "life",
+   "subject": "Pilze",
    "sentence": "*Pilze sind Lebewesen wie Hefe und Champignons .",
    "questions": [
     "Was sind Pilze ?",
@@ -565,6 +616,7 @@
   },
   {
    "topic": "life",
+   "subject": "Bakterien",
    "sentence": "*Bakterien sind winzige Lebewesen aus einer einzigen Zelle .",
    "questions": [
     "Was sind Bakterien ?",
@@ -576,6 +628,7 @@
   },
   {
    "topic": "life",
+   "subject": "Viren",
    "sentence": "*Viren sind winzige Krankheitserreger ohne eigenen Stoffwechsel .",
    "questions": [
     "Was sind Viren ?",
@@ -587,6 +640,7 @@
   },
   {
    "topic": "life",
+   "subject": "Säugetiere",
    "sentence": "*Säugetiere sind Wirbeltiere , die ihren Nachwuchs mit Milch säugen .",
    "questions": [
     "Was sind Säugetiere ?",
@@ -598,6 +652,7 @@
   },
   {
    "topic": "life",
+   "subject": "Vögel",
    "sentence": "*Vögel sind Wirbeltiere mit Federn und Flügeln .",
    "questions": [
     "Was sind Vögel ?",
@@ -609,6 +664,7 @@
   },
   {
    "topic": "life",
+   "subject": "Fische",
    "sentence": "*Fische sind Wirbeltiere , die im Wasser mit Kiemen atmen .",
    "questions": [
     "Was sind Fische ?",
@@ -620,6 +676,7 @@
   },
   {
    "topic": "life",
+   "subject": "Insekten",
    "sentence": "*Insekten sind Gliedertiere mit sechs Beinen .",
    "questions": [
     "Was sind Insekten ?",
@@ -631,6 +688,7 @@
   },
   {
    "topic": "life",
+   "subject": "Spinnen",
    "sentence": "*Spinnen sind Gliedertiere mit acht Beinen .",
    "questions": [
     "Was sind Spinnen ?",
@@ -642,6 +700,7 @@
   },
   {
    "topic": "life",
+   "subject": "Reptilien",
    "sentence": "*Reptilien sind Wirbeltiere mit trockener , schuppiger Haut .",
    "questions": [
     "Was sind Reptilien ?",
@@ -653,6 +712,7 @@
   },
   {
    "topic": "life",
+   "subject": "Amphibien",
    "sentence": "*Amphibien sind Wirbeltiere , die an Land und im Wasser leben .",
    "questions": [
     "Was sind Amphibien ?",
@@ -664,6 +724,7 @@
   },
   {
    "topic": "life",
+   "subject": "Dinosaurier",
    "sentence": "*Dinosaurier waren Urzeittiere , die vor Millionen Jahren lebten .",
    "questions": [
     "Was waren Dinosaurier ?",
@@ -675,6 +736,7 @@
   },
   {
    "topic": "life",
+   "subject": "Bäume",
    "sentence": "*Bäume sind große Gewächse mit einem Stamm aus Holz .",
    "questions": [
     "Was sind Bäume ?",
@@ -686,6 +748,7 @@
   },
   {
    "topic": "life",
+   "subject": "Blumen",
    "sentence": "*Blumen sind Gewächse mit auffälligen Blüten .",
    "questions": [
     "Was sind Blumen ?",
@@ -697,6 +760,7 @@
   },
   {
    "topic": "life",
+   "subject": "Bienen",
    "sentence": "*Bienen sind Nutztiere , die Honig herstellen .",
    "questions": [
     "Was sind Bienen ?",
@@ -708,6 +772,7 @@
   },
   {
    "topic": "life",
+   "subject": "Hunde",
    "sentence": "*Hunde sind Haustiere , die vom Wolf abstammen .",
    "questions": [
     "Was sind Hunde ?",
@@ -719,6 +784,7 @@
   },
   {
    "topic": "life",
+   "subject": "Katzen",
    "sentence": "*Katzen sind Haustiere , die gern Mäuse jagen .",
    "questions": [
     "Was sind Katzen ?",
@@ -730,6 +796,7 @@
   },
   {
    "topic": "life",
+   "subject": "Pferde",
    "sentence": "*Pferde sind Huftiere , auf denen Menschen reiten .",
    "questions": [
     "Was sind Pferde ?",
@@ -741,6 +808,7 @@
   },
   {
    "topic": "life",
+   "subject": "Wale",
    "sentence": "*Wale sind riesige Meerestiere , die Luft atmen .",
    "questions": [
     "Was sind Wale ?",
@@ -752,6 +820,7 @@
   },
   {
    "topic": "life",
+   "subject": "Pinguine",
    "sentence": "*Pinguine sind Seevögel ohne Flugfähigkeit .",
    "questions": [
     "Was sind Pinguine ?",
@@ -763,6 +832,7 @@
   },
   {
    "topic": "life",
+   "subject": "Elefanten",
    "sentence": "*Elefanten sind die größten Landtiere der Welt .",
    "questions": [
     "Was sind Elefanten ?",
@@ -774,6 +844,7 @@
   },
   {
    "topic": "life",
+   "subject": "Zellen",
    "sentence": "*Zellen sind die kleinsten Bausteine aller Lebewesen .",
    "questions": [
     "Was sind Zellen ?",
@@ -785,6 +856,7 @@
   },
   {
    "topic": "life",
+   "subject": "Fotosynthese",
    "sentence": "*Fotosynthese ist die Bildung von Zucker mit Hilfe von Sonnenlicht .",
    "questions": [
     "Was ist Fotosynthese ?",
@@ -796,6 +868,7 @@
   },
   {
    "topic": "life",
+   "subject": "die Evolution",
    "sentence": "Die *Evolution ist die allmähliche Entwicklung der Arten .",
    "questions": [
     "Was ist die Evolution ?",
@@ -807,6 +880,7 @@
   },
   {
    "topic": "life",
+   "subject": "Gene",
    "sentence": "*Gene sind Abschnitte der Erbinformation .",
    "questions": [
     "Was sind Gene ?",
@@ -818,6 +892,7 @@
   },
   {
    "topic": "body",
+   "subject": "das Herz",
    "sentence": "Das *Herz ist ein Muskel , der den Kreislauf antreibt .",
    "questions": [
     "Was ist das Herz ?",
@@ -829,6 +904,7 @@
   },
   {
    "topic": "body",
+   "subject": "das Gehirn",
    "sentence": "Das *Gehirn ist das Organ , mit dem wir denken .",
    "questions": [
     "Was ist das Gehirn ?",
@@ -840,6 +916,7 @@
   },
   {
    "topic": "body",
+   "subject": "die Lunge",
    "sentence": "Die *Lunge ist das Organ , mit dem wir atmen .",
    "questions": [
     "Was ist die Lunge ?",
@@ -851,6 +928,7 @@
   },
   {
    "topic": "body",
+   "subject": "die Haut",
    "sentence": "Die *Haut ist das größte Organ des Menschen .",
    "questions": [
     "Was ist die Haut ?",
@@ -862,6 +940,7 @@
   },
   {
    "topic": "body",
+   "subject": "der Magen",
    "sentence": "Der *Magen ist das Organ , in dem Nahrung verdaut wird .",
    "questions": [
     "Was ist der Magen ?",
@@ -873,6 +952,7 @@
   },
   {
    "topic": "body",
+   "subject": "die Leber",
    "sentence": "Die *Leber ist das Organ , das Giftstoffe abbaut .",
    "questions": [
     "Was ist die Leber ?",
@@ -884,6 +964,7 @@
   },
   {
    "topic": "body",
+   "subject": "die Nieren",
    "sentence": "Die *Nieren sind Organe , die Harn bilden .",
    "questions": [
     "Was sind die Nieren ?",
@@ -895,6 +976,7 @@
   },
   {
    "topic": "body",
+   "subject": "Knochen",
    "sentence": "*Knochen sind die harten Teile des Skeletts .",
    "questions": [
     "Was sind Knochen ?",
@@ -906,6 +988,7 @@
   },
   {
    "topic": "body",
+   "subject": "Muskeln",
    "sentence": "*Muskeln sind Gewebe , die den Körper bewegen .",
    "questions": [
     "Was sind Muskeln ?",
@@ -917,6 +1000,7 @@
   },
   {
    "topic": "body",
+   "subject": "Nerven",
    "sentence": "*Nerven sind Bahnen , die Signale im Körper leiten .",
    "questions": [
     "Was sind Nerven ?",
@@ -928,6 +1012,7 @@
   },
   {
    "topic": "body",
+   "subject": "Blut",
    "sentence": "*Blut ist die rote Flüssigkeit in unseren Adern .",
    "questions": [
     "Was ist Blut ?",
@@ -939,6 +1024,7 @@
   },
   {
    "topic": "body",
+   "subject": "Vitamine",
    "sentence": "*Vitamine sind lebenswichtige Stoffe in der Nahrung .",
    "questions": [
     "Was sind Vitamine ?",
@@ -950,6 +1036,7 @@
   },
   {
    "topic": "body",
+   "subject": "Fieber",
    "sentence": "*Fieber ist eine erhöhte Körpertemperatur .",
    "questions": [
     "Was ist Fieber ?",
@@ -961,6 +1048,7 @@
   },
   {
    "topic": "body",
+   "subject": "Impfungen",
    "sentence": "*Impfungen sind vorbeugende Maßnahmen gegen Krankheiten .",
    "questions": [
     "Was sind Impfungen ?",
@@ -972,6 +1060,7 @@
   },
   {
    "topic": "body",
+   "subject": "Schlaf",
    "sentence": "*Schlaf ist ein Zustand der Ruhe und Erholung .",
    "questions": [
     "Was ist Schlaf ?",
@@ -983,6 +1072,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Atome",
    "sentence": "*Atome sind die Grundbausteine der Materie .",
    "questions": [
     "Was sind Atome ?",
@@ -994,6 +1084,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Moleküle",
    "sentence": "*Moleküle sind Verbindungen aus mehreren Atomen .",
    "questions": [
     "Was sind Moleküle ?",
@@ -1005,6 +1096,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Elektronen",
    "sentence": "*Elektronen sind negativ geladene Teilchen .",
    "questions": [
     "Was sind Elektronen ?",
@@ -1016,6 +1108,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Protonen",
    "sentence": "*Protonen sind positiv geladene Teilchen .",
    "questions": [
     "Was sind Protonen ?",
@@ -1027,6 +1120,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Metalle",
    "sentence": "*Metalle sind Stoffe , die elektrischen Strom gut leiten .",
    "questions": [
     "Was sind Metalle ?",
@@ -1038,6 +1132,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Energie",
    "sentence": "*Energie ist das Arbeitsvermögen eines Körpers .",
    "questions": [
     "Was ist Energie ?",
@@ -1049,6 +1144,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Elektrizität",
    "sentence": "*Elektrizität ist die Bewegung elektrischer Ladungen .",
    "questions": [
     "Was ist Elektrizität ?",
@@ -1060,6 +1156,7 @@
   },
   {
    "topic": "matter",
+   "subject": "die Schwerkraft",
    "sentence": "Die *Schwerkraft ist die Kraft , mit der sich Massen anziehen .",
    "questions": [
     "Was ist die Schwerkraft ?",
@@ -1071,6 +1168,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Licht",
    "sentence": "*Licht ist sichtbare elektromagnetische Strahlung .",
    "questions": [
     "Was ist Licht ?",
@@ -1082,6 +1180,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Schall",
    "sentence": "*Schall ist eine Schwingung , die sich durch Luft ausbreitet .",
    "questions": [
     "Was ist Schall ?",
@@ -1093,6 +1192,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Magnete",
    "sentence": "*Magnete sind Körper , die Eisen anziehen .",
    "questions": [
     "Was sind Magnete ?",
@@ -1104,6 +1204,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Eis",
    "sentence": "*Eis ist gefrorenes Wasser .",
    "questions": [
     "Was ist Eis ?",
@@ -1115,6 +1216,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Dampf",
    "sentence": "*Dampf ist gasförmiges Wasser .",
    "questions": [
     "Was ist Dampf ?",
@@ -1126,6 +1228,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Feuer",
    "sentence": "*Feuer ist eine Verbrennung mit sichtbarer Flamme .",
    "questions": [
     "Was ist Feuer ?",
@@ -1137,6 +1240,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Rost",
    "sentence": "*Rost ist verwittertes Eisen .",
    "questions": [
     "Was ist Rost ?",
@@ -1148,6 +1252,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Plastik",
    "sentence": "*Plastik ist ein künstlicher Stoff aus Erdöl .",
    "questions": [
     "Was ist Plastik ?",
@@ -1159,6 +1264,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Glas",
    "sentence": "*Glas ist ein durchsichtiger Stoff aus geschmolzenem Sand .",
    "questions": [
     "Was ist Glas ?",
@@ -1170,6 +1276,7 @@
   },
   {
    "topic": "matter",
+   "subject": "Papier",
    "sentence": "*Papier ist ein dünnes Material aus Pflanzenfasern .",
    "questions": [
     "Was ist Papier ?",
@@ -1181,6 +1288,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Primzahlen",
    "sentence": "*Primzahlen sind Zahlen mit genau zwei Teilern .",
    "questions": [
     "Was sind Primzahlen ?",
@@ -1192,6 +1300,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Brüche",
    "sentence": "*Brüche sind Teile eines Ganzen .",
    "questions": [
     "Was sind Brüche ?",
@@ -1203,6 +1312,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Dreiecke",
    "sentence": "*Dreiecke sind Figuren mit genau drei Ecken .",
    "questions": [
     "Was sind Dreiecke ?",
@@ -1214,6 +1324,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Quadrate",
    "sentence": "*Quadrate sind Vierecke mit gleich langen Seiten und rechten Winkeln .",
    "questions": [
     "Was sind Quadrate ?",
@@ -1225,6 +1336,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Kreise",
    "sentence": "*Kreise sind runde Figuren mit einem Mittelpunkt .",
    "questions": [
     "Was sind Kreise ?",
@@ -1236,6 +1348,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "der Durchschnitt",
    "sentence": "Der *Durchschnitt ist die Summe aller Werte geteilt durch ihre Anzahl .",
    "questions": [
     "Was ist der Durchschnitt ?",
@@ -1247,6 +1360,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Prozent",
    "sentence": "*Prozent bedeutet ein Hundertstel vom Ganzen .",
    "questions": [
     "Was bedeutet Prozent ?",
@@ -1258,6 +1372,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "Gleichungen",
    "sentence": "*Gleichungen sind Aussagen mit einem Gleichheitszeichen .",
    "questions": [
     "Was sind Gleichungen ?",
@@ -1269,6 +1384,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "die Addition",
    "sentence": "Die *Addition ist das Zusammenzählen von Zahlen .",
    "questions": [
     "Was ist die Addition ?",
@@ -1280,6 +1396,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "die Subtraktion",
    "sentence": "Die *Subtraktion ist das Abziehen einer Zahl .",
    "questions": [
     "Was ist die Subtraktion ?",
@@ -1291,6 +1408,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "die Multiplikation",
    "sentence": "Die *Multiplikation ist das Malnehmen von Zahlen .",
    "questions": [
     "Was ist die Multiplikation ?",
@@ -1302,6 +1420,7 @@
   },
   {
    "topic": "numbers",
+   "subject": "die Division",
    "sentence": "Die *Division ist das Teilen einer Zahl .",
    "questions": [
     "Was ist die Division ?",
@@ -1313,6 +1432,7 @@
   },
   {
    "topic": "society",
+   "subject": "Demokratie",
    "sentence": "*Demokratie ist eine Staatsform , in der das Volk wählt .",
    "questions": [
     "Was ist Demokratie ?",
@@ -1324,6 +1444,7 @@
   },
   {
    "topic": "society",
+   "subject": "Diktatur",
    "sentence": "*Diktatur ist eine Staatsform , in der einer allein herrscht .",
    "questions": [
     "Was ist Diktatur ?",
@@ -1335,6 +1456,7 @@
   },
   {
    "topic": "society",
+   "subject": "Monarchien",
    "sentence": "*Monarchien sind Staaten mit einem König oder Kaiser .",
    "questions": [
     "Was sind Monarchien ?",
@@ -1346,6 +1468,7 @@
   },
   {
    "topic": "society",
+   "subject": "Republiken",
    "sentence": "*Republiken sind Staaten ohne König .",
    "questions": [
     "Was sind Republiken ?",
@@ -1357,6 +1480,7 @@
   },
   {
    "topic": "society",
+   "subject": "die Verfassung",
    "sentence": "Die *Verfassung ist das oberste Gesetz eines Staates .",
    "questions": [
     "Was ist die Verfassung ?",
@@ -1368,6 +1492,7 @@
   },
   {
    "topic": "society",
+   "subject": "Gesetze",
    "sentence": "*Gesetze sind verbindliche Regeln für alle Bürger .",
    "questions": [
     "Was sind Gesetze ?",
@@ -1379,6 +1504,7 @@
   },
   {
    "topic": "society",
+   "subject": "das Parlament",
    "sentence": "Das *Parlament ist die gewählte Vertretung des Volkes .",
    "questions": [
     "Was ist das Parlament ?",
@@ -1390,6 +1516,7 @@
   },
   {
    "topic": "society",
+   "subject": "Wahlen",
    "sentence": "*Wahlen sind Abstimmungen , bei denen Bürger ihre Vertreter bestimmen .",
    "questions": [
     "Was sind Wahlen ?",
@@ -1401,6 +1528,7 @@
   },
   {
    "topic": "society",
+   "subject": "Steuern",
    "sentence": "*Steuern sind Abgaben , mit denen der Staat seine Aufgaben bezahlt .",
    "questions": [
     "Was sind Steuern ?",
@@ -1412,6 +1540,7 @@
   },
   {
    "topic": "society",
+   "subject": "die Polizei",
    "sentence": "Die *Polizei ist die Behörde für Sicherheit und Ordnung .",
    "questions": [
     "Was ist die Polizei ?",
@@ -1423,6 +1552,7 @@
   },
   {
    "topic": "society",
+   "subject": "Gerichte",
    "sentence": "*Gerichte sind Behörden , in denen Richter urteilen .",
    "questions": [
     "Was sind Gerichte ?",
@@ -1434,6 +1564,7 @@
   },
   {
    "topic": "society",
+   "subject": "die Menschenrechte",
    "sentence": "Die *Menschenrechte sind Rechte , die jedem Menschen zustehen .",
    "questions": [
     "Was sind die Menschenrechte ?",
@@ -1445,6 +1576,7 @@
   },
   {
    "topic": "society",
+   "subject": "die Europäische Union",
    "sentence": "Die Europäische *Union ist ein Bündnis europäischer Staaten .",
    "questions": [
     "Was ist die Europäische Union ?",
@@ -1456,6 +1588,7 @@
   },
   {
    "topic": "society",
+   "subject": "die Vereinten Nationen",
    "sentence": "Die Vereinten *Nationen sind ein Zusammenschluss nahezu aller Staaten .",
    "questions": [
     "Was sind die Vereinten Nationen ?",
@@ -1467,6 +1600,7 @@
   },
   {
    "topic": "society",
+   "subject": "Geld",
    "sentence": "*Geld ist ein Mittel zum Bezahlen .",
    "questions": [
     "Was ist Geld ?",
@@ -1478,6 +1612,7 @@
   },
   {
    "topic": "society",
+   "subject": "Banken",
    "sentence": "*Banken sind Unternehmen , die Kredite vergeben .",
    "questions": [
     "Was sind Banken ?",
@@ -1489,6 +1624,7 @@
   },
   {
    "topic": "society",
+   "subject": "Inflation",
    "sentence": "*Inflation ist ein allgemeiner Anstieg der Preise .",
    "questions": [
     "Was ist Inflation ?",
@@ -1500,6 +1636,7 @@
   },
   {
    "topic": "society",
+   "subject": "der Handel",
    "sentence": "Der *Handel ist der Austausch von Gütern .",
    "questions": [
     "Was ist der Handel ?",
@@ -1511,6 +1648,7 @@
   },
   {
    "topic": "society",
+   "subject": "Religionen",
    "sentence": "*Religionen sind Glaubensgemeinschaften mit heiligen Schriften .",
    "questions": [
     "Was sind Religionen ?",
@@ -1522,6 +1660,7 @@
   },
   {
    "topic": "society",
+   "subject": "Schulen",
    "sentence": "*Schulen sind Einrichtungen , in denen Kinder lernen .",
    "questions": [
     "Was sind Schulen ?",
@@ -1533,6 +1672,7 @@
   },
   {
    "topic": "society",
+   "subject": "Universitäten",
    "sentence": "*Universitäten sind Hochschulen für Forschung und Lehre .",
    "questions": [
     "Was sind Universitäten ?",
@@ -1544,6 +1684,7 @@
   },
   {
    "topic": "society",
+   "subject": "Bibliotheken",
    "sentence": "*Bibliotheken sind Orte , an denen man Bücher ausleihen kann .",
    "questions": [
     "Was sind Bibliotheken ?",
@@ -1555,6 +1696,7 @@
   },
   {
    "topic": "society",
+   "subject": "Museen",
    "sentence": "*Museen sind Einrichtungen , die Ausstellungen zeigen .",
    "questions": [
     "Was sind Museen ?",
@@ -1566,6 +1708,7 @@
   },
   {
    "topic": "society",
+   "subject": "Sprachen",
    "sentence": "*Sprachen sind Systeme aus Wörtern und Regeln .",
    "questions": [
     "Was sind Sprachen ?",
@@ -1577,6 +1720,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Computer",
    "sentence": "*Computer sind Maschinen , die Daten automatisch verarbeiten .",
    "questions": [
     "Was sind Computer ?",
@@ -1588,6 +1732,7 @@
   },
   {
    "topic": "technology",
+   "subject": "das Internet",
    "sentence": "Das *Internet ist ein weltweites Netz aus Computern .",
    "questions": [
     "Was ist das Internet ?",
@@ -1599,6 +1744,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Programme",
    "sentence": "*Programme sind Folgen von Befehlen für Rechner .",
    "questions": [
     "Was sind Programme ?",
@@ -1610,6 +1756,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Roboter",
    "sentence": "*Roboter sind Maschinen , die Aufgaben selbstständig ausführen .",
    "questions": [
     "Was sind Roboter ?",
@@ -1621,6 +1768,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Künstliche Intelligenz",
    "sentence": "Künstliche *Intelligenz ist lernfähige Software .",
    "questions": [
     "Was ist Künstliche Intelligenz ?",
@@ -1632,6 +1780,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Telefone",
    "sentence": "*Telefone sind Geräte zum Sprechen aus der Ferne .",
    "questions": [
     "Was sind Telefone ?",
@@ -1643,6 +1792,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Kameras",
    "sentence": "*Kameras sind Geräte zum Fotografieren .",
    "questions": [
     "Was sind Kameras ?",
@@ -1654,6 +1804,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Autos",
    "sentence": "*Autos sind Fahrzeuge mit vier Rädern und Motor .",
    "questions": [
     "Was sind Autos ?",
@@ -1665,6 +1816,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Fahrräder",
    "sentence": "*Fahrräder sind Fahrzeuge , die mit Pedalen angetrieben werden .",
    "questions": [
     "Was sind Fahrräder ?",
@@ -1676,6 +1828,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Flugzeuge",
    "sentence": "*Flugzeuge sind Luftfahrzeuge mit Tragflächen .",
    "questions": [
     "Was sind Flugzeuge ?",
@@ -1687,6 +1840,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Schiffe",
    "sentence": "*Schiffe sind große Fahrzeuge für das Wasser .",
    "questions": [
     "Was sind Schiffe ?",
@@ -1698,6 +1852,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Brücken",
    "sentence": "*Brücken sind Bauwerke , die Hindernisse überspannen .",
    "questions": [
     "Was sind Brücken ?",
@@ -1709,6 +1864,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Motoren",
    "sentence": "*Motoren sind Maschinen , die Bewegung erzeugen .",
    "questions": [
     "Was sind Motoren ?",
@@ -1720,6 +1876,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Batterien",
    "sentence": "*Batterien sind Speicher für elektrischen Strom .",
    "questions": [
     "Was sind Batterien ?",
@@ -1731,6 +1888,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Mikroskope",
    "sentence": "*Mikroskope sind Geräte , die kleine Dinge vergrößern .",
    "questions": [
     "Was sind Mikroskope ?",
@@ -1742,6 +1900,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Fernrohre",
    "sentence": "*Fernrohre sind Geräte , die ferne Dinge näher zeigen .",
    "questions": [
     "Was sind Fernrohre ?",
@@ -1753,6 +1912,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Uhren",
    "sentence": "*Uhren sind Geräte , die die Uhrzeit anzeigen .",
    "questions": [
     "Was sind Uhren ?",
@@ -1764,6 +1924,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Thermometer",
    "sentence": "*Thermometer sind Geräte , die Temperatur messen .",
    "questions": [
     "Was sind Thermometer ?",
@@ -1775,6 +1936,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Kraftwerke",
    "sentence": "*Kraftwerke sind Anlagen , die Strom erzeugen .",
    "questions": [
     "Was sind Kraftwerke ?",
@@ -1786,6 +1948,7 @@
   },
   {
    "topic": "technology",
+   "subject": "Windräder",
    "sentence": "*Windräder sind Anlagen , die Windkraft in Strom umwandeln .",
    "questions": [
     "Was sind Windräder ?",
@@ -1797,6 +1960,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Brot",
    "sentence": "*Brot ist ein Lebensmittel aus Mehl , Wasser und Hefe .",
    "questions": [
     "Was ist Brot ?",
@@ -1808,6 +1972,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Käse",
    "sentence": "*Käse ist ein Lebensmittel aus Milch .",
    "questions": [
     "Was ist Käse ?",
@@ -1819,6 +1984,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Kaffee",
    "sentence": "*Kaffee ist ein Getränk aus gerösteten Bohnen .",
    "questions": [
     "Was ist Kaffee ?",
@@ -1830,6 +1996,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Tee",
    "sentence": "*Tee ist ein Getränk aus getrockneten Blättern .",
    "questions": [
     "Was ist Tee ?",
@@ -1841,6 +2008,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Schokolade",
    "sentence": "*Schokolade ist eine Süßigkeit aus Kakao .",
    "questions": [
     "Was ist Schokolade ?",
@@ -1852,6 +2020,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Obst",
    "sentence": "*Obst sind essbare Früchte wie Äpfel und Birnen .",
    "questions": [
     "Was sind Obst ?",
@@ -1863,6 +2032,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Gemüse",
    "sentence": "*Gemüse sind essbare Pflanzenteile wie Karotten und Bohnen .",
    "questions": [
     "Was sind Gemüse ?",
@@ -1874,6 +2044,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Weihnachten",
    "sentence": "*Weihnachten ist das Fest der Geburt Jesu .",
    "questions": [
     "Was ist Weihnachten ?",
@@ -1885,6 +2056,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Ostern",
    "sentence": "*Ostern ist das Fest der Auferstehung Jesu .",
    "questions": [
     "Was ist Ostern ?",
@@ -1896,6 +2068,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Fußball",
    "sentence": "*Fußball ist ein Ballspiel mit elf Spielern je Mannschaft .",
    "questions": [
     "Was ist Fußball ?",
@@ -1907,6 +2080,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Schach",
    "sentence": "*Schach ist ein Brettspiel für zwei Personen .",
    "questions": [
     "Was ist Schach ?",
@@ -1918,6 +2092,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "die Olympischen Spiele",
    "sentence": "Die Olympischen *Spiele sind ein sportlicher Wettkampf der ganzen Welt .",
    "questions": [
     "Was sind die Olympischen Spiele ?",
@@ -1929,6 +2104,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Häuser",
    "sentence": "*Häuser sind Gebäude , in denen Menschen wohnen .",
    "questions": [
     "Was sind Häuser ?",
@@ -1940,6 +2116,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Zeitungen",
    "sentence": "*Zeitungen sind gedruckte Nachrichten .",
    "questions": [
     "Was sind Zeitungen ?",
@@ -1951,6 +2128,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Wörterbücher",
    "sentence": "*Wörterbücher sind Nachschlagewerke für Wörter .",
    "questions": [
     "Was sind Wörterbücher ?",
@@ -1962,6 +2140,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Ärzte",
    "sentence": "*Ärzte sind Menschen , die Kranke behandeln .",
    "questions": [
     "Was sind Ärzte ?",
@@ -1973,6 +2152,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Lehrer",
    "sentence": "*Lehrer sind Menschen , die andere unterrichten .",
    "questions": [
     "Was sind Lehrer ?",
@@ -1984,6 +2164,7 @@
   },
   {
    "topic": "daily_life",
+   "subject": "Bauern",
    "sentence": "*Bauern sind Menschen , die Felder bestellen .",
    "questions": [
     "Was sind Bauern ?",

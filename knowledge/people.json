@@ -3,6 +3,4985 @@
  "source": "Wikidata (CC0)",
  "facts": [
   {
+   "topic": "famous",
+   "answer": "Schriftsteller",
+   "sentence": "Berühmte *Schriftsteller sind Goethe , Shakespeare , Tolstoi , Kafka und Cervantes .",
+   "questions": [
+    "Wer sind die berühmtesten Schriftsteller ?",
+    "Was sind die berühmtesten Schriftsteller ?",
+    "Nenne berühmte Schriftsteller .",
+    "Welche Schriftsteller sind berühmt ?",
+    "Kennst du berühmte Schriftsteller ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Schriftstellerinnen",
+   "sentence": "Berühmte *Schriftstellerinnen sind Astrid Lindgren , Agatha Christie , Jane Austen und Selma Lagerlöf .",
+   "questions": [
+    "Wer sind die berühmtesten Schriftstellerinnen ?",
+    "Was sind die berühmtesten Schriftstellerinnen ?",
+    "Nenne berühmte Schriftstellerinnen .",
+    "Welche Schriftstellerinnen sind berühmt ?",
+    "Kennst du berühmte Schriftstellerinnen ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Physiker",
+   "sentence": "Berühmte *Physiker sind Einstein , Newton , Planck , Maxwell und Hawking .",
+   "questions": [
+    "Wer sind die berühmtesten Physiker ?",
+    "Was sind die berühmtesten Physiker ?",
+    "Nenne berühmte Physiker .",
+    "Welche Physiker sind berühmt ?",
+    "Kennst du berühmte Physiker ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Chemiker",
+   "sentence": "Berühmte *Chemiker sind Mendelejew , Lavoisier , Nobel und Pasteur .",
+   "questions": [
+    "Wer sind die berühmtesten Chemiker ?",
+    "Was sind die berühmtesten Chemiker ?",
+    "Nenne berühmte Chemiker .",
+    "Welche Chemiker sind berühmt ?",
+    "Kennst du berühmte Chemiker ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Mathematiker",
+   "sentence": "Berühmte *Mathematiker sind Euklid , Archimedes , Gauß und Euler .",
+   "questions": [
+    "Wer sind die berühmtesten Mathematiker ?",
+    "Was sind die berühmtesten Mathematiker ?",
+    "Nenne berühmte Mathematiker .",
+    "Welche Mathematiker sind berühmt ?",
+    "Kennst du berühmte Mathematiker ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Mathematikerinnen",
+   "sentence": "Berühmte *Mathematikerinnen sind Emmy Noether , Ada Lovelace und Hypatia .",
+   "questions": [
+    "Wer sind die berühmtesten Mathematikerinnen ?",
+    "Was sind die berühmtesten Mathematikerinnen ?",
+    "Nenne berühmte Mathematikerinnen .",
+    "Welche Mathematikerinnen sind berühmt ?",
+    "Kennst du berühmte Mathematikerinnen ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Philosophen",
+   "sentence": "Berühmte *Philosophen sind Sokrates , Platon , Aristoteles , Kant und Nietzsche .",
+   "questions": [
+    "Wer sind die berühmtesten Philosophen ?",
+    "Was sind die berühmtesten Philosophen ?",
+    "Nenne berühmte Philosophen .",
+    "Welche Philosophen sind berühmt ?",
+    "Kennst du berühmte Philosophen ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Maler",
+   "sentence": "Berühmte *Maler sind Leonardo da Vinci , Rembrandt , Van Gogh , Picasso und Monet .",
+   "questions": [
+    "Wer sind die berühmtesten Maler ?",
+    "Was sind die berühmtesten Maler ?",
+    "Nenne berühmte Maler .",
+    "Welche Maler sind berühmt ?",
+    "Kennst du berühmte Maler ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Komponisten",
+   "sentence": "Berühmte *Komponisten sind Mozart , Beethoven , Bach , Vivaldi und Chopin .",
+   "questions": [
+    "Wer sind die berühmtesten Komponisten ?",
+    "Was sind die berühmtesten Komponisten ?",
+    "Nenne berühmte Komponisten .",
+    "Welche Komponisten sind berühmt ?",
+    "Kennst du berühmte Komponisten ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Schauspieler",
+   "sentence": "Berühmte *Schauspieler sind Charlie Chaplin , Marlon Brando und Tom Hanks .",
+   "questions": [
+    "Wer sind die berühmtesten Schauspieler ?",
+    "Was sind die berühmtesten Schauspieler ?",
+    "Nenne berühmte Schauspieler .",
+    "Welche Schauspieler sind berühmt ?",
+    "Kennst du berühmte Schauspieler ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Schauspielerinnen",
+   "sentence": "Berühmte *Schauspielerinnen sind Marilyn Monroe , Marlene Dietrich und Audrey Hepburn .",
+   "questions": [
+    "Wer sind die berühmtesten Schauspielerinnen ?",
+    "Was sind die berühmtesten Schauspielerinnen ?",
+    "Nenne berühmte Schauspielerinnen .",
+    "Welche Schauspielerinnen sind berühmt ?",
+    "Kennst du berühmte Schauspielerinnen ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Sänger",
+   "sentence": "Berühmte *Sänger sind Elvis Presley , Michael Jackson und Freddie Mercury .",
+   "questions": [
+    "Wer sind die berühmtesten Sänger ?",
+    "Was sind die berühmtesten Sänger ?",
+    "Nenne berühmte Sänger .",
+    "Welche Sänger sind berühmt ?",
+    "Kennst du berühmte Sänger ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Sängerinnen",
+   "sentence": "Berühmte *Sängerinnen sind Madonna , Whitney Houston und Céline Dion .",
+   "questions": [
+    "Wer sind die berühmtesten Sängerinnen ?",
+    "Was sind die berühmtesten Sängerinnen ?",
+    "Nenne berühmte Sängerinnen .",
+    "Welche Sängerinnen sind berühmt ?",
+    "Kennst du berühmte Sängerinnen ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Fußballspieler",
+   "sentence": "Berühmte *Fußballspieler sind Pelé , Maradona , Messi und Zidane .",
+   "questions": [
+    "Wer sind die berühmtesten Fußballspieler ?",
+    "Was sind die berühmtesten Fußballspieler ?",
+    "Nenne berühmte Fußballspieler .",
+    "Welche Fußballspieler sind berühmt ?",
+    "Kennst du berühmte Fußballspieler ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Seefahrer",
+   "sentence": "Berühmte *Seefahrer sind Kolumbus , Magellan , Vasco da Gama und James Cook .",
+   "questions": [
+    "Wer sind die berühmtesten Seefahrer ?",
+    "Was sind die berühmtesten Seefahrer ?",
+    "Nenne berühmte Seefahrer .",
+    "Welche Seefahrer sind berühmt ?",
+    "Kennst du berühmte Seefahrer ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Erfinder",
+   "sentence": "Berühmte *Erfinder sind Edison , Tesla , Gutenberg und James Watt .",
+   "questions": [
+    "Wer sind die berühmtesten Erfinder ?",
+    "Was sind die berühmtesten Erfinder ?",
+    "Nenne berühmte Erfinder .",
+    "Welche Erfinder sind berühmt ?",
+    "Kennst du berühmte Erfinder ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Astronomen",
+   "sentence": "Berühmte *Astronomen sind Kopernikus , Kepler , Galilei und Halley .",
+   "questions": [
+    "Wer sind die berühmtesten Astronomen ?",
+    "Was sind die berühmtesten Astronomen ?",
+    "Nenne berühmte Astronomen .",
+    "Welche Astronomen sind berühmt ?",
+    "Kennst du berühmte Astronomen ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Naturforscher",
+   "sentence": "Berühmte *Naturforscher sind Darwin , Humboldt und Linné .",
+   "questions": [
+    "Wer sind die berühmtesten Naturforscher ?",
+    "Was sind die berühmtesten Naturforscher ?",
+    "Nenne berühmte Naturforscher .",
+    "Welche Naturforscher sind berühmt ?",
+    "Kennst du berühmte Naturforscher ?"
+   ]
+  },
+  {
+   "topic": "famous",
+   "answer": "Polarforscher",
+   "sentence": "Berühmte *Polarforscher sind Amundsen , Scott , Shackleton und Nansen .",
+   "questions": [
+    "Wer sind die berühmtesten Polarforscher ?",
+    "Was sind die berühmtesten Polarforscher ?",
+    "Nenne berühmte Polarforscher .",
+    "Welche Polarforscher sind berühmt ?",
+    "Kennst du berühmte Polarforscher ?"
+   ]
+  },
+  {
+   "topic": "profession",
+   "sentence": "Adolf Hitler war von Beruf *Politiker .",
+   "questions": [
+    "Was war Adolf Hitler von Beruf ?",
+    "Welchen Beruf hatte Adolf Hitler ?",
+    "Wer war Adolf Hitler ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q352",
+   "fame": 330
+  },
+  {
+   "topic": "profession",
+   "sentence": "Michael Jackson war von Beruf *Sänger .",
+   "questions": [
+    "Was war Michael Jackson von Beruf ?",
+    "Welchen Beruf hatte Michael Jackson ?",
+    "Wer war Michael Jackson ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q2831",
+   "fame": 326
+  },
+  {
+   "topic": "profession",
+   "sentence": "Albert Einstein war von Beruf *Physiker .",
+   "questions": [
+    "Was war Albert Einstein von Beruf ?",
+    "Welchen Beruf hatte Albert Einstein ?",
+    "Wer war Albert Einstein ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q937",
+   "fame": 323
+  },
+  {
+   "topic": "profession",
+   "sentence": "Aristoteles war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Aristoteles von Beruf ?",
+    "Welchen Beruf hatte Aristoteles ?",
+    "Wer war Aristoteles ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q868",
+   "fame": 321
+  },
+  {
+   "topic": "profession",
+   "sentence": "Konfuzius war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Konfuzius von Beruf ?",
+    "Welchen Beruf hatte Konfuzius ?",
+    "Wer war Konfuzius ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q4604",
+   "fame": 316
+  },
+  {
+   "topic": "profession",
+   "sentence": "Karl Marx war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Karl Marx von Beruf ?",
+    "Welchen Beruf hatte Karl Marx ?",
+    "Wer war Karl Marx ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9061",
+   "fame": 314
+  },
+  {
+   "topic": "profession",
+   "sentence": "Leonardo da Vinci war von Beruf *Maler .",
+   "questions": [
+    "Was war Leonardo da Vinci von Beruf ?",
+    "Welchen Beruf hatte Leonardo da Vinci ?",
+    "Wer war Leonardo da Vinci ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q762",
+   "fame": 309
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ronald Reagan war von Beruf *Politiker .",
+   "questions": [
+    "Was war Ronald Reagan von Beruf ?",
+    "Welchen Beruf hatte Ronald Reagan ?",
+    "Wer war Ronald Reagan ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q9960",
+   "fame": 306
+  },
+  {
+   "topic": "profession",
+   "sentence": "Isaac Newton war von Beruf *Physiker .",
+   "questions": [
+    "Was war Isaac Newton von Beruf ?",
+    "Welchen Beruf hatte Isaac Newton ?",
+    "Wer war Isaac Newton ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q935",
+   "fame": 305
+  },
+  {
+   "topic": "profession",
+   "sentence": "Platon war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Platon von Beruf ?",
+    "Welchen Beruf hatte Platon ?",
+    "Wer war Platon ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q859",
+   "fame": 304
+  },
+  {
+   "topic": "profession",
+   "sentence": "Wladimir Iljitsch Lenin war von Beruf *Politiker .",
+   "questions": [
+    "Was war Wladimir Iljitsch Lenin von Beruf ?",
+    "Welchen Beruf hatte Wladimir Iljitsch Lenin ?",
+    "Wer war Wladimir Iljitsch Lenin ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q1394",
+   "fame": 297
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gaius Iulius Caesar war von Beruf *Feldherr .",
+   "questions": [
+    "Was war Gaius Iulius Caesar von Beruf ?",
+    "Welchen Beruf hatte Gaius Iulius Caesar ?",
+    "Wer war Gaius Iulius Caesar ?"
+   ],
+   "answer": "Feldherr",
+   "wikidata": "Q1048",
+   "fame": 286
+  },
+  {
+   "topic": "profession",
+   "sentence": "Lew Nikolajewitsch Tolstoi war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Lew Nikolajewitsch Tolstoi von Beruf ?",
+    "Welchen Beruf hatte Lew Nikolajewitsch Tolstoi ?",
+    "Wer war Lew Nikolajewitsch Tolstoi ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q7243",
+   "fame": 283
+  },
+  {
+   "topic": "profession",
+   "sentence": "Charles Darwin war von Beruf *Naturforscher .",
+   "questions": [
+    "Was war Charles Darwin von Beruf ?",
+    "Welchen Beruf hatte Charles Darwin ?",
+    "Wer war Charles Darwin ?"
+   ],
+   "answer": "Naturforscher",
+   "wikidata": "Q1035",
+   "fame": 281
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johann Wolfgang von Goethe war von Beruf *Dichter .",
+   "questions": [
+    "Was war Johann Wolfgang von Goethe von Beruf ?",
+    "Welchen Beruf hatte Johann Wolfgang von Goethe ?",
+    "Wer war Johann Wolfgang von Goethe ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q5879",
+   "fame": 281
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sokrates war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Sokrates von Beruf ?",
+    "Welchen Beruf hatte Sokrates ?",
+    "Wer war Sokrates ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q913",
+   "fame": 278
+  },
+  {
+   "topic": "profession",
+   "sentence": "Wolfgang Amadeus Mozart war von Beruf *Komponist .",
+   "questions": [
+    "Was war Wolfgang Amadeus Mozart von Beruf ?",
+    "Welchen Beruf hatte Wolfgang Amadeus Mozart ?",
+    "Wer war Wolfgang Amadeus Mozart ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q254",
+   "fame": 275
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ludwig van Beethoven war von Beruf *Komponist .",
+   "questions": [
+    "Was war Ludwig van Beethoven von Beruf ?",
+    "Welchen Beruf hatte Ludwig van Beethoven ?",
+    "Wer war Ludwig van Beethoven ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q255",
+   "fame": 275
+  },
+  {
+   "topic": "profession",
+   "sentence": "Homer war von Beruf *Dichter .",
+   "questions": [
+    "Was war Homer von Beruf ?",
+    "Welchen Beruf hatte Homer ?",
+    "Wer war Homer ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q6691",
+   "fame": 274
+  },
+  {
+   "topic": "profession",
+   "sentence": "Dante Alighieri war von Beruf *Dichter .",
+   "questions": [
+    "Was war Dante Alighieri von Beruf ?",
+    "Welchen Beruf hatte Dante Alighieri ?",
+    "Wer war Dante Alighieri ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q1067",
+   "fame": 273
+  },
+  {
+   "topic": "profession",
+   "sentence": "Galileo Galilei war von Beruf *Astronom .",
+   "questions": [
+    "Was war Galileo Galilei von Beruf ?",
+    "Welchen Beruf hatte Galileo Galilei ?",
+    "Wer war Galileo Galilei ?"
+   ],
+   "answer": "Astronom",
+   "wikidata": "Q307",
+   "fame": 271
+  },
+  {
+   "topic": "profession",
+   "sentence": "Victor Hugo war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Victor Hugo von Beruf ?",
+    "Welchen Beruf hatte Victor Hugo ?",
+    "Wer war Victor Hugo ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q535",
+   "fame": 269
+  },
+  {
+   "topic": "profession",
+   "sentence": "Vincent van Gogh war von Beruf *Maler .",
+   "questions": [
+    "Was war Vincent van Gogh von Beruf ?",
+    "Welchen Beruf hatte Vincent van Gogh ?",
+    "Wer war Vincent van Gogh ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5582",
+   "fame": 268
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexander der Große war von Beruf *Feldherr .",
+   "questions": [
+    "Was war Alexander der Große von Beruf ?",
+    "Welchen Beruf hatte Alexander der Große ?",
+    "Wer war Alexander der Große ?"
+   ],
+   "answer": "Feldherr",
+   "wikidata": "Q8409",
+   "fame": 267
+  },
+  {
+   "topic": "profession",
+   "sentence": "Charlie Chaplin war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Charlie Chaplin von Beruf ?",
+    "Welchen Beruf hatte Charlie Chaplin ?",
+    "Wer war Charlie Chaplin ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q882",
+   "fame": 265
+  },
+  {
+   "topic": "profession",
+   "sentence": "Michelangelo war von Beruf *Bildhauer .",
+   "questions": [
+    "Was war Michelangelo von Beruf ?",
+    "Welchen Beruf hatte Michelangelo ?",
+    "Wer war Michelangelo ?"
+   ],
+   "answer": "Bildhauer",
+   "wikidata": "Q5592",
+   "fame": 260
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johann Sebastian Bach war von Beruf *Komponist .",
+   "questions": [
+    "Was war Johann Sebastian Bach von Beruf ?",
+    "Welchen Beruf hatte Johann Sebastian Bach ?",
+    "Wer war Johann Sebastian Bach ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q1339",
+   "fame": 259
+  },
+  {
+   "topic": "profession",
+   "sentence": "Fjodor Michailowitsch Dostojewski war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Fjodor Michailowitsch Dostojewski von Beruf ?",
+    "Welchen Beruf hatte Fjodor Michailowitsch Dostojewski ?",
+    "Wer war Fjodor Michailowitsch Dostojewski ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q991",
+   "fame": 258
+  },
+  {
+   "topic": "profession",
+   "sentence": "Thomas Alva Edison war von Beruf *Erfinder .",
+   "questions": [
+    "Was war Thomas Alva Edison von Beruf ?",
+    "Welchen Beruf hatte Thomas Alva Edison ?",
+    "Wer war Thomas Alva Edison ?"
+   ],
+   "answer": "Erfinder",
+   "wikidata": "Q8743",
+   "fame": 257
+  },
+  {
+   "topic": "profession",
+   "sentence": "Immanuel Kant war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Immanuel Kant von Beruf ?",
+    "Welchen Beruf hatte Immanuel Kant ?",
+    "Wer war Immanuel Kant ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9312",
+   "fame": 257
+  },
+  {
+   "topic": "profession",
+   "sentence": "Friedrich Nietzsche war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Friedrich Nietzsche von Beruf ?",
+    "Welchen Beruf hatte Friedrich Nietzsche ?",
+    "Wer war Friedrich Nietzsche ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9358",
+   "fame": 257
+  },
+  {
+   "topic": "profession",
+   "sentence": "Mark Twain war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Mark Twain von Beruf ?",
+    "Welchen Beruf hatte Mark Twain ?",
+    "Wer war Mark Twain ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q7245",
+   "fame": 253
+  },
+  {
+   "topic": "profession",
+   "sentence": "Charles Dickens war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Charles Dickens von Beruf ?",
+    "Welchen Beruf hatte Charles Dickens ?",
+    "Wer war Charles Dickens ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q5686",
+   "fame": 252
+  },
+  {
+   "topic": "profession",
+   "sentence": "Miguel de Cervantes war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Miguel de Cervantes von Beruf ?",
+    "Welchen Beruf hatte Miguel de Cervantes ?",
+    "Wer war Miguel de Cervantes ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q5682",
+   "fame": 251
+  },
+  {
+   "topic": "profession",
+   "sentence": "Rabindranath Tagore war von Beruf *Dichter .",
+   "questions": [
+    "Was war Rabindranath Tagore von Beruf ?",
+    "Welchen Beruf hatte Rabindranath Tagore ?",
+    "Wer war Rabindranath Tagore ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q7241",
+   "fame": 251
+  },
+  {
+   "topic": "profession",
+   "sentence": "Vergil war von Beruf *Dichter .",
+   "questions": [
+    "Was war Vergil von Beruf ?",
+    "Welchen Beruf hatte Vergil ?",
+    "Wer war Vergil ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q1398",
+   "fame": 248
+  },
+  {
+   "topic": "profession",
+   "sentence": "Salvador Dalí war von Beruf *Maler .",
+   "questions": [
+    "Was war Salvador Dalí von Beruf ?",
+    "Welchen Beruf hatte Salvador Dalí ?",
+    "Wer war Salvador Dalí ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5577",
+   "fame": 248
+  },
+  {
+   "topic": "profession",
+   "sentence": "Archimedes war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Archimedes von Beruf ?",
+    "Welchen Beruf hatte Archimedes ?",
+    "Wer war Archimedes ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q8739",
+   "fame": 248
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hans Christian Andersen war von Beruf *Dichter .",
+   "questions": [
+    "Was war Hans Christian Andersen von Beruf ?",
+    "Welchen Beruf hatte Hans Christian Andersen ?",
+    "Wer war Hans Christian Andersen ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q5673",
+   "fame": 246
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexander Sergejewitsch Puschkin war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Alexander Sergejewitsch Puschkin von Beruf ?",
+    "Welchen Beruf hatte Alexander Sergejewitsch Puschkin ?",
+    "Wer war Alexander Sergejewitsch Puschkin ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q7200",
+   "fame": 245
+  },
+  {
+   "topic": "profession",
+   "sentence": "Christoph Kolumbus war von Beruf *Seefahrer .",
+   "questions": [
+    "Was war Christoph Kolumbus von Beruf ?",
+    "Welchen Beruf hatte Christoph Kolumbus ?",
+    "Wer war Christoph Kolumbus ?"
+   ],
+   "answer": "Seefahrer",
+   "wikidata": "Q7322",
+   "fame": 245
+  },
+  {
+   "topic": "profession",
+   "sentence": "Marilyn Monroe war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Marilyn Monroe von Beruf ?",
+    "Welchen Beruf hatte Marilyn Monroe ?",
+    "Wer war Marilyn Monroe ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q4616",
+   "fame": 244
+  },
+  {
+   "topic": "profession",
+   "sentence": "Franz Kafka war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Franz Kafka von Beruf ?",
+    "Welchen Beruf hatte Franz Kafka ?",
+    "Wer war Franz Kafka ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q905",
+   "fame": 244
+  },
+  {
+   "topic": "profession",
+   "sentence": "Anton Pawlowitsch Tschechow war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Anton Pawlowitsch Tschechow von Beruf ?",
+    "Welchen Beruf hatte Anton Pawlowitsch Tschechow ?",
+    "Wer war Anton Pawlowitsch Tschechow ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q5685",
+   "fame": 240
+  },
+  {
+   "topic": "profession",
+   "sentence": "Niccolò Machiavelli war von Beruf *Politiker .",
+   "questions": [
+    "Was war Niccolò Machiavelli von Beruf ?",
+    "Welchen Beruf hatte Niccolò Machiavelli ?",
+    "Wer war Niccolò Machiavelli ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q1399",
+   "fame": 231
+  },
+  {
+   "topic": "profession",
+   "sentence": "Molière war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Molière von Beruf ?",
+    "Welchen Beruf hatte Molière ?",
+    "Wer war Molière ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q687",
+   "fame": 227
+  },
+  {
+   "topic": "profession",
+   "sentence": "Edgar Allan Poe war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Edgar Allan Poe von Beruf ?",
+    "Welchen Beruf hatte Edgar Allan Poe ?",
+    "Wer war Edgar Allan Poe ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q16867",
+   "fame": 225
+  },
+  {
+   "topic": "profession",
+   "sentence": "Oscar Wilde war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Oscar Wilde von Beruf ?",
+    "Welchen Beruf hatte Oscar Wilde ?",
+    "Wer war Oscar Wilde ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q30875",
+   "fame": 225
+  },
+  {
+   "topic": "profession",
+   "sentence": "Angela Merkel ist von Beruf *Politikerin .",
+   "questions": [
+    "Was ist Angela Merkel von Beruf ?",
+    "Welchen Beruf hat Angela Merkel ?"
+   ],
+   "answer": "Politikerin",
+   "wikidata": "Q567",
+   "fame": 222
+  },
+  {
+   "topic": "profession",
+   "sentence": "George Gordon Byron war von Beruf *Dichter .",
+   "questions": [
+    "Was war George Gordon Byron von Beruf ?",
+    "Welchen Beruf hatte George Gordon Byron ?",
+    "Wer war George Gordon Byron ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q5679",
+   "fame": 221
+  },
+  {
+   "topic": "profession",
+   "sentence": "Otto von Bismarck war von Beruf *Politiker .",
+   "questions": [
+    "Was war Otto von Bismarck von Beruf ?",
+    "Welchen Beruf hatte Otto von Bismarck ?",
+    "Wer war Otto von Bismarck ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q8442",
+   "fame": 221
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nikola Tesla war von Beruf *Erfinder .",
+   "questions": [
+    "Was war Nikola Tesla von Beruf ?",
+    "Welchen Beruf hatte Nikola Tesla ?",
+    "Wer war Nikola Tesla ?"
+   ],
+   "answer": "Erfinder",
+   "wikidata": "Q9036",
+   "fame": 221
+  },
+  {
+   "topic": "profession",
+   "sentence": "Walt Disney war von Beruf *Regisseur .",
+   "questions": [
+    "Was war Walt Disney von Beruf ?",
+    "Welchen Beruf hatte Walt Disney ?",
+    "Wer war Walt Disney ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q8704",
+   "fame": 219
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sophokles war von Beruf *Dichter .",
+   "questions": [
+    "Was war Sophokles von Beruf ?",
+    "Welchen Beruf hatte Sophokles ?",
+    "Wer war Sophokles ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q7235",
+   "fame": 218
+  },
+  {
+   "topic": "profession",
+   "sentence": "Laozi war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Laozi von Beruf ?",
+    "Welchen Beruf hatte Laozi ?",
+    "Wer war Laozi ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9333",
+   "fame": 218
+  },
+  {
+   "topic": "profession",
+   "sentence": "François Hollande ist von Beruf *Politiker .",
+   "questions": [
+    "Was ist François Hollande von Beruf ?",
+    "Welchen Beruf hat François Hollande ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q157",
+   "fame": 217
+  },
+  {
+   "topic": "profession",
+   "sentence": "Elvis Presley war von Beruf *Sänger .",
+   "questions": [
+    "Was war Elvis Presley von Beruf ?",
+    "Welchen Beruf hatte Elvis Presley ?",
+    "Wer war Elvis Presley ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q303",
+   "fame": 217
+  },
+  {
+   "topic": "profession",
+   "sentence": "Benjamin Franklin war von Beruf *Politiker .",
+   "questions": [
+    "Was war Benjamin Franklin von Beruf ?",
+    "Welchen Beruf hatte Benjamin Franklin ?",
+    "Wer war Benjamin Franklin ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q34969",
+   "fame": 217
+  },
+  {
+   "topic": "profession",
+   "sentence": "Louis Pasteur war von Beruf *Chemiker .",
+   "questions": [
+    "Was war Louis Pasteur von Beruf ?",
+    "Welchen Beruf hatte Louis Pasteur ?",
+    "Wer war Louis Pasteur ?"
+   ],
+   "answer": "Chemiker",
+   "wikidata": "Q529",
+   "fame": 216
+  },
+  {
+   "topic": "profession",
+   "sentence": "Cristiano Ronaldo ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist Cristiano Ronaldo von Beruf ?",
+    "Welchen Beruf hat Cristiano Ronaldo ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q11571",
+   "fame": 215
+  },
+  {
+   "topic": "profession",
+   "sentence": "George Orwell war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war George Orwell von Beruf ?",
+    "Welchen Beruf hatte George Orwell ?",
+    "Wer war George Orwell ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q3335",
+   "fame": 215
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nikolaus Kopernikus war von Beruf *Astronom .",
+   "questions": [
+    "Was war Nikolaus Kopernikus von Beruf ?",
+    "Welchen Beruf hatte Nikolaus Kopernikus ?",
+    "Wer war Nikolaus Kopernikus ?"
+   ],
+   "answer": "Astronom",
+   "wikidata": "Q619",
+   "fame": 215
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pythagoras war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Pythagoras von Beruf ?",
+    "Welchen Beruf hatte Pythagoras ?",
+    "Wer war Pythagoras ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q10261",
+   "fame": 212
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gabriel García Márquez war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Gabriel García Márquez von Beruf ?",
+    "Welchen Beruf hatte Gabriel García Márquez ?",
+    "Wer war Gabriel García Márquez ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q5878",
+   "fame": 211
+  },
+  {
+   "topic": "profession",
+   "sentence": "Margaret Thatcher war von Beruf *Politikerin .",
+   "questions": [
+    "Was war Margaret Thatcher von Beruf ?",
+    "Welchen Beruf hatte Margaret Thatcher ?",
+    "Wer war Margaret Thatcher ?"
+   ],
+   "answer": "Politikerin",
+   "wikidata": "Q7416",
+   "fame": 211
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ernest Hemingway war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Ernest Hemingway von Beruf ?",
+    "Welchen Beruf hatte Ernest Hemingway ?",
+    "Wer war Ernest Hemingway ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q23434",
+   "fame": 210
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Joyce war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war James Joyce von Beruf ?",
+    "Welchen Beruf hatte James Joyce ?",
+    "Wer war James Joyce ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q6882",
+   "fame": 210
+  },
+  {
+   "topic": "profession",
+   "sentence": "Thomas von Aquin war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Thomas von Aquin von Beruf ?",
+    "Welchen Beruf hatte Thomas von Aquin ?",
+    "Wer war Thomas von Aquin ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9438",
+   "fame": 210
+  },
+  {
+   "topic": "profession",
+   "sentence": "Rembrandt van Rijn war von Beruf *Maler .",
+   "questions": [
+    "Was war Rembrandt van Rijn von Beruf ?",
+    "Welchen Beruf hatte Rembrandt van Rijn ?",
+    "Wer war Rembrandt van Rijn ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5598",
+   "fame": 208
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gottfried Wilhelm Leibniz war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Gottfried Wilhelm Leibniz von Beruf ?",
+    "Welchen Beruf hatte Gottfried Wilhelm Leibniz ?",
+    "Wer war Gottfried Wilhelm Leibniz ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9047",
+   "fame": 208
+  },
+  {
+   "topic": "profession",
+   "sentence": "Richard Wagner war von Beruf *Komponist .",
+   "questions": [
+    "Was war Richard Wagner von Beruf ?",
+    "Welchen Beruf hatte Richard Wagner ?",
+    "Wer war Richard Wagner ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q1511",
+   "fame": 207
+  },
+  {
+   "topic": "profession",
+   "sentence": "Albert Camus war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Albert Camus von Beruf ?",
+    "Welchen Beruf hatte Albert Camus ?",
+    "Wer war Albert Camus ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q34670",
+   "fame": 206
+  },
+  {
+   "topic": "profession",
+   "sentence": "Stephen Hawking war von Beruf *Physiker .",
+   "questions": [
+    "Was war Stephen Hawking von Beruf ?",
+    "Welchen Beruf hatte Stephen Hawking ?",
+    "Wer war Stephen Hawking ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q17714",
+   "fame": 205
+  },
+  {
+   "topic": "profession",
+   "sentence": "Marcus Tullius Cicero war von Beruf *Politiker .",
+   "questions": [
+    "Was war Marcus Tullius Cicero von Beruf ?",
+    "Welchen Beruf hatte Marcus Tullius Cicero ?",
+    "Wer war Marcus Tullius Cicero ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q1541",
+   "fame": 204
+  },
+  {
+   "topic": "profession",
+   "sentence": "Marlene Dietrich war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Marlene Dietrich von Beruf ?",
+    "Welchen Beruf hatte Marlene Dietrich ?",
+    "Wer war Marlene Dietrich ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q4612",
+   "fame": 204
+  },
+  {
+   "topic": "profession",
+   "sentence": "Carl Friedrich Gauß war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Carl Friedrich Gauß von Beruf ?",
+    "Welchen Beruf hatte Carl Friedrich Gauß ?",
+    "Wer war Carl Friedrich Gauß ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q6722",
+   "fame": 204
+  },
+  {
+   "topic": "profession",
+   "sentence": "Euklid war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Euklid von Beruf ?",
+    "Welchen Beruf hatte Euklid ?",
+    "Wer war Euklid ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q8747",
+   "fame": 204
+  },
+  {
+   "topic": "profession",
+   "sentence": "Matsuo Bashō war von Beruf *Dichter .",
+   "questions": [
+    "Was war Matsuo Bashō von Beruf ?",
+    "Welchen Beruf hatte Matsuo Bashō ?",
+    "Wer war Matsuo Bashō ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q5676",
+   "fame": 203
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jimmy Carter war von Beruf *Politiker .",
+   "questions": [
+    "Was war Jimmy Carter von Beruf ?",
+    "Welchen Beruf hatte Jimmy Carter ?",
+    "Wer war Jimmy Carter ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q23685",
+   "fame": 202
+  },
+  {
+   "topic": "profession",
+   "sentence": "Friedrich Engels war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Friedrich Engels von Beruf ?",
+    "Welchen Beruf hatte Friedrich Engels ?",
+    "Wer war Friedrich Engels ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q34787",
+   "fame": 202
+  },
+  {
+   "topic": "profession",
+   "sentence": "Frida Kahlo war von Beruf *Malerin .",
+   "questions": [
+    "Was war Frida Kahlo von Beruf ?",
+    "Welchen Beruf hatte Frida Kahlo ?",
+    "Wer war Frida Kahlo ?"
+   ],
+   "answer": "Malerin",
+   "wikidata": "Q5588",
+   "fame": 202
+  },
+  {
+   "topic": "profession",
+   "sentence": "Frédéric Chopin war von Beruf *Komponist .",
+   "questions": [
+    "Was war Frédéric Chopin von Beruf ?",
+    "Welchen Beruf hatte Frédéric Chopin ?",
+    "Wer war Frédéric Chopin ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q1268",
+   "fame": 201
+  },
+  {
+   "topic": "profession",
+   "sentence": "Le Corbusier war von Beruf *Maler .",
+   "questions": [
+    "Was war Le Corbusier von Beruf ?",
+    "Welchen Beruf hatte Le Corbusier ?",
+    "Wer war Le Corbusier ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q4724",
+   "fame": 200
+  },
+  {
+   "topic": "profession",
+   "sentence": "Li Bai war von Beruf *Dichter .",
+   "questions": [
+    "Was war Li Bai von Beruf ?",
+    "Welchen Beruf hatte Li Bai ?",
+    "Wer war Li Bai ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q7071",
+   "fame": 199
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ferdinand Magellan war von Beruf *Seefahrer .",
+   "questions": [
+    "Was war Ferdinand Magellan von Beruf ?",
+    "Welchen Beruf hatte Ferdinand Magellan ?",
+    "Wer war Ferdinand Magellan ?"
+   ],
+   "answer": "Seefahrer",
+   "wikidata": "Q1496",
+   "fame": 198
+  },
+  {
+   "topic": "profession",
+   "sentence": "Blaise Pascal war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Blaise Pascal von Beruf ?",
+    "Welchen Beruf hatte Blaise Pascal ?",
+    "Wer war Blaise Pascal ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q1290",
+   "fame": 197
+  },
+  {
+   "topic": "profession",
+   "sentence": "Raffael war von Beruf *Maler .",
+   "questions": [
+    "Was war Raffael von Beruf ?",
+    "Welchen Beruf hatte Raffael ?",
+    "Wer war Raffael ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5597",
+   "fame": 197
+  },
+  {
+   "topic": "profession",
+   "sentence": "Theodore Roosevelt war von Beruf *Politiker .",
+   "questions": [
+    "Was war Theodore Roosevelt von Beruf ?",
+    "Welchen Beruf hatte Theodore Roosevelt ?",
+    "Wer war Theodore Roosevelt ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q33866",
+   "fame": 196
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jorge Luis Borges war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Jorge Luis Borges von Beruf ?",
+    "Welchen Beruf hatte Jorge Luis Borges ?",
+    "Wer war Jorge Luis Borges ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q909",
+   "fame": 196
+  },
+  {
+   "topic": "profession",
+   "sentence": "Madonna ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Madonna von Beruf ?",
+    "Welchen Beruf hat Madonna ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q1744",
+   "fame": 195
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sarah Bernhardt war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Sarah Bernhardt von Beruf ?",
+    "Welchen Beruf hatte Sarah Bernhardt ?",
+    "Wer war Sarah Bernhardt ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q4605",
+   "fame": 195
+  },
+  {
+   "topic": "profession",
+   "sentence": "Avicenna war von Beruf *Arzt .",
+   "questions": [
+    "Was war Avicenna von Beruf ?",
+    "Welchen Beruf hatte Avicenna ?",
+    "Wer war Avicenna ?"
+   ],
+   "answer": "Arzt",
+   "wikidata": "Q8011",
+   "fame": 195
+  },
+  {
+   "topic": "profession",
+   "sentence": "Marcel Proust war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Marcel Proust von Beruf ?",
+    "Welchen Beruf hatte Marcel Proust ?",
+    "Wer war Marcel Proust ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q7199",
+   "fame": 194
+  },
+  {
+   "topic": "profession",
+   "sentence": "Richard Nixon war von Beruf *Politiker .",
+   "questions": [
+    "Was war Richard Nixon von Beruf ?",
+    "Welchen Beruf hatte Richard Nixon ?",
+    "Wer war Richard Nixon ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q9588",
+   "fame": 194
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alfred Nobel war von Beruf *Chemiker .",
+   "questions": [
+    "Was war Alfred Nobel von Beruf ?",
+    "Welchen Beruf hatte Alfred Nobel ?",
+    "Wer war Alfred Nobel ?"
+   ],
+   "answer": "Chemiker",
+   "wikidata": "Q23810",
+   "fame": 193
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pjotr Iljitsch Tschaikowski war von Beruf *Komponist .",
+   "questions": [
+    "Was war Pjotr Iljitsch Tschaikowski von Beruf ?",
+    "Welchen Beruf hatte Pjotr Iljitsch Tschaikowski ?",
+    "Wer war Pjotr Iljitsch Tschaikowski ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7315",
+   "fame": 193
+  },
+  {
+   "topic": "profession",
+   "sentence": "Leonhard Euler war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Leonhard Euler von Beruf ?",
+    "Welchen Beruf hatte Leonhard Euler ?",
+    "Wer war Leonhard Euler ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q7604",
+   "fame": 192
+  },
+  {
+   "topic": "profession",
+   "sentence": "Woodrow Wilson war von Beruf *Politiker .",
+   "questions": [
+    "Was war Woodrow Wilson von Beruf ?",
+    "Welchen Beruf hatte Woodrow Wilson ?",
+    "Wer war Woodrow Wilson ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q34296",
+   "fame": 191
+  },
+  {
+   "topic": "profession",
+   "sentence": "Roald Amundsen war von Beruf *Polarforscher .",
+   "questions": [
+    "Was war Roald Amundsen von Beruf ?",
+    "Welchen Beruf hatte Roald Amundsen ?",
+    "Wer war Roald Amundsen ?"
+   ],
+   "answer": "Polarforscher",
+   "wikidata": "Q926",
+   "fame": 191
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jules Verne war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Jules Verne von Beruf ?",
+    "Welchen Beruf hatte Jules Verne ?",
+    "Wer war Jules Verne ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q33977",
+   "fame": 190
+  },
+  {
+   "topic": "profession",
+   "sentence": "Francisco de Goya war von Beruf *Maler .",
+   "questions": [
+    "Was war Francisco de Goya von Beruf ?",
+    "Welchen Beruf hatte Francisco de Goya ?",
+    "Wer war Francisco de Goya ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5432",
+   "fame": 189
+  },
+  {
+   "topic": "profession",
+   "sentence": "Francis Bacon war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Francis Bacon von Beruf ?",
+    "Welchen Beruf hatte Francis Bacon ?",
+    "Wer war Francis Bacon ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q37388",
+   "fame": 188
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johannes Kepler war von Beruf *Astronom .",
+   "questions": [
+    "Was war Johannes Kepler von Beruf ?",
+    "Welchen Beruf hatte Johannes Kepler ?",
+    "Wer war Johannes Kepler ?"
+   ],
+   "answer": "Astronom",
+   "wikidata": "Q8963",
+   "fame": 188
+  },
+  {
+   "topic": "profession",
+   "sentence": "John Adams war von Beruf *Politiker .",
+   "questions": [
+    "Was war John Adams von Beruf ?",
+    "Welchen Beruf hatte John Adams ?",
+    "Wer war John Adams ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q11806",
+   "fame": 187
+  },
+  {
+   "topic": "profession",
+   "sentence": "Leo Trotzki war von Beruf *Politiker .",
+   "questions": [
+    "Was war Leo Trotzki von Beruf ?",
+    "Welchen Beruf hatte Leo Trotzki ?",
+    "Wer war Leo Trotzki ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q33391",
+   "fame": 187
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bertrand Russell war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Bertrand Russell von Beruf ?",
+    "Welchen Beruf hatte Bertrand Russell ?",
+    "Wer war Bertrand Russell ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q33760",
+   "fame": 187
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Cook war von Beruf *Seefahrer .",
+   "questions": [
+    "Was war James Cook von Beruf ?",
+    "Welchen Beruf hatte James Cook ?",
+    "Wer war James Cook ?"
+   ],
+   "answer": "Seefahrer",
+   "wikidata": "Q7324",
+   "fame": 186
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pelé war von Beruf *Fußballspieler .",
+   "questions": [
+    "Was war Pelé von Beruf ?",
+    "Welchen Beruf hatte Pelé ?",
+    "Wer war Pelé ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q12897",
+   "fame": 185
+  },
+  {
+   "topic": "profession",
+   "sentence": "Vasco da Gama war von Beruf *Seefahrer .",
+   "questions": [
+    "Was war Vasco da Gama von Beruf ?",
+    "Welchen Beruf hatte Vasco da Gama ?",
+    "Wer war Vasco da Gama ?"
+   ],
+   "answer": "Seefahrer",
+   "wikidata": "Q7328",
+   "fame": 185
+  },
+  {
+   "topic": "profession",
+   "sentence": "Max Planck war von Beruf *Physiker .",
+   "questions": [
+    "Was war Max Planck von Beruf ?",
+    "Welchen Beruf hatte Max Planck ?",
+    "Wer war Max Planck ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q9021",
+   "fame": 185
+  },
+  {
+   "topic": "profession",
+   "sentence": "Friedrich Schiller war von Beruf *Dichter .",
+   "questions": [
+    "Was war Friedrich Schiller von Beruf ?",
+    "Welchen Beruf hatte Friedrich Schiller ?",
+    "Wer war Friedrich Schiller ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q22670",
+   "fame": 184
+  },
+  {
+   "topic": "profession",
+   "sentence": "Geoffrey Chaucer war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Geoffrey Chaucer von Beruf ?",
+    "Welchen Beruf hatte Geoffrey Chaucer ?",
+    "Wer war Geoffrey Chaucer ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q5683",
+   "fame": 184
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johannes Gutenberg war von Beruf *Erfinder .",
+   "questions": [
+    "Was war Johannes Gutenberg von Beruf ?",
+    "Welchen Beruf hatte Johannes Gutenberg ?",
+    "Wer war Johannes Gutenberg ?"
+   ],
+   "answer": "Erfinder",
+   "wikidata": "Q8958",
+   "fame": 184
+  },
+  {
+   "topic": "profession",
+   "sentence": "Henri Matisse war von Beruf *Maler .",
+   "questions": [
+    "Was war Henri Matisse von Beruf ?",
+    "Welchen Beruf hatte Henri Matisse ?",
+    "Wer war Henri Matisse ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5589",
+   "fame": 183
+  },
+  {
+   "topic": "profession",
+   "sentence": "Maxim Gorki war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Maxim Gorki von Beruf ?",
+    "Welchen Beruf hatte Maxim Gorki ?",
+    "Wer war Maxim Gorki ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q12706",
+   "fame": 182
+  },
+  {
+   "topic": "profession",
+   "sentence": "Louis Armstrong war von Beruf *Sänger .",
+   "questions": [
+    "Was war Louis Armstrong von Beruf ?",
+    "Welchen Beruf hatte Louis Armstrong ?",
+    "Wer war Louis Armstrong ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q1779",
+   "fame": 182
+  },
+  {
+   "topic": "profession",
+   "sentence": "Michael Faraday war von Beruf *Physiker .",
+   "questions": [
+    "Was war Michael Faraday von Beruf ?",
+    "Welchen Beruf hatte Michael Faraday ?",
+    "Wer war Michael Faraday ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q8750",
+   "fame": 182
+  },
+  {
+   "topic": "profession",
+   "sentence": "Giuseppe Verdi war von Beruf *Komponist .",
+   "questions": [
+    "Was war Giuseppe Verdi von Beruf ?",
+    "Welchen Beruf hatte Giuseppe Verdi ?",
+    "Wer war Giuseppe Verdi ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7317",
+   "fame": 181
+  },
+  {
+   "topic": "profession",
+   "sentence": "Dmitri Iwanowitsch Mendelejew war von Beruf *Chemiker .",
+   "questions": [
+    "Was war Dmitri Iwanowitsch Mendelejew von Beruf ?",
+    "Welchen Beruf hatte Dmitri Iwanowitsch Mendelejew ?",
+    "Wer war Dmitri Iwanowitsch Mendelejew ?"
+   ],
+   "answer": "Chemiker",
+   "wikidata": "Q9106",
+   "fame": 181
+  },
+  {
+   "topic": "profession",
+   "sentence": "Baruch de Spinoza war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Baruch de Spinoza von Beruf ?",
+    "Welchen Beruf hatte Baruch de Spinoza ?",
+    "Wer war Baruch de Spinoza ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q35802",
+   "fame": 179
+  },
+  {
+   "topic": "profession",
+   "sentence": "Charles Baudelaire war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Charles Baudelaire von Beruf ?",
+    "Welchen Beruf hatte Charles Baudelaire ?",
+    "Wer war Charles Baudelaire ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q501",
+   "fame": 179
+  },
+  {
+   "topic": "profession",
+   "sentence": "Mark Aurel war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Mark Aurel von Beruf ?",
+    "Welchen Beruf hatte Mark Aurel ?",
+    "Wer war Mark Aurel ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q1430",
+   "fame": 178
+  },
+  {
+   "topic": "profession",
+   "sentence": "Virginia Woolf war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Virginia Woolf von Beruf ?",
+    "Welchen Beruf hatte Virginia Woolf ?",
+    "Wer war Virginia Woolf ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q40909",
+   "fame": 178
+  },
+  {
+   "topic": "profession",
+   "sentence": "Akira Kurosawa war von Beruf *Regisseur .",
+   "questions": [
+    "Was war Akira Kurosawa von Beruf ?",
+    "Welchen Beruf hatte Akira Kurosawa ?",
+    "Wer war Akira Kurosawa ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q8006",
+   "fame": 178
+  },
+  {
+   "topic": "profession",
+   "sentence": "Honoré de Balzac war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Honoré de Balzac von Beruf ?",
+    "Welchen Beruf hatte Honoré de Balzac ?",
+    "Wer war Honoré de Balzac ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q9711",
+   "fame": 178
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Madison war von Beruf *Politiker .",
+   "questions": [
+    "Was war James Madison von Beruf ?",
+    "Welchen Beruf hatte James Madison ?",
+    "Wer war James Madison ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q11813",
+   "fame": 177
+  },
+  {
+   "topic": "profession",
+   "sentence": "Freddie Mercury war von Beruf *Sänger .",
+   "questions": [
+    "Was war Freddie Mercury von Beruf ?",
+    "Welchen Beruf hatte Freddie Mercury ?",
+    "Wer war Freddie Mercury ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q15869",
+   "fame": 177
+  },
+  {
+   "topic": "profession",
+   "sentence": "Diego Maradona war von Beruf *Fußballspieler .",
+   "questions": [
+    "Was war Diego Maradona von Beruf ?",
+    "Welchen Beruf hatte Diego Maradona ?",
+    "Wer war Diego Maradona ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q17515",
+   "fame": 177
+  },
+  {
+   "topic": "profession",
+   "sentence": "Arthur Schopenhauer war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Arthur Schopenhauer von Beruf ?",
+    "Welchen Beruf hatte Arthur Schopenhauer ?",
+    "Wer war Arthur Schopenhauer ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q38193",
+   "fame": 177
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hippokrates von Kos war von Beruf *Arzt .",
+   "questions": [
+    "Was war Hippokrates von Kos von Beruf ?",
+    "Welchen Beruf hatte Hippokrates von Kos ?",
+    "Wer war Hippokrates von Kos ?"
+   ],
+   "answer": "Arzt",
+   "wikidata": "Q5264",
+   "fame": 177
+  },
+  {
+   "topic": "profession",
+   "sentence": "Kalidasa war von Beruf *Dichter .",
+   "questions": [
+    "Was war Kalidasa von Beruf ?",
+    "Welchen Beruf hatte Kalidasa ?",
+    "Wer war Kalidasa ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q7011",
+   "fame": 177
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ludwig Wittgenstein war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Ludwig Wittgenstein von Beruf ?",
+    "Welchen Beruf hatte Ludwig Wittgenstein ?",
+    "Wer war Ludwig Wittgenstein ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9391",
+   "fame": 176
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexandre Dumas der Ältere war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Alexandre Dumas der Ältere von Beruf ?",
+    "Welchen Beruf hatte Alexandre Dumas der Ältere ?",
+    "Wer war Alexandre Dumas der Ältere ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q38337",
+   "fame": 175
+  },
+  {
+   "topic": "profession",
+   "sentence": "Benjamin Netanjahu ist von Beruf *Politiker .",
+   "questions": [
+    "Was ist Benjamin Netanjahu von Beruf ?",
+    "Welchen Beruf hat Benjamin Netanjahu ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q43723",
+   "fame": 175
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nagib Mahfuz war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Nagib Mahfuz von Beruf ?",
+    "Welchen Beruf hatte Nagib Mahfuz ?",
+    "Wer war Nagib Mahfuz ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q7176",
+   "fame": 175
+  },
+  {
+   "topic": "profession",
+   "sentence": "Franz Schubert war von Beruf *Komponist .",
+   "questions": [
+    "Was war Franz Schubert von Beruf ?",
+    "Welchen Beruf hatte Franz Schubert ?",
+    "Wer war Franz Schubert ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7312",
+   "fame": 175
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ernest Rutherford war von Beruf *Physiker .",
+   "questions": [
+    "Was war Ernest Rutherford von Beruf ?",
+    "Welchen Beruf hatte Ernest Rutherford ?",
+    "Wer war Ernest Rutherford ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q9123",
+   "fame": 175
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gerald Ford war von Beruf *Politiker .",
+   "questions": [
+    "Was war Gerald Ford von Beruf ?",
+    "Welchen Beruf hatte Gerald Ford ?",
+    "Wer war Gerald Ford ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q9582",
+   "fame": 175
+  },
+  {
+   "topic": "profession",
+   "sentence": "Rafael Correa ist von Beruf *Politiker .",
+   "questions": [
+    "Was ist Rafael Correa von Beruf ?",
+    "Welchen Beruf hat Rafael Correa ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q19581",
+   "fame": 173
+  },
+  {
+   "topic": "profession",
+   "sentence": "Aung San Suu Kyi ist von Beruf *Politikerin .",
+   "questions": [
+    "Was ist Aung San Suu Kyi von Beruf ?",
+    "Welchen Beruf hat Aung San Suu Kyi ?"
+   ],
+   "answer": "Politikerin",
+   "wikidata": "Q36740",
+   "fame": 173
+  },
+  {
+   "topic": "profession",
+   "sentence": "Horaz war von Beruf *Dichter .",
+   "questions": [
+    "Was war Horaz von Beruf ?",
+    "Welchen Beruf hatte Horaz ?",
+    "Wer war Horaz ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q6197",
+   "fame": 173
+  },
+  {
+   "topic": "profession",
+   "sentence": "Søren Kierkegaard war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Søren Kierkegaard von Beruf ?",
+    "Welchen Beruf hatte Søren Kierkegaard ?",
+    "Wer war Søren Kierkegaard ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q6512",
+   "fame": 173
+  },
+  {
+   "topic": "profession",
+   "sentence": "Antoine de Saint-Exupéry war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Antoine de Saint-Exupéry von Beruf ?",
+    "Welchen Beruf hatte Antoine de Saint-Exupéry ?",
+    "Wer war Antoine de Saint-Exupéry ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q2908",
+   "fame": 172
+  },
+  {
+   "topic": "profession",
+   "sentence": "Henrik Ibsen war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Henrik Ibsen von Beruf ?",
+    "Welchen Beruf hatte Henrik Ibsen ?",
+    "Wer war Henrik Ibsen ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q36661",
+   "fame": 172
+  },
+  {
+   "topic": "profession",
+   "sentence": "Antonio Vivaldi war von Beruf *Komponist .",
+   "questions": [
+    "Was war Antonio Vivaldi von Beruf ?",
+    "Welchen Beruf hatte Antonio Vivaldi ?",
+    "Wer war Antonio Vivaldi ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q1340",
+   "fame": 171
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nikita Sergejewitsch Chruschtschow war von Beruf *Politiker .",
+   "questions": [
+    "Was war Nikita Sergejewitsch Chruschtschow von Beruf ?",
+    "Welchen Beruf hatte Nikita Sergejewitsch Chruschtschow ?",
+    "Wer war Nikita Sergejewitsch Chruschtschow ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q35314",
+   "fame": 171
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bruce Lee war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Bruce Lee von Beruf ?",
+    "Welchen Beruf hatte Bruce Lee ?",
+    "Wer war Bruce Lee ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q16397",
+   "fame": 170
+  },
+  {
+   "topic": "profession",
+   "sentence": "Dmitri Anatoljewitsch Medwedew ist von Beruf *Politiker .",
+   "questions": [
+    "Was ist Dmitri Anatoljewitsch Medwedew von Beruf ?",
+    "Welchen Beruf hat Dmitri Anatoljewitsch Medwedew ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q23530",
+   "fame": 170
+  },
+  {
+   "topic": "profession",
+   "sentence": "Diego Velázquez war von Beruf *Maler .",
+   "questions": [
+    "Was war Diego Velázquez von Beruf ?",
+    "Welchen Beruf hatte Diego Velázquez ?",
+    "Wer war Diego Velázquez ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q297",
+   "fame": 170
+  },
+  {
+   "topic": "profession",
+   "sentence": "Helen Keller war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Helen Keller von Beruf ?",
+    "Welchen Beruf hatte Helen Keller ?",
+    "Wer war Helen Keller ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q38203",
+   "fame": 170
+  },
+  {
+   "topic": "profession",
+   "sentence": "Igor Strawinsky war von Beruf *Komponist .",
+   "questions": [
+    "Was war Igor Strawinsky von Beruf ?",
+    "Welchen Beruf hatte Igor Strawinsky ?",
+    "Wer war Igor Strawinsky ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7314",
+   "fame": 170
+  },
+  {
+   "topic": "profession",
+   "sentence": "Omar Khayyām war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Omar Khayyām von Beruf ?",
+    "Welchen Beruf hatte Omar Khayyām ?",
+    "Wer war Omar Khayyām ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q35900",
+   "fame": 169
+  },
+  {
+   "topic": "profession",
+   "sentence": "Heinrich Heine war von Beruf *Dichter .",
+   "questions": [
+    "Was war Heinrich Heine von Beruf ?",
+    "Welchen Beruf hatte Heinrich Heine ?",
+    "Wer war Heinrich Heine ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q44403",
+   "fame": 169
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ibn Chaldūn war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Ibn Chaldūn von Beruf ?",
+    "Welchen Beruf hatte Ibn Chaldūn ?",
+    "Wer war Ibn Chaldūn ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q9294",
+   "fame": 169
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pablo Neruda war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Pablo Neruda von Beruf ?",
+    "Welchen Beruf hatte Pablo Neruda ?",
+    "Wer war Pablo Neruda ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q34189",
+   "fame": 168
+  },
+  {
+   "topic": "profession",
+   "sentence": "Äsop war von Beruf *Dichter .",
+   "questions": [
+    "Was war Äsop von Beruf ?",
+    "Welchen Beruf hatte Äsop ?",
+    "Wer war Äsop ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q43423",
+   "fame": 168
+  },
+  {
+   "topic": "profession",
+   "sentence": "Al-Chwarizmi war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Al-Chwarizmi von Beruf ?",
+    "Welchen Beruf hatte Al-Chwarizmi ?",
+    "Wer war Al-Chwarizmi ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q9038",
+   "fame": 168
+  },
+  {
+   "topic": "profession",
+   "sentence": "Thomas Mann war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Thomas Mann von Beruf ?",
+    "Welchen Beruf hatte Thomas Mann ?",
+    "Wer war Thomas Mann ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q37030",
+   "fame": 167
+  },
+  {
+   "topic": "profession",
+   "sentence": "Émile Zola war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Émile Zola von Beruf ?",
+    "Welchen Beruf hatte Émile Zola ?",
+    "Wer war Émile Zola ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q504",
+   "fame": 167
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ingmar Bergman war von Beruf *Regisseur .",
+   "questions": [
+    "Was war Ingmar Bergman von Beruf ?",
+    "Welchen Beruf hatte Ingmar Bergman ?",
+    "Wer war Ingmar Bergman ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q7546",
+   "fame": 167
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bob Marley war von Beruf *Sänger .",
+   "questions": [
+    "Was war Bob Marley von Beruf ?",
+    "Welchen Beruf hatte Bob Marley ?",
+    "Wer war Bob Marley ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q409",
+   "fame": 166
+  },
+  {
+   "topic": "profession",
+   "sentence": "David Hilbert war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war David Hilbert von Beruf ?",
+    "Welchen Beruf hatte David Hilbert ?",
+    "Wer war David Hilbert ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q41585",
+   "fame": 166
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Clerk Maxwell war von Beruf *Physiker .",
+   "questions": [
+    "Was war James Clerk Maxwell von Beruf ?",
+    "Welchen Beruf hatte James Clerk Maxwell ?",
+    "Wer war James Clerk Maxwell ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q9095",
+   "fame": 166
+  },
+  {
+   "topic": "profession",
+   "sentence": "Erwin Schrödinger war von Beruf *Physiker .",
+   "questions": [
+    "Was war Erwin Schrödinger von Beruf ?",
+    "Welchen Beruf hatte Erwin Schrödinger ?",
+    "Wer war Erwin Schrödinger ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q9130",
+   "fame": 166
+  },
+  {
+   "topic": "profession",
+   "sentence": "Francesco Petrarca war von Beruf *Dichter .",
+   "questions": [
+    "Was war Francesco Petrarca von Beruf ?",
+    "Welchen Beruf hatte Francesco Petrarca ?",
+    "Wer war Francesco Petrarca ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q1401",
+   "fame": 165
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hafis war von Beruf *Dichter .",
+   "questions": [
+    "Was war Hafis von Beruf ?",
+    "Welchen Beruf hatte Hafis ?",
+    "Wer war Hafis ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q6240",
+   "fame": 165
+  },
+  {
+   "topic": "profession",
+   "sentence": "Tim Berners-Lee ist von Beruf *Informatiker .",
+   "questions": [
+    "Was ist Tim Berners-Lee von Beruf ?",
+    "Welchen Beruf hat Tim Berners-Lee ?"
+   ],
+   "answer": "Informatiker",
+   "wikidata": "Q80",
+   "fame": 165
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hermann Hesse war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Hermann Hesse von Beruf ?",
+    "Welchen Beruf hatte Hermann Hesse ?",
+    "Wer war Hermann Hesse ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q25973",
+   "fame": 164
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jackie Chan ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Jackie Chan von Beruf ?",
+    "Welchen Beruf hat Jackie Chan ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q36970",
+   "fame": 164
+  },
+  {
+   "topic": "profession",
+   "sentence": "Abu Nuwas war von Beruf *Dichter .",
+   "questions": [
+    "Was war Abu Nuwas von Beruf ?",
+    "Welchen Beruf hatte Abu Nuwas ?",
+    "Wer war Abu Nuwas ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q5670",
+   "fame": 164
+  },
+  {
+   "topic": "profession",
+   "sentence": "Georg Friedrich Händel war von Beruf *Komponist .",
+   "questions": [
+    "Was war Georg Friedrich Händel von Beruf ?",
+    "Welchen Beruf hatte Georg Friedrich Händel ?",
+    "Wer war Georg Friedrich Händel ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7302",
+   "fame": 164
+  },
+  {
+   "topic": "profession",
+   "sentence": "Mahathir Mohamad ist von Beruf *Politiker .",
+   "questions": [
+    "Was ist Mahathir Mohamad von Beruf ?",
+    "Welchen Beruf hat Mahathir Mohamad ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q181383",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jonathan Swift war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Jonathan Swift von Beruf ?",
+    "Welchen Beruf hatte Jonathan Swift ?",
+    "Wer war Jonathan Swift ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q41166",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "William Blake war von Beruf *Maler .",
+   "questions": [
+    "Was war William Blake von Beruf ?",
+    "Welchen Beruf hatte William Blake ?",
+    "Wer war William Blake ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q41513",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Plutarch war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Plutarch von Beruf ?",
+    "Welchen Beruf hatte Plutarch ?",
+    "Wer war Plutarch ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q41523",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johannes Brahms war von Beruf *Komponist .",
+   "questions": [
+    "Was war Johannes Brahms von Beruf ?",
+    "Welchen Beruf hatte Johannes Brahms ?",
+    "Wer war Johannes Brahms ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7294",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jacques Cartier war von Beruf *Entdecker .",
+   "questions": [
+    "Was war Jacques Cartier von Beruf ?",
+    "Welchen Beruf hatte Jacques Cartier ?",
+    "Wer war Jacques Cartier ?"
+   ],
+   "answer": "Entdecker",
+   "wikidata": "Q7321",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Murasaki Shikibu war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Murasaki Shikibu von Beruf ?",
+    "Welchen Beruf hatte Murasaki Shikibu ?",
+    "Wer war Murasaki Shikibu ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q81731",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Robin Williams war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Robin Williams von Beruf ?",
+    "Welchen Beruf hatte Robin Williams ?",
+    "Wer war Robin Williams ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q83338",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Kwame Nkrumah war von Beruf *Politiker .",
+   "questions": [
+    "Was war Kwame Nkrumah von Beruf ?",
+    "Welchen Beruf hatte Kwame Nkrumah ?",
+    "Wer war Kwame Nkrumah ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q8620",
+   "fame": 163
+  },
+  {
+   "topic": "profession",
+   "sentence": "Stanley Kubrick war von Beruf *Regisseur .",
+   "questions": [
+    "Was war Stanley Kubrick von Beruf ?",
+    "Welchen Beruf hatte Stanley Kubrick ?",
+    "Wer war Stanley Kubrick ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q2001",
+   "fame": 162
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexander Graham Bell war von Beruf *Erfinder .",
+   "questions": [
+    "Was war Alexander Graham Bell von Beruf ?",
+    "Welchen Beruf hatte Alexander Graham Bell ?",
+    "Wer war Alexander Graham Bell ?"
+   ],
+   "answer": "Erfinder",
+   "wikidata": "Q34286",
+   "fame": 162
+  },
+  {
+   "topic": "profession",
+   "sentence": "Thales war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Thales von Beruf ?",
+    "Welchen Beruf hatte Thales ?",
+    "Wer war Thales ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q36303",
+   "fame": 162
+  },
+  {
+   "topic": "profession",
+   "sentence": "Anatole France war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Anatole France von Beruf ?",
+    "Welchen Beruf hatte Anatole France ?",
+    "Wer war Anatole France ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q42443",
+   "fame": 162
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Watt war von Beruf *Erfinder .",
+   "questions": [
+    "Was war James Watt von Beruf ?",
+    "Welchen Beruf hatte James Watt ?",
+    "Wer war James Watt ?"
+   ],
+   "answer": "Erfinder",
+   "wikidata": "Q9041",
+   "fame": 162
+  },
+  {
+   "topic": "profession",
+   "sentence": "Thomas Hobbes war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Thomas Hobbes von Beruf ?",
+    "Welchen Beruf hatte Thomas Hobbes ?",
+    "Wer war Thomas Hobbes ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q37621",
+   "fame": 161
+  },
+  {
+   "topic": "profession",
+   "sentence": "Joseph Haydn war von Beruf *Komponist .",
+   "questions": [
+    "Was war Joseph Haydn von Beruf ?",
+    "Welchen Beruf hatte Joseph Haydn ?",
+    "Wer war Joseph Haydn ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7349",
+   "fame": 161
+  },
+  {
+   "topic": "profession",
+   "sentence": "Neymar ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist Neymar von Beruf ?",
+    "Welchen Beruf hat Neymar ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q142794",
+   "fame": 160
+  },
+  {
+   "topic": "profession",
+   "sentence": "Seneca war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Seneca von Beruf ?",
+    "Welchen Beruf hatte Seneca ?",
+    "Wer war Seneca ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q2054",
+   "fame": 160
+  },
+  {
+   "topic": "profession",
+   "sentence": "Claude Monet war von Beruf *Maler .",
+   "questions": [
+    "Was war Claude Monet von Beruf ?",
+    "Welchen Beruf hatte Claude Monet ?",
+    "Wer war Claude Monet ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q296",
+   "fame": 160
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexander Issajewitsch Solschenizyn war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Alexander Issajewitsch Solschenizyn von Beruf ?",
+    "Welchen Beruf hatte Alexander Issajewitsch Solschenizyn ?",
+    "Wer war Alexander Issajewitsch Solschenizyn ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q34474",
+   "fame": 160
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gustave Flaubert war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Gustave Flaubert von Beruf ?",
+    "Welchen Beruf hatte Gustave Flaubert ?",
+    "Wer war Gustave Flaubert ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q43444",
+   "fame": 160
+  },
+  {
+   "topic": "profession",
+   "sentence": "Marlon Brando war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Marlon Brando von Beruf ?",
+    "Welchen Beruf hatte Marlon Brando ?",
+    "Wer war Marlon Brando ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q34012",
+   "fame": 159
+  },
+  {
+   "topic": "profession",
+   "sentence": "Rihanna ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Rihanna von Beruf ?",
+    "Welchen Beruf hat Rihanna ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q36844",
+   "fame": 159
+  },
+  {
+   "topic": "profession",
+   "sentence": "David Hume war von Beruf *Philosoph .",
+   "questions": [
+    "Was war David Hume von Beruf ?",
+    "Welchen Beruf hatte David Hume ?",
+    "Wer war David Hume ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q37160",
+   "fame": 159
+  },
+  {
+   "topic": "profession",
+   "sentence": "Richard Feynman war von Beruf *Physiker .",
+   "questions": [
+    "Was war Richard Feynman von Beruf ?",
+    "Welchen Beruf hatte Richard Feynman ?",
+    "Wer war Richard Feynman ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q39246",
+   "fame": 159
+  },
+  {
+   "topic": "profession",
+   "sentence": "Euripides war von Beruf *Dichter .",
+   "questions": [
+    "Was war Euripides von Beruf ?",
+    "Welchen Beruf hatte Euripides ?",
+    "Wer war Euripides ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q48305",
+   "fame": 159
+  },
+  {
+   "topic": "profession",
+   "sentence": "Woody Allen ist von Beruf *Regisseur .",
+   "questions": [
+    "Was ist Woody Allen von Beruf ?",
+    "Welchen Beruf hat Woody Allen ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q25089",
+   "fame": 158
+  },
+  {
+   "topic": "profession",
+   "sentence": "Scarlett Johansson ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Scarlett Johansson von Beruf ?",
+    "Welchen Beruf hat Scarlett Johansson ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q34436",
+   "fame": 158
+  },
+  {
+   "topic": "profession",
+   "sentence": "Wilhelm Conrad Röntgen war von Beruf *Physiker .",
+   "questions": [
+    "Was war Wilhelm Conrad Röntgen von Beruf ?",
+    "Welchen Beruf hatte Wilhelm Conrad Röntgen ?",
+    "Wer war Wilhelm Conrad Röntgen ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q35149",
+   "fame": 158
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nikolai Wassiljewitsch Gogol war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Nikolai Wassiljewitsch Gogol von Beruf ?",
+    "Welchen Beruf hatte Nikolai Wassiljewitsch Gogol ?",
+    "Wer war Nikolai Wassiljewitsch Gogol ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q43718",
+   "fame": 158
+  },
+  {
+   "topic": "profession",
+   "sentence": "Khalil Gibran war von Beruf *Dichter .",
+   "questions": [
+    "Was war Khalil Gibran von Beruf ?",
+    "Welchen Beruf hatte Khalil Gibran ?",
+    "Wer war Khalil Gibran ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q47737",
+   "fame": 158
+  },
+  {
+   "topic": "profession",
+   "sentence": "Lewis Carroll war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Lewis Carroll von Beruf ?",
+    "Welchen Beruf hatte Lewis Carroll ?",
+    "Wer war Lewis Carroll ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q38082",
+   "fame": 157
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bertolt Brecht war von Beruf *Dramatiker .",
+   "questions": [
+    "Was war Bertolt Brecht von Beruf ?",
+    "Welchen Beruf hatte Bertolt Brecht ?",
+    "Wer war Bertolt Brecht ?"
+   ],
+   "answer": "Dramatiker",
+   "wikidata": "Q38757",
+   "fame": 157
+  },
+  {
+   "topic": "profession",
+   "sentence": "Selma Lagerlöf war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Selma Lagerlöf von Beruf ?",
+    "Welchen Beruf hatte Selma Lagerlöf ?",
+    "Wer war Selma Lagerlöf ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q44519",
+   "fame": 157
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ralph Waldo Emerson war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Ralph Waldo Emerson von Beruf ?",
+    "Welchen Beruf hatte Ralph Waldo Emerson ?",
+    "Wer war Ralph Waldo Emerson ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q48226",
+   "fame": 157
+  },
+  {
+   "topic": "profession",
+   "sentence": "Guy de Maupassant war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Guy de Maupassant von Beruf ?",
+    "Welchen Beruf hatte Guy de Maupassant ?",
+    "Wer war Guy de Maupassant ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q9327",
+   "fame": 157
+  },
+  {
+   "topic": "profession",
+   "sentence": "Robert Louis Stevenson war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Robert Louis Stevenson von Beruf ?",
+    "Welchen Beruf hatte Robert Louis Stevenson ?",
+    "Wer war Robert Louis Stevenson ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q1512",
+   "fame": 156
+  },
+  {
+   "topic": "profession",
+   "sentence": "Arnold Schwarzenegger ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Arnold Schwarzenegger von Beruf ?",
+    "Welchen Beruf hat Arnold Schwarzenegger ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q2685",
+   "fame": 155
+  },
+  {
+   "topic": "profession",
+   "sentence": "William Butler Yeats war von Beruf *Dichter .",
+   "questions": [
+    "Was war William Butler Yeats von Beruf ?",
+    "Welchen Beruf hatte William Butler Yeats ?",
+    "Wer war William Butler Yeats ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q40213",
+   "fame": 155
+  },
+  {
+   "topic": "profession",
+   "sentence": "Vladimir Nabokov war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Vladimir Nabokov von Beruf ?",
+    "Welchen Beruf hatte Vladimir Nabokov ?",
+    "Wer war Vladimir Nabokov ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q36591",
+   "fame": 154
+  },
+  {
+   "topic": "profession",
+   "sentence": "Demokrit war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Demokrit von Beruf ?",
+    "Welchen Beruf hatte Demokrit ?",
+    "Wer war Demokrit ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q41980",
+   "fame": 154
+  },
+  {
+   "topic": "profession",
+   "sentence": "Audrey Hepburn war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Audrey Hepburn von Beruf ?",
+    "Welchen Beruf hatte Audrey Hepburn ?",
+    "Wer war Audrey Hepburn ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q42786",
+   "fame": 154
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gustav Mahler war von Beruf *Komponist .",
+   "questions": [
+    "Was war Gustav Mahler von Beruf ?",
+    "Welchen Beruf hatte Gustav Mahler ?",
+    "Wer war Gustav Mahler ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7304",
+   "fame": 154
+  },
+  {
+   "topic": "profession",
+   "sentence": "Judy Garland war von Beruf *Sängerin .",
+   "questions": [
+    "Was war Judy Garland von Beruf ?",
+    "Welchen Beruf hatte Judy Garland ?",
+    "Wer war Judy Garland ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q11637",
+   "fame": 153
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ban Ki-moon ist von Beruf *Politiker .",
+   "questions": [
+    "Was ist Ban Ki-moon von Beruf ?",
+    "Welchen Beruf hat Ban Ki-moon ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q1253",
+   "fame": 153
+  },
+  {
+   "topic": "profession",
+   "sentence": "Brigitte Bardot war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Brigitte Bardot von Beruf ?",
+    "Welchen Beruf hatte Brigitte Bardot ?",
+    "Wer war Brigitte Bardot ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q36268",
+   "fame": 153
+  },
+  {
+   "topic": "profession",
+   "sentence": "Iwan Sergejewitsch Turgenew war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Iwan Sergejewitsch Turgenew von Beruf ?",
+    "Welchen Beruf hatte Iwan Sergejewitsch Turgenew ?",
+    "Wer war Iwan Sergejewitsch Turgenew ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q42831",
+   "fame": 153
+  },
+  {
+   "topic": "profession",
+   "sentence": "Antonín Dvořák war von Beruf *Komponist .",
+   "questions": [
+    "Was war Antonín Dvořák von Beruf ?",
+    "Welchen Beruf hatte Antonín Dvořák ?",
+    "Wer war Antonín Dvořák ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7298",
+   "fame": 153
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sappho war von Beruf *Dichterin .",
+   "questions": [
+    "Was war Sappho von Beruf ?",
+    "Welchen Beruf hatte Sappho ?",
+    "Wer war Sappho ?"
+   ],
+   "answer": "Dichterin",
+   "wikidata": "Q17892",
+   "fame": 152
+  },
+  {
+   "topic": "profession",
+   "sentence": "Epikur war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Epikur von Beruf ?",
+    "Welchen Beruf hatte Epikur ?",
+    "Wer war Epikur ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q43216",
+   "fame": 152
+  },
+  {
+   "topic": "profession",
+   "sentence": "John Stuart Mill war von Beruf *Philosoph .",
+   "questions": [
+    "Was war John Stuart Mill von Beruf ?",
+    "Welchen Beruf hatte John Stuart Mill ?",
+    "Wer war John Stuart Mill ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q50020",
+   "fame": 152
+  },
+  {
+   "topic": "profession",
+   "sentence": "Walt Whitman war von Beruf *Dichter .",
+   "questions": [
+    "Was war Walt Whitman von Beruf ?",
+    "Welchen Beruf hatte Walt Whitman ?",
+    "Wer war Walt Whitman ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q81438",
+   "fame": 152
+  },
+  {
+   "topic": "profession",
+   "sentence": "Umberto Eco war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Umberto Eco von Beruf ?",
+    "Welchen Beruf hatte Umberto Eco ?",
+    "Wer war Umberto Eco ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q12807",
+   "fame": 151
+  },
+  {
+   "topic": "profession",
+   "sentence": "Giovanni Boccaccio war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Giovanni Boccaccio von Beruf ?",
+    "Welchen Beruf hatte Giovanni Boccaccio ?",
+    "Wer war Giovanni Boccaccio ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q1402",
+   "fame": 151
+  },
+  {
+   "topic": "profession",
+   "sentence": "Giordano Bruno war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Giordano Bruno von Beruf ?",
+    "Welchen Beruf hatte Giordano Bruno ?",
+    "Wer war Giordano Bruno ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q36330",
+   "fame": 151
+  },
+  {
+   "topic": "profession",
+   "sentence": "John Steinbeck war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war John Steinbeck von Beruf ?",
+    "Welchen Beruf hatte John Steinbeck ?",
+    "Wer war John Steinbeck ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q39212",
+   "fame": 151
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hebe Camargo war von Beruf *Sängerin .",
+   "questions": [
+    "Was war Hebe Camargo von Beruf ?",
+    "Welchen Beruf hatte Hebe Camargo ?",
+    "Wer war Hebe Camargo ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q6105",
+   "fame": 151
+  },
+  {
+   "topic": "profession",
+   "sentence": "Leonardo DiCaprio ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Leonardo DiCaprio von Beruf ?",
+    "Welchen Beruf hat Leonardo DiCaprio ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q38111",
+   "fame": 150
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jim Morrison war von Beruf *Sänger .",
+   "questions": [
+    "Was war Jim Morrison von Beruf ?",
+    "Welchen Beruf hatte Jim Morrison ?",
+    "Wer war Jim Morrison ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q44301",
+   "fame": 150
+  },
+  {
+   "topic": "profession",
+   "sentence": "Denis Diderot war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Denis Diderot von Beruf ?",
+    "Welchen Beruf hatte Denis Diderot ?",
+    "Wer war Denis Diderot ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q448",
+   "fame": 150
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sergei Michailowitsch Eisenstein war von Beruf *Regisseur .",
+   "questions": [
+    "Was war Sergei Michailowitsch Eisenstein von Beruf ?",
+    "Welchen Beruf hatte Sergei Michailowitsch Eisenstein ?",
+    "Wer war Sergei Michailowitsch Eisenstein ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q8003",
+   "fame": 150
+  },
+  {
+   "topic": "profession",
+   "sentence": "Britney Spears ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Britney Spears von Beruf ?",
+    "Welchen Beruf hat Britney Spears ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q11975",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Agnez Mo ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Agnez Mo von Beruf ?",
+    "Welchen Beruf hat Agnez Mo ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q1362169",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bhimrao Ramji Ambedkar war von Beruf *Politiker .",
+   "questions": [
+    "Was war Bhimrao Ramji Ambedkar von Beruf ?",
+    "Welchen Beruf hatte Bhimrao Ramji Ambedkar ?",
+    "Wer war Bhimrao Ramji Ambedkar ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q231690",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Paul McCartney ist von Beruf *Sänger .",
+   "questions": [
+    "Was ist Paul McCartney von Beruf ?",
+    "Welchen Beruf hat Paul McCartney ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q2599",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Brad Pitt ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Brad Pitt von Beruf ?",
+    "Welchen Beruf hat Brad Pitt ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q35332",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "William Howard Taft war von Beruf *Politiker .",
+   "questions": [
+    "Was war William Howard Taft von Beruf ?",
+    "Welchen Beruf hatte William Howard Taft ?",
+    "Wer war William Howard Taft ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q35648",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johnny Depp ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Johnny Depp von Beruf ?",
+    "Welchen Beruf hat Johnny Depp ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q37175",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "William Faulkner war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war William Faulkner von Beruf ?",
+    "Welchen Beruf hatte William Faulkner ?",
+    "Wer war William Faulkner ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q38392",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Giacomo Puccini war von Beruf *Komponist .",
+   "questions": [
+    "Was war Giacomo Puccini von Beruf ?",
+    "Welchen Beruf hatte Giacomo Puccini ?",
+    "Wer war Giacomo Puccini ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7311",
+   "fame": 149
+  },
+  {
+   "topic": "profession",
+   "sentence": "Henry David Thoreau war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Henry David Thoreau von Beruf ?",
+    "Welchen Beruf hatte Henry David Thoreau ?",
+    "Wer war Henry David Thoreau ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q131149",
+   "fame": 148
+  },
+  {
+   "topic": "profession",
+   "sentence": "Zinédine Zidane ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist Zinédine Zidane von Beruf ?",
+    "Welchen Beruf hat Zinédine Zidane ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q1835",
+   "fame": 148
+  },
+  {
+   "topic": "profession",
+   "sentence": "Maya Angelou war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Maya Angelou von Beruf ?",
+    "Welchen Beruf hatte Maya Angelou ?",
+    "Wer war Maya Angelou ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q19526",
+   "fame": 148
+  },
+  {
+   "topic": "profession",
+   "sentence": "Elizabeth Taylor war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Elizabeth Taylor von Beruf ?",
+    "Welchen Beruf hatte Elizabeth Taylor ?",
+    "Wer war Elizabeth Taylor ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q34851",
+   "fame": 148
+  },
+  {
+   "topic": "profession",
+   "sentence": "Grover Cleveland war von Beruf *Politiker .",
+   "questions": [
+    "Was war Grover Cleveland von Beruf ?",
+    "Welchen Beruf hatte Grover Cleveland ?",
+    "Wer war Grover Cleveland ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q35171",
+   "fame": 148
+  },
+  {
+   "topic": "profession",
+   "sentence": "Stephen King ist von Beruf *Schriftsteller .",
+   "questions": [
+    "Was ist Stephen King von Beruf ?",
+    "Welchen Beruf hat Stephen King ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q39829",
+   "fame": 148
+  },
+  {
+   "topic": "profession",
+   "sentence": "Martin Van Buren war von Beruf *Politiker .",
+   "questions": [
+    "Was war Martin Van Buren von Beruf ?",
+    "Welchen Beruf hatte Martin Van Buren ?",
+    "Wer war Martin Van Buren ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q11820",
+   "fame": 147
+  },
+  {
+   "topic": "profession",
+   "sentence": "Édith Piaf war von Beruf *Sängerin .",
+   "questions": [
+    "Was war Édith Piaf von Beruf ?",
+    "Welchen Beruf hatte Édith Piaf ?",
+    "Wer war Édith Piaf ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q1631",
+   "fame": 147
+  },
+  {
+   "topic": "profession",
+   "sentence": "Heraklit war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Heraklit von Beruf ?",
+    "Welchen Beruf hatte Heraklit ?",
+    "Wer war Heraklit ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q41155",
+   "fame": 147
+  },
+  {
+   "topic": "profession",
+   "sentence": "Emily Dickinson war von Beruf *Dichterin .",
+   "questions": [
+    "Was war Emily Dickinson von Beruf ?",
+    "Welchen Beruf hatte Emily Dickinson ?",
+    "Wer war Emily Dickinson ?"
+   ],
+   "answer": "Dichterin",
+   "wikidata": "Q4441",
+   "fame": 147
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jack London war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Jack London von Beruf ?",
+    "Welchen Beruf hatte Jack London ?",
+    "Wer war Jack London ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q45765",
+   "fame": 147
+  },
+  {
+   "topic": "profession",
+   "sentence": "Daniel Defoe war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Daniel Defoe von Beruf ?",
+    "Welchen Beruf hatte Daniel Defoe ?",
+    "Wer war Daniel Defoe ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q40946",
+   "fame": 146
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sean Connery war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Sean Connery von Beruf ?",
+    "Welchen Beruf hatte Sean Connery ?",
+    "Wer war Sean Connery ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q4573",
+   "fame": 146
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jean de La Fontaine war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Jean de La Fontaine von Beruf ?",
+    "Welchen Beruf hatte Jean de La Fontaine ?",
+    "Wer war Jean de La Fontaine ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q49496",
+   "fame": 146
+  },
+  {
+   "topic": "profession",
+   "sentence": "John Keats war von Beruf *Dichter .",
+   "questions": [
+    "Was war John Keats von Beruf ?",
+    "Welchen Beruf hatte John Keats ?",
+    "Wer war John Keats ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q82083",
+   "fame": 146
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sima Qian war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Sima Qian von Beruf ?",
+    "Welchen Beruf hatte Sima Qian ?",
+    "Wer war Sima Qian ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q9372",
+   "fame": 146
+  },
+  {
+   "topic": "profession",
+   "sentence": "Václav Havel war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Václav Havel von Beruf ?",
+    "Welchen Beruf hatte Václav Havel ?",
+    "Wer war Václav Havel ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q36233",
+   "fame": 145
+  },
+  {
+   "topic": "profession",
+   "sentence": "André Gide war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war André Gide von Beruf ?",
+    "Welchen Beruf hatte André Gide ?",
+    "Wer war André Gide ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q47484",
+   "fame": 145
+  },
+  {
+   "topic": "profession",
+   "sentence": "Henry Kissinger war von Beruf *Politiker .",
+   "questions": [
+    "Was war Henry Kissinger von Beruf ?",
+    "Welchen Beruf hatte Henry Kissinger ?",
+    "Wer war Henry Kissinger ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q66107",
+   "fame": 145
+  },
+  {
+   "topic": "profession",
+   "sentence": "Paul Cézanne war von Beruf *Maler .",
+   "questions": [
+    "Was war Paul Cézanne von Beruf ?",
+    "Welchen Beruf hatte Paul Cézanne ?",
+    "Wer war Paul Cézanne ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q35548",
+   "fame": 144
+  },
+  {
+   "topic": "profession",
+   "sentence": "Boris Leonidowitsch Pasternak war von Beruf *Dichter .",
+   "questions": [
+    "Was war Boris Leonidowitsch Pasternak von Beruf ?",
+    "Welchen Beruf hatte Boris Leonidowitsch Pasternak ?",
+    "Wer war Boris Leonidowitsch Pasternak ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q41223",
+   "fame": 144
+  },
+  {
+   "topic": "profession",
+   "sentence": "Federico García Lorca war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Federico García Lorca von Beruf ?",
+    "Welchen Beruf hatte Federico García Lorca ?",
+    "Wer war Federico García Lorca ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q41408",
+   "fame": 144
+  },
+  {
+   "topic": "profession",
+   "sentence": "Clint Eastwood war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Clint Eastwood von Beruf ?",
+    "Welchen Beruf hatte Clint Eastwood ?",
+    "Wer war Clint Eastwood ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q43203",
+   "fame": 144
+  },
+  {
+   "topic": "profession",
+   "sentence": "Aldous Huxley war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Aldous Huxley von Beruf ?",
+    "Welchen Beruf hatte Aldous Huxley ?",
+    "Wer war Aldous Huxley ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q81447",
+   "fame": 144
+  },
+  {
+   "topic": "profession",
+   "sentence": "Percy Bysshe Shelley war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Percy Bysshe Shelley von Beruf ?",
+    "Welchen Beruf hatte Percy Bysshe Shelley ?",
+    "Wer war Percy Bysshe Shelley ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q93343",
+   "fame": 144
+  },
+  {
+   "topic": "profession",
+   "sentence": "Robert De Niro ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Robert De Niro von Beruf ?",
+    "Welchen Beruf hat Robert De Niro ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q36949",
+   "fame": 141
+  },
+  {
+   "topic": "profession",
+   "sentence": "Frank Sinatra war von Beruf *Sänger .",
+   "questions": [
+    "Was war Frank Sinatra von Beruf ?",
+    "Welchen Beruf hatte Frank Sinatra ?",
+    "Wer war Frank Sinatra ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q40912",
+   "fame": 141
+  },
+  {
+   "topic": "profession",
+   "sentence": "Michel de Montaigne war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Michel de Montaigne von Beruf ?",
+    "Welchen Beruf hatte Michel de Montaigne ?",
+    "Wer war Michel de Montaigne ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q41568",
+   "fame": 141
+  },
+  {
+   "topic": "profession",
+   "sentence": "William Wordsworth war von Beruf *Dichter .",
+   "questions": [
+    "Was war William Wordsworth von Beruf ?",
+    "Welchen Beruf hatte William Wordsworth ?",
+    "Wer war William Wordsworth ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q45546",
+   "fame": 141
+  },
+  {
+   "topic": "profession",
+   "sentence": "Romain Rolland war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Romain Rolland von Beruf ?",
+    "Welchen Beruf hatte Romain Rolland ?",
+    "Wer war Romain Rolland ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q47162",
+   "fame": 141
+  },
+  {
+   "topic": "profession",
+   "sentence": "David Beckham ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist David Beckham von Beruf ?",
+    "Welchen Beruf hat David Beckham ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q10520",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alain Delon war von Beruf *Schauspieler .",
+   "questions": [
+    "Was war Alain Delon von Beruf ?",
+    "Welchen Beruf hatte Alain Delon ?",
+    "Wer war Alain Delon ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q106529",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "George Eliot war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war George Eliot von Beruf ?",
+    "Welchen Beruf hatte George Eliot ?",
+    "Wer war George Eliot ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q131333",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "Orhan Pamuk ist von Beruf *Schriftsteller .",
+   "questions": [
+    "Was ist Orhan Pamuk von Beruf ?",
+    "Welchen Beruf hat Orhan Pamuk ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q241248",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "Samuel Beckett war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Samuel Beckett von Beruf ?",
+    "Welchen Beruf hatte Samuel Beckett ?",
+    "Wer war Samuel Beckett ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q37327",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jennifer Lopez ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Jennifer Lopez von Beruf ?",
+    "Welchen Beruf hat Jennifer Lopez ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q40715",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "Henryk Sienkiewicz war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Henryk Sienkiewicz von Beruf ?",
+    "Welchen Beruf hatte Henryk Sienkiewicz ?",
+    "Wer war Henryk Sienkiewicz ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q41502",
+   "fame": 140
+  },
+  {
+   "topic": "profession",
+   "sentence": "Taras Schewtschenko war von Beruf *Dichter .",
+   "questions": [
+    "Was war Taras Schewtschenko von Beruf ?",
+    "Welchen Beruf hatte Taras Schewtschenko ?",
+    "Wer war Taras Schewtschenko ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q134958",
+   "fame": 139
+  },
+  {
+   "topic": "profession",
+   "sentence": "Claudius Ptolemäus war von Beruf *Astronom .",
+   "questions": [
+    "Was war Claudius Ptolemäus von Beruf ?",
+    "Welchen Beruf hatte Claudius Ptolemäus ?",
+    "Wer war Claudius Ptolemäus ?"
+   ],
+   "answer": "Astronom",
+   "wikidata": "Q34943",
+   "fame": 139
+  },
+  {
+   "topic": "profession",
+   "sentence": "Natalie Portman ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Natalie Portman von Beruf ?",
+    "Welchen Beruf hat Natalie Portman ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q37876",
+   "fame": 139
+  },
+  {
+   "topic": "profession",
+   "sentence": "Henri Bergson war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Henri Bergson von Beruf ?",
+    "Welchen Beruf hatte Henri Bergson ?",
+    "Wer war Henri Bergson ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q42156",
+   "fame": 139
+  },
+  {
+   "topic": "profession",
+   "sentence": "Katy Perry ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Katy Perry von Beruf ?",
+    "Welchen Beruf hat Katy Perry ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q42493",
+   "fame": 139
+  },
+  {
+   "topic": "profession",
+   "sentence": "Adele ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Adele von Beruf ?",
+    "Welchen Beruf hat Adele ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q23215",
+   "fame": 138
+  },
+  {
+   "topic": "profession",
+   "sentence": "Paul Gauguin war von Beruf *Maler .",
+   "questions": [
+    "Was war Paul Gauguin von Beruf ?",
+    "Welchen Beruf hatte Paul Gauguin ?",
+    "Wer war Paul Gauguin ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q37693",
+   "fame": 138
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ada Lovelace war von Beruf *Mathematikerin .",
+   "questions": [
+    "Was war Ada Lovelace von Beruf ?",
+    "Welchen Beruf hatte Ada Lovelace ?",
+    "Wer war Ada Lovelace ?"
+   ],
+   "answer": "Mathematikerin",
+   "wikidata": "Q7259",
+   "fame": 138
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Prescott Joule war von Beruf *Physiker .",
+   "questions": [
+    "Was war James Prescott Joule von Beruf ?",
+    "Welchen Beruf hatte James Prescott Joule ?",
+    "Wer war James Prescott Joule ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q8962",
+   "fame": 138
+  },
+  {
+   "topic": "profession",
+   "sentence": "Thomas Paine war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Thomas Paine von Beruf ?",
+    "Welchen Beruf hatte Thomas Paine ?",
+    "Wer war Thomas Paine ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q126462",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Tom Hanks ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Tom Hanks von Beruf ?",
+    "Welchen Beruf hat Tom Hanks ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q2263",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Whitney Houston war von Beruf *Sängerin .",
+   "questions": [
+    "Was war Whitney Houston von Beruf ?",
+    "Welchen Beruf hatte Whitney Houston ?",
+    "Wer war Whitney Houston ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q34389",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Will Smith ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Will Smith von Beruf ?",
+    "Welchen Beruf hat Will Smith ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q40096",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Günter Grass war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Günter Grass von Beruf ?",
+    "Welchen Beruf hatte Günter Grass ?",
+    "Wer war Günter Grass ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q6538",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Meryl Streep ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Meryl Streep von Beruf ?",
+    "Welchen Beruf hat Meryl Streep ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q873",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Galenos war von Beruf *Arzt .",
+   "questions": [
+    "Was war Galenos von Beruf ?",
+    "Welchen Beruf hatte Galenos ?",
+    "Wer war Galenos ?"
+   ],
+   "answer": "Arzt",
+   "wikidata": "Q8778",
+   "fame": 137
+  },
+  {
+   "topic": "profession",
+   "sentence": "Richard Dawkins ist von Beruf *Biologe .",
+   "questions": [
+    "Was ist Richard Dawkins von Beruf ?",
+    "Welchen Beruf hat Richard Dawkins ?"
+   ],
+   "answer": "Biologe",
+   "wikidata": "Q44461",
+   "fame": 136
+  },
+  {
+   "topic": "profession",
+   "sentence": "David Bowie war von Beruf *Sänger .",
+   "questions": [
+    "Was war David Bowie von Beruf ?",
+    "Welchen Beruf hatte David Bowie ?",
+    "Wer war David Bowie ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q5383",
+   "fame": 136
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jimi Hendrix war von Beruf *Sänger .",
+   "questions": [
+    "Was war Jimi Hendrix von Beruf ?",
+    "Welchen Beruf hatte Jimi Hendrix ?",
+    "Wer war Jimi Hendrix ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q5928",
+   "fame": 136
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hector Berlioz war von Beruf *Komponist .",
+   "questions": [
+    "Was war Hector Berlioz von Beruf ?",
+    "Welchen Beruf hatte Hector Berlioz ?",
+    "Wer war Hector Berlioz ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q1151",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bradley Cooper ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Bradley Cooper von Beruf ?",
+    "Welchen Beruf hat Bradley Cooper ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q205707",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "Kylian Mbappé ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist Kylian Mbappé von Beruf ?",
+    "Welchen Beruf hat Kylian Mbappé ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q21621995",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jean-Auguste-Dominique Ingres war von Beruf *Maler .",
+   "questions": [
+    "Was war Jean-Auguste-Dominique Ingres von Beruf ?",
+    "Welchen Beruf hatte Jean-Auguste-Dominique Ingres ?",
+    "Wer war Jean-Auguste-Dominique Ingres ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q23380",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nicole Kidman ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Nicole Kidman von Beruf ?",
+    "Welchen Beruf hat Nicole Kidman ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q37459",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "George Lucas ist von Beruf *Regisseur .",
+   "questions": [
+    "Was ist George Lucas von Beruf ?",
+    "Welchen Beruf hat George Lucas ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q38222",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "Al Pacino ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Al Pacino von Beruf ?",
+    "Welchen Beruf hat Al Pacino ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q41163",
+   "fame": 135
+  },
+  {
+   "topic": "profession",
+   "sentence": "Auguste Comte war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Auguste Comte von Beruf ?",
+    "Welchen Beruf hatte Auguste Comte ?",
+    "Wer war Auguste Comte ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q12718",
+   "fame": 134
+  },
+  {
+   "topic": "profession",
+   "sentence": "Paulo Coelho ist von Beruf *Schriftsteller .",
+   "questions": [
+    "Was ist Paulo Coelho von Beruf ?",
+    "Welchen Beruf hat Paulo Coelho ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q12881",
+   "fame": 134
+  },
+  {
+   "topic": "profession",
+   "sentence": "Demi Lovato ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Demi Lovato von Beruf ?",
+    "Welchen Beruf hat Demi Lovato ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q41173",
+   "fame": 134
+  },
+  {
+   "topic": "profession",
+   "sentence": "Katharine Hepburn war von Beruf *Schauspielerin .",
+   "questions": [
+    "Was war Katharine Hepburn von Beruf ?",
+    "Welchen Beruf hatte Katharine Hepburn ?",
+    "Wer war Katharine Hepburn ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q56016",
+   "fame": 134
+  },
+  {
+   "topic": "profession",
+   "sentence": "Cate Blanchett ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Cate Blanchett von Beruf ?",
+    "Welchen Beruf hat Cate Blanchett ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q80966",
+   "fame": 134
+  },
+  {
+   "topic": "profession",
+   "sentence": "Julia Roberts ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Julia Roberts von Beruf ?",
+    "Welchen Beruf hat Julia Roberts ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q40523",
+   "fame": 133
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sophia Loren ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Sophia Loren von Beruf ?",
+    "Welchen Beruf hat Sophia Loren ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q43252",
+   "fame": 133
+  },
+  {
+   "topic": "profession",
+   "sentence": "Joseph Fourier war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Joseph Fourier von Beruf ?",
+    "Welchen Beruf hatte Joseph Fourier ?",
+    "Wer war Joseph Fourier ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q8772",
+   "fame": 133
+  },
+  {
+   "topic": "profession",
+   "sentence": "Mary Wollstonecraft war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Mary Wollstonecraft von Beruf ?",
+    "Welchen Beruf hatte Mary Wollstonecraft ?",
+    "Wer war Mary Wollstonecraft ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q101638",
+   "fame": 132
+  },
+  {
+   "topic": "profession",
+   "sentence": "Gwyneth Paltrow ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Gwyneth Paltrow von Beruf ?",
+    "Welchen Beruf hat Gwyneth Paltrow ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q34460",
+   "fame": 132
+  },
+  {
+   "topic": "profession",
+   "sentence": "Averroës war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Averroës von Beruf ?",
+    "Welchen Beruf hatte Averroës ?",
+    "Wer war Averroës ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q39837",
+   "fame": 132
+  },
+  {
+   "topic": "profession",
+   "sentence": "Claude Debussy war von Beruf *Komponist .",
+   "questions": [
+    "Was war Claude Debussy von Beruf ?",
+    "Welchen Beruf hatte Claude Debussy ?",
+    "Wer war Claude Debussy ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q4700",
+   "fame": 132
+  },
+  {
+   "topic": "profession",
+   "sentence": "Maurice Maeterlinck war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Maurice Maeterlinck von Beruf ?",
+    "Welchen Beruf hatte Maurice Maeterlinck ?",
+    "Wer war Maurice Maeterlinck ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q49747",
+   "fame": 132
+  },
+  {
+   "topic": "profession",
+   "sentence": "Leonard Cohen war von Beruf *Sänger .",
+   "questions": [
+    "Was war Leonard Cohen von Beruf ?",
+    "Welchen Beruf hatte Leonard Cohen ?",
+    "Wer war Leonard Cohen ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q1276",
+   "fame": 131
+  },
+  {
+   "topic": "profession",
+   "sentence": "Amy Winehouse war von Beruf *Sängerin .",
+   "questions": [
+    "Was war Amy Winehouse von Beruf ?",
+    "Welchen Beruf hatte Amy Winehouse ?",
+    "Wer war Amy Winehouse ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q15897",
+   "fame": 131
+  },
+  {
+   "topic": "profession",
+   "sentence": "Charlotte Rampling ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Charlotte Rampling von Beruf ?",
+    "Welchen Beruf hat Charlotte Rampling ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q234679",
+   "fame": 131
+  },
+  {
+   "topic": "profession",
+   "sentence": "Auguste Rodin war von Beruf *Bildhauer .",
+   "questions": [
+    "Was war Auguste Rodin von Beruf ?",
+    "Welchen Beruf hatte Auguste Rodin ?",
+    "Wer war Auguste Rodin ?"
+   ],
+   "answer": "Bildhauer",
+   "wikidata": "Q30755",
+   "fame": 131
+  },
+  {
+   "topic": "profession",
+   "sentence": "Mario Vargas Llosa war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Mario Vargas Llosa von Beruf ?",
+    "Welchen Beruf hatte Mario Vargas Llosa ?",
+    "Wer war Mario Vargas Llosa ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q39803",
+   "fame": 131
+  },
+  {
+   "topic": "profession",
+   "sentence": "Robert Schumann war von Beruf *Komponist .",
+   "questions": [
+    "Was war Robert Schumann von Beruf ?",
+    "Welchen Beruf hatte Robert Schumann ?",
+    "Wer war Robert Schumann ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q7351",
+   "fame": 131
+  },
+  {
+   "topic": "profession",
+   "sentence": "Robert Oppenheimer war von Beruf *Physiker .",
+   "questions": [
+    "Was war Robert Oppenheimer von Beruf ?",
+    "Welchen Beruf hatte Robert Oppenheimer ?",
+    "Wer war Robert Oppenheimer ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q132537",
+   "fame": 130
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jack Nicholson ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Jack Nicholson von Beruf ?",
+    "Welchen Beruf hat Jack Nicholson ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q39792",
+   "fame": 130
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sandra Bullock ist von Beruf *Schauspielerin .",
+   "questions": [
+    "Was ist Sandra Bullock von Beruf ?",
+    "Welchen Beruf hat Sandra Bullock ?"
+   ],
+   "answer": "Schauspielerin",
+   "wikidata": "Q40791",
+   "fame": 130
+  },
+  {
+   "topic": "profession",
+   "sentence": "Salman Rushdie ist von Beruf *Schriftsteller .",
+   "questions": [
+    "Was ist Salman Rushdie von Beruf ?",
+    "Welchen Beruf hat Salman Rushdie ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q44306",
+   "fame": 130
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johan Cruyff war von Beruf *Fußballspieler .",
+   "questions": [
+    "Was war Johan Cruyff von Beruf ?",
+    "Welchen Beruf hatte Johan Cruyff ?",
+    "Wer war Johan Cruyff ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q17163",
+   "fame": 129
+  },
+  {
+   "topic": "profession",
+   "sentence": "Brahmagupta war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Brahmagupta von Beruf ?",
+    "Welchen Beruf hatte Brahmagupta ?",
+    "Wer war Brahmagupta ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q202943",
+   "fame": 129
+  },
+  {
+   "topic": "profession",
+   "sentence": "Antoine Lavoisier war von Beruf *Chemiker .",
+   "questions": [
+    "Was war Antoine Lavoisier von Beruf ?",
+    "Welchen Beruf hatte Antoine Lavoisier ?",
+    "Wer war Antoine Lavoisier ?"
+   ],
+   "answer": "Chemiker",
+   "wikidata": "Q39607",
+   "fame": 129
+  },
+  {
+   "topic": "profession",
+   "sentence": "Michail Jurjewitsch Lermontow war von Beruf *Dichter .",
+   "questions": [
+    "Was war Michail Jurjewitsch Lermontow von Beruf ?",
+    "Welchen Beruf hatte Michail Jurjewitsch Lermontow ?",
+    "Wer war Michail Jurjewitsch Lermontow ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q46599",
+   "fame": 129
+  },
+  {
+   "topic": "profession",
+   "sentence": "Xenophon war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Xenophon von Beruf ?",
+    "Welchen Beruf hatte Xenophon ?",
+    "Wer war Xenophon ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q129772",
+   "fame": 128
+  },
+  {
+   "topic": "profession",
+   "sentence": "Waleri Jakowlewitsch Leontjew ist von Beruf *Sänger .",
+   "questions": [
+    "Was ist Waleri Jakowlewitsch Leontjew von Beruf ?",
+    "Welchen Beruf hat Waleri Jakowlewitsch Leontjew ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q32927",
+   "fame": 128
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pierre-Simon Laplace war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Pierre-Simon Laplace von Beruf ?",
+    "Welchen Beruf hatte Pierre-Simon Laplace ?",
+    "Wer war Pierre-Simon Laplace ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q44481",
+   "fame": 128
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hannah Arendt war von Beruf *Philosophin .",
+   "questions": [
+    "Was war Hannah Arendt von Beruf ?",
+    "Welchen Beruf hatte Hannah Arendt ?",
+    "Wer war Hannah Arendt ?"
+   ],
+   "answer": "Philosophin",
+   "wikidata": "Q60025",
+   "fame": 128
+  },
+  {
+   "topic": "profession",
+   "sentence": "Antonio Gramsci war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Antonio Gramsci von Beruf ?",
+    "Welchen Beruf hatte Antonio Gramsci ?",
+    "Wer war Antonio Gramsci ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q83003",
+   "fame": 128
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ayn Rand war von Beruf *Schriftstellerin .",
+   "questions": [
+    "Was war Ayn Rand von Beruf ?",
+    "Welchen Beruf hatte Ayn Rand ?",
+    "Wer war Ayn Rand ?"
+   ],
+   "answer": "Schriftstellerin",
+   "wikidata": "Q132524",
+   "fame": 127
+  },
+  {
+   "topic": "profession",
+   "sentence": "Franz Liszt war von Beruf *Komponist .",
+   "questions": [
+    "Was war Franz Liszt von Beruf ?",
+    "Welchen Beruf hatte Franz Liszt ?",
+    "Wer war Franz Liszt ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q41309",
+   "fame": 127
+  },
+  {
+   "topic": "profession",
+   "sentence": "William James war von Beruf *Philosoph .",
+   "questions": [
+    "Was war William James von Beruf ?",
+    "Welchen Beruf hatte William James ?",
+    "Wer war William James ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q125249",
+   "fame": 126
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nagarjuna war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Nagarjuna von Beruf ?",
+    "Welchen Beruf hatte Nagarjuna ?",
+    "Wer war Nagarjuna ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q171195",
+   "fame": 126
+  },
+  {
+   "topic": "profession",
+   "sentence": "Leonardo Fibonacci war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Leonardo Fibonacci von Beruf ?",
+    "Welchen Beruf hatte Leonardo Fibonacci ?",
+    "Wer war Leonardo Fibonacci ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q8763",
+   "fame": 126
+  },
+  {
+   "topic": "profession",
+   "sentence": "Kylie Minogue ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Kylie Minogue von Beruf ?",
+    "Welchen Beruf hat Kylie Minogue ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q11998",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "Dag Hammarskjöld war von Beruf *Politiker .",
+   "questions": [
+    "Was war Dag Hammarskjöld von Beruf ?",
+    "Welchen Beruf hatte Dag Hammarskjöld ?",
+    "Wer war Dag Hammarskjöld ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q1267",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "Russell Crowe ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Russell Crowe von Beruf ?",
+    "Welchen Beruf hat Russell Crowe ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q129817",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "Wladimir Wladimirowitsch Majakowski war von Beruf *Dichter .",
+   "questions": [
+    "Was war Wladimir Wladimirowitsch Majakowski von Beruf ?",
+    "Welchen Beruf hatte Wladimir Wladimirowitsch Majakowski ?",
+    "Wer war Wladimir Wladimirowitsch Majakowski ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q132964",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "George Harrison war von Beruf *Sänger .",
+   "questions": [
+    "Was war George Harrison von Beruf ?",
+    "Welchen Beruf hatte George Harrison ?",
+    "Wer war George Harrison ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q2643",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "Lukrez war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Lukrez von Beruf ?",
+    "Welchen Beruf hatte Lukrez ?",
+    "Wer war Lukrez ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q47154",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "Paul Dirac war von Beruf *Physiker .",
+   "questions": [
+    "Was war Paul Dirac von Beruf ?",
+    "Welchen Beruf hatte Paul Dirac ?",
+    "Wer war Paul Dirac ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q47480",
+   "fame": 125
+  },
+  {
+   "topic": "profession",
+   "sentence": "Edmund Burke war von Beruf *Politiker .",
+   "questions": [
+    "Was war Edmund Burke von Beruf ?",
+    "Welchen Beruf hatte Edmund Burke ?",
+    "Wer war Edmund Burke ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q165792",
+   "fame": 124
+  },
+  {
+   "topic": "profession",
+   "sentence": "Eugène Delacroix war von Beruf *Maler .",
+   "questions": [
+    "Was war Eugène Delacroix von Beruf ?",
+    "Welchen Beruf hatte Eugène Delacroix ?",
+    "Wer war Eugène Delacroix ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q33477",
+   "fame": 124
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sully Prudhomme war von Beruf *Dichter .",
+   "questions": [
+    "Was war Sully Prudhomme von Beruf ?",
+    "Welchen Beruf hatte Sully Prudhomme ?",
+    "Wer war Sully Prudhomme ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q42247",
+   "fame": 124
+  },
+  {
+   "topic": "profession",
+   "sentence": "Felix Mendelssohn Bartholdy war von Beruf *Komponist .",
+   "questions": [
+    "Was war Felix Mendelssohn Bartholdy von Beruf ?",
+    "Welchen Beruf hatte Felix Mendelssohn Bartholdy ?",
+    "Wer war Felix Mendelssohn Bartholdy ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q46096",
+   "fame": 124
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jean Cocteau war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Jean Cocteau von Beruf ?",
+    "Welchen Beruf hatte Jean Cocteau ?",
+    "Wer war Jean Cocteau ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q83158",
+   "fame": 124
+  },
+  {
+   "topic": "profession",
+   "sentence": "Lee Kuan Yew war von Beruf *Politiker .",
+   "questions": [
+    "Was war Lee Kuan Yew von Beruf ?",
+    "Welchen Beruf hatte Lee Kuan Yew ?",
+    "Wer war Lee Kuan Yew ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q131248",
+   "fame": 123
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexander Pope war von Beruf *Dichter .",
+   "questions": [
+    "Was war Alexander Pope von Beruf ?",
+    "Welchen Beruf hatte Alexander Pope ?",
+    "Wer war Alexander Pope ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q164047",
+   "fame": 123
+  },
+  {
+   "topic": "profession",
+   "sentence": "Bing Crosby war von Beruf *Sänger .",
+   "questions": [
+    "Was war Bing Crosby von Beruf ?",
+    "Welchen Beruf hatte Bing Crosby ?",
+    "Wer war Bing Crosby ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q72984",
+   "fame": 123
+  },
+  {
+   "topic": "profession",
+   "sentence": "Samuel Taylor Coleridge war von Beruf *Dichter .",
+   "questions": [
+    "Was war Samuel Taylor Coleridge von Beruf ?",
+    "Welchen Beruf hatte Samuel Taylor Coleridge ?",
+    "Wer war Samuel Taylor Coleridge ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q82409",
+   "fame": 123
+  },
+  {
+   "topic": "profession",
+   "sentence": "John von Neumann war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war John von Neumann von Beruf ?",
+    "Welchen Beruf hatte John von Neumann ?",
+    "Wer war John von Neumann ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q17455",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Francis Drake war von Beruf *Entdecker .",
+   "questions": [
+    "Was war Francis Drake von Beruf ?",
+    "Welchen Beruf hatte Francis Drake ?",
+    "Wer war Francis Drake ?"
+   ],
+   "answer": "Entdecker",
+   "wikidata": "Q36517",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Nostradamus war von Beruf *Arzt .",
+   "questions": [
+    "Was war Nostradamus von Beruf ?",
+    "Welchen Beruf hatte Nostradamus ?",
+    "Wer war Nostradamus ?"
+   ],
+   "answer": "Arzt",
+   "wikidata": "Q39978",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Edvard Munch war von Beruf *Maler .",
+   "questions": [
+    "Was war Edvard Munch von Beruf ?",
+    "Welchen Beruf hatte Edvard Munch ?",
+    "Wer war Edvard Munch ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q41406",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Octavio Paz war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Octavio Paz von Beruf ?",
+    "Welchen Beruf hatte Octavio Paz ?",
+    "Wer war Octavio Paz ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q46739",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Albert Schweitzer war von Beruf *Arzt .",
+   "questions": [
+    "Was war Albert Schweitzer von Beruf ?",
+    "Welchen Beruf hatte Albert Schweitzer ?",
+    "Wer war Albert Schweitzer ?"
+   ],
+   "answer": "Arzt",
+   "wikidata": "Q49325",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Diogenes von Sinope war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Diogenes von Sinope von Beruf ?",
+    "Welchen Beruf hatte Diogenes von Sinope ?",
+    "Wer war Diogenes von Sinope ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q59180",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Anthony Hopkins ist von Beruf *Schauspieler .",
+   "questions": [
+    "Was ist Anthony Hopkins von Beruf ?",
+    "Welchen Beruf hat Anthony Hopkins ?"
+   ],
+   "answer": "Schauspieler",
+   "wikidata": "Q65932",
+   "fame": 122
+  },
+  {
+   "topic": "profession",
+   "sentence": "Cher ist von Beruf *Sängerin .",
+   "questions": [
+    "Was ist Cher von Beruf ?",
+    "Welchen Beruf hat Cher ?"
+   ],
+   "answer": "Sängerin",
+   "wikidata": "Q12003",
+   "fame": 121
+  },
+  {
+   "topic": "profession",
+   "sentence": "Herbert Spencer war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Herbert Spencer von Beruf ?",
+    "Welchen Beruf hatte Herbert Spencer ?",
+    "Wer war Herbert Spencer ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q144535",
+   "fame": 121
+  },
+  {
+   "topic": "profession",
+   "sentence": "Christiaan Huygens war von Beruf *Astronom .",
+   "questions": [
+    "Was war Christiaan Huygens von Beruf ?",
+    "Welchen Beruf hatte Christiaan Huygens ?",
+    "Wer war Christiaan Huygens ?"
+   ],
+   "answer": "Astronom",
+   "wikidata": "Q39599",
+   "fame": 121
+  },
+  {
+   "topic": "profession",
+   "sentence": "Joseph John Thomson war von Beruf *Physiker .",
+   "questions": [
+    "Was war Joseph John Thomson von Beruf ?",
+    "Welchen Beruf hatte Joseph John Thomson ?",
+    "Wer war Joseph John Thomson ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q47285",
+   "fame": 121
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pjotr Alexejewitsch Kropotkin war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war Pjotr Alexejewitsch Kropotkin von Beruf ?",
+    "Welchen Beruf hatte Pjotr Alexejewitsch Kropotkin ?",
+    "Wer war Pjotr Alexejewitsch Kropotkin ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q5752",
+   "fame": 121
+  },
+  {
+   "topic": "profession",
+   "sentence": "Giovanni Pierluigi da Palestrina war von Beruf *Komponist .",
+   "questions": [
+    "Was war Giovanni Pierluigi da Palestrina von Beruf ?",
+    "Welchen Beruf hatte Giovanni Pierluigi da Palestrina ?",
+    "Wer war Giovanni Pierluigi da Palestrina ?"
+   ],
+   "answer": "Komponist",
+   "wikidata": "Q179277",
+   "fame": 120
+  },
+  {
+   "topic": "profession",
+   "sentence": "James Cameron ist von Beruf *Regisseur .",
+   "questions": [
+    "Was ist James Cameron von Beruf ?",
+    "Welchen Beruf hat James Cameron ?"
+   ],
+   "answer": "Regisseur",
+   "wikidata": "Q42574",
+   "fame": 120
+  },
+  {
+   "topic": "profession",
+   "sentence": "Edgar Degas war von Beruf *Maler .",
+   "questions": [
+    "Was war Edgar Degas von Beruf ?",
+    "Welchen Beruf hatte Edgar Degas ?",
+    "Wer war Edgar Degas ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q46373",
+   "fame": 120
+  },
+  {
+   "topic": "profession",
+   "sentence": "Zlatan Ibrahimović ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist Zlatan Ibrahimović von Beruf ?",
+    "Welchen Beruf hat Zlatan Ibrahimović ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q46896",
+   "fame": 120
+  },
+  {
+   "topic": "profession",
+   "sentence": "Max Born war von Beruf *Physiker .",
+   "questions": [
+    "Was war Max Born von Beruf ?",
+    "Welchen Beruf hatte Max Born ?",
+    "Wer war Max Born ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q58978",
+   "fame": 120
+  },
+  {
+   "topic": "profession",
+   "sentence": "André-Marie Ampère war von Beruf *Physiker .",
+   "questions": [
+    "Was war André-Marie Ampère von Beruf ?",
+    "Welchen Beruf hatte André-Marie Ampère ?",
+    "Wer war André-Marie Ampère ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q675",
+   "fame": 120
+  },
+  {
+   "topic": "profession",
+   "sentence": "Epiktet war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Epiktet von Beruf ?",
+    "Welchen Beruf hatte Epiktet ?",
+    "Wer war Epiktet ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q183144",
+   "fame": 119
+  },
+  {
+   "topic": "profession",
+   "sentence": "Elton John ist von Beruf *Sänger .",
+   "questions": [
+    "Was ist Elton John von Beruf ?",
+    "Welchen Beruf hat Elton John ?"
+   ],
+   "answer": "Sänger",
+   "wikidata": "Q2808",
+   "fame": 119
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jackson Pollock war von Beruf *Maler .",
+   "questions": [
+    "Was war Jackson Pollock von Beruf ?",
+    "Welchen Beruf hatte Jackson Pollock ?",
+    "Wer war Jackson Pollock ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q37571",
+   "fame": 119
+  },
+  {
+   "topic": "profession",
+   "sentence": "Édouard Manet war von Beruf *Maler .",
+   "questions": [
+    "Was war Édouard Manet von Beruf ?",
+    "Welchen Beruf hatte Édouard Manet ?",
+    "Wer war Édouard Manet ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q40599",
+   "fame": 119
+  },
+  {
+   "topic": "profession",
+   "sentence": "August Strindberg war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war August Strindberg von Beruf ?",
+    "Welchen Beruf hatte August Strindberg ?",
+    "Wer war August Strindberg ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q7724",
+   "fame": 119
+  },
+  {
+   "topic": "profession",
+   "sentence": "John Ruskin war von Beruf *Schriftsteller .",
+   "questions": [
+    "Was war John Ruskin von Beruf ?",
+    "Welchen Beruf hatte John Ruskin ?",
+    "Wer war John Ruskin ?"
+   ],
+   "answer": "Schriftsteller",
+   "wikidata": "Q179126",
+   "fame": 118
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alessandro Volta war von Beruf *Physiker .",
+   "questions": [
+    "Was war Alessandro Volta von Beruf ?",
+    "Welchen Beruf hatte Alessandro Volta ?",
+    "Wer war Alessandro Volta ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q680",
+   "fame": 118
+  },
+  {
+   "topic": "profession",
+   "sentence": "Rosalind Franklin war von Beruf *Biochemikerin .",
+   "questions": [
+    "Was war Rosalind Franklin von Beruf ?",
+    "Welchen Beruf hatte Rosalind Franklin ?",
+    "Wer war Rosalind Franklin ?"
+   ],
+   "answer": "Biochemikerin",
+   "wikidata": "Q7474",
+   "fame": 118
+  },
+  {
+   "topic": "profession",
+   "sentence": "Solon war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Solon von Beruf ?",
+    "Welchen Beruf hatte Solon ?",
+    "Wer war Solon ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q133337",
+   "fame": 117
+  },
+  {
+   "topic": "profession",
+   "sentence": "Alexis de Tocqueville war von Beruf *Politiker .",
+   "questions": [
+    "Was war Alexis de Tocqueville von Beruf ?",
+    "Welchen Beruf hatte Alexis de Tocqueville ?",
+    "Wer war Alexis de Tocqueville ?"
+   ],
+   "answer": "Politiker",
+   "wikidata": "Q140694",
+   "fame": 117
+  },
+  {
+   "topic": "profession",
+   "sentence": "El Greco war von Beruf *Maler .",
+   "questions": [
+    "Was war El Greco von Beruf ?",
+    "Welchen Beruf hatte El Greco ?",
+    "Wer war El Greco ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q301",
+   "fame": 117
+  },
+  {
+   "topic": "profession",
+   "sentence": "Jan Vermeer war von Beruf *Maler .",
+   "questions": [
+    "Was war Jan Vermeer von Beruf ?",
+    "Welchen Beruf hatte Jan Vermeer ?",
+    "Wer war Jan Vermeer ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q41264",
+   "fame": 117
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hendrik Antoon Lorentz war von Beruf *Physiker .",
+   "questions": [
+    "Was war Hendrik Antoon Lorentz von Beruf ?",
+    "Welchen Beruf hatte Hendrik Antoon Lorentz ?",
+    "Wer war Hendrik Antoon Lorentz ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q41688",
+   "fame": 117
+  },
+  {
+   "topic": "profession",
+   "sentence": "Hypatia war von Beruf *Mathematikerin .",
+   "questions": [
+    "Was war Hypatia von Beruf ?",
+    "Welchen Beruf hatte Hypatia ?",
+    "Wer war Hypatia ?"
+   ],
+   "answer": "Mathematikerin",
+   "wikidata": "Q11903",
+   "fame": 116
+  },
+  {
+   "topic": "profession",
+   "sentence": "Pierre-Auguste Renoir war von Beruf *Maler .",
+   "questions": [
+    "Was war Pierre-Auguste Renoir von Beruf ?",
+    "Welchen Beruf hatte Pierre-Auguste Renoir ?",
+    "Wer war Pierre-Auguste Renoir ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q39931",
+   "fame": 116
+  },
+  {
+   "topic": "profession",
+   "sentence": "Robert Boyle war von Beruf *Physiker .",
+   "questions": [
+    "Was war Robert Boyle von Beruf ?",
+    "Welchen Beruf hatte Robert Boyle ?",
+    "Wer war Robert Boyle ?"
+   ],
+   "answer": "Physiker",
+   "wikidata": "Q43393",
+   "fame": 116
+  },
+  {
+   "topic": "profession",
+   "sentence": "Franz Beckenbauer war von Beruf *Fußballspieler .",
+   "questions": [
+    "Was war Franz Beckenbauer von Beruf ?",
+    "Welchen Beruf hatte Franz Beckenbauer ?",
+    "Wer war Franz Beckenbauer ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q4457",
+   "fame": 116
+  },
+  {
+   "topic": "profession",
+   "sentence": "Sandro Botticelli war von Beruf *Maler .",
+   "questions": [
+    "Was war Sandro Botticelli von Beruf ?",
+    "Welchen Beruf hatte Sandro Botticelli ?",
+    "Wer war Sandro Botticelli ?"
+   ],
+   "answer": "Maler",
+   "wikidata": "Q5669",
+   "fame": 116
+  },
+  {
+   "topic": "profession",
+   "sentence": "Ronaldinho ist von Beruf *Fußballspieler .",
+   "questions": [
+    "Was ist Ronaldinho von Beruf ?",
+    "Welchen Beruf hat Ronaldinho ?"
+   ],
+   "answer": "Fußballspieler",
+   "wikidata": "Q39444",
+   "fame": 115
+  },
+  {
+   "topic": "profession",
+   "sentence": "Kurt Gödel war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Kurt Gödel von Beruf ?",
+    "Welchen Beruf hatte Kurt Gödel ?",
+    "Wer war Kurt Gödel ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q41390",
+   "fame": 115
+  },
+  {
+   "topic": "profession",
+   "sentence": "Novalis war von Beruf *Dichter .",
+   "questions": [
+    "Was war Novalis von Beruf ?",
+    "Welchen Beruf hatte Novalis ?",
+    "Wer war Novalis ?"
+   ],
+   "answer": "Dichter",
+   "wikidata": "Q60684",
+   "fame": 115
+  },
+  {
+   "topic": "profession",
+   "sentence": "Georg Cantor war von Beruf *Mathematiker .",
+   "questions": [
+    "Was war Georg Cantor von Beruf ?",
+    "Welchen Beruf hatte Georg Cantor ?",
+    "Wer war Georg Cantor ?"
+   ],
+   "answer": "Mathematiker",
+   "wikidata": "Q76420",
+   "fame": 115
+  },
+  {
+   "topic": "profession",
+   "sentence": "Johann Gottlieb Fichte war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Johann Gottlieb Fichte von Beruf ?",
+    "Welchen Beruf hatte Johann Gottlieb Fichte ?",
+    "Wer war Johann Gottlieb Fichte ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q102585",
+   "fame": 114
+  },
+  {
+   "topic": "profession",
+   "sentence": "Parmenides war von Beruf *Philosoph .",
+   "questions": [
+    "Was war Parmenides von Beruf ?",
+    "Welchen Beruf hatte Parmenides ?",
+    "Wer war Parmenides ?"
+   ],
+   "answer": "Philosoph",
+   "wikidata": "Q125551",
+   "fame": 114
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Barack Obama wurde im Jahr *1961 geboren .",
+   "questions": [
+    "Wann wurde Barack Obama geboren ?",
+    "In welchem Jahr wurde Barack Obama geboren ?"
+   ],
+   "answer": "1961",
+   "wikidata": "Q76",
+   "fame": 343
+  },
+  {
    "topic": "born_year",
    "sentence": "Donald Trump wurde im Jahr *1946 geboren .",
    "questions": [
@@ -12,6 +4991,17 @@
    "answer": "1946",
    "wikidata": "Q22686",
    "fame": 340
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Adolf Hitler wurde im Jahr *1889 geboren .",
+   "questions": [
+    "Wann wurde Adolf Hitler geboren ?",
+    "In welchem Jahr wurde Adolf Hitler geboren ?"
+   ],
+   "answer": "1889",
+   "wikidata": "Q352",
+   "fame": 330
   },
   {
    "topic": "born_year",
@@ -34,6 +5024,17 @@
    "answer": "1879",
    "wikidata": "Q937",
    "fame": 323
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Wladimir Wladimirowitsch Putin wurde im Jahr *1952 geboren .",
+   "questions": [
+    "Wann wurde Wladimir Wladimirowitsch Putin geboren ?",
+    "In welchem Jahr wurde Wladimir Wladimirowitsch Putin geboren ?"
+   ],
+   "answer": "1952",
+   "wikidata": "Q7747",
+   "fame": 317
   },
   {
    "topic": "born_year",
@@ -81,6 +5082,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Nelson Mandela wurde im Jahr *1918 geboren .",
+   "questions": [
+    "Wann wurde Nelson Mandela geboren ?",
+    "In welchem Jahr wurde Nelson Mandela geboren ?"
+   ],
+   "answer": "1918",
+   "wikidata": "Q8023",
+   "fame": 299
+  },
+  {
+   "topic": "born_year",
    "sentence": "Abraham Lincoln wurde im Jahr *1809 geboren .",
    "questions": [
     "Wann wurde Abraham Lincoln geboren ?",
@@ -89,6 +5101,28 @@
    "answer": "1809",
    "wikidata": "Q91",
    "fame": 299
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Wladimir Iljitsch Lenin wurde im Jahr *1870 geboren .",
+   "questions": [
+    "Wann wurde Wladimir Iljitsch Lenin geboren ?",
+    "In welchem Jahr wurde Wladimir Iljitsch Lenin geboren ?"
+   ],
+   "answer": "1870",
+   "wikidata": "Q1394",
+   "fame": 297
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Napoleon Bonaparte wurde im Jahr *1769 geboren .",
+   "questions": [
+    "Wann wurde Napoleon Bonaparte geboren ?",
+    "In welchem Jahr wurde Napoleon Bonaparte geboren ?"
+   ],
+   "answer": "1769",
+   "wikidata": "Q517",
+   "fame": 289
   },
   {
    "topic": "born_year",
@@ -132,6 +5166,17 @@
    ],
    "answer": "1749",
    "wikidata": "Q5879",
+   "fame": 281
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Josef Stalin wurde im Jahr *1878 geboren .",
+   "questions": [
+    "Wann wurde Josef Stalin geboren ?",
+    "In welchem Jahr wurde Josef Stalin geboren ?"
+   ],
+   "answer": "1878",
+   "wikidata": "Q855",
    "fame": 281
   },
   {
@@ -221,6 +5266,17 @@
    "answer": "1853",
    "wikidata": "Q5582",
    "fame": 268
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Winston Churchill wurde im Jahr *1874 geboren .",
+   "questions": [
+    "Wann wurde Winston Churchill geboren ?",
+    "In welchem Jahr wurde Winston Churchill geboren ?"
+   ],
+   "answer": "1874",
+   "wikidata": "Q8016",
+   "fame": 266
   },
   {
    "topic": "born_year",
@@ -554,6 +5610,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Charles de Gaulle wurde im Jahr *1890 geboren .",
+   "questions": [
+    "Wann wurde Charles de Gaulle geboren ?",
+    "In welchem Jahr wurde Charles de Gaulle geboren ?"
+   ],
+   "answer": "1890",
+   "wikidata": "Q2042",
+   "fame": 224
+  },
+  {
+   "topic": "born_year",
    "sentence": "Angela Merkel wurde im Jahr *1954 geboren .",
    "questions": [
     "Wann wurde Angela Merkel geboren ?",
@@ -620,6 +5687,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "François Hollande wurde im Jahr *1954 geboren .",
+   "questions": [
+    "Wann wurde François Hollande geboren ?",
+    "In welchem Jahr wurde François Hollande geboren ?"
+   ],
+   "answer": "1954",
+   "wikidata": "Q157",
+   "fame": 217
+  },
+  {
+   "topic": "born_year",
    "sentence": "Elvis Presley wurde im Jahr *1935 geboren .",
    "questions": [
     "Wann wurde Elvis Presley geboren ?",
@@ -660,6 +5738,17 @@
    ],
    "answer": "1903",
    "wikidata": "Q3335",
+   "fame": 215
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Wolodymyr Selenskyj wurde im Jahr *1978 geboren .",
+   "questions": [
+    "Wann wurde Wolodymyr Selenskyj geboren ?",
+    "In welchem Jahr wurde Wolodymyr Selenskyj geboren ?"
+   ],
+   "answer": "1978",
+   "wikidata": "Q3874799",
    "fame": 215
   },
   {
@@ -738,6 +5827,17 @@
    "answer": "1225",
    "wikidata": "Q9438",
    "fame": 210
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Fidel Castro wurde im Jahr *1926 geboren .",
+   "questions": [
+    "Wann wurde Fidel Castro geboren ?",
+    "In welchem Jahr wurde Fidel Castro geboren ?"
+   ],
+   "answer": "1926",
+   "wikidata": "Q11256",
+   "fame": 208
   },
   {
    "topic": "born_year",
@@ -826,6 +5926,28 @@
    "answer": "1977",
    "wikidata": "Q3052772",
    "fame": 205
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Elon Musk wurde im Jahr *1971 geboren .",
+   "questions": [
+    "Wann wurde Elon Musk geboren ?",
+    "In welchem Jahr wurde Elon Musk geboren ?"
+   ],
+   "answer": "1971",
+   "wikidata": "Q317521",
+   "fame": 205
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Michail Sergejewitsch Gorbatschow wurde im Jahr *1931 geboren .",
+   "questions": [
+    "Wann wurde Michail Sergejewitsch Gorbatschow geboren ?",
+    "In welchem Jahr wurde Michail Sergejewitsch Gorbatschow geboren ?"
+   ],
+   "answer": "1931",
+   "wikidata": "Q30487",
+   "fame": 204
   },
   {
    "topic": "born_year",
@@ -1038,6 +6160,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Nicolas Sarkozy wurde im Jahr *1955 geboren .",
+   "questions": [
+    "Wann wurde Nicolas Sarkozy geboren ?",
+    "In welchem Jahr wurde Nicolas Sarkozy geboren ?"
+   ],
+   "answer": "1955",
+   "wikidata": "Q329",
+   "fame": 193
+  },
+  {
+   "topic": "born_year",
    "sentence": "Pjotr Iljitsch Tschaikowski wurde im Jahr *1840 geboren .",
    "questions": [
     "Wann wurde Pjotr Iljitsch Tschaikowski geboren ?",
@@ -1046,6 +6179,17 @@
    "answer": "1840",
    "wikidata": "Q7315",
    "fame": 193
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Xi Jinping wurde im Jahr *1953 geboren .",
+   "questions": [
+    "Wann wurde Xi Jinping geboren ?",
+    "In welchem Jahr wurde Xi Jinping geboren ?"
+   ],
+   "answer": "1953",
+   "wikidata": "Q15031",
+   "fame": 192
   },
   {
    "topic": "born_year",
@@ -1181,6 +6325,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Hugo Chávez wurde im Jahr *1954 geboren .",
+   "questions": [
+    "Wann wurde Hugo Chávez geboren ?",
+    "In welchem Jahr wurde Hugo Chávez geboren ?"
+   ],
+   "answer": "1954",
+   "wikidata": "Q8440",
+   "fame": 187
+  },
+  {
+   "topic": "born_year",
    "sentence": "John Lennon wurde im Jahr *1940 geboren .",
    "questions": [
     "Wann wurde John Lennon geboren ?",
@@ -1188,6 +6343,17 @@
    ],
    "answer": "1940",
    "wikidata": "Q1203",
+   "fame": 186
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Recep Tayyip Erdoğan wurde im Jahr *1954 geboren .",
+   "questions": [
+    "Wann wurde Recep Tayyip Erdoğan geboren ?",
+    "In welchem Jahr wurde Recep Tayyip Erdoğan geboren ?"
+   ],
+   "answer": "1954",
+   "wikidata": "Q39259",
    "fame": 186
   },
   {
@@ -1368,6 +6534,28 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Kim Jong-un wurde im Jahr *1984 geboren .",
+   "questions": [
+    "Wann wurde Kim Jong-un geboren ?",
+    "In welchem Jahr wurde Kim Jong-un geboren ?"
+   ],
+   "answer": "1984",
+   "wikidata": "Q56226",
+   "fame": 179
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Kofi Annan wurde im Jahr *1938 geboren .",
+   "questions": [
+    "Wann wurde Kofi Annan geboren ?",
+    "In welchem Jahr wurde Kofi Annan geboren ?"
+   ],
+   "answer": "1938",
+   "wikidata": "Q1254",
+   "fame": 178
+  },
+  {
+   "topic": "born_year",
    "sentence": "Virginia Woolf wurde im Jahr *1882 geboren .",
    "questions": [
     "Wann wurde Virginia Woolf geboren ?",
@@ -1456,6 +6644,28 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Simón Bolívar wurde im Jahr *1783 geboren .",
+   "questions": [
+    "Wann wurde Simón Bolívar geboren ?",
+    "In welchem Jahr wurde Simón Bolívar geboren ?"
+   ],
+   "answer": "1783",
+   "wikidata": "Q8605",
+   "fame": 177
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Lech Wałęsa wurde im Jahr *1943 geboren .",
+   "questions": [
+    "Wann wurde Lech Wałęsa geboren ?",
+    "In welchem Jahr wurde Lech Wałęsa geboren ?"
+   ],
+   "answer": "1943",
+   "wikidata": "Q444",
+   "fame": 176
+  },
+  {
+   "topic": "born_year",
    "sentence": "Peter Paul Rubens wurde im Jahr *1577 geboren .",
    "questions": [
     "Wann wurde Peter Paul Rubens geboren ?",
@@ -1500,6 +6710,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Benjamin Netanjahu wurde im Jahr *1949 geboren .",
+   "questions": [
+    "Wann wurde Benjamin Netanjahu geboren ?",
+    "In welchem Jahr wurde Benjamin Netanjahu geboren ?"
+   ],
+   "answer": "1949",
+   "wikidata": "Q43723",
+   "fame": 175
+  },
+  {
+   "topic": "born_year",
    "sentence": "Franz Schubert wurde im Jahr *1797 geboren .",
    "questions": [
     "Wann wurde Franz Schubert geboren ?",
@@ -1518,6 +6739,17 @@
    ],
    "answer": "1871",
    "wikidata": "Q9123",
+   "fame": 175
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Gerald Ford wurde im Jahr *1913 geboren .",
+   "questions": [
+    "Wann wurde Gerald Ford geboren ?",
+    "In welchem Jahr wurde Gerald Ford geboren ?"
+   ],
+   "answer": "1913",
+   "wikidata": "Q9582",
    "fame": 175
   },
   {
@@ -1541,6 +6773,17 @@
    "answer": "1901",
    "wikidata": "Q8753",
    "fame": 174
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Rafael Correa wurde im Jahr *1963 geboren .",
+   "questions": [
+    "Wann wurde Rafael Correa geboren ?",
+    "In welchem Jahr wurde Rafael Correa geboren ?"
+   ],
+   "answer": "1963",
+   "wikidata": "Q19581",
+   "fame": 173
   },
   {
    "topic": "born_year",
@@ -1610,6 +6853,17 @@
   },
   {
    "topic": "born_year",
+   "sentence": "Huang Xianfan wurde im Jahr *1899 geboren .",
+   "questions": [
+    "Wann wurde Huang Xianfan geboren ?",
+    "In welchem Jahr wurde Huang Xianfan geboren ?"
+   ],
+   "answer": "1899",
+   "wikidata": "Q5208",
+   "fame": 172
+  },
+  {
+   "topic": "born_year",
    "sentence": "Steven Spielberg wurde im Jahr *1946 geboren .",
    "questions": [
     "Wann wurde Steven Spielberg geboren ?",
@@ -1639,6 +6893,28 @@
    ],
    "answer": "1940",
    "wikidata": "Q16397",
+   "fame": 170
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Tenzin Gyatso wurde im Jahr *1935 geboren .",
+   "questions": [
+    "Wann wurde Tenzin Gyatso geboren ?",
+    "In welchem Jahr wurde Tenzin Gyatso geboren ?"
+   ],
+   "answer": "1935",
+   "wikidata": "Q17293",
+   "fame": 170
+  },
+  {
+   "topic": "born_year",
+   "sentence": "Dmitri Anatoljewitsch Medwedew wurde im Jahr *1965 geboren .",
+   "questions": [
+    "Wann wurde Dmitri Anatoljewitsch Medwedew geboren ?",
+    "In welchem Jahr wurde Dmitri Anatoljewitsch Medwedew geboren ?"
+   ],
+   "answer": "1965",
+   "wikidata": "Q23530",
    "fame": 170
   },
   {
@@ -2993,314 +8269,6 @@
    "answer": "1898",
    "wikidata": "Q41408",
    "fame": 144
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Clint Eastwood wurde im Jahr *1930 geboren .",
-   "questions": [
-    "Wann wurde Clint Eastwood geboren ?",
-    "In welchem Jahr wurde Clint Eastwood geboren ?"
-   ],
-   "answer": "1930",
-   "wikidata": "Q43203",
-   "fame": 144
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Aldous Huxley wurde im Jahr *1894 geboren .",
-   "questions": [
-    "Wann wurde Aldous Huxley geboren ?",
-    "In welchem Jahr wurde Aldous Huxley geboren ?"
-   ],
-   "answer": "1894",
-   "wikidata": "Q81447",
-   "fame": 144
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Percy Bysshe Shelley wurde im Jahr *1792 geboren .",
-   "questions": [
-    "Wann wurde Percy Bysshe Shelley geboren ?",
-    "In welchem Jahr wurde Percy Bysshe Shelley geboren ?"
-   ],
-   "answer": "1792",
-   "wikidata": "Q93343",
-   "fame": 144
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Justin Trudeau wurde im Jahr *1971 geboren .",
-   "questions": [
-    "Wann wurde Justin Trudeau geboren ?",
-    "In welchem Jahr wurde Justin Trudeau geboren ?"
-   ],
-   "answer": "1971",
-   "wikidata": "Q3099714",
-   "fame": 142
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Ludwik Lejzer Zamenhof wurde im Jahr *1859 geboren .",
-   "questions": [
-    "Wann wurde Ludwik Lejzer Zamenhof geboren ?",
-    "In welchem Jahr wurde Ludwik Lejzer Zamenhof geboren ?"
-   ],
-   "answer": "1859",
-   "wikidata": "Q11758",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Robert De Niro wurde im Jahr *1943 geboren .",
-   "questions": [
-    "Wann wurde Robert De Niro geboren ?",
-    "In welchem Jahr wurde Robert De Niro geboren ?"
-   ],
-   "answer": "1943",
-   "wikidata": "Q36949",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Frank Sinatra wurde im Jahr *1915 geboren .",
-   "questions": [
-    "Wann wurde Frank Sinatra geboren ?",
-    "In welchem Jahr wurde Frank Sinatra geboren ?"
-   ],
-   "answer": "1915",
-   "wikidata": "Q40912",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Michel de Montaigne wurde im Jahr *1533 geboren .",
-   "questions": [
-    "Wann wurde Michel de Montaigne geboren ?",
-    "In welchem Jahr wurde Michel de Montaigne geboren ?"
-   ],
-   "answer": "1533",
-   "wikidata": "Q41568",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "William Wordsworth wurde im Jahr *1770 geboren .",
-   "questions": [
-    "Wann wurde William Wordsworth geboren ?",
-    "In welchem Jahr wurde William Wordsworth geboren ?"
-   ],
-   "answer": "1770",
-   "wikidata": "Q45546",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Romain Rolland wurde im Jahr *1866 geboren .",
-   "questions": [
-    "Wann wurde Romain Rolland geboren ?",
-    "In welchem Jahr wurde Romain Rolland geboren ?"
-   ],
-   "answer": "1866",
-   "wikidata": "Q47162",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Alexander von Humboldt wurde im Jahr *1769 geboren .",
-   "questions": [
-    "Wann wurde Alexander von Humboldt geboren ?",
-    "In welchem Jahr wurde Alexander von Humboldt geboren ?"
-   ],
-   "answer": "1769",
-   "wikidata": "Q6694",
-   "fame": 141
-  },
-  {
-   "topic": "born_year",
-   "sentence": "David Beckham wurde im Jahr *1975 geboren .",
-   "questions": [
-    "Wann wurde David Beckham geboren ?",
-    "In welchem Jahr wurde David Beckham geboren ?"
-   ],
-   "answer": "1975",
-   "wikidata": "Q10520",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Alain Delon wurde im Jahr *1935 geboren .",
-   "questions": [
-    "Wann wurde Alain Delon geboren ?",
-    "In welchem Jahr wurde Alain Delon geboren ?"
-   ],
-   "answer": "1935",
-   "wikidata": "Q106529",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "George Eliot wurde im Jahr *1819 geboren .",
-   "questions": [
-    "Wann wurde George Eliot geboren ?",
-    "In welchem Jahr wurde George Eliot geboren ?"
-   ],
-   "answer": "1819",
-   "wikidata": "Q131333",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Orhan Pamuk wurde im Jahr *1952 geboren .",
-   "questions": [
-    "Wann wurde Orhan Pamuk geboren ?",
-    "In welchem Jahr wurde Orhan Pamuk geboren ?"
-   ],
-   "answer": "1952",
-   "wikidata": "Q241248",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Samuel Beckett wurde im Jahr *1906 geboren .",
-   "questions": [
-    "Wann wurde Samuel Beckett geboren ?",
-    "In welchem Jahr wurde Samuel Beckett geboren ?"
-   ],
-   "answer": "1906",
-   "wikidata": "Q37327",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Jennifer Lopez wurde im Jahr *1969 geboren .",
-   "questions": [
-    "Wann wurde Jennifer Lopez geboren ?",
-    "In welchem Jahr wurde Jennifer Lopez geboren ?"
-   ],
-   "answer": "1969",
-   "wikidata": "Q40715",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Henryk Sienkiewicz wurde im Jahr *1846 geboren .",
-   "questions": [
-    "Wann wurde Henryk Sienkiewicz geboren ?",
-    "In welchem Jahr wurde Henryk Sienkiewicz geboren ?"
-   ],
-   "answer": "1846",
-   "wikidata": "Q41502",
-   "fame": 140
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Taras Schewtschenko wurde im Jahr *1814 geboren .",
-   "questions": [
-    "Wann wurde Taras Schewtschenko geboren ?",
-    "In welchem Jahr wurde Taras Schewtschenko geboren ?"
-   ],
-   "answer": "1814",
-   "wikidata": "Q134958",
-   "fame": 139
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Natalie Portman wurde im Jahr *1981 geboren .",
-   "questions": [
-    "Wann wurde Natalie Portman geboren ?",
-    "In welchem Jahr wurde Natalie Portman geboren ?"
-   ],
-   "answer": "1981",
-   "wikidata": "Q37876",
-   "fame": 139
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Henri Bergson wurde im Jahr *1859 geboren .",
-   "questions": [
-    "Wann wurde Henri Bergson geboren ?",
-    "In welchem Jahr wurde Henri Bergson geboren ?"
-   ],
-   "answer": "1859",
-   "wikidata": "Q42156",
-   "fame": 139
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Katy Perry wurde im Jahr *1984 geboren .",
-   "questions": [
-    "Wann wurde Katy Perry geboren ?",
-    "In welchem Jahr wurde Katy Perry geboren ?"
-   ],
-   "answer": "1984",
-   "wikidata": "Q42493",
-   "fame": 139
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Vivekananda wurde im Jahr *1863 geboren .",
-   "questions": [
-    "Wann wurde Vivekananda geboren ?",
-    "In welchem Jahr wurde Vivekananda geboren ?"
-   ],
-   "answer": "1863",
-   "wikidata": "Q47478",
-   "fame": 139
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Adele wurde im Jahr *1988 geboren .",
-   "questions": [
-    "Wann wurde Adele geboren ?",
-    "In welchem Jahr wurde Adele geboren ?"
-   ],
-   "answer": "1988",
-   "wikidata": "Q23215",
-   "fame": 138
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Avril Lavigne wurde im Jahr *1984 geboren .",
-   "questions": [
-    "Wann wurde Avril Lavigne geboren ?",
-    "In welchem Jahr wurde Avril Lavigne geboren ?"
-   ],
-   "answer": "1984",
-   "wikidata": "Q30449",
-   "fame": 138
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Paul Gauguin wurde im Jahr *1848 geboren .",
-   "questions": [
-    "Wann wurde Paul Gauguin geboren ?",
-    "In welchem Jahr wurde Paul Gauguin geboren ?"
-   ],
-   "answer": "1848",
-   "wikidata": "Q37693",
-   "fame": 138
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Oprah Winfrey wurde im Jahr *1954 geboren .",
-   "questions": [
-    "Wann wurde Oprah Winfrey geboren ?",
-    "In welchem Jahr wurde Oprah Winfrey geboren ?"
-   ],
-   "answer": "1954",
-   "wikidata": "Q55800",
-   "fame": 138
-  },
-  {
-   "topic": "born_year",
-   "sentence": "Ada Lovelace wurde im Jahr *1815 geboren .",
-   "questions": [
-    "Wann wurde Ada Lovelace geboren ?",
-    "In welchem Jahr wurde Ada Lovelace geboren ?"
-   ],
-   "answer": "1815",
-   "wikidata": "Q7259",
-   "fame": 138
   },
   {
    "topic": "died_year",
@@ -6340,6 +11308,28 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Mark Twain kam in *Florida zur Welt .",
+   "questions": [
+    "Wo kam Mark Twain zur Welt ?",
+    "In welchem Ort kam Mark Twain zur Welt ?"
+   ],
+   "answer": "Florida",
+   "wikidata": "Q7245",
+   "fame": 253
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Charles Dickens kam in *Landport zur Welt .",
+   "questions": [
+    "Wo kam Charles Dickens zur Welt ?",
+    "In welchem Ort kam Charles Dickens zur Welt ?"
+   ],
+   "answer": "Landport",
+   "wikidata": "Q5686",
+   "fame": 252
+  },
+  {
+   "topic": "born_place",
    "sentence": "Rabindranath Tagore kam in *Kolkata zur Welt .",
    "questions": [
     "Wo kam Rabindranath Tagore zur Welt ?",
@@ -6348,6 +11338,17 @@
    "answer": "Kolkata",
    "wikidata": "Q7241",
    "fame": 250
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Vergil kam in *Andes zur Welt .",
+   "questions": [
+    "Wo kam Vergil zur Welt ?",
+    "In welchem Ort kam Vergil zur Welt ?"
+   ],
+   "answer": "Andes",
+   "wikidata": "Q1398",
+   "fame": 248
   },
   {
    "topic": "born_place",
@@ -6384,6 +11385,28 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Hans Christian Andersen kam in *Odense zur Welt .",
+   "questions": [
+    "Wo kam Hans Christian Andersen zur Welt ?",
+    "In welchem Ort kam Hans Christian Andersen zur Welt ?"
+   ],
+   "answer": "Odense",
+   "wikidata": "Q5673",
+   "fame": 246
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Alexander Sergejewitsch Puschkin kam in *Moskau zur Welt .",
+   "questions": [
+    "Wo kam Alexander Sergejewitsch Puschkin zur Welt ?",
+    "In welchem Ort kam Alexander Sergejewitsch Puschkin zur Welt ?"
+   ],
+   "answer": "Moskau",
+   "wikidata": "Q7200",
+   "fame": 245
+  },
+  {
+   "topic": "born_place",
    "sentence": "Christoph Kolumbus kam in *Genua zur Welt .",
    "questions": [
     "Wo kam Christoph Kolumbus zur Welt ?",
@@ -6395,6 +11418,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Franz Kafka kam in *Prag zur Welt .",
+   "questions": [
+    "Wo kam Franz Kafka zur Welt ?",
+    "In welchem Ort kam Franz Kafka zur Welt ?"
+   ],
+   "answer": "Prag",
+   "wikidata": "Q905",
+   "fame": 244
+  },
+  {
+   "topic": "born_place",
    "sentence": "Franziskus kam in *Flores zur Welt .",
    "questions": [
     "Wo kam Franziskus zur Welt ?",
@@ -6402,6 +11436,17 @@
    ],
    "answer": "Flores",
    "wikidata": "Q450675",
+   "fame": 240
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Anton Pawlowitsch Tschechow kam in *Taganrog zur Welt .",
+   "questions": [
+    "Wo kam Anton Pawlowitsch Tschechow zur Welt ?",
+    "In welchem Ort kam Anton Pawlowitsch Tschechow zur Welt ?"
+   ],
+   "answer": "Taganrog",
+   "wikidata": "Q5685",
    "fame": 240
   },
   {
@@ -6447,6 +11492,28 @@
    "answer": "Brooklyn",
    "wikidata": "Q4617",
    "fame": 226
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Edgar Allan Poe kam in *Boston zur Welt .",
+   "questions": [
+    "Wo kam Edgar Allan Poe zur Welt ?",
+    "In welchem Ort kam Edgar Allan Poe zur Welt ?"
+   ],
+   "answer": "Boston",
+   "wikidata": "Q16867",
+   "fame": 225
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Oscar Wilde kam in *Dublin zur Welt .",
+   "questions": [
+    "Wo kam Oscar Wilde zur Welt ?",
+    "In welchem Ort kam Oscar Wilde zur Welt ?"
+   ],
+   "answer": "Dublin",
+   "wikidata": "Q30875",
+   "fame": 225
   },
   {
    "topic": "born_place",
@@ -6549,6 +11616,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "George Orwell kam in *Motihari zur Welt .",
+   "questions": [
+    "Wo kam George Orwell zur Welt ?",
+    "In welchem Ort kam George Orwell zur Welt ?"
+   ],
+   "answer": "Motihari",
+   "wikidata": "Q3335",
+   "fame": 215
+  },
+  {
+   "topic": "born_place",
    "sentence": "Marco Polo kam in *Venedig zur Welt .",
    "questions": [
     "Wo kam Marco Polo zur Welt ?",
@@ -6579,6 +11657,28 @@
    "answer": "Samos",
    "wikidata": "Q10261",
    "fame": 212
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Gabriel García Márquez kam in *Aracataca zur Welt .",
+   "questions": [
+    "Wo kam Gabriel García Márquez zur Welt ?",
+    "In welchem Ort kam Gabriel García Márquez zur Welt ?"
+   ],
+   "answer": "Aracataca",
+   "wikidata": "Q5878",
+   "fame": 211
+  },
+  {
+   "topic": "born_place",
+   "sentence": "James Joyce kam in *Rathgar zur Welt .",
+   "questions": [
+    "Wo kam James Joyce zur Welt ?",
+    "In welchem Ort kam James Joyce zur Welt ?"
+   ],
+   "answer": "Rathgar",
+   "wikidata": "Q6882",
+   "fame": 210
   },
   {
    "topic": "born_place",
@@ -6645,6 +11745,17 @@
    "answer": "Kluschino",
    "wikidata": "Q7327",
    "fame": 206
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Stephen Hawking kam in *Oxford zur Welt .",
+   "questions": [
+    "Wo kam Stephen Hawking zur Welt ?",
+    "In welchem Ort kam Stephen Hawking zur Welt ?"
+   ],
+   "answer": "Oxford",
+   "wikidata": "Q17714",
+   "fame": 205
   },
   {
    "topic": "born_place",
@@ -6747,6 +11858,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Paulus von Tarsus kam in *Tarsus zur Welt .",
+   "questions": [
+    "Wo kam Paulus von Tarsus zur Welt ?",
+    "In welchem Ort kam Paulus von Tarsus zur Welt ?"
+   ],
+   "answer": "Tarsus",
+   "wikidata": "Q9200",
+   "fame": 197
+  },
+  {
+   "topic": "born_place",
    "sentence": "Theodore Roosevelt kam in *Manhattan zur Welt .",
    "questions": [
     "Wo kam Theodore Roosevelt zur Welt ?",
@@ -6832,6 +11954,17 @@
    "answer": "Staunton",
    "wikidata": "Q34296",
    "fame": 191
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Jules Verne kam in *Nantes zur Welt .",
+   "questions": [
+    "Wo kam Jules Verne zur Welt ?",
+    "In welchem Ort kam Jules Verne zur Welt ?"
+   ],
+   "answer": "Nantes",
+   "wikidata": "Q33977",
+   "fame": 190
   },
   {
    "topic": "born_place",
@@ -7044,6 +12177,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Virginia Woolf kam in *London zur Welt .",
+   "questions": [
+    "Wo kam Virginia Woolf zur Welt ?",
+    "In welchem Ort kam Virginia Woolf zur Welt ?"
+   ],
+   "answer": "London",
+   "wikidata": "Q40909",
+   "fame": 178
+  },
+  {
+   "topic": "born_place",
    "sentence": "Akira Kurosawa kam in *Tokio zur Welt .",
    "questions": [
     "Wo kam Akira Kurosawa zur Welt ?",
@@ -7051,6 +12195,17 @@
    ],
    "answer": "Tokio",
    "wikidata": "Q8006",
+   "fame": 178
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Honoré de Balzac kam in *Tours zur Welt .",
+   "questions": [
+    "Wo kam Honoré de Balzac zur Welt ?",
+    "In welchem Ort kam Honoré de Balzac zur Welt ?"
+   ],
+   "answer": "Tours",
+   "wikidata": "Q9711",
    "fame": 178
   },
   {
@@ -7128,6 +12283,17 @@
    ],
    "answer": "Prayagraj",
    "wikidata": "Q1149",
+   "fame": 175
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Alexandre Dumas der Ältere kam in *Villers-Cotterêts zur Welt .",
+   "questions": [
+    "Wo kam Alexandre Dumas der Ältere zur Welt ?",
+    "In welchem Ort kam Alexandre Dumas der Ältere zur Welt ?"
+   ],
+   "answer": "Villers-Cotterêts",
+   "wikidata": "Q38337",
    "fame": 175
   },
   {
@@ -7319,6 +12485,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Pablo Neruda kam in *Parral zur Welt .",
+   "questions": [
+    "Wo kam Pablo Neruda zur Welt ?",
+    "In welchem Ort kam Pablo Neruda zur Welt ?"
+   ],
+   "answer": "Parral",
+   "wikidata": "Q34189",
+   "fame": 168
+  },
+  {
+   "topic": "born_place",
    "sentence": "Ibn Battuta kam in *Tanger zur Welt .",
    "questions": [
     "Wo kam Ibn Battuta zur Welt ?",
@@ -7338,6 +12515,17 @@
    "answer": "Choresmien",
    "wikidata": "Q9038",
    "fame": 168
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Thomas Mann kam in *Lübeck zur Welt .",
+   "questions": [
+    "Wo kam Thomas Mann zur Welt ?",
+    "In welchem Ort kam Thomas Mann zur Welt ?"
+   ],
+   "answer": "Lübeck",
+   "wikidata": "Q37030",
+   "fame": 167
   },
   {
    "topic": "born_place",
@@ -7407,6 +12595,28 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Hafis kam in *Schiras zur Welt .",
+   "questions": [
+    "Wo kam Hafis zur Welt ?",
+    "In welchem Ort kam Hafis zur Welt ?"
+   ],
+   "answer": "Schiras",
+   "wikidata": "Q6240",
+   "fame": 165
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Federico Fellini kam in *Rimini zur Welt .",
+   "questions": [
+    "Wo kam Federico Fellini zur Welt ?",
+    "In welchem Ort kam Federico Fellini zur Welt ?"
+   ],
+   "answer": "Rimini",
+   "wikidata": "Q7371",
+   "fame": 165
+  },
+  {
+   "topic": "born_place",
    "sentence": "Tim Berners-Lee kam in *London zur Welt .",
    "questions": [
     "Wo kam Tim Berners-Lee zur Welt ?",
@@ -7426,6 +12636,28 @@
    "answer": "Calw",
    "wikidata": "Q25973",
    "fame": 164
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Abu Nuwas kam in *Ahvaz zur Welt .",
+   "questions": [
+    "Wo kam Abu Nuwas zur Welt ?",
+    "In welchem Ort kam Abu Nuwas zur Welt ?"
+   ],
+   "answer": "Ahvaz",
+   "wikidata": "Q5670",
+   "fame": 164
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Isaac Asimov kam in *Petrowitschi zur Welt .",
+   "questions": [
+    "Wo kam Isaac Asimov zur Welt ?",
+    "In welchem Ort kam Isaac Asimov zur Welt ?"
+   ],
+   "answer": "Petrowitschi",
+   "wikidata": "Q34981",
+   "fame": 163
   },
   {
    "topic": "born_place",
@@ -7528,6 +12760,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Stanley Kubrick kam in *Bronx zur Welt .",
+   "questions": [
+    "Wo kam Stanley Kubrick zur Welt ?",
+    "In welchem Ort kam Stanley Kubrick zur Welt ?"
+   ],
+   "answer": "Bronx",
+   "wikidata": "Q2001",
+   "fame": 162
+  },
+  {
+   "topic": "born_place",
    "sentence": "Alexander Graham Bell kam in *Edinburgh zur Welt .",
    "questions": [
     "Wo kam Alexander Graham Bell zur Welt ?",
@@ -7561,6 +12804,28 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Anatole France kam in *Paris zur Welt .",
+   "questions": [
+    "Wo kam Anatole France zur Welt ?",
+    "In welchem Ort kam Anatole France zur Welt ?"
+   ],
+   "answer": "Paris",
+   "wikidata": "Q42443",
+   "fame": 162
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Ali Chamenei kam in *Maschhad zur Welt .",
+   "questions": [
+    "Wo kam Ali Chamenei zur Welt ?",
+    "In welchem Ort kam Ali Chamenei zur Welt ?"
+   ],
+   "answer": "Maschhad",
+   "wikidata": "Q57336",
+   "fame": 162
+  },
+  {
+   "topic": "born_place",
    "sentence": "James Watt kam in *Greenock zur Welt .",
    "questions": [
     "Wo kam James Watt zur Welt ?",
@@ -7569,6 +12834,17 @@
    "answer": "Greenock",
    "wikidata": "Q9041",
    "fame": 162
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Octave Mirbeau kam in *Trévières zur Welt .",
+   "questions": [
+    "Wo kam Octave Mirbeau zur Welt ?",
+    "In welchem Ort kam Octave Mirbeau zur Welt ?"
+   ],
+   "answer": "Trévières",
+   "wikidata": "Q23441",
+   "fame": 161
   },
   {
    "topic": "born_place",
@@ -7613,6 +12889,39 @@
    "answer": "Paris",
    "wikidata": "Q296",
    "fame": 160
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Alexander Issajewitsch Solschenizyn kam in *Kislowodsk zur Welt .",
+   "questions": [
+    "Wo kam Alexander Issajewitsch Solschenizyn zur Welt ?",
+    "In welchem Ort kam Alexander Issajewitsch Solschenizyn zur Welt ?"
+   ],
+   "answer": "Kislowodsk",
+   "wikidata": "Q34474",
+   "fame": 160
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Gustave Flaubert kam in *Rouen zur Welt .",
+   "questions": [
+    "Wo kam Gustave Flaubert zur Welt ?",
+    "In welchem Ort kam Gustave Flaubert zur Welt ?"
+   ],
+   "answer": "Rouen",
+   "wikidata": "Q43444",
+   "fame": 160
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Malala Yousafzai kam in *Mingora zur Welt .",
+   "questions": [
+    "Wo kam Malala Yousafzai zur Welt ?",
+    "In welchem Ort kam Malala Yousafzai zur Welt ?"
+   ],
+   "answer": "Mingora",
+   "wikidata": "Q32732",
+   "fame": 159
   },
   {
    "topic": "born_place",
@@ -7737,6 +13046,28 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Guy de Maupassant kam in *Tourville-sur-Arques zur Welt .",
+   "questions": [
+    "Wo kam Guy de Maupassant zur Welt ?",
+    "In welchem Ort kam Guy de Maupassant zur Welt ?"
+   ],
+   "answer": "Tourville-sur-Arques",
+   "wikidata": "Q9327",
+   "fame": 157
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Robert Louis Stevenson kam in *Edinburgh zur Welt .",
+   "questions": [
+    "Wo kam Robert Louis Stevenson zur Welt ?",
+    "In welchem Ort kam Robert Louis Stevenson zur Welt ?"
+   ],
+   "answer": "Edinburgh",
+   "wikidata": "Q1512",
+   "fame": 156
+  },
+  {
+   "topic": "born_place",
    "sentence": "Erasmus von Rotterdam kam in *Rotterdam zur Welt .",
    "questions": [
     "Wo kam Erasmus von Rotterdam zur Welt ?",
@@ -7770,6 +13101,28 @@
   },
   {
    "topic": "born_place",
+   "sentence": "William Butler Yeats kam in *Sandymount zur Welt .",
+   "questions": [
+    "Wo kam William Butler Yeats zur Welt ?",
+    "In welchem Ort kam William Butler Yeats zur Welt ?"
+   ],
+   "answer": "Sandymount",
+   "wikidata": "Q40213",
+   "fame": 155
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Aischylos kam in *Eleusis zur Welt .",
+   "questions": [
+    "Wo kam Aischylos zur Welt ?",
+    "In welchem Ort kam Aischylos zur Welt ?"
+   ],
+   "answer": "Eleusis",
+   "wikidata": "Q40939",
+   "fame": 154
+  },
+  {
+   "topic": "born_place",
    "sentence": "Carl Gustav Jung kam in *Kesswil zur Welt .",
    "questions": [
     "Wo kam Carl Gustav Jung zur Welt ?",
@@ -7800,6 +13153,39 @@
    "answer": "Kunming",
    "wikidata": "Q7333",
    "fame": 154
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Ban Ki-moon kam in *Eumseong zur Welt .",
+   "questions": [
+    "Wo kam Ban Ki-moon zur Welt ?",
+    "In welchem Ort kam Ban Ki-moon zur Welt ?"
+   ],
+   "answer": "Eumseong",
+   "wikidata": "Q1253",
+   "fame": 153
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Florence Nightingale kam in *Florenz zur Welt .",
+   "questions": [
+    "Wo kam Florence Nightingale zur Welt ?",
+    "In welchem Ort kam Florence Nightingale zur Welt ?"
+   ],
+   "answer": "Florenz",
+   "wikidata": "Q37103",
+   "fame": 153
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Iwan Sergejewitsch Turgenew kam in *Orjol zur Welt .",
+   "questions": [
+    "Wo kam Iwan Sergejewitsch Turgenew zur Welt ?",
+    "In welchem Ort kam Iwan Sergejewitsch Turgenew zur Welt ?"
+   ],
+   "answer": "Orjol",
+   "wikidata": "Q42831",
+   "fame": 153
   },
   {
    "topic": "born_place",
@@ -7847,6 +13233,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Giovanni Boccaccio kam in *Florenz zur Welt .",
+   "questions": [
+    "Wo kam Giovanni Boccaccio zur Welt ?",
+    "In welchem Ort kam Giovanni Boccaccio zur Welt ?"
+   ],
+   "answer": "Florenz",
+   "wikidata": "Q1402",
+   "fame": 151
+  },
+  {
+   "topic": "born_place",
    "sentence": "Anggun kam in *Jakarta zur Welt .",
    "questions": [
     "Wo kam Anggun zur Welt ?",
@@ -7869,6 +13266,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "John Steinbeck kam in *Salinas zur Welt .",
+   "questions": [
+    "Wo kam John Steinbeck zur Welt ?",
+    "In welchem Ort kam John Steinbeck zur Welt ?"
+   ],
+   "answer": "Salinas",
+   "wikidata": "Q39212",
+   "fame": 151
+  },
+  {
+   "topic": "born_place",
    "sentence": "Hebe Camargo kam in *Taubaté zur Welt .",
    "questions": [
     "Wo kam Hebe Camargo zur Welt ?",
@@ -7876,6 +13284,17 @@
    ],
    "answer": "Taubaté",
    "wikidata": "Q6105",
+   "fame": 151
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Eleanor Roosevelt kam in *Manhattan zur Welt .",
+   "questions": [
+    "Wo kam Eleanor Roosevelt zur Welt ?",
+    "In welchem Ort kam Eleanor Roosevelt zur Welt ?"
+   ],
+   "answer": "Manhattan",
+   "wikidata": "Q83396",
    "fame": 151
   },
   {
@@ -7968,6 +13387,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "William Howard Taft kam in *Cincinnati zur Welt .",
+   "questions": [
+    "Wo kam William Howard Taft zur Welt ?",
+    "In welchem Ort kam William Howard Taft zur Welt ?"
+   ],
+   "answer": "Cincinnati",
+   "wikidata": "Q35648",
+   "fame": 149
+  },
+  {
+   "topic": "born_place",
    "sentence": "Johnny Depp kam in *Owensboro zur Welt .",
    "questions": [
     "Wo kam Johnny Depp zur Welt ?",
@@ -8045,6 +13475,61 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Emily Dickinson kam in *Amherst zur Welt .",
+   "questions": [
+    "Wo kam Emily Dickinson zur Welt ?",
+    "In welchem Ort kam Emily Dickinson zur Welt ?"
+   ],
+   "answer": "Amherst",
+   "wikidata": "Q4441",
+   "fame": 147
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Daniel Defoe kam in *London zur Welt .",
+   "questions": [
+    "Wo kam Daniel Defoe zur Welt ?",
+    "In welchem Ort kam Daniel Defoe zur Welt ?"
+   ],
+   "answer": "London",
+   "wikidata": "Q40946",
+   "fame": 146
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Carl Sagan kam in *Brooklyn zur Welt .",
+   "questions": [
+    "Wo kam Carl Sagan zur Welt ?",
+    "In welchem Ort kam Carl Sagan zur Welt ?"
+   ],
+   "answer": "Brooklyn",
+   "wikidata": "Q410",
+   "fame": 146
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Jean de La Fontaine kam in *Château-Thierry zur Welt .",
+   "questions": [
+    "Wo kam Jean de La Fontaine zur Welt ?",
+    "In welchem Ort kam Jean de La Fontaine zur Welt ?"
+   ],
+   "answer": "Château-Thierry",
+   "wikidata": "Q49496",
+   "fame": 146
+  },
+  {
+   "topic": "born_place",
+   "sentence": "John Keats kam in *London zur Welt .",
+   "questions": [
+    "Wo kam John Keats zur Welt ?",
+    "In welchem Ort kam John Keats zur Welt ?"
+   ],
+   "answer": "London",
+   "wikidata": "Q82083",
+   "fame": 146
+  },
+  {
+   "topic": "born_place",
    "sentence": "Satyajit Ray kam in *Kolkata zur Welt .",
    "questions": [
     "Wo kam Satyajit Ray zur Welt ?",
@@ -8085,6 +13570,28 @@
    ],
    "answer": "Prag",
    "wikidata": "Q36233",
+   "fame": 145
+  },
+  {
+   "topic": "born_place",
+   "sentence": "André Gide kam in *Paris zur Welt .",
+   "questions": [
+    "Wo kam André Gide zur Welt ?",
+    "In welchem Ort kam André Gide zur Welt ?"
+   ],
+   "answer": "Paris",
+   "wikidata": "Q47484",
+   "fame": 145
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Henry Kissinger kam in *Fürth zur Welt .",
+   "questions": [
+    "Wo kam Henry Kissinger zur Welt ?",
+    "In welchem Ort kam Henry Kissinger zur Welt ?"
+   ],
+   "answer": "Fürth",
+   "wikidata": "Q66107",
    "fame": 145
   },
   {
@@ -8133,6 +13640,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Percy Bysshe Shelley kam in *Horsham zur Welt .",
+   "questions": [
+    "Wo kam Percy Bysshe Shelley zur Welt ?",
+    "In welchem Ort kam Percy Bysshe Shelley zur Welt ?"
+   ],
+   "answer": "Horsham",
+   "wikidata": "Q93343",
+   "fame": 144
+  },
+  {
+   "topic": "born_place",
    "sentence": "Justin Trudeau kam in *Ottawa zur Welt .",
    "questions": [
     "Wo kam Justin Trudeau zur Welt ?",
@@ -8162,6 +13680,28 @@
    ],
    "answer": "Hoboken",
    "wikidata": "Q40912",
+   "fame": 141
+  },
+  {
+   "topic": "born_place",
+   "sentence": "William Wordsworth kam in *Cockermouth zur Welt .",
+   "questions": [
+    "Wo kam William Wordsworth zur Welt ?",
+    "In welchem Ort kam William Wordsworth zur Welt ?"
+   ],
+   "answer": "Cockermouth",
+   "wikidata": "Q45546",
+   "fame": 141
+  },
+  {
+   "topic": "born_place",
+   "sentence": "Romain Rolland kam in *Clamecy zur Welt .",
+   "questions": [
+    "Wo kam Romain Rolland zur Welt ?",
+    "In welchem Ort kam Romain Rolland zur Welt ?"
+   ],
+   "answer": "Clamecy",
+   "wikidata": "Q47162",
    "fame": 141
   },
   {
@@ -8199,6 +13739,17 @@
   },
   {
    "topic": "born_place",
+   "sentence": "Orhan Pamuk kam in *Istanbul zur Welt .",
+   "questions": [
+    "Wo kam Orhan Pamuk zur Welt ?",
+    "In welchem Ort kam Orhan Pamuk zur Welt ?"
+   ],
+   "answer": "Istanbul",
+   "wikidata": "Q241248",
+   "fame": 140
+  },
+  {
+   "topic": "born_place",
    "sentence": "Jennifer Lopez kam in *Bronx zur Welt .",
    "questions": [
     "Wo kam Jennifer Lopez zur Welt ?",
@@ -8218,589 +13769,6 @@
    "answer": "Morynzi",
    "wikidata": "Q134958",
    "fame": 139
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Natalie Portman kam in *Westjerusalem zur Welt .",
-   "questions": [
-    "Wo kam Natalie Portman zur Welt ?",
-    "In welchem Ort kam Natalie Portman zur Welt ?"
-   ],
-   "answer": "Westjerusalem",
-   "wikidata": "Q37876",
-   "fame": 139
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Henri Bergson kam in *Paris zur Welt .",
-   "questions": [
-    "Wo kam Henri Bergson zur Welt ?",
-    "In welchem Ort kam Henri Bergson zur Welt ?"
-   ],
-   "answer": "Paris",
-   "wikidata": "Q42156",
-   "fame": 139
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Vivekananda kam in *Kolkata zur Welt .",
-   "questions": [
-    "Wo kam Vivekananda zur Welt ?",
-    "In welchem Ort kam Vivekananda zur Welt ?"
-   ],
-   "answer": "Kolkata",
-   "wikidata": "Q47478",
-   "fame": 139
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Avril Lavigne kam in *Belleville zur Welt .",
-   "questions": [
-    "Wo kam Avril Lavigne zur Welt ?",
-    "In welchem Ort kam Avril Lavigne zur Welt ?"
-   ],
-   "answer": "Belleville",
-   "wikidata": "Q30449",
-   "fame": 138
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Paul Gauguin kam in *Paris zur Welt .",
-   "questions": [
-    "Wo kam Paul Gauguin zur Welt ?",
-    "In welchem Ort kam Paul Gauguin zur Welt ?"
-   ],
-   "answer": "Paris",
-   "wikidata": "Q37693",
-   "fame": 138
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Oprah Winfrey kam in *Kosciusko zur Welt .",
-   "questions": [
-    "Wo kam Oprah Winfrey zur Welt ?",
-    "In welchem Ort kam Oprah Winfrey zur Welt ?"
-   ],
-   "answer": "Kosciusko",
-   "wikidata": "Q55800",
-   "fame": 138
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Ada Lovelace kam in *London zur Welt .",
-   "questions": [
-    "Wo kam Ada Lovelace zur Welt ?",
-    "In welchem Ort kam Ada Lovelace zur Welt ?"
-   ],
-   "answer": "London",
-   "wikidata": "Q7259",
-   "fame": 138
-  },
-  {
-   "topic": "born_place",
-   "sentence": "James Prescott Joule kam in *Salford zur Welt .",
-   "questions": [
-    "Wo kam James Prescott Joule zur Welt ?",
-    "In welchem Ort kam James Prescott Joule zur Welt ?"
-   ],
-   "answer": "Salford",
-   "wikidata": "Q8962",
-   "fame": 138
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Thomas Paine kam in *Thetford zur Welt .",
-   "questions": [
-    "Wo kam Thomas Paine zur Welt ?",
-    "In welchem Ort kam Thomas Paine zur Welt ?"
-   ],
-   "answer": "Thetford",
-   "wikidata": "Q126462",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Tom Hanks kam in *Concord zur Welt .",
-   "questions": [
-    "Wo kam Tom Hanks zur Welt ?",
-    "In welchem Ort kam Tom Hanks zur Welt ?"
-   ],
-   "answer": "Concord",
-   "wikidata": "Q2263",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Whitney Houston kam in *Newark zur Welt .",
-   "questions": [
-    "Wo kam Whitney Houston zur Welt ?",
-    "In welchem Ort kam Whitney Houston zur Welt ?"
-   ],
-   "answer": "Newark",
-   "wikidata": "Q34389",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Alexander Fleming kam in *Darvel zur Welt .",
-   "questions": [
-    "Wo kam Alexander Fleming zur Welt ?",
-    "In welchem Ort kam Alexander Fleming zur Welt ?"
-   ],
-   "answer": "Darvel",
-   "wikidata": "Q37064",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Will Smith kam in *Philadelphia zur Welt .",
-   "questions": [
-    "Wo kam Will Smith zur Welt ?",
-    "In welchem Ort kam Will Smith zur Welt ?"
-   ],
-   "answer": "Philadelphia",
-   "wikidata": "Q40096",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Meryl Streep kam in *Summit zur Welt .",
-   "questions": [
-    "Wo kam Meryl Streep zur Welt ?",
-    "In welchem Ort kam Meryl Streep zur Welt ?"
-   ],
-   "answer": "Summit",
-   "wikidata": "Q873",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Galenos kam in *Pergamon zur Welt .",
-   "questions": [
-    "Wo kam Galenos zur Welt ?",
-    "In welchem Ort kam Galenos zur Welt ?"
-   ],
-   "answer": "Pergamon",
-   "wikidata": "Q8778",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Shah Rukh Khan kam in *Neu-Delhi zur Welt .",
-   "questions": [
-    "Wo kam Shah Rukh Khan zur Welt ?",
-    "In welchem Ort kam Shah Rukh Khan zur Welt ?"
-   ],
-   "answer": "Neu-Delhi",
-   "wikidata": "Q9535",
-   "fame": 137
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Gregor Mendel kam in *Hynčice zur Welt .",
-   "questions": [
-    "Wo kam Gregor Mendel zur Welt ?",
-    "In welchem Ort kam Gregor Mendel zur Welt ?"
-   ],
-   "answer": "Hynčice",
-   "wikidata": "Q37970",
-   "fame": 136
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Richard Dawkins kam in *Nairobi zur Welt .",
-   "questions": [
-    "Wo kam Richard Dawkins zur Welt ?",
-    "In welchem Ort kam Richard Dawkins zur Welt ?"
-   ],
-   "answer": "Nairobi",
-   "wikidata": "Q44461",
-   "fame": 136
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Jimi Hendrix kam in *Seattle zur Welt .",
-   "questions": [
-    "Wo kam Jimi Hendrix zur Welt ?",
-    "In welchem Ort kam Jimi Hendrix zur Welt ?"
-   ],
-   "answer": "Seattle",
-   "wikidata": "Q5928",
-   "fame": 136
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Bradley Cooper kam in *Philadelphia zur Welt .",
-   "questions": [
-    "Wo kam Bradley Cooper zur Welt ?",
-    "In welchem Ort kam Bradley Cooper zur Welt ?"
-   ],
-   "answer": "Philadelphia",
-   "wikidata": "Q205707",
-   "fame": 135
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Jean-Auguste-Dominique Ingres kam in *Montauban zur Welt .",
-   "questions": [
-    "Wo kam Jean-Auguste-Dominique Ingres zur Welt ?",
-    "In welchem Ort kam Jean-Auguste-Dominique Ingres zur Welt ?"
-   ],
-   "answer": "Montauban",
-   "wikidata": "Q23380",
-   "fame": 135
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Edmund Hillary kam in *Auckland zur Welt .",
-   "questions": [
-    "Wo kam Edmund Hillary zur Welt ?",
-    "In welchem Ort kam Edmund Hillary zur Welt ?"
-   ],
-   "answer": "Auckland",
-   "wikidata": "Q33817",
-   "fame": 135
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Nicole Kidman kam in *Honolulu zur Welt .",
-   "questions": [
-    "Wo kam Nicole Kidman zur Welt ?",
-    "In welchem Ort kam Nicole Kidman zur Welt ?"
-   ],
-   "answer": "Honolulu",
-   "wikidata": "Q37459",
-   "fame": 135
-  },
-  {
-   "topic": "born_place",
-   "sentence": "George Lucas kam in *Modesto zur Welt .",
-   "questions": [
-    "Wo kam George Lucas zur Welt ?",
-    "In welchem Ort kam George Lucas zur Welt ?"
-   ],
-   "answer": "Modesto",
-   "wikidata": "Q38222",
-   "fame": 135
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Al Pacino kam in *Manhattan zur Welt .",
-   "questions": [
-    "Wo kam Al Pacino zur Welt ?",
-    "In welchem Ort kam Al Pacino zur Welt ?"
-   ],
-   "answer": "Manhattan",
-   "wikidata": "Q41163",
-   "fame": 135
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Auguste Comte kam in *Montpellier zur Welt .",
-   "questions": [
-    "Wo kam Auguste Comte zur Welt ?",
-    "In welchem Ort kam Auguste Comte zur Welt ?"
-   ],
-   "answer": "Montpellier",
-   "wikidata": "Q12718",
-   "fame": 134
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Ruhollah Chomeini kam in *Chomein zur Welt .",
-   "questions": [
-    "Wo kam Ruhollah Chomeini zur Welt ?",
-    "In welchem Ort kam Ruhollah Chomeini zur Welt ?"
-   ],
-   "answer": "Chomein",
-   "wikidata": "Q38823",
-   "fame": 134
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Demi Lovato kam in *Albuquerque zur Welt .",
-   "questions": [
-    "Wo kam Demi Lovato zur Welt ?",
-    "In welchem Ort kam Demi Lovato zur Welt ?"
-   ],
-   "answer": "Albuquerque",
-   "wikidata": "Q41173",
-   "fame": 134
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Katharine Hepburn kam in *Hartford zur Welt .",
-   "questions": [
-    "Wo kam Katharine Hepburn zur Welt ?",
-    "In welchem Ort kam Katharine Hepburn zur Welt ?"
-   ],
-   "answer": "Hartford",
-   "wikidata": "Q56016",
-   "fame": 134
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Cate Blanchett kam in *Melbourne zur Welt .",
-   "questions": [
-    "Wo kam Cate Blanchett zur Welt ?",
-    "In welchem Ort kam Cate Blanchett zur Welt ?"
-   ],
-   "answer": "Melbourne",
-   "wikidata": "Q80966",
-   "fame": 134
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Julia Roberts kam in *Atlanta zur Welt .",
-   "questions": [
-    "Wo kam Julia Roberts zur Welt ?",
-    "In welchem Ort kam Julia Roberts zur Welt ?"
-   ],
-   "answer": "Atlanta",
-   "wikidata": "Q40523",
-   "fame": 133
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Thomas Morus kam in *London zur Welt .",
-   "questions": [
-    "Wo kam Thomas Morus zur Welt ?",
-    "In welchem Ort kam Thomas Morus zur Welt ?"
-   ],
-   "answer": "London",
-   "wikidata": "Q42544",
-   "fame": 133
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Sophia Loren kam in *Rom zur Welt .",
-   "questions": [
-    "Wo kam Sophia Loren zur Welt ?",
-    "In welchem Ort kam Sophia Loren zur Welt ?"
-   ],
-   "answer": "Rom",
-   "wikidata": "Q43252",
-   "fame": 133
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Joseph Fourier kam in *Auxerre zur Welt .",
-   "questions": [
-    "Wo kam Joseph Fourier zur Welt ?",
-    "In welchem Ort kam Joseph Fourier zur Welt ?"
-   ],
-   "answer": "Auxerre",
-   "wikidata": "Q8772",
-   "fame": 133
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Averroës kam in *Córdoba zur Welt .",
-   "questions": [
-    "Wo kam Averroës zur Welt ?",
-    "In welchem Ort kam Averroës zur Welt ?"
-   ],
-   "answer": "Córdoba",
-   "wikidata": "Q39837",
-   "fame": 132
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Claude Debussy kam in *Saint-Germain-en-Laye zur Welt .",
-   "questions": [
-    "Wo kam Claude Debussy zur Welt ?",
-    "In welchem Ort kam Claude Debussy zur Welt ?"
-   ],
-   "answer": "Saint-Germain-en-Laye",
-   "wikidata": "Q4700",
-   "fame": 132
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Maurice Maeterlinck kam in *Gent zur Welt .",
-   "questions": [
-    "Wo kam Maurice Maeterlinck zur Welt ?",
-    "In welchem Ort kam Maurice Maeterlinck zur Welt ?"
-   ],
-   "answer": "Gent",
-   "wikidata": "Q49747",
-   "fame": 132
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Zhu Xi kam in *Youxi zur Welt .",
-   "questions": [
-    "Wo kam Zhu Xi zur Welt ?",
-    "In welchem Ort kam Zhu Xi zur Welt ?"
-   ],
-   "answer": "Youxi",
-   "wikidata": "Q9397",
-   "fame": 132
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Leonard Cohen kam in *Montreal zur Welt .",
-   "questions": [
-    "Wo kam Leonard Cohen zur Welt ?",
-    "In welchem Ort kam Leonard Cohen zur Welt ?"
-   ],
-   "answer": "Montreal",
-   "wikidata": "Q1276",
-   "fame": 131
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Auguste Rodin kam in *Paris zur Welt .",
-   "questions": [
-    "Wo kam Auguste Rodin zur Welt ?",
-    "In welchem Ort kam Auguste Rodin zur Welt ?"
-   ],
-   "answer": "Paris",
-   "wikidata": "Q30755",
-   "fame": 131
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Mario Vargas Llosa kam in *Arequipa zur Welt .",
-   "questions": [
-    "Wo kam Mario Vargas Llosa zur Welt ?",
-    "In welchem Ort kam Mario Vargas Llosa zur Welt ?"
-   ],
-   "answer": "Arequipa",
-   "wikidata": "Q39803",
-   "fame": 131
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Robert Schumann kam in *Zwickau zur Welt .",
-   "questions": [
-    "Wo kam Robert Schumann zur Welt ?",
-    "In welchem Ort kam Robert Schumann zur Welt ?"
-   ],
-   "answer": "Zwickau",
-   "wikidata": "Q7351",
-   "fame": 131
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Robert Oppenheimer kam in *Manhattan zur Welt .",
-   "questions": [
-    "Wo kam Robert Oppenheimer zur Welt ?",
-    "In welchem Ort kam Robert Oppenheimer zur Welt ?"
-   ],
-   "answer": "Manhattan",
-   "wikidata": "Q132537",
-   "fame": 130
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Guglielmo Marconi kam in *Bologna zur Welt .",
-   "questions": [
-    "Wo kam Guglielmo Marconi zur Welt ?",
-    "In welchem Ort kam Guglielmo Marconi zur Welt ?"
-   ],
-   "answer": "Bologna",
-   "wikidata": "Q36488",
-   "fame": 130
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Salman Rushdie kam in *Mumbai zur Welt .",
-   "questions": [
-    "Wo kam Salman Rushdie zur Welt ?",
-    "In welchem Ort kam Salman Rushdie zur Welt ?"
-   ],
-   "answer": "Mumbai",
-   "wikidata": "Q44306",
-   "fame": 130
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Brahmagupta kam in *Bhinmal zur Welt .",
-   "questions": [
-    "Wo kam Brahmagupta zur Welt ?",
-    "In welchem Ort kam Brahmagupta zur Welt ?"
-   ],
-   "answer": "Bhinmal",
-   "wikidata": "Q202943",
-   "fame": 129
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Michail Jurjewitsch Lermontow kam in *Moskau zur Welt .",
-   "questions": [
-    "Wo kam Michail Jurjewitsch Lermontow zur Welt ?",
-    "In welchem Ort kam Michail Jurjewitsch Lermontow zur Welt ?"
-   ],
-   "answer": "Moskau",
-   "wikidata": "Q46599",
-   "fame": 129
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Kurt Cobain kam in *Aberdeen zur Welt .",
-   "questions": [
-    "Wo kam Kurt Cobain zur Welt ?",
-    "In welchem Ort kam Kurt Cobain zur Welt ?"
-   ],
-   "answer": "Aberdeen",
-   "wikidata": "Q8446",
-   "fame": 129
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Xenophon kam in *Erchia zur Welt .",
-   "questions": [
-    "Wo kam Xenophon zur Welt ?",
-    "In welchem Ort kam Xenophon zur Welt ?"
-   ],
-   "answer": "Erchia",
-   "wikidata": "Q129772",
-   "fame": 128
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Waleri Jakowlewitsch Leontjew kam in *Ust-Ussa zur Welt .",
-   "questions": [
-    "Wo kam Waleri Jakowlewitsch Leontjew zur Welt ?",
-    "In welchem Ort kam Waleri Jakowlewitsch Leontjew zur Welt ?"
-   ],
-   "answer": "Ust-Ussa",
-   "wikidata": "Q32927",
-   "fame": 128
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Pierre-Simon Laplace kam in *Beaumont-en-Auge zur Welt .",
-   "questions": [
-    "Wo kam Pierre-Simon Laplace zur Welt ?",
-    "In welchem Ort kam Pierre-Simon Laplace zur Welt ?"
-   ],
-   "answer": "Beaumont-en-Auge",
-   "wikidata": "Q44481",
-   "fame": 128
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Spider-Man kam in *Queens zur Welt .",
-   "questions": [
-    "Wo kam Spider-Man zur Welt ?",
-    "In welchem Ort kam Spider-Man zur Welt ?"
-   ],
-   "answer": "Queens",
-   "wikidata": "Q79037",
-   "fame": 128
-  },
-  {
-   "topic": "born_place",
-   "sentence": "Emma Goldman kam in *Kaunas zur Welt .",
-   "questions": [
-    "Wo kam Emma Goldman zur Welt ?",
-    "In welchem Ort kam Emma Goldman zur Welt ?"
-   ],
-   "answer": "Kaunas",
-   "wikidata": "Q79969",
-   "fame": 128
   }
  ]
 }

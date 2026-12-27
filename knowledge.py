@@ -154,11 +154,11 @@ CATEGORIES = {  # file name: (title on the page, topics)
     "countries": ("Länder", ("states", "capital", "state_capital", "continent", "currency", "language")),
     "geography": ("Städte und Natur", ("city_country", "river_mouth", "mountain_country",
                                        "island_country", "lake_country")),
-    "people": ("Berühmte Personen", ("born_year", "died_year", "born_place")),
+    "people": ("Berühmte Personen", ("famous", "profession", "born_year", "died_year", "born_place")),
     "arts": ("Kunst, Bücher und Filme", ("painting_artist", "book_author", "film_director")),
     "chemistry": ("Chemie", ("symbol", "atomic_number")),
 }
-LIMITS = {"born_year": 300, "died_year": 250, "born_place": 250, "city_country": 350}
+LIMITS = {"profession": 400, "born_year": 300, "died_year": 250, "born_place": 250, "city_country": 350}
 
 
 TOLD_TWICE = {"painting_artist", "book_author", "film_director"}
@@ -189,6 +189,7 @@ def build(raw: dict) -> list[dict]:
             name = topic.rsplit("_", 1)[0]
         for row in rows:
             merged[name].setdefault(row["id"], []).append(row)
+    merged.pop("description", None)  # see professions()
     facts = []
     for topic, subjects in merged.items():
         labels = Counter(rows[0]["subject"] for rows in subjects.values())
@@ -256,6 +257,76 @@ def states() -> list[dict]:
     return facts
 
 
+PROFESSIONS = set("""Schriftsteller Schriftstellerin Dichter Dichterin Dramatiker Lyriker Physiker
+    Physikerin Chemiker Chemikerin Biochemikerin Mathematiker Mathematikerin Philosoph Philosophin
+    Politiker Politikerin Maler Malerin Bildhauer Komponist Schauspieler Schauspielerin Sänger Sängerin
+    Fußballspieler Seefahrer Entdecker Erfinder Astronom Naturforscher Arzt Ärztin Regisseur Ökonom
+    Ingenieur Informatiker Biologe Polarforscher Feldherr""".split())
+# where the first word of the description misleads
+PROFESSION_OF = {"Galileo Galilei": "Astronom", "Isaac Newton": "Physiker", "Konfuzius": "Philosoph",
+                 "Gaius Iulius Caesar": "Feldherr", "Marilyn Monroe": "Schauspielerin",
+                 "William Shakespeare": "Dichter", "Ronald Reagan": "Politiker",
+                 "Benjamin Franklin": "Politiker", "Auguste Comte": "Philosoph",
+                 "Thomas Hobbes": "Philosoph", "Hendrik Antoon Lorentz": "Physiker",
+                 "Max Born": "Physiker", "Michael Faraday": "Physiker", "Johannes Kepler": "Astronom",
+                 "Claudius Ptolemäus": "Astronom", "John von Neumann": "Mathematiker",
+                 "Britney Spears": "Sängerin", "Demi Lovato": "Sängerin", "Homer": "Dichter",
+                 "George Harrison": "Sänger"}
+UNLISTED = {"Basshunter", "Corbin Bleu", "Ronaldo", "Alex Ferguson", "Michelangelo Merisi da Caravaggio"}
+# Written by hand: the number of articles about a person is a poor measure of fame.
+FAMOUS = """
+Schriftsteller: Goethe, Shakespeare, Tolstoi, Kafka, Cervantes
+Schriftstellerinnen: Astrid Lindgren, Agatha Christie, Jane Austen, Selma Lagerlöf
+Physiker: Einstein, Newton, Planck, Maxwell, Hawking
+Chemiker: Mendelejew, Lavoisier, Nobel, Pasteur
+Mathematiker: Euklid, Archimedes, Gauß, Euler
+Mathematikerinnen: Emmy Noether, Ada Lovelace, Hypatia
+Philosophen: Sokrates, Platon, Aristoteles, Kant, Nietzsche
+Maler: Leonardo da Vinci, Rembrandt, Van Gogh, Picasso, Monet
+Komponisten: Mozart, Beethoven, Bach, Vivaldi, Chopin
+Schauspieler: Charlie Chaplin, Marlon Brando, Tom Hanks
+Schauspielerinnen: Marilyn Monroe, Marlene Dietrich, Audrey Hepburn
+Sänger: Elvis Presley, Michael Jackson, Freddie Mercury
+Sängerinnen: Madonna, Whitney Houston, Céline Dion
+Fußballspieler: Pelé, Maradona, Messi, Zidane
+Seefahrer: Kolumbus, Magellan, Vasco da Gama, James Cook
+Erfinder: Edison, Tesla, Gutenberg, James Watt
+Astronomen: Kopernikus, Kepler, Galilei, Halley
+Naturforscher: Darwin, Humboldt, Linné
+Polarforscher: Amundsen, Scott, Shackleton, Nansen
+"""
+
+
+def professions(rows: list[dict]) -> list[dict]:
+    """Lists of famous people, and what a person did: the first profession in Wikidata's German
+    description."""
+    facts = []
+    for line in FAMOUS.strip().splitlines():
+        plural, names = line.split(": ")
+        *first, last = names.split(", ")
+        facts.append({
+            "topic": "famous", "answer": plural,
+            "sentence": f"Berühmte *{plural} sind {' , '.join(first)} und {last} .",
+            "questions": [f"Wer sind die berühmtesten {plural} ?", f"Was sind die berühmtesten {plural} ?",
+                          f"Nenne berühmte {plural} .", f"Welche {plural} sind berühmt ?",
+                          f"Kennst du berühmte {plural} ?"]})
+    listed = len(facts)
+    for row in sorted(rows, key=lambda r: (-r["fame"], r["id"])):
+        name = row["subject"]
+        told = tokenize(re.sub(r"\bAutor\b", "Schriftsteller", row["value"]))
+        job = PROFESSION_OF.get(name) or next((w for w in told if w in PROFESSIONS), None)
+        if (job is None or name in UNLISTED or not CLEAN.fullmatch(name)
+                or EVERYDAY & set(name.lower().split())):
+            continue
+        was, had = ("war", "hatte") if row["dead"] else ("ist", "hat")
+        questions = [f"Was {was} {name} von Beruf ?", f"Welchen Beruf {had} {name} ?"]
+        if row["dead"]:  # "Wer ist ..." would also find "Der Film ... ist von ..."
+            questions.append(f"Wer war {name} ?")
+        facts.append({"topic": "profession", "sentence": f"{name} {was} von Beruf *{job} .",
+                      "questions": questions, "answer": job, "wikidata": row["id"], "fame": row["fame"]})
+    return facts[: listed + LIMITS["profession"]]
+
+
 def write(name: str, title: str, facts: list[dict], source: str = "Wikidata (CC0)") -> None:
     data = {"title": title, "source": source, "facts": facts}
     (FOLDER / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
@@ -265,7 +336,8 @@ def write(name: str, title: str, facts: list[dict], source: str = "Wikidata (CC0
 
 
 if __name__ == "__main__":
-    everything = states() + build(json.loads((FOLDER / "raw" / "wikidata.json").read_text(encoding="utf-8")))
+    raw = json.loads((FOLDER / "raw" / "wikidata.json").read_text(encoding="utf-8"))
+    everything = states() + professions(raw["description"]) + build(raw)
     for name, (title, topics) in CATEGORIES.items():
         facts = [f for f in everything if f["topic"] in topics]
         write(name, title, facts)

@@ -42,15 +42,22 @@ found holds every word of the question, helper words aside, and whether she said
 changes neither her read nor her answer. Helper words start from a short grammar list and grow with
 each confirmed answer. The page words the question; the brain has not learned to say it.
 
-**Measured** (`experiments/sentences.txt`, 4 seeds each, 480 questions per brain): with 128, 256 and
+**Pieces and telling.** With every word she also hears its pieces of five letters, so other forms and
+slips of the pen share part of the right sentence's records. Sentences on one subject are read once
+more in a ring, the sentence before sounding as her own voice, so she can tell several in a row. Both
+use the unchanged library. Four trained brains (`experiments/pieces.txt`) said the right sentence for
+98 % of plain questions, 85 % with a slip of the pen and 96 % with another word form. Asked to tell
+about a subject with several sentences, 87 % of the tellings were free of errors, 2.3 of 3 sentences long.
+
+**Measured size** (`experiments/sentences.txt`, 4 seeds each, 480 questions per brain): with 128, 256 and
 512 neurons in the middle region 96.0, 96.4 and 96.8 % of the answers were the right sentence word
 for word. The differences lie within the spread of the seeds, so Lea keeps 128.
 
-Limits: 50,000 words, 100,000 records (one per word read, roughly 13,000 sentences), the full name in
+Limits: 50,000 words, 100,000 records (one per word read, roughly 13,000 sentences, fewer with telling), the full name in
 every sentence and question. She retells sentences she has heard and composes none of her own. No
-synonyms, no pronouns, no other word forms, no two-sentence reasoning. The brain cannot grow in place
-(`Brain.grow` refuses a brain with a held message). A life from before she spoke in sentences cannot
-go on; it is kept beside the new one as `life-old-1`.
+synonyms, no pronouns, no two-sentence reasoning. The brain cannot grow in place
+(`Brain.grow` refuses a brain with a held message). A life in an older
+format cannot go on; it is kept beside the new one as `life-old-N`.
 
 ## Licence
 

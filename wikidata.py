@@ -80,14 +80,35 @@ def fetch(topic: str) -> list[dict]:
              "value": r["value"]["value"], "fame": int(r["fame"]["value"])} for r in rows]
 
 
+def describe(raw: dict) -> list[dict]:
+    """Every person's German one-line description, whose first profession is the main one: the
+    property "occupation" lists every sideline without an order. ``dead`` tells "war" from "ist"."""
+    people = sorted({r["id"] for topic, rows in raw.items() if topic.startswith(("born_", "died_"))
+                     for r in rows})
+    out = []
+    for at in range(0, len(people), 200):
+        ids = " ".join(f"wd:{i}" for i in people[at:at + 200])
+        rows = ask(f"""SELECT DISTINCT ?s ?subject ?value ?fame WHERE {{
+            VALUES ?s {{ {ids} }} ?s wikibase:sitelinks ?fame ; rdfs:label ?subject ;
+            schema:description ?value . FILTER(LANG(?subject) = "de" && LANG(?value) = "de") }}""")
+        time.sleep(3)
+        dead = {r["s"]["value"] for r in ask(
+            f"SELECT DISTINCT ?s WHERE {{ VALUES ?s {{ {ids} }} ?s wdt:P570 ?d }}")}
+        out += [{"id": r["s"]["value"].rsplit("/", 1)[1], "subject": r["subject"]["value"],
+                 "value": r["value"]["value"], "fame": int(r["fame"]["value"]),
+                 "dead": r["s"]["value"] in dead} for r in rows]
+        time.sleep(3)
+    return out
+
+
 if __name__ == "__main__":
     RAW.parent.mkdir(parents=True, exist_ok=True)
     raw = json.loads(RAW.read_text(encoding="utf-8")) if RAW.exists() else {}
-    for name in QUERIES:
+    for name in [*QUERIES, "description"]:
         if name in raw:  # a rerun fetches only what is missing
             continue
         try:
-            raw[name] = fetch(name)
+            raw[name] = describe(raw) if name == "description" else fetch(name)
             print(f"{name}: {len(raw[name])}", flush=True)
         except (OSError, ValueError, KeyError, http.client.HTTPException) as error:
             print(f"{name}: failed, {error}", flush=True)

@@ -1,15 +1,441 @@
+Berühmte Schriftsteller sind Goethe, Shakespeare, Tolstoi, Kafka und Cervantes.
+Berühmte Schriftstellerinnen sind Astrid Lindgren, Agatha Christie, Jane Austen und Selma Lagerlöf.
+Berühmte Physiker sind Einstein, Newton, Planck, Maxwell und Hawking.
+Berühmte Chemiker sind Mendelejew, Lavoisier, Nobel und Pasteur.
+Berühmte Mathematiker sind Euklid, Archimedes, Gauß und Euler.
+Berühmte Mathematikerinnen sind Emmy Noether, Ada Lovelace und Hypatia.
+Berühmte Philosophen sind Sokrates, Platon, Aristoteles, Kant und Nietzsche.
+Berühmte Maler sind Leonardo da Vinci, Rembrandt, Van Gogh, Picasso und Monet.
+Berühmte Komponisten sind Mozart, Beethoven, Bach, Vivaldi und Chopin.
+Berühmte Schauspieler sind Charlie Chaplin, Marlon Brando und Tom Hanks.
+Berühmte Schauspielerinnen sind Marilyn Monroe, Marlene Dietrich und Audrey Hepburn.
+Berühmte Sänger sind Elvis Presley, Michael Jackson und Freddie Mercury.
+Berühmte Sängerinnen sind Madonna, Whitney Houston und Céline Dion.
+Berühmte Fußballspieler sind Pelé, Maradona, Messi und Zidane.
+Berühmte Seefahrer sind Kolumbus, Magellan, Vasco da Gama und James Cook.
+Berühmte Erfinder sind Edison, Tesla, Gutenberg und James Watt.
+Berühmte Astronomen sind Kopernikus, Kepler, Galilei und Halley.
+Berühmte Naturforscher sind Darwin, Humboldt und Linné.
+Berühmte Polarforscher sind Amundsen, Scott, Shackleton und Nansen.
+Adolf Hitler war von Beruf Politiker.
+Michael Jackson war von Beruf Sänger.
+Albert Einstein war von Beruf Physiker.
+Aristoteles war von Beruf Philosoph.
+Konfuzius war von Beruf Philosoph.
+Karl Marx war von Beruf Philosoph.
+Leonardo da Vinci war von Beruf Maler.
+Ronald Reagan war von Beruf Politiker.
+Isaac Newton war von Beruf Physiker.
+Platon war von Beruf Philosoph.
+Wladimir Iljitsch Lenin war von Beruf Politiker.
+Gaius Iulius Caesar war von Beruf Feldherr.
+Lew Nikolajewitsch Tolstoi war von Beruf Schriftsteller.
+Charles Darwin war von Beruf Naturforscher.
+Johann Wolfgang von Goethe war von Beruf Dichter.
+Sokrates war von Beruf Philosoph.
+Wolfgang Amadeus Mozart war von Beruf Komponist.
+Ludwig van Beethoven war von Beruf Komponist.
+Homer war von Beruf Dichter.
+Dante Alighieri war von Beruf Dichter.
+Galileo Galilei war von Beruf Astronom.
+Victor Hugo war von Beruf Schriftsteller.
+Vincent van Gogh war von Beruf Maler.
+Alexander der Große war von Beruf Feldherr.
+Charlie Chaplin war von Beruf Schauspieler.
+Michelangelo war von Beruf Bildhauer.
+Johann Sebastian Bach war von Beruf Komponist.
+Fjodor Michailowitsch Dostojewski war von Beruf Schriftsteller.
+Thomas Alva Edison war von Beruf Erfinder.
+Immanuel Kant war von Beruf Philosoph.
+Friedrich Nietzsche war von Beruf Philosoph.
+Mark Twain war von Beruf Schriftsteller.
+Charles Dickens war von Beruf Schriftsteller.
+Miguel de Cervantes war von Beruf Schriftsteller.
+Rabindranath Tagore war von Beruf Dichter.
+Vergil war von Beruf Dichter.
+Salvador Dalí war von Beruf Maler.
+Archimedes war von Beruf Mathematiker.
+Hans Christian Andersen war von Beruf Dichter.
+Alexander Sergejewitsch Puschkin war von Beruf Schriftsteller.
+Christoph Kolumbus war von Beruf Seefahrer.
+Marilyn Monroe war von Beruf Schauspielerin.
+Franz Kafka war von Beruf Schriftsteller.
+Anton Pawlowitsch Tschechow war von Beruf Schriftsteller.
+Niccolò Machiavelli war von Beruf Politiker.
+Molière war von Beruf Schauspieler.
+Edgar Allan Poe war von Beruf Schriftsteller.
+Oscar Wilde war von Beruf Schriftsteller.
+Angela Merkel ist von Beruf Politikerin.
+George Gordon Byron war von Beruf Dichter.
+Otto von Bismarck war von Beruf Politiker.
+Nikola Tesla war von Beruf Erfinder.
+Walt Disney war von Beruf Regisseur.
+Sophokles war von Beruf Dichter.
+Laozi war von Beruf Philosoph.
+François Hollande ist von Beruf Politiker.
+Elvis Presley war von Beruf Sänger.
+Benjamin Franklin war von Beruf Politiker.
+Louis Pasteur war von Beruf Chemiker.
+Cristiano Ronaldo ist von Beruf Fußballspieler.
+George Orwell war von Beruf Schriftsteller.
+Nikolaus Kopernikus war von Beruf Astronom.
+Pythagoras war von Beruf Philosoph.
+Gabriel García Márquez war von Beruf Schriftsteller.
+Margaret Thatcher war von Beruf Politikerin.
+Ernest Hemingway war von Beruf Schriftsteller.
+James Joyce war von Beruf Schriftsteller.
+Thomas von Aquin war von Beruf Philosoph.
+Rembrandt van Rijn war von Beruf Maler.
+Gottfried Wilhelm Leibniz war von Beruf Philosoph.
+Richard Wagner war von Beruf Komponist.
+Albert Camus war von Beruf Schriftsteller.
+Stephen Hawking war von Beruf Physiker.
+Marcus Tullius Cicero war von Beruf Politiker.
+Marlene Dietrich war von Beruf Schauspielerin.
+Carl Friedrich Gauß war von Beruf Mathematiker.
+Euklid war von Beruf Mathematiker.
+Matsuo Bashō war von Beruf Dichter.
+Jimmy Carter war von Beruf Politiker.
+Friedrich Engels war von Beruf Philosoph.
+Frida Kahlo war von Beruf Malerin.
+Frédéric Chopin war von Beruf Komponist.
+Le Corbusier war von Beruf Maler.
+Li Bai war von Beruf Dichter.
+Ferdinand Magellan war von Beruf Seefahrer.
+Blaise Pascal war von Beruf Mathematiker.
+Raffael war von Beruf Maler.
+Theodore Roosevelt war von Beruf Politiker.
+Jorge Luis Borges war von Beruf Schriftsteller.
+Madonna ist von Beruf Sängerin.
+Sarah Bernhardt war von Beruf Schauspielerin.
+Avicenna war von Beruf Arzt.
+Marcel Proust war von Beruf Schriftsteller.
+Richard Nixon war von Beruf Politiker.
+Alfred Nobel war von Beruf Chemiker.
+Pjotr Iljitsch Tschaikowski war von Beruf Komponist.
+Leonhard Euler war von Beruf Mathematiker.
+Woodrow Wilson war von Beruf Politiker.
+Roald Amundsen war von Beruf Polarforscher.
+Jules Verne war von Beruf Schriftsteller.
+Francisco de Goya war von Beruf Maler.
+Francis Bacon war von Beruf Philosoph.
+Johannes Kepler war von Beruf Astronom.
+John Adams war von Beruf Politiker.
+Leo Trotzki war von Beruf Politiker.
+Bertrand Russell war von Beruf Mathematiker.
+James Cook war von Beruf Seefahrer.
+Pelé war von Beruf Fußballspieler.
+Vasco da Gama war von Beruf Seefahrer.
+Max Planck war von Beruf Physiker.
+Friedrich Schiller war von Beruf Dichter.
+Geoffrey Chaucer war von Beruf Schriftsteller.
+Johannes Gutenberg war von Beruf Erfinder.
+Henri Matisse war von Beruf Maler.
+Maxim Gorki war von Beruf Schriftsteller.
+Louis Armstrong war von Beruf Sänger.
+Michael Faraday war von Beruf Physiker.
+Giuseppe Verdi war von Beruf Komponist.
+Dmitri Iwanowitsch Mendelejew war von Beruf Chemiker.
+Baruch de Spinoza war von Beruf Philosoph.
+Charles Baudelaire war von Beruf Schriftsteller.
+Mark Aurel war von Beruf Philosoph.
+Virginia Woolf war von Beruf Schriftstellerin.
+Akira Kurosawa war von Beruf Regisseur.
+Honoré de Balzac war von Beruf Schriftsteller.
+James Madison war von Beruf Politiker.
+Freddie Mercury war von Beruf Sänger.
+Diego Maradona war von Beruf Fußballspieler.
+Arthur Schopenhauer war von Beruf Philosoph.
+Hippokrates von Kos war von Beruf Arzt.
+Kalidasa war von Beruf Dichter.
+Ludwig Wittgenstein war von Beruf Philosoph.
+Alexandre Dumas der Ältere war von Beruf Schriftsteller.
+Benjamin Netanjahu ist von Beruf Politiker.
+Nagib Mahfuz war von Beruf Schriftsteller.
+Franz Schubert war von Beruf Komponist.
+Ernest Rutherford war von Beruf Physiker.
+Gerald Ford war von Beruf Politiker.
+Rafael Correa ist von Beruf Politiker.
+Aung San Suu Kyi ist von Beruf Politikerin.
+Horaz war von Beruf Dichter.
+Søren Kierkegaard war von Beruf Philosoph.
+Antoine de Saint-Exupéry war von Beruf Schriftsteller.
+Henrik Ibsen war von Beruf Schriftsteller.
+Antonio Vivaldi war von Beruf Komponist.
+Nikita Sergejewitsch Chruschtschow war von Beruf Politiker.
+Bruce Lee war von Beruf Schauspieler.
+Dmitri Anatoljewitsch Medwedew ist von Beruf Politiker.
+Diego Velázquez war von Beruf Maler.
+Helen Keller war von Beruf Schriftstellerin.
+Igor Strawinsky war von Beruf Komponist.
+Omar Khayyām war von Beruf Mathematiker.
+Heinrich Heine war von Beruf Dichter.
+Ibn Chaldūn war von Beruf Philosoph.
+Pablo Neruda war von Beruf Schriftsteller.
+Äsop war von Beruf Dichter.
+Al-Chwarizmi war von Beruf Mathematiker.
+Thomas Mann war von Beruf Schriftsteller.
+Émile Zola war von Beruf Schriftsteller.
+Ingmar Bergman war von Beruf Regisseur.
+Bob Marley war von Beruf Sänger.
+David Hilbert war von Beruf Mathematiker.
+James Clerk Maxwell war von Beruf Physiker.
+Erwin Schrödinger war von Beruf Physiker.
+Francesco Petrarca war von Beruf Dichter.
+Hafis war von Beruf Dichter.
+Tim Berners-Lee ist von Beruf Informatiker.
+Hermann Hesse war von Beruf Schriftsteller.
+Jackie Chan ist von Beruf Schauspieler.
+Abu Nuwas war von Beruf Dichter.
+Georg Friedrich Händel war von Beruf Komponist.
+Mahathir Mohamad ist von Beruf Politiker.
+Jonathan Swift war von Beruf Schriftsteller.
+William Blake war von Beruf Maler.
+Plutarch war von Beruf Schriftsteller.
+Johannes Brahms war von Beruf Komponist.
+Jacques Cartier war von Beruf Entdecker.
+Murasaki Shikibu war von Beruf Schriftstellerin.
+Robin Williams war von Beruf Schauspieler.
+Kwame Nkrumah war von Beruf Politiker.
+Stanley Kubrick war von Beruf Regisseur.
+Alexander Graham Bell war von Beruf Erfinder.
+Thales war von Beruf Philosoph.
+Anatole France war von Beruf Schriftsteller.
+James Watt war von Beruf Erfinder.
+Thomas Hobbes war von Beruf Philosoph.
+Joseph Haydn war von Beruf Komponist.
+Neymar ist von Beruf Fußballspieler.
+Seneca war von Beruf Philosoph.
+Claude Monet war von Beruf Maler.
+Alexander Issajewitsch Solschenizyn war von Beruf Schriftsteller.
+Gustave Flaubert war von Beruf Schriftsteller.
+Marlon Brando war von Beruf Schauspieler.
+Rihanna ist von Beruf Sängerin.
+David Hume war von Beruf Philosoph.
+Richard Feynman war von Beruf Physiker.
+Euripides war von Beruf Dichter.
+Woody Allen ist von Beruf Regisseur.
+Scarlett Johansson ist von Beruf Schauspielerin.
+Wilhelm Conrad Röntgen war von Beruf Physiker.
+Nikolai Wassiljewitsch Gogol war von Beruf Schriftsteller.
+Khalil Gibran war von Beruf Dichter.
+Lewis Carroll war von Beruf Schriftsteller.
+Bertolt Brecht war von Beruf Dramatiker.
+Selma Lagerlöf war von Beruf Schriftstellerin.
+Ralph Waldo Emerson war von Beruf Philosoph.
+Guy de Maupassant war von Beruf Schriftsteller.
+Robert Louis Stevenson war von Beruf Schriftsteller.
+Arnold Schwarzenegger ist von Beruf Schauspieler.
+William Butler Yeats war von Beruf Dichter.
+Vladimir Nabokov war von Beruf Schriftsteller.
+Demokrit war von Beruf Philosoph.
+Audrey Hepburn war von Beruf Schauspielerin.
+Gustav Mahler war von Beruf Komponist.
+Judy Garland war von Beruf Sängerin.
+Ban Ki-moon ist von Beruf Politiker.
+Brigitte Bardot war von Beruf Schauspielerin.
+Iwan Sergejewitsch Turgenew war von Beruf Schriftsteller.
+Antonín Dvořák war von Beruf Komponist.
+Sappho war von Beruf Dichterin.
+Epikur war von Beruf Philosoph.
+John Stuart Mill war von Beruf Philosoph.
+Walt Whitman war von Beruf Dichter.
+Umberto Eco war von Beruf Schriftsteller.
+Giovanni Boccaccio war von Beruf Schriftsteller.
+Giordano Bruno war von Beruf Philosoph.
+John Steinbeck war von Beruf Schriftsteller.
+Hebe Camargo war von Beruf Sängerin.
+Leonardo DiCaprio ist von Beruf Schauspieler.
+Jim Morrison war von Beruf Sänger.
+Denis Diderot war von Beruf Schriftsteller.
+Sergei Michailowitsch Eisenstein war von Beruf Regisseur.
+Britney Spears ist von Beruf Sängerin.
+Agnez Mo ist von Beruf Sängerin.
+Bhimrao Ramji Ambedkar war von Beruf Politiker.
+Paul McCartney ist von Beruf Sänger.
+Brad Pitt ist von Beruf Schauspieler.
+William Howard Taft war von Beruf Politiker.
+Johnny Depp ist von Beruf Schauspieler.
+William Faulkner war von Beruf Schriftsteller.
+Giacomo Puccini war von Beruf Komponist.
+Henry David Thoreau war von Beruf Schriftsteller.
+Zinédine Zidane ist von Beruf Fußballspieler.
+Maya Angelou war von Beruf Schriftstellerin.
+Elizabeth Taylor war von Beruf Schauspielerin.
+Grover Cleveland war von Beruf Politiker.
+Stephen King ist von Beruf Schriftsteller.
+Martin Van Buren war von Beruf Politiker.
+Édith Piaf war von Beruf Sängerin.
+Heraklit war von Beruf Philosoph.
+Emily Dickinson war von Beruf Dichterin.
+Jack London war von Beruf Schriftsteller.
+Daniel Defoe war von Beruf Schriftsteller.
+Sean Connery war von Beruf Schauspieler.
+Jean de La Fontaine war von Beruf Schriftsteller.
+John Keats war von Beruf Dichter.
+Sima Qian war von Beruf Schriftsteller.
+Václav Havel war von Beruf Schriftsteller.
+André Gide war von Beruf Schriftsteller.
+Henry Kissinger war von Beruf Politiker.
+Paul Cézanne war von Beruf Maler.
+Boris Leonidowitsch Pasternak war von Beruf Dichter.
+Federico García Lorca war von Beruf Schriftsteller.
+Clint Eastwood war von Beruf Schauspieler.
+Aldous Huxley war von Beruf Schriftsteller.
+Percy Bysshe Shelley war von Beruf Schriftsteller.
+Robert De Niro ist von Beruf Schauspieler.
+Frank Sinatra war von Beruf Sänger.
+Michel de Montaigne war von Beruf Philosoph.
+William Wordsworth war von Beruf Dichter.
+Romain Rolland war von Beruf Schriftsteller.
+David Beckham ist von Beruf Fußballspieler.
+Alain Delon war von Beruf Schauspieler.
+George Eliot war von Beruf Schriftstellerin.
+Orhan Pamuk ist von Beruf Schriftsteller.
+Samuel Beckett war von Beruf Schriftsteller.
+Jennifer Lopez ist von Beruf Sängerin.
+Henryk Sienkiewicz war von Beruf Schriftsteller.
+Taras Schewtschenko war von Beruf Dichter.
+Claudius Ptolemäus war von Beruf Astronom.
+Natalie Portman ist von Beruf Schauspielerin.
+Henri Bergson war von Beruf Philosoph.
+Katy Perry ist von Beruf Sängerin.
+Adele ist von Beruf Sängerin.
+Paul Gauguin war von Beruf Maler.
+Ada Lovelace war von Beruf Mathematikerin.
+James Prescott Joule war von Beruf Physiker.
+Thomas Paine war von Beruf Schriftsteller.
+Tom Hanks ist von Beruf Schauspieler.
+Whitney Houston war von Beruf Sängerin.
+Will Smith ist von Beruf Schauspieler.
+Günter Grass war von Beruf Schriftsteller.
+Meryl Streep ist von Beruf Schauspielerin.
+Galenos war von Beruf Arzt.
+Richard Dawkins ist von Beruf Biologe.
+David Bowie war von Beruf Sänger.
+Jimi Hendrix war von Beruf Sänger.
+Hector Berlioz war von Beruf Komponist.
+Bradley Cooper ist von Beruf Schauspieler.
+Kylian Mbappé ist von Beruf Fußballspieler.
+Jean-Auguste-Dominique Ingres war von Beruf Maler.
+Nicole Kidman ist von Beruf Schauspielerin.
+George Lucas ist von Beruf Regisseur.
+Al Pacino ist von Beruf Schauspieler.
+Auguste Comte war von Beruf Philosoph.
+Paulo Coelho ist von Beruf Schriftsteller.
+Demi Lovato ist von Beruf Sängerin.
+Katharine Hepburn war von Beruf Schauspielerin.
+Cate Blanchett ist von Beruf Schauspielerin.
+Julia Roberts ist von Beruf Schauspielerin.
+Sophia Loren ist von Beruf Schauspielerin.
+Joseph Fourier war von Beruf Mathematiker.
+Mary Wollstonecraft war von Beruf Schriftstellerin.
+Gwyneth Paltrow ist von Beruf Schauspielerin.
+Averroës war von Beruf Philosoph.
+Claude Debussy war von Beruf Komponist.
+Maurice Maeterlinck war von Beruf Schriftsteller.
+Leonard Cohen war von Beruf Sänger.
+Amy Winehouse war von Beruf Sängerin.
+Charlotte Rampling ist von Beruf Schauspielerin.
+Auguste Rodin war von Beruf Bildhauer.
+Mario Vargas Llosa war von Beruf Schriftsteller.
+Robert Schumann war von Beruf Komponist.
+Robert Oppenheimer war von Beruf Physiker.
+Jack Nicholson ist von Beruf Schauspieler.
+Sandra Bullock ist von Beruf Schauspielerin.
+Salman Rushdie ist von Beruf Schriftsteller.
+Johan Cruyff war von Beruf Fußballspieler.
+Brahmagupta war von Beruf Mathematiker.
+Antoine Lavoisier war von Beruf Chemiker.
+Michail Jurjewitsch Lermontow war von Beruf Dichter.
+Xenophon war von Beruf Schriftsteller.
+Waleri Jakowlewitsch Leontjew ist von Beruf Sänger.
+Pierre-Simon Laplace war von Beruf Mathematiker.
+Hannah Arendt war von Beruf Philosophin.
+Antonio Gramsci war von Beruf Schriftsteller.
+Ayn Rand war von Beruf Schriftstellerin.
+Franz Liszt war von Beruf Komponist.
+William James war von Beruf Philosoph.
+Nagarjuna war von Beruf Philosoph.
+Leonardo Fibonacci war von Beruf Mathematiker.
+Kylie Minogue ist von Beruf Sängerin.
+Dag Hammarskjöld war von Beruf Politiker.
+Russell Crowe ist von Beruf Schauspieler.
+Wladimir Wladimirowitsch Majakowski war von Beruf Dichter.
+George Harrison war von Beruf Sänger.
+Lukrez war von Beruf Philosoph.
+Paul Dirac war von Beruf Physiker.
+Edmund Burke war von Beruf Politiker.
+Eugène Delacroix war von Beruf Maler.
+Sully Prudhomme war von Beruf Dichter.
+Felix Mendelssohn Bartholdy war von Beruf Komponist.
+Jean Cocteau war von Beruf Schriftsteller.
+Lee Kuan Yew war von Beruf Politiker.
+Alexander Pope war von Beruf Dichter.
+Bing Crosby war von Beruf Sänger.
+Samuel Taylor Coleridge war von Beruf Dichter.
+John von Neumann war von Beruf Mathematiker.
+Francis Drake war von Beruf Entdecker.
+Nostradamus war von Beruf Arzt.
+Edvard Munch war von Beruf Maler.
+Octavio Paz war von Beruf Schriftsteller.
+Albert Schweitzer war von Beruf Arzt.
+Diogenes von Sinope war von Beruf Philosoph.
+Anthony Hopkins ist von Beruf Schauspieler.
+Cher ist von Beruf Sängerin.
+Herbert Spencer war von Beruf Philosoph.
+Christiaan Huygens war von Beruf Astronom.
+Joseph John Thomson war von Beruf Physiker.
+Pjotr Alexejewitsch Kropotkin war von Beruf Schriftsteller.
+Giovanni Pierluigi da Palestrina war von Beruf Komponist.
+James Cameron ist von Beruf Regisseur.
+Edgar Degas war von Beruf Maler.
+Zlatan Ibrahimović ist von Beruf Fußballspieler.
+Max Born war von Beruf Physiker.
+André-Marie Ampère war von Beruf Physiker.
+Epiktet war von Beruf Philosoph.
+Elton John ist von Beruf Sänger.
+Jackson Pollock war von Beruf Maler.
+Édouard Manet war von Beruf Maler.
+August Strindberg war von Beruf Schriftsteller.
+John Ruskin war von Beruf Schriftsteller.
+Alessandro Volta war von Beruf Physiker.
+Rosalind Franklin war von Beruf Biochemikerin.
+Solon war von Beruf Philosoph.
+Alexis de Tocqueville war von Beruf Politiker.
+El Greco war von Beruf Maler.
+Jan Vermeer war von Beruf Maler.
+Hendrik Antoon Lorentz war von Beruf Physiker.
+Hypatia war von Beruf Mathematikerin.
+Pierre-Auguste Renoir war von Beruf Maler.
+Robert Boyle war von Beruf Physiker.
+Franz Beckenbauer war von Beruf Fußballspieler.
+Sandro Botticelli war von Beruf Maler.
+Ronaldinho ist von Beruf Fußballspieler.
+Kurt Gödel war von Beruf Mathematiker.
+Novalis war von Beruf Dichter.
+Georg Cantor war von Beruf Mathematiker.
+Johann Gottlieb Fichte war von Beruf Philosoph.
+Parmenides war von Beruf Philosoph.
+Barack Obama wurde im Jahr 1961 geboren.
 Donald Trump wurde im Jahr 1946 geboren.
+Adolf Hitler wurde im Jahr 1889 geboren.
 Michael Jackson wurde im Jahr 1958 geboren.
 Albert Einstein wurde im Jahr 1879 geboren.
+Wladimir Wladimirowitsch Putin wurde im Jahr 1952 geboren.
 Karl Marx wurde im Jahr 1818 geboren.
 Leonardo da Vinci wurde im Jahr 1452 geboren.
 Ronald Reagan wurde im Jahr 1911 geboren.
 Isaac Newton wurde im Jahr 1643 geboren.
+Nelson Mandela wurde im Jahr 1918 geboren.
 Abraham Lincoln wurde im Jahr 1809 geboren.
+Wladimir Iljitsch Lenin wurde im Jahr 1870 geboren.
+Napoleon Bonaparte wurde im Jahr 1769 geboren.
 Mohandas Karamchand Gandhi wurde im Jahr 1869 geboren.
 Lew Nikolajewitsch Tolstoi wurde im Jahr 1828 geboren.
 Charles Darwin wurde im Jahr 1809 geboren.
 Johann Wolfgang von Goethe wurde im Jahr 1749 geboren.
+Josef Stalin wurde im Jahr 1878 geboren.
 Joe Biden wurde im Jahr 1942 geboren.
 George Washington wurde im Jahr 1732 geboren.
 Wolfgang Amadeus Mozart wurde im Jahr 1756 geboren.
@@ -18,6 +444,7 @@ Dante Alighieri wurde im Jahr 1265 geboren.
 Galileo Galilei wurde im Jahr 1564 geboren.
 Victor Hugo wurde im Jahr 1802 geboren.
 Vincent van Gogh wurde im Jahr 1853 geboren.
+Winston Churchill wurde im Jahr 1874 geboren.
 Charlie Chaplin wurde im Jahr 1889 geboren.
 Michelangelo wurde im Jahr 1475 geboren.
 Johann Sebastian Bach wurde im Jahr 1685 geboren.
@@ -48,16 +475,19 @@ Bill Clinton wurde im Jahr 1946 geboren.
 Thomas Jefferson wurde im Jahr 1743 geboren.
 Edgar Allan Poe wurde im Jahr 1809 geboren.
 Oscar Wilde wurde im Jahr 1854 geboren.
+Charles de Gaulle wurde im Jahr 1890 geboren.
 Angela Merkel wurde im Jahr 1954 geboren.
 Basshunter wurde im Jahr 1984 geboren.
 George Gordon Byron wurde im Jahr 1788 geboren.
 Otto von Bismarck wurde im Jahr 1815 geboren.
 Nikola Tesla wurde im Jahr 1856 geboren.
 Walt Disney wurde im Jahr 1901 geboren.
+François Hollande wurde im Jahr 1954 geboren.
 Elvis Presley wurde im Jahr 1935 geboren.
 Benjamin Franklin wurde im Jahr 1706 geboren.
 Louis Pasteur wurde im Jahr 1822 geboren.
 George Orwell wurde im Jahr 1903 geboren.
+Wolodymyr Selenskyj wurde im Jahr 1978 geboren.
 Marco Polo wurde im Jahr 1254 geboren.
 Nikolaus Kopernikus wurde im Jahr 1473 geboren.
 Margaret Thatcher wurde im Jahr 1925 geboren.
@@ -65,6 +495,7 @@ Ernest Hemingway wurde im Jahr 1899 geboren.
 Gabriel García Márquez wurde im Jahr 1927 geboren.
 James Joyce wurde im Jahr 1882 geboren.
 Thomas von Aquin wurde im Jahr 1225 geboren.
+Fidel Castro wurde im Jahr 1926 geboren.
 Rembrandt van Rijn wurde im Jahr 1606 geboren.
 Gottfried Wilhelm Leibniz wurde im Jahr 1646 geboren.
 Richard Wagner wurde im Jahr 1813 geboren.
@@ -73,6 +504,8 @@ Juri Alexejewitsch Gagarin wurde im Jahr 1934 geboren.
 Henry Ford wurde im Jahr 1863 geboren.
 Stephen Hawking wurde im Jahr 1942 geboren.
 Emmanuel Macron wurde im Jahr 1977 geboren.
+Elon Musk wurde im Jahr 1971 geboren.
+Michail Sergejewitsch Gorbatschow wurde im Jahr 1931 geboren.
 Marlene Dietrich wurde im Jahr 1901 geboren.
 Matsuo Bashō wurde im Jahr 1644 geboren.
 Carl Friedrich Gauß wurde im Jahr 1777 geboren.
@@ -92,7 +525,9 @@ Kamala Harris wurde im Jahr 1964 geboren.
 Marcel Proust wurde im Jahr 1871 geboren.
 Richard Nixon wurde im Jahr 1913 geboren.
 Alfred Nobel wurde im Jahr 1833 geboren.
+Nicolas Sarkozy wurde im Jahr 1955 geboren.
 Pjotr Iljitsch Tschaikowski wurde im Jahr 1840 geboren.
+Xi Jinping wurde im Jahr 1953 geboren.
 Leonhard Euler wurde im Jahr 1707 geboren.
 Woodrow Wilson wurde im Jahr 1856 geboren.
 Noam Chomsky wurde im Jahr 1928 geboren.
@@ -105,7 +540,9 @@ Johannes Kepler wurde im Jahr 1572 geboren.
 John Adams wurde im Jahr 1735 geboren.
 Leo Trotzki wurde im Jahr 1879 geboren.
 Bertrand Russell wurde im Jahr 1872 geboren.
+Hugo Chávez wurde im Jahr 1954 geboren.
 John Lennon wurde im Jahr 1940 geboren.
+Recep Tayyip Erdoğan wurde im Jahr 1954 geboren.
 James Cook wurde im Jahr 1728 geboren.
 Pelé wurde im Jahr 1940 geboren.
 Max Planck wurde im Jahr 1858 geboren.
@@ -122,6 +559,8 @@ Dmitri Iwanowitsch Mendelejew wurde im Jahr 1834 geboren.
 Frank Lloyd Wright wurde im Jahr 1867 geboren.
 Baruch de Spinoza wurde im Jahr 1632 geboren.
 Charles Baudelaire wurde im Jahr 1821 geboren.
+Kim Jong-un wurde im Jahr 1984 geboren.
+Kofi Annan wurde im Jahr 1938 geboren.
 Virginia Woolf wurde im Jahr 1882 geboren.
 Katsushika Hokusai wurde im Jahr 1760 geboren.
 Akira Kurosawa wurde im Jahr 1910 geboren.
@@ -130,23 +569,31 @@ James Madison wurde im Jahr 1751 geboren.
 Freddie Mercury wurde im Jahr 1946 geboren.
 Diego Maradona wurde im Jahr 1960 geboren.
 Arthur Schopenhauer wurde im Jahr 1788 geboren.
+Simón Bolívar wurde im Jahr 1783 geboren.
+Lech Wałęsa wurde im Jahr 1943 geboren.
 Peter Paul Rubens wurde im Jahr 1577 geboren.
 Ludwig Wittgenstein wurde im Jahr 1889 geboren.
 Indira Gandhi wurde im Jahr 1917 geboren.
 Alexandre Dumas der Ältere wurde im Jahr 1802 geboren.
+Benjamin Netanjahu wurde im Jahr 1949 geboren.
 Franz Schubert wurde im Jahr 1797 geboren.
 Ernest Rutherford wurde im Jahr 1871 geboren.
+Gerald Ford wurde im Jahr 1913 geboren.
 Nagib Mahfuz wurde im Jahr 1911 geboren.
 Enrico Fermi wurde im Jahr 1901 geboren.
+Rafael Correa wurde im Jahr 1963 geboren.
 Aung San Suu Kyi wurde im Jahr 1945 geboren.
 Søren Kierkegaard wurde im Jahr 1813 geboren.
 Hernán Cortés wurde im Jahr 1485 geboren.
 Saddam Hussein wurde im Jahr 1937 geboren.
 Antoine de Saint-Exupéry wurde im Jahr 1900 geboren.
 Henrik Ibsen wurde im Jahr 1828 geboren.
+Huang Xianfan wurde im Jahr 1899 geboren.
 Steven Spielberg wurde im Jahr 1946 geboren.
 Antonio Vivaldi wurde im Jahr 1678 geboren.
 Bruce Lee wurde im Jahr 1940 geboren.
+Tenzin Gyatso wurde im Jahr 1935 geboren.
+Dmitri Anatoljewitsch Medwedew wurde im Jahr 1965 geboren.
 Diego Velázquez wurde im Jahr 1599 geboren.
 Helen Keller wurde im Jahr 1880 geboren.
 Igor Strawinsky wurde im Jahr 1882 geboren.
@@ -270,34 +717,6 @@ Michail Alexandrowitsch Bakunin wurde im Jahr 1814 geboren.
 Paul Cézanne wurde im Jahr 1839 geboren.
 Boris Leonidowitsch Pasternak wurde im Jahr 1890 geboren.
 Federico García Lorca wurde im Jahr 1898 geboren.
-Clint Eastwood wurde im Jahr 1930 geboren.
-Aldous Huxley wurde im Jahr 1894 geboren.
-Percy Bysshe Shelley wurde im Jahr 1792 geboren.
-Justin Trudeau wurde im Jahr 1971 geboren.
-Ludwik Lejzer Zamenhof wurde im Jahr 1859 geboren.
-Robert De Niro wurde im Jahr 1943 geboren.
-Frank Sinatra wurde im Jahr 1915 geboren.
-Michel de Montaigne wurde im Jahr 1533 geboren.
-William Wordsworth wurde im Jahr 1770 geboren.
-Romain Rolland wurde im Jahr 1866 geboren.
-Alexander von Humboldt wurde im Jahr 1769 geboren.
-David Beckham wurde im Jahr 1975 geboren.
-Alain Delon wurde im Jahr 1935 geboren.
-George Eliot wurde im Jahr 1819 geboren.
-Orhan Pamuk wurde im Jahr 1952 geboren.
-Samuel Beckett wurde im Jahr 1906 geboren.
-Jennifer Lopez wurde im Jahr 1969 geboren.
-Henryk Sienkiewicz wurde im Jahr 1846 geboren.
-Taras Schewtschenko wurde im Jahr 1814 geboren.
-Natalie Portman wurde im Jahr 1981 geboren.
-Henri Bergson wurde im Jahr 1859 geboren.
-Katy Perry wurde im Jahr 1984 geboren.
-Vivekananda wurde im Jahr 1863 geboren.
-Adele wurde im Jahr 1988 geboren.
-Avril Lavigne wurde im Jahr 1984 geboren.
-Paul Gauguin wurde im Jahr 1848 geboren.
-Oprah Winfrey wurde im Jahr 1954 geboren.
-Ada Lovelace wurde im Jahr 1815 geboren.
 Adolf Hitler starb im Jahr 1945.
 Michael Jackson starb im Jahr 2009.
 Albert Einstein starb im Jahr 1955.
@@ -574,16 +993,25 @@ Immanuel Kant kam in Königsberg zur Welt.
 Friedrich Nietzsche kam in Röcken zur Welt.
 Martin Luther King kam in Atlanta zur Welt.
 Mustafa Kemal Atatürk kam in Thessaloniki zur Welt.
+Mark Twain kam in Florida zur Welt.
+Charles Dickens kam in Landport zur Welt.
 Rabindranath Tagore kam in Kolkata zur Welt.
+Vergil kam in Andes zur Welt.
 Augustus kam in Rom zur Welt.
 Salvador Dalí kam in Figueres zur Welt.
 Archimedes kam in Syrakus zur Welt.
+Hans Christian Andersen kam in Odense zur Welt.
+Alexander Sergejewitsch Puschkin kam in Moskau zur Welt.
 Christoph Kolumbus kam in Genua zur Welt.
+Franz Kafka kam in Prag zur Welt.
 Franziskus kam in Flores zur Welt.
+Anton Pawlowitsch Tschechow kam in Taganrog zur Welt.
 Mao Zedong kam in Shaoshan zur Welt.
 Niccolò Machiavelli kam in Florenz zur Welt.
 Molière kam in Paris zur Welt.
 Corbin Bleu kam in Brooklyn zur Welt.
+Edgar Allan Poe kam in Boston zur Welt.
+Oscar Wilde kam in Dublin zur Welt.
 Charles de Gaulle kam in Lille zur Welt.
 Basshunter kam in Halmstad zur Welt.
 Nikola Tesla kam in Nikola-Tesla-Gedenkmuseum zur Welt.
@@ -593,15 +1021,19 @@ François Hollande kam in Rouen zur Welt.
 Elvis Presley kam in Tupelo zur Welt.
 Benjamin Franklin kam in Boston zur Welt.
 Louis Pasteur kam in Dole zur Welt.
+George Orwell kam in Motihari zur Welt.
 Marco Polo kam in Venedig zur Welt.
 Nikolaus Kopernikus kam in Toruń zur Welt.
 Pythagoras kam in Samos zur Welt.
+Gabriel García Márquez kam in Aracataca zur Welt.
+James Joyce kam in Rathgar zur Welt.
 Fidel Castro kam in Birán zur Welt.
 Rembrandt van Rijn kam in Leiden zur Welt.
 Gottfried Wilhelm Leibniz kam in Leipzig zur Welt.
 Richard Wagner kam in Leipzig zur Welt.
 Albert Camus kam in Dréan zur Welt.
 Juri Alexejewitsch Gagarin kam in Kluschino zur Welt.
+Stephen Hawking kam in Oxford zur Welt.
 Emmanuel Macron kam in Amiens zur Welt.
 Elon Musk kam in Pretoria zur Welt.
 Marcus Tullius Cicero kam in Arpino zur Welt.
@@ -611,6 +1043,7 @@ Friedrich Engels kam in Barmen zur Welt.
 Frida Kahlo kam in Coyoacán zur Welt.
 Qin Shihuangdi kam in Handan zur Welt.
 Raffael kam in Urbino zur Welt.
+Paulus von Tarsus kam in Tarsus zur Welt.
 Theodore Roosevelt kam in Manhattan zur Welt.
 Sarah Bernhardt kam in Paris zur Welt.
 Rosa Luxemburg kam in Zamość zur Welt.
@@ -619,6 +1052,7 @@ Pjotr Iljitsch Tschaikowski kam in Wotkinsk zur Welt.
 Xi Jinping kam in Peking zur Welt.
 Leonhard Euler kam in Basel zur Welt.
 Woodrow Wilson kam in Staunton zur Welt.
+Jules Verne kam in Nantes zur Welt.
 Francisco de Goya kam in Fuendetodos zur Welt.
 Francis Bacon kam in London zur Welt.
 John Adams kam in Braintree zur Welt.
@@ -638,7 +1072,9 @@ Baruch de Spinoza kam in Amsterdam zur Welt.
 Kim Jong-un kam in Wŏnsan zur Welt.
 Kofi Annan kam in Kumasi zur Welt.
 Mark Aurel kam in Rom zur Welt.
+Virginia Woolf kam in London zur Welt.
 Akira Kurosawa kam in Tokio zur Welt.
+Honoré de Balzac kam in Tours zur Welt.
 Diego Maradona kam in Lanús zur Welt.
 Arthur Schopenhauer kam in Danzig zur Welt.
 Hippokrates von Kos kam in Kos zur Welt.
@@ -646,6 +1082,7 @@ Simón Bolívar kam in Caracas zur Welt.
 Peter Paul Rubens kam in Siegen zur Welt.
 Ludwig Wittgenstein kam in Neuwaldegg zur Welt.
 Indira Gandhi kam in Prayagraj zur Welt.
+Alexandre Dumas der Ältere kam in Villers-Cotterêts zur Welt.
 Franz Schubert kam in Himmelpfortgrund zur Welt.
 Enrico Fermi kam in Rom zur Welt.
 Rafael Correa kam in Guayaquil zur Welt.
@@ -663,16 +1100,22 @@ Igor Strawinsky kam in Lomonossow zur Welt.
 Heinrich Heine kam in Düsseldorf zur Welt.
 Anna Jurjewna Netrebko kam in Krasnodar zur Welt.
 Ibn Chaldūn kam in Tunis zur Welt.
+Pablo Neruda kam in Parral zur Welt.
 Ibn Battuta kam in Tanger zur Welt.
 Al-Chwarizmi kam in Choresmien zur Welt.
+Thomas Mann kam in Lübeck zur Welt.
 Ingmar Bergman kam in Uppsala zur Welt.
 Sunzi kam in Qi zur Welt.
 David Hilbert kam in Kaliningrad zur Welt.
 James Clerk Maxwell kam in Edinburgh zur Welt.
 Erwin Schrödinger kam in Wien zur Welt.
 Francesco Petrarca kam in Arezzo zur Welt.
+Hafis kam in Schiras zur Welt.
+Federico Fellini kam in Rimini zur Welt.
 Tim Berners-Lee kam in London zur Welt.
 Hermann Hesse kam in Calw zur Welt.
+Abu Nuwas kam in Ahvaz zur Welt.
+Isaac Asimov kam in Petrowitschi zur Welt.
 Jonathan Swift kam in Dublin zur Welt.
 William Blake kam in London zur Welt.
 Plutarch kam in Chaironeia zur Welt.
@@ -682,14 +1125,21 @@ Jacques Cartier kam in Rothéneuf zur Welt.
 Murasaki Shikibu kam in Heian-kyō zur Welt.
 Robin Williams kam in Chicago zur Welt.
 Kwame Nkrumah kam in Nkroful zur Welt.
+Stanley Kubrick kam in Bronx zur Welt.
 Alexander Graham Bell kam in Edinburgh zur Welt.
 Thales kam in Milet zur Welt.
 Lana Del Rey kam in Manhattan zur Welt.
+Anatole France kam in Paris zur Welt.
+Ali Chamenei kam in Maschhad zur Welt.
 James Watt kam in Greenock zur Welt.
+Octave Mirbeau kam in Trévières zur Welt.
 Dschalal ad-Din ar-Rumi kam in Wachsch zur Welt.
 Joseph Haydn kam in Rohrau zur Welt.
 Seneca kam in Corduba zur Welt.
 Claude Monet kam in Paris zur Welt.
+Alexander Issajewitsch Solschenizyn kam in Kislowodsk zur Welt.
+Gustave Flaubert kam in Rouen zur Welt.
+Malala Yousafzai kam in Mingora zur Welt.
 Marlon Brando kam in Omaha zur Welt.
 David Hume kam in Edinburgh zur Welt.
 Euripides kam in Salamis zur Welt.
@@ -701,19 +1151,29 @@ Sun Yat-sen kam in Cuiheng zur Welt.
 Lewis Carroll kam in Daresbury zur Welt.
 Bertolt Brecht kam in Augsburg zur Welt.
 Ralph Waldo Emerson kam in Boston zur Welt.
+Guy de Maupassant kam in Tourville-sur-Arques zur Welt.
+Robert Louis Stevenson kam in Edinburgh zur Welt.
 Erasmus von Rotterdam kam in Rotterdam zur Welt.
 Arnold Schwarzenegger kam in Thal zur Welt.
 Linus Torvalds kam in Helsinki zur Welt.
+William Butler Yeats kam in Sandymount zur Welt.
+Aischylos kam in Eleusis zur Welt.
 Carl Gustav Jung kam in Kesswil zur Welt.
 Audrey Hepburn kam in Brüssel zur Welt.
 Zheng He kam in Kunming zur Welt.
+Ban Ki-moon kam in Eumseong zur Welt.
+Florence Nightingale kam in Florenz zur Welt.
+Iwan Sergejewitsch Turgenew kam in Orjol zur Welt.
 Antonín Dvořák kam in Nelahozeves zur Welt.
 Sappho kam in Lesbos zur Welt.
 Epikur kam in Samos zur Welt.
 Umberto Eco kam in Alessandria zur Welt.
+Giovanni Boccaccio kam in Florenz zur Welt.
 Anggun kam in Jakarta zur Welt.
 Giordano Bruno kam in Nola zur Welt.
+John Steinbeck kam in Salinas zur Welt.
 Hebe Camargo kam in Taubaté zur Welt.
+Eleanor Roosevelt kam in Manhattan zur Welt.
 Leonardo DiCaprio kam in Hollywood zur Welt.
 Jim Morrison kam in Melbourne zur Welt.
 Denis Diderot kam in Langres zur Welt.
@@ -722,6 +1182,7 @@ Britney Spears kam in McComb zur Welt.
 Agnez Mo kam in Jakarta zur Welt.
 Paul McCartney kam in Liverpool zur Welt.
 Brad Pitt kam in Shawnee zur Welt.
+William Howard Taft kam in Cincinnati zur Welt.
 Johnny Depp kam in Owensboro zur Welt.
 Giacomo Puccini kam in Lucca zur Welt.
 Al-Ghazali kam in Tūs zur Welt.
@@ -729,72 +1190,30 @@ Elizabeth Taylor kam in London zur Welt.
 Stephen King kam in Portland zur Welt.
 Édith Piaf kam in Paris zur Welt.
 Heraklit kam in Ephesos zur Welt.
+Emily Dickinson kam in Amherst zur Welt.
+Daniel Defoe kam in London zur Welt.
+Carl Sagan kam in Brooklyn zur Welt.
+Jean de La Fontaine kam in Château-Thierry zur Welt.
+John Keats kam in London zur Welt.
 Satyajit Ray kam in Kolkata zur Welt.
 Chanakya kam in Taxila zur Welt.
 Sima Qian kam in Hejin zur Welt.
 Václav Havel kam in Prag zur Welt.
+André Gide kam in Paris zur Welt.
+Henry Kissinger kam in Fürth zur Welt.
 Michail Alexandrowitsch Bakunin kam in Prjamuchino zur Welt.
 Paul Cézanne kam in Aix-en-Provence zur Welt.
 Boris Leonidowitsch Pasternak kam in Moskau zur Welt.
 Aldous Huxley kam in Godalming zur Welt.
+Percy Bysshe Shelley kam in Horsham zur Welt.
 Justin Trudeau kam in Ottawa zur Welt.
 Ludwik Lejzer Zamenhof kam in Białystok zur Welt.
 Frank Sinatra kam in Hoboken zur Welt.
+William Wordsworth kam in Cockermouth zur Welt.
+Romain Rolland kam in Clamecy zur Welt.
 Alexander von Humboldt kam in Berlin zur Welt.
 Alain Delon kam in Sceaux zur Welt.
 George Eliot kam in Nuneaton zur Welt.
+Orhan Pamuk kam in Istanbul zur Welt.
 Jennifer Lopez kam in Bronx zur Welt.
 Taras Schewtschenko kam in Morynzi zur Welt.
-Natalie Portman kam in Westjerusalem zur Welt.
-Henri Bergson kam in Paris zur Welt.
-Vivekananda kam in Kolkata zur Welt.
-Avril Lavigne kam in Belleville zur Welt.
-Paul Gauguin kam in Paris zur Welt.
-Oprah Winfrey kam in Kosciusko zur Welt.
-Ada Lovelace kam in London zur Welt.
-James Prescott Joule kam in Salford zur Welt.
-Thomas Paine kam in Thetford zur Welt.
-Tom Hanks kam in Concord zur Welt.
-Whitney Houston kam in Newark zur Welt.
-Alexander Fleming kam in Darvel zur Welt.
-Will Smith kam in Philadelphia zur Welt.
-Meryl Streep kam in Summit zur Welt.
-Galenos kam in Pergamon zur Welt.
-Shah Rukh Khan kam in Neu-Delhi zur Welt.
-Gregor Mendel kam in Hynčice zur Welt.
-Richard Dawkins kam in Nairobi zur Welt.
-Jimi Hendrix kam in Seattle zur Welt.
-Bradley Cooper kam in Philadelphia zur Welt.
-Jean-Auguste-Dominique Ingres kam in Montauban zur Welt.
-Edmund Hillary kam in Auckland zur Welt.
-Nicole Kidman kam in Honolulu zur Welt.
-George Lucas kam in Modesto zur Welt.
-Al Pacino kam in Manhattan zur Welt.
-Auguste Comte kam in Montpellier zur Welt.
-Ruhollah Chomeini kam in Chomein zur Welt.
-Demi Lovato kam in Albuquerque zur Welt.
-Katharine Hepburn kam in Hartford zur Welt.
-Cate Blanchett kam in Melbourne zur Welt.
-Julia Roberts kam in Atlanta zur Welt.
-Thomas Morus kam in London zur Welt.
-Sophia Loren kam in Rom zur Welt.
-Joseph Fourier kam in Auxerre zur Welt.
-Averroës kam in Córdoba zur Welt.
-Claude Debussy kam in Saint-Germain-en-Laye zur Welt.
-Maurice Maeterlinck kam in Gent zur Welt.
-Zhu Xi kam in Youxi zur Welt.
-Leonard Cohen kam in Montreal zur Welt.
-Auguste Rodin kam in Paris zur Welt.
-Mario Vargas Llosa kam in Arequipa zur Welt.
-Robert Schumann kam in Zwickau zur Welt.
-Robert Oppenheimer kam in Manhattan zur Welt.
-Guglielmo Marconi kam in Bologna zur Welt.
-Salman Rushdie kam in Mumbai zur Welt.
-Brahmagupta kam in Bhinmal zur Welt.
-Michail Jurjewitsch Lermontow kam in Moskau zur Welt.
-Kurt Cobain kam in Aberdeen zur Welt.
-Xenophon kam in Erchia zur Welt.
-Waleri Jakowlewitsch Leontjew kam in Ust-Ussa zur Welt.
-Pierre-Simon Laplace kam in Beaumont-en-Auge zur Welt.
-Spider-Man kam in Queens zur Welt.
-Emma Goldman kam in Kaunas zur Welt.

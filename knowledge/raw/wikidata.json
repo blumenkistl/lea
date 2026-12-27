@@ -44424,5 +44424,7685 @@
    "value": "Esplugues de Llobregat",
    "fame": 102
   }
+ ],
+ "born_place_writer": [
+  {
+   "id": "Q5686",
+   "subject": "Charles Dickens",
+   "value": "Landport",
+   "fame": 252
+  },
+  {
+   "id": "Q9047",
+   "subject": "Gottfried Wilhelm Leibniz",
+   "value": "Leipzig",
+   "fame": 208
+  },
+  {
+   "id": "Q2908",
+   "subject": "Antoine de Saint-Exupéry",
+   "value": "2. Arrondissement",
+   "fame": 172
+  },
+  {
+   "id": "Q5685",
+   "subject": "Anton Pawlowitsch Tschechow",
+   "value": "Taganrog",
+   "fame": 240
+  },
+  {
+   "id": "Q16397",
+   "subject": "Bruce Lee",
+   "value": "San Francisco Chinese Hospital",
+   "fame": 170
+  },
+  {
+   "id": "Q2908",
+   "subject": "Antoine de Saint-Exupéry",
+   "value": "Lyon",
+   "fame": 172
+  },
+  {
+   "id": "Q5878",
+   "subject": "Gabriel García Márquez",
+   "value": "Aracataca",
+   "fame": 211
+  },
+  {
+   "id": "Q5879",
+   "subject": "Johann Wolfgang von Goethe",
+   "value": "Frankfurt am Main",
+   "fame": 281
+  },
+  {
+   "id": "Q6101",
+   "subject": "Marco Polo",
+   "value": "Venedig",
+   "fame": 215
+  },
+  {
+   "id": "Q9200",
+   "subject": "Paulus von Tarsus",
+   "value": "Tarsus",
+   "fame": 197
+  },
+  {
+   "id": "Q3335",
+   "subject": "George Orwell",
+   "value": "Motihari",
+   "fame": 215
+  },
+  {
+   "id": "Q16867",
+   "subject": "Edgar Allan Poe",
+   "value": "Boston",
+   "fame": 225
+  },
+  {
+   "id": "Q15975",
+   "subject": "Charles de Secondat, Baron de Montesquieu",
+   "value": "Schloss La Brède",
+   "fame": 164
+  },
+  {
+   "id": "Q9294",
+   "subject": "Ibn Chaldūn",
+   "value": "Tunis",
+   "fame": 169
+  },
+  {
+   "id": "Q17892",
+   "subject": "Sappho",
+   "value": "Lesbos",
+   "fame": 152
+  },
+  {
+   "id": "Q9312",
+   "subject": "Immanuel Kant",
+   "value": "Königsberg",
+   "fame": 257
+  },
+  {
+   "id": "Q9049",
+   "subject": "Noam Chomsky",
+   "value": "Philadelphia",
+   "fame": 191
+  },
+  {
+   "id": "Q19526",
+   "subject": "Maya Angelou",
+   "value": "St. Louis",
+   "fame": 148
+  },
+  {
+   "id": "Q23441",
+   "subject": "Octave Mirbeau",
+   "value": "Trévières",
+   "fame": 161
+  },
+  {
+   "id": "Q9049",
+   "subject": "Noam Chomsky",
+   "value": "East Oak Lane",
+   "fame": 191
+  },
+  {
+   "id": "Q6197",
+   "subject": "Horaz",
+   "value": "Venosa",
+   "fame": 173
+  },
+  {
+   "id": "Q57336",
+   "subject": "Ali Chamenei",
+   "value": "Maschhad",
+   "fame": 162
+  },
+  {
+   "id": "Q30875",
+   "subject": "Oscar Wilde",
+   "value": "Dublin",
+   "fame": 225
+  },
+  {
+   "id": "Q6240",
+   "subject": "Hafis",
+   "value": "Schiras",
+   "fame": 165
+  },
+  {
+   "id": "Q22670",
+   "subject": "Friedrich Schiller",
+   "value": "Marbach am Neckar",
+   "fame": 184
+  },
+  {
+   "id": "Q9327",
+   "subject": "Guy de Maupassant",
+   "value": "Tourville-sur-Arques",
+   "fame": 157
+  },
+  {
+   "id": "Q9358",
+   "subject": "Friedrich Nietzsche",
+   "value": "Röcken",
+   "fame": 257
+  },
+  {
+   "id": "Q4441",
+   "subject": "Emily Dickinson",
+   "value": "Amherst",
+   "fame": 147
+  },
+  {
+   "id": "Q19878",
+   "subject": "Muammar al-Gaddafi",
+   "value": "Qasr Abu Hadi",
+   "fame": 186
+  },
+  {
+   "id": "Q19878",
+   "subject": "Muammar al-Gaddafi",
+   "value": "Sirte",
+   "fame": 186
+  },
+  {
+   "id": "Q4604",
+   "subject": "Konfuzius",
+   "value": "Qufu",
+   "fame": 316
+  },
+  {
+   "id": "Q5816",
+   "subject": "Mao Zedong",
+   "value": "Shaoshan",
+   "fame": 237
+  },
+  {
+   "id": "Q9061",
+   "subject": "Karl Marx",
+   "value": "Trier",
+   "fame": 314
+  },
+  {
+   "id": "Q17714",
+   "subject": "Stephen Hawking",
+   "value": "Oxford",
+   "fame": 205
+  },
+  {
+   "id": "Q33760",
+   "subject": "Bertrand Russell",
+   "value": "Trellech",
+   "fame": 187
+  },
+  {
+   "id": "Q4605",
+   "subject": "Sarah Bernhardt",
+   "value": "Paris",
+   "fame": 195
+  },
+  {
+   "id": "Q9333",
+   "subject": "Laozi",
+   "value": "Zhoukou",
+   "fame": 218
+  },
+  {
+   "id": "Q9333",
+   "subject": "Laozi",
+   "value": "Chu",
+   "fame": 218
+  },
+  {
+   "id": "Q25973",
+   "subject": "Hermann Hesse",
+   "value": "Calw",
+   "fame": 164
+  },
+  {
+   "id": "Q33977",
+   "subject": "Jules Verne",
+   "value": "Nantes",
+   "fame": 190
+  },
+  {
+   "id": "Q6882",
+   "subject": "James Joyce",
+   "value": "Rathgar",
+   "fame": 210
+  },
+  {
+   "id": "Q32732",
+   "subject": "Malala Yousafzai",
+   "value": "Mingora",
+   "fame": 159
+  },
+  {
+   "id": "Q5577",
+   "subject": "Salvador Dalí",
+   "value": "Figueres",
+   "fame": 248
+  },
+  {
+   "id": "Q33391",
+   "subject": "Leo Trotzki",
+   "value": "Bereslawka",
+   "fame": 187
+  },
+  {
+   "id": "Q33866",
+   "subject": "Theodore Roosevelt",
+   "value": "Manhattan",
+   "fame": 196
+  },
+  {
+   "id": "Q23434",
+   "subject": "Ernest Hemingway",
+   "value": "Oak Park",
+   "fame": 210
+  },
+  {
+   "id": "Q6694",
+   "subject": "Alexander von Humboldt",
+   "value": "Berlin",
+   "fame": 141
+  },
+  {
+   "id": "Q5152",
+   "subject": "Mustafa Kemal Atatürk",
+   "value": "Thessaloniki",
+   "fame": 253
+  },
+  {
+   "id": "Q34012",
+   "subject": "Marlon Brando",
+   "value": "Omaha",
+   "fame": 159
+  },
+  {
+   "id": "Q9372",
+   "subject": "Sima Qian",
+   "value": "Hejin",
+   "fame": 146
+  },
+  {
+   "id": "Q23685",
+   "subject": "Jimmy Carter",
+   "value": "Lillian G. Carter Nursing Center",
+   "fame": 202
+  },
+  {
+   "id": "Q9438",
+   "subject": "Thomas von Aquin",
+   "value": "Castello dei Conti d’Aquino (Roccasecca)",
+   "fame": 210
+  },
+  {
+   "id": "Q5592",
+   "subject": "Michelangelo",
+   "value": "Caprese Michelangelo",
+   "fame": 260
+  },
+  {
+   "id": "Q23",
+   "subject": "George Washington",
+   "value": "George Washington Birthplace National Monument",
+   "fame": 275
+  },
+  {
+   "id": "Q5604",
+   "subject": "Frank Lloyd Wright",
+   "value": "Richland Center",
+   "fame": 180
+  },
+  {
+   "id": "Q2161",
+   "subject": "Tacitus",
+   "value": "Gallia Narbonensis",
+   "fame": 146
+  },
+  {
+   "id": "Q4724",
+   "subject": "Le Corbusier",
+   "value": "La Chaux-de-Fonds",
+   "fame": 200
+  },
+  {
+   "id": "Q504",
+   "subject": "Émile Zola",
+   "value": "Rue Saint-Joseph",
+   "fame": 167
+  },
+  {
+   "id": "Q27645",
+   "subject": "Michail Alexandrowitsch Bakunin",
+   "value": "Prjamuchino",
+   "fame": 144
+  },
+  {
+   "id": "Q34597",
+   "subject": "James A. Garfield",
+   "value": "Moreland Hills",
+   "fame": 149
+  },
+  {
+   "id": "Q7199",
+   "subject": "Marcel Proust",
+   "value": "Quartier d’Auteuil",
+   "fame": 194
+  },
+  {
+   "id": "Q34296",
+   "subject": "Woodrow Wilson",
+   "value": "Staunton",
+   "fame": 191
+  },
+  {
+   "id": "Q9696",
+   "subject": "John F. Kennedy",
+   "value": "John Fitzgerald Kennedy National Historic Site",
+   "fame": 253
+  },
+  {
+   "id": "Q5670",
+   "subject": "Abu Nuwas",
+   "value": "Ahvaz",
+   "fame": 164
+  },
+  {
+   "id": "Q34189",
+   "subject": "Pablo Neruda",
+   "value": "Parral",
+   "fame": 168
+  },
+  {
+   "id": "Q410",
+   "subject": "Carl Sagan",
+   "value": "Brooklyn",
+   "fame": 146
+  },
+  {
+   "id": "Q5673",
+   "subject": "Hans Christian Andersen",
+   "value": "Odense",
+   "fame": 246
+  },
+  {
+   "id": "Q25089",
+   "subject": "Woody Allen",
+   "value": "Bronx",
+   "fame": 158
+  },
+  {
+   "id": "Q7071",
+   "subject": "Li Bai",
+   "value": "Jiangyou",
+   "fame": 199
+  },
+  {
+   "id": "Q7071",
+   "subject": "Li Bai",
+   "value": "Ak-Beschim",
+   "fame": 199
+  },
+  {
+   "id": "Q9441",
+   "subject": "Siddhartha Gautama",
+   "value": "Lumbini",
+   "fame": 280
+  },
+  {
+   "id": "Q34253",
+   "subject": "Linus Torvalds",
+   "value": "Helsinki",
+   "fame": 155
+  },
+  {
+   "id": "Q9711",
+   "subject": "Honoré de Balzac",
+   "value": "Tours",
+   "fame": 178
+  },
+  {
+   "id": "Q7235",
+   "subject": "Sophokles",
+   "value": "Kolonos",
+   "fame": 218
+  },
+  {
+   "id": "Q7200",
+   "subject": "Alexander Sergejewitsch Puschkin",
+   "value": "Moskau",
+   "fame": 245
+  },
+  {
+   "id": "Q448",
+   "subject": "Denis Diderot",
+   "value": "Langres",
+   "fame": 150
+  },
+  {
+   "id": "Q5683",
+   "subject": "Geoffrey Chaucer",
+   "value": "London",
+   "fame": 184
+  },
+  {
+   "id": "Q501",
+   "subject": "Charles Baudelaire",
+   "value": "ehemaliges 11. Arrondissement von Paris",
+   "fame": 179
+  },
+  {
+   "id": "Q501",
+   "subject": "Charles Baudelaire",
+   "value": "Paris",
+   "fame": 179
+  },
+  {
+   "id": "Q80900",
+   "subject": "Pearl S. Buck",
+   "value": "Hillsboro",
+   "fame": 144
+  },
+  {
+   "id": "Q34474",
+   "subject": "Alexander Issajewitsch Solschenizyn",
+   "value": "Kislowodsk",
+   "fame": 160
+  },
+  {
+   "id": "Q5679",
+   "subject": "George Gordon Byron",
+   "value": "London",
+   "fame": 221
+  },
+  {
+   "id": "Q7243",
+   "subject": "Lew Nikolajewitsch Tolstoi",
+   "value": "Jasnaja Poljana",
+   "fame": 283
+  },
+  {
+   "id": "Q11813",
+   "subject": "James Madison",
+   "value": "Port Conway",
+   "fame": 177
+  },
+  {
+   "id": "Q5679",
+   "subject": "George Gordon Byron",
+   "value": "City of Westminster",
+   "fame": 221
+  },
+  {
+   "id": "Q34670",
+   "subject": "Albert Camus",
+   "value": "Dréan",
+   "fame": 206
+  },
+  {
+   "id": "Q619",
+   "subject": "Nikolaus Kopernikus",
+   "value": "Toruń",
+   "fame": 215
+  },
+  {
+   "id": "Q5682",
+   "subject": "Miguel de Cervantes",
+   "value": "Alcalá de Henares",
+   "fame": 251
+  },
+  {
+   "id": "Q7241",
+   "subject": "Rabindranath Tagore",
+   "value": "Kolkata",
+   "fame": 251
+  },
+  {
+   "id": "Q535",
+   "subject": "Victor Hugo",
+   "value": "Besançon",
+   "fame": 269
+  },
+  {
+   "id": "Q34660",
+   "subject": "Joanne K. Rowling",
+   "value": "Yate",
+   "fame": 184
+  },
+  {
+   "id": "Q7326",
+   "subject": "Hernán Cortés",
+   "value": "Medellín",
+   "fame": 174
+  },
+  {
+   "id": "Q535",
+   "subject": "Victor Hugo",
+   "value": "Doubs",
+   "fame": 269
+  },
+  {
+   "id": "Q7245",
+   "subject": "Mark Twain",
+   "value": "Florida",
+   "fame": 253
+  },
+  {
+   "id": "Q81447",
+   "subject": "Aldous Huxley",
+   "value": "Godalming",
+   "fame": 144
+  },
+  {
+   "id": "Q10261",
+   "subject": "Pythagoras",
+   "value": "Samos",
+   "fame": 212
+  },
+  {
+   "id": "Q7371",
+   "subject": "Federico Fellini",
+   "value": "Rimini",
+   "fame": 165
+  },
+  {
+   "id": "Q81438",
+   "subject": "Walt Whitman",
+   "value": "Long Island",
+   "fame": 152
+  },
+  {
+   "id": "Q81438",
+   "subject": "Walt Whitman",
+   "value": "West Hills",
+   "fame": 152
+  },
+  {
+   "id": "Q859",
+   "subject": "Platon",
+   "value": "Athen",
+   "fame": 304
+  },
+  {
+   "id": "Q106529",
+   "subject": "Alain Delon",
+   "value": "Sceaux",
+   "fame": 140
+  },
+  {
+   "id": "Q11806",
+   "subject": "John Adams",
+   "value": "Braintree",
+   "fame": 187
+  },
+  {
+   "id": "Q687",
+   "subject": "Molière",
+   "value": "Paris",
+   "fame": 227
+  },
+  {
+   "id": "Q7331",
+   "subject": "Ibn Battuta",
+   "value": "Tanger",
+   "fame": 169
+  },
+  {
+   "id": "Q34836",
+   "subject": "Ulysses S. Grant",
+   "value": "Point Pleasant",
+   "fame": 161
+  },
+  {
+   "id": "Q762",
+   "subject": "Leonardo da Vinci",
+   "value": "Anchiano",
+   "fame": 309
+  },
+  {
+   "id": "Q34787",
+   "subject": "Friedrich Engels",
+   "value": "Barmen",
+   "fame": 202
+  },
+  {
+   "id": "Q131333",
+   "subject": "George Eliot",
+   "value": "Nuneaton",
+   "fame": 140
+  },
+  {
+   "id": "Q81731",
+   "subject": "Murasaki Shikibu",
+   "value": "Heian-kyō",
+   "fame": 163
+  },
+  {
+   "id": "Q181383",
+   "subject": "Mahathir Mohamad",
+   "value": "Alor Setar",
+   "fame": 163
+  },
+  {
+   "id": "Q882",
+   "subject": "Charlie Chaplin",
+   "value": "Walworth",
+   "fame": 265
+  },
+  {
+   "id": "Q905",
+   "subject": "Franz Kafka",
+   "value": "Prag",
+   "fame": 244
+  },
+  {
+   "id": "Q450675",
+   "subject": "Franziskus",
+   "value": "Flores",
+   "fame": 240
+  },
+  {
+   "id": "Q11816",
+   "subject": "John Quincy Adams",
+   "value": "Braintree",
+   "fame": 167
+  },
+  {
+   "id": "Q241248",
+   "subject": "Orhan Pamuk",
+   "value": "Istanbul",
+   "fame": 140
+  },
+  {
+   "id": "Q12807",
+   "subject": "Umberto Eco",
+   "value": "Alessandria",
+   "fame": 151
+  },
+  {
+   "id": "Q7317",
+   "subject": "Giuseppe Verdi",
+   "value": "Le Roncole",
+   "fame": 181
+  },
+  {
+   "id": "Q83396",
+   "subject": "Eleanor Roosevelt",
+   "value": "Manhattan",
+   "fame": 151
+  },
+  {
+   "id": "Q7374",
+   "subject": "Alfred Hitchcock",
+   "value": "Leytonstone",
+   "fame": 190
+  },
+  {
+   "id": "Q7546",
+   "subject": "Ingmar Bergman",
+   "value": "Uppsala",
+   "fame": 167
+  },
+  {
+   "id": "Q7374",
+   "subject": "Alfred Hitchcock",
+   "value": "London",
+   "fame": 190
+  },
+  {
+   "id": "Q7604",
+   "subject": "Leonhard Euler",
+   "value": "Basel",
+   "fame": 192
+  },
+  {
+   "id": "Q82083",
+   "subject": "John Keats",
+   "value": "London",
+   "fame": 146
+  },
+  {
+   "id": "Q35900",
+   "subject": "Omar Khayyām",
+   "value": "Hira",
+   "fame": 169
+  },
+  {
+   "id": "Q892",
+   "subject": "J. R. R. Tolkien",
+   "value": "Bloemfontein",
+   "fame": 206
+  },
+  {
+   "id": "Q35900",
+   "subject": "Omar Khayyām",
+   "value": "Nischapur",
+   "fame": 169
+  },
+  {
+   "id": "Q34851",
+   "subject": "Elizabeth Taylor",
+   "value": "London",
+   "fame": 148
+  },
+  {
+   "id": "Q35648",
+   "subject": "William Howard Taft",
+   "value": "Cincinnati",
+   "fame": 149
+  },
+  {
+   "id": "Q913",
+   "subject": "Sokrates",
+   "value": "Athen",
+   "fame": 278
+  },
+  {
+   "id": "Q913",
+   "subject": "Sokrates",
+   "value": "Alopeke",
+   "fame": 278
+  },
+  {
+   "id": "Q36268",
+   "subject": "Brigitte Bardot",
+   "value": "15. Arrondissement von Paris",
+   "fame": 153
+  },
+  {
+   "id": "Q909",
+   "subject": "Jorge Luis Borges",
+   "value": "Buenos Aires",
+   "fame": 196
+  },
+  {
+   "id": "Q35236",
+   "subject": "Herbert Hoover",
+   "value": "Herbert Hoover National Historic Site",
+   "fame": 164
+  },
+  {
+   "id": "Q12706",
+   "subject": "Maxim Gorki",
+   "value": "Nischni Nowgorod",
+   "fame": 182
+  },
+  {
+   "id": "Q34969",
+   "subject": "Benjamin Franklin",
+   "value": "Boston",
+   "fame": 217
+  },
+  {
+   "id": "Q8620",
+   "subject": "Kwame Nkrumah",
+   "value": "Nkroful",
+   "fame": 163
+  },
+  {
+   "id": "Q8027",
+   "subject": "Martin Luther King",
+   "value": "Atlanta",
+   "fame": 254
+  },
+  {
+   "id": "Q36330",
+   "subject": "Giordano Bruno",
+   "value": "Nola",
+   "fame": 151
+  },
+  {
+   "id": "Q1124",
+   "subject": "Bill Clinton",
+   "value": "President William Jefferson Clinton Birthplace Home National Historic Site",
+   "fame": 225
+  },
+  {
+   "id": "Q8873",
+   "subject": "Satyajit Ray",
+   "value": "Kolkata",
+   "fame": 146
+  },
+  {
+   "id": "Q8006",
+   "subject": "Akira Kurosawa",
+   "value": "Tokio",
+   "fame": 178
+  },
+  {
+   "id": "Q937",
+   "subject": "Albert Einstein",
+   "value": "Ulm",
+   "fame": 323
+  },
+  {
+   "id": "Q36233",
+   "subject": "Václav Havel",
+   "value": "Prag",
+   "fame": 145
+  },
+  {
+   "id": "Q34981",
+   "subject": "Isaac Asimov",
+   "value": "Petrowitschi",
+   "fame": 163
+  },
+  {
+   "id": "Q855252",
+   "subject": "Bhumibol Adulyadej",
+   "value": "Mount Auburn Hospital",
+   "fame": 145
+  },
+  {
+   "id": "Q36740",
+   "subject": "Aung San Suu Kyi",
+   "value": "Rangun",
+   "fame": 173
+  },
+  {
+   "id": "Q1001",
+   "subject": "Mohandas Karamchand Gandhi",
+   "value": "Porbandar",
+   "fame": 288
+  },
+  {
+   "id": "Q8877",
+   "subject": "Steven Spielberg",
+   "value": "Cincinnati",
+   "fame": 172
+  },
+  {
+   "id": "Q1203",
+   "subject": "John Lennon",
+   "value": "Liverpool Maternity Hospital",
+   "fame": 186
+  },
+  {
+   "id": "Q8704",
+   "subject": "Walt Disney",
+   "value": "Chicago",
+   "fame": 219
+  },
+  {
+   "id": "Q8442",
+   "subject": "Otto von Bismarck",
+   "value": "Schönhausen (Elbe)",
+   "fame": 221
+  },
+  {
+   "id": "Q1048",
+   "subject": "Gaius Iulius Caesar",
+   "value": "Subura",
+   "fame": 286
+  },
+  {
+   "id": "Q1067",
+   "subject": "Dante Alighieri",
+   "value": "Florenz",
+   "fame": 273
+  },
+  {
+   "id": "Q37030",
+   "subject": "Thomas Mann",
+   "value": "Lübeck",
+   "fame": 167
+  },
+  {
+   "id": "Q1253",
+   "subject": "Ban Ki-moon",
+   "value": "Eumseong",
+   "fame": 153
+  },
+  {
+   "id": "Q9045",
+   "subject": "Chanakya",
+   "value": "Taxila",
+   "fame": 146
+  },
+  {
+   "id": "Q37151",
+   "subject": "Sunzi",
+   "value": "Qi",
+   "fame": 166
+  },
+  {
+   "id": "Q38757",
+   "subject": "Bertolt Brecht",
+   "value": "Augsburg",
+   "fame": 157
+  },
+  {
+   "id": "Q37388",
+   "subject": "Francis Bacon",
+   "value": "London",
+   "fame": 188
+  },
+  {
+   "id": "Q37767",
+   "subject": "T. S. Eliot",
+   "value": "St. Louis",
+   "fame": 160
+  },
+  {
+   "id": "Q36591",
+   "subject": "Vladimir Nabokov",
+   "value": "Sankt Petersburg",
+   "fame": 154
+  },
+  {
+   "id": "Q37160",
+   "subject": "David Hume",
+   "value": "Edinburgh",
+   "fame": 159
+  },
+  {
+   "id": "Q1316",
+   "subject": "Saddam Hussein",
+   "value": "Tikrit",
+   "fame": 172
+  },
+  {
+   "id": "Q2054",
+   "subject": "Seneca",
+   "value": "Corduba",
+   "fame": 160
+  },
+  {
+   "id": "Q37103",
+   "subject": "Florence Nightingale",
+   "value": "Florenz",
+   "fame": 153
+  },
+  {
+   "id": "Q40946",
+   "subject": "Daniel Defoe",
+   "value": "London",
+   "fame": 146
+  },
+  {
+   "id": "Q1398",
+   "subject": "Vergil",
+   "value": "Andes",
+   "fame": 248
+  },
+  {
+   "id": "Q38392",
+   "subject": "William Faulkner",
+   "value": "New Albany",
+   "fame": 149
+  },
+  {
+   "id": "Q1149",
+   "subject": "Indira Gandhi",
+   "value": "Prayagraj",
+   "fame": 175
+  },
+  {
+   "id": "Q1399",
+   "subject": "Niccolò Machiavelli",
+   "value": "Florenz",
+   "fame": 231
+  },
+  {
+   "id": "Q8963",
+   "subject": "Johannes Kepler",
+   "value": "Weil der Stadt",
+   "fame": 188
+  },
+  {
+   "id": "Q38337",
+   "subject": "Alexandre Dumas der Ältere",
+   "value": "Villers-Cotterêts",
+   "fame": 175
+  },
+  {
+   "id": "Q2001",
+   "subject": "Stanley Kubrick",
+   "value": "Bronx",
+   "fame": 162
+  },
+  {
+   "id": "Q41155",
+   "subject": "Heraklit",
+   "value": "Ephesos",
+   "fame": 147
+  },
+  {
+   "id": "Q39212",
+   "subject": "John Steinbeck",
+   "value": "Salinas",
+   "fame": 151
+  },
+  {
+   "id": "Q1512",
+   "subject": "Robert Louis Stevenson",
+   "value": "Edinburgh",
+   "fame": 156
+  },
+  {
+   "id": "Q38082",
+   "subject": "Lewis Carroll",
+   "value": "Daresbury",
+   "fame": 157
+  },
+  {
+   "id": "Q41408",
+   "subject": "Federico García Lorca",
+   "value": "Fuente Vaqueros",
+   "fame": 144
+  },
+  {
+   "id": "Q1401",
+   "subject": "Francesco Petrarca",
+   "value": "Arezzo",
+   "fame": 165
+  },
+  {
+   "id": "Q40213",
+   "subject": "William Butler Yeats",
+   "value": "Sandymount",
+   "fame": 155
+  },
+  {
+   "id": "Q40909",
+   "subject": "Virginia Woolf",
+   "value": "London",
+   "fame": 178
+  },
+  {
+   "id": "Q39246",
+   "subject": "Richard Feynman",
+   "value": "Far Rockaway",
+   "fame": 159
+  },
+  {
+   "id": "Q42511",
+   "subject": "H. G. Wells",
+   "value": "London",
+   "fame": 170
+  },
+  {
+   "id": "Q1541",
+   "subject": "Marcus Tullius Cicero",
+   "value": "Arpino",
+   "fame": 204
+  },
+  {
+   "id": "Q41166",
+   "subject": "Jonathan Swift",
+   "value": "Dublin",
+   "fame": 163
+  },
+  {
+   "id": "Q42511",
+   "subject": "H. G. Wells",
+   "value": "Bromley",
+   "fame": 170
+  },
+  {
+   "id": "Q41513",
+   "subject": "William Blake",
+   "value": "London",
+   "fame": 163
+  },
+  {
+   "id": "Q41568",
+   "subject": "Michel de Montaigne",
+   "value": "Schloss Montaigne",
+   "fame": 141
+  },
+  {
+   "id": "Q42443",
+   "subject": "Anatole France",
+   "value": "Paris",
+   "fame": 162
+  },
+  {
+   "id": "Q1402",
+   "subject": "Giovanni Boccaccio",
+   "value": "Florenz",
+   "fame": 151
+  },
+  {
+   "id": "Q40939",
+   "subject": "Aischylos",
+   "value": "Eleusis",
+   "fame": 154
+  },
+  {
+   "id": "Q43347",
+   "subject": "Dschalal ad-Din ar-Rumi",
+   "value": "Wachsch",
+   "fame": 161
+  },
+  {
+   "id": "Q43423",
+   "subject": "Äsop",
+   "value": "Samos",
+   "fame": 168
+  },
+  {
+   "id": "Q43423",
+   "subject": "Äsop",
+   "value": "Mesembria",
+   "fame": 168
+  },
+  {
+   "id": "Q43203",
+   "subject": "Clint Eastwood",
+   "value": "Saint Francis Memorial Hospital",
+   "fame": 144
+  },
+  {
+   "id": "Q43216",
+   "subject": "Epikur",
+   "value": "Samos",
+   "fame": 152
+  },
+  {
+   "id": "Q41223",
+   "subject": "Boris Leonidowitsch Pasternak",
+   "value": "Moskau",
+   "fame": 144
+  },
+  {
+   "id": "Q38193",
+   "subject": "Arthur Schopenhauer",
+   "value": "Danzig",
+   "fame": 177
+  },
+  {
+   "id": "Q1744",
+   "subject": "Madonna",
+   "value": "Bay City",
+   "fame": 195
+  },
+  {
+   "id": "Q45546",
+   "subject": "William Wordsworth",
+   "value": "Cockermouth",
+   "fame": 141
+  },
+  {
+   "id": "Q1779",
+   "subject": "Louis Armstrong",
+   "value": "New Orleans",
+   "fame": 182
+  },
+  {
+   "id": "Q41502",
+   "subject": "Henryk Sienkiewicz",
+   "value": "Wola Okrzejska",
+   "fame": 140
+  },
+  {
+   "id": "Q41523",
+   "subject": "Plutarch",
+   "value": "Chaironeia",
+   "fame": 163
+  },
+  {
+   "id": "Q43353",
+   "subject": "Aristophanes",
+   "value": "Antikes Athen",
+   "fame": 149
+  },
+  {
+   "id": "Q47737",
+   "subject": "Khalil Gibran",
+   "value": "Bischarri",
+   "fame": 158
+  },
+  {
+   "id": "Q1430",
+   "subject": "Mark Aurel",
+   "value": "Rom",
+   "fame": 178
+  },
+  {
+   "id": "Q43499",
+   "subject": "Erasmus von Rotterdam",
+   "value": "Rotterdam",
+   "fame": 156
+  },
+  {
+   "id": "Q48305",
+   "subject": "Euripides",
+   "value": "Salamis",
+   "fame": 159
+  },
+  {
+   "id": "Q43444",
+   "subject": "Gustave Flaubert",
+   "value": "Rouen",
+   "fame": 160
+  },
+  {
+   "id": "Q47162",
+   "subject": "Romain Rolland",
+   "value": "Clamecy",
+   "fame": 141
+  },
+  {
+   "id": "Q43718",
+   "subject": "Nikolai Wassiljewitsch Gogol",
+   "value": "Welyki Sorotschynzi",
+   "fame": 158
+  },
+  {
+   "id": "Q1511",
+   "subject": "Richard Wagner",
+   "value": "Leipzig",
+   "fame": 207
+  },
+  {
+   "id": "Q44403",
+   "subject": "Heinrich Heine",
+   "value": "Düsseldorf",
+   "fame": 169
+  },
+  {
+   "id": "Q47484",
+   "subject": "André Gide",
+   "value": "Paris",
+   "fame": 145
+  },
+  {
+   "id": "Q43274",
+   "subject": "Charles III.",
+   "value": "Buckingham Palace",
+   "fame": 177
+  },
+  {
+   "id": "Q43274",
+   "subject": "Charles III.",
+   "value": "London",
+   "fame": 177
+  },
+  {
+   "id": "Q42831",
+   "subject": "Iwan Sergejewitsch Turgenew",
+   "value": "Orjol",
+   "fame": 153
+  },
+  {
+   "id": "Q45765",
+   "subject": "Jack London",
+   "value": "San Francisco",
+   "fame": 147
+  },
+  {
+   "id": "Q48226",
+   "subject": "Ralph Waldo Emerson",
+   "value": "Boston",
+   "fame": 157
+  },
+  {
+   "id": "Q44519",
+   "subject": "Selma Lagerlöf",
+   "value": "Östra Ämterviks Kirchengemeinde",
+   "fame": 157
+  },
+  {
+   "id": "Q39829",
+   "subject": "Stephen King",
+   "value": "Portland",
+   "fame": 148
+  },
+  {
+   "id": "Q66107",
+   "subject": "Henry Kissinger",
+   "value": "Fürth",
+   "fame": 145
+  },
+  {
+   "id": "Q93343",
+   "subject": "Percy Bysshe Shelley",
+   "value": "Horsham",
+   "fame": 144
+  },
+  {
+   "id": "Q49496",
+   "subject": "Jean de La Fontaine",
+   "value": "Château-Thierry",
+   "fame": 146
+  },
+  {
+   "id": "Q10853588",
+   "subject": "Kamala Harris",
+   "value": "Oakland Medical Center",
+   "fame": 194
+  }
+ ],
+ "born_year_politician": [
+  {
+   "id": "Q9061",
+   "subject": "Karl Marx",
+   "value": "1818-05-05T00:00:00Z",
+   "fame": 314
+  },
+  {
+   "id": "Q9123",
+   "subject": "Ernest Rutherford",
+   "value": "1871-08-30T00:00:00Z",
+   "fame": 175
+  },
+  {
+   "id": "Q9582",
+   "subject": "Gerald Ford",
+   "value": "1913-07-14T00:00:00Z",
+   "fame": 175
+  },
+  {
+   "id": "Q1430",
+   "subject": "Mark Aurel",
+   "value": "0121-04-25T00:00:00Z",
+   "fame": 178
+  },
+  {
+   "id": "Q9640",
+   "subject": "Lyndon B. Johnson",
+   "value": "1908-08-27T00:00:00Z",
+   "fame": 176
+  },
+  {
+   "id": "Q5679",
+   "subject": "George Gordon Byron",
+   "value": "1788-01-22T00:00:00Z",
+   "fame": 221
+  },
+  {
+   "id": "Q5208",
+   "subject": "Huang Xianfan",
+   "value": "1899-11-13T00:00:00Z",
+   "fame": 172
+  },
+  {
+   "id": "Q12706",
+   "subject": "Maxim Gorki",
+   "value": "1868-03-28T00:00:00Z",
+   "fame": 182
+  },
+  {
+   "id": "Q1541",
+   "subject": "Marcus Tullius Cicero",
+   "value": "-0106-12-31T00:00:00Z",
+   "fame": 204
+  },
+  {
+   "id": "Q157",
+   "subject": "François Hollande",
+   "value": "1954-08-12T00:00:00Z",
+   "fame": 217
+  },
+  {
+   "id": "Q5816",
+   "subject": "Mao Zedong",
+   "value": "1893-12-26T00:00:00Z",
+   "fame": 237
+  },
+  {
+   "id": "Q5152",
+   "subject": "Mustafa Kemal Atatürk",
+   "value": "1881-01-01T00:00:00Z",
+   "fame": 253
+  },
+  {
+   "id": "Q9588",
+   "subject": "Richard Nixon",
+   "value": "1913-01-09T00:00:00Z",
+   "fame": 194
+  },
+  {
+   "id": "Q9696",
+   "subject": "John F. Kennedy",
+   "value": "1917-05-29T00:00:00Z",
+   "fame": 253
+  },
+  {
+   "id": "Q307",
+   "subject": "Galileo Galilei",
+   "value": "1564-02-25T00:00:00Z",
+   "fame": 271
+  },
+  {
+   "id": "Q352",
+   "subject": "Adolf Hitler",
+   "value": "1889-04-20T00:00:00Z",
+   "fame": 330
+  },
+  {
+   "id": "Q23",
+   "subject": "George Washington",
+   "value": "1732-02-22T00:00:00Z",
+   "fame": 275
+  },
+  {
+   "id": "Q5683",
+   "subject": "Geoffrey Chaucer",
+   "value": "1343-01-01T00:00:00Z",
+   "fame": 184
+  },
+  {
+   "id": "Q9916",
+   "subject": "Dwight D. Eisenhower",
+   "value": "1890-10-14T00:00:00Z",
+   "fame": 192
+  },
+  {
+   "id": "Q91",
+   "subject": "Abraham Lincoln",
+   "value": "1809-02-12T00:00:00Z",
+   "fame": 299
+  },
+  {
+   "id": "Q2042",
+   "subject": "Charles de Gaulle",
+   "value": "1890-11-22T00:00:00Z",
+   "fame": 224
+  },
+  {
+   "id": "Q56226",
+   "subject": "Kim Jong-un",
+   "value": "1984-01-08T00:00:00Z",
+   "fame": 179
+  },
+  {
+   "id": "Q17293",
+   "subject": "Tenzin Gyatso",
+   "value": "1935-07-06T00:00:00Z",
+   "fame": 170
+  },
+  {
+   "id": "Q7192",
+   "subject": "Qin Shihuangdi",
+   "value": "-0258-01-01T00:00:00Z",
+   "fame": 200
+  },
+  {
+   "id": "Q76",
+   "subject": "Barack Obama",
+   "value": "1961-08-04T00:00:00Z",
+   "fame": 343
+  },
+  {
+   "id": "Q207",
+   "subject": "George W. Bush",
+   "value": "1946-07-06T00:00:00Z",
+   "fame": 282
+  },
+  {
+   "id": "Q12897",
+   "subject": "Pelé",
+   "value": "1940-10-23T00:00:00Z",
+   "fame": 185
+  },
+  {
+   "id": "Q329",
+   "subject": "Nicolas Sarkozy",
+   "value": "1955-01-28T00:00:00Z",
+   "fame": 193
+  },
+  {
+   "id": "Q15031",
+   "subject": "Xi Jinping",
+   "value": "1953-06-15T00:00:00Z",
+   "fame": 192
+  },
+  {
+   "id": "Q6279",
+   "subject": "Joe Biden",
+   "value": "1942-11-20T00:00:00Z",
+   "fame": 280
+  },
+  {
+   "id": "Q30487",
+   "subject": "Michail Sergejewitsch Gorbatschow",
+   "value": "1931-03-02T00:00:00Z",
+   "fame": 204
+  },
+  {
+   "id": "Q9960",
+   "subject": "Ronald Reagan",
+   "value": "1911-02-06T00:00:00Z",
+   "fame": 306
+  },
+  {
+   "id": "Q11256",
+   "subject": "Fidel Castro",
+   "value": "1926-08-13T00:00:00Z",
+   "fame": 208
+  },
+  {
+   "id": "Q444",
+   "subject": "Lech Wałęsa",
+   "value": "1943-09-29T00:00:00Z",
+   "fame": 176
+  },
+  {
+   "id": "Q7231",
+   "subject": "Rosa Luxemburg",
+   "value": "1871-03-05T00:00:00Z",
+   "fame": 195
+  },
+  {
+   "id": "Q5879",
+   "subject": "Johann Wolfgang von Goethe",
+   "value": "1749-08-28T00:00:00Z",
+   "fame": 281
+  },
+  {
+   "id": "Q10261",
+   "subject": "Pythagoras",
+   "value": "-0582-01-01T00:00:00Z",
+   "fame": 212
+  },
+  {
+   "id": "Q11806",
+   "subject": "John Adams",
+   "value": "1735-10-30T00:00:00Z",
+   "fame": 187
+  },
+  {
+   "id": "Q11613",
+   "subject": "Harry S. Truman",
+   "value": "1884-05-08T00:00:00Z",
+   "fame": 201
+  },
+  {
+   "id": "Q33760",
+   "subject": "Bertrand Russell",
+   "value": "1872-05-18T00:00:00Z",
+   "fame": 187
+  },
+  {
+   "id": "Q19878",
+   "subject": "Muammar al-Gaddafi",
+   "value": "1942-06-07T00:00:00Z",
+   "fame": 186
+  },
+  {
+   "id": "Q19878",
+   "subject": "Muammar al-Gaddafi",
+   "value": "1942-06-19T00:00:00Z",
+   "fame": 186
+  },
+  {
+   "id": "Q517",
+   "subject": "Napoleon Bonaparte",
+   "value": "1769-08-15T00:00:00Z",
+   "fame": 289
+  },
+  {
+   "id": "Q7327",
+   "subject": "Juri Alexejewitsch Gagarin",
+   "value": "1934-03-09T00:00:00Z",
+   "fame": 206
+  },
+  {
+   "id": "Q23685",
+   "subject": "Jimmy Carter",
+   "value": "1924-10-01T00:00:00Z",
+   "fame": 202
+  },
+  {
+   "id": "Q1001",
+   "subject": "Mohandas Karamchand Gandhi",
+   "value": "1869-10-02T00:00:00Z",
+   "fame": 288
+  },
+  {
+   "id": "Q23505",
+   "subject": "George H. W. Bush",
+   "value": "1924-06-12T00:00:00Z",
+   "fame": 198
+  },
+  {
+   "id": "Q19581",
+   "subject": "Rafael Correa",
+   "value": "1963-04-06T00:00:00Z",
+   "fame": 173
+  },
+  {
+   "id": "Q567",
+   "subject": "Angela Merkel",
+   "value": "1954-07-17T00:00:00Z",
+   "fame": 222
+  },
+  {
+   "id": "Q7317",
+   "subject": "Giuseppe Verdi",
+   "value": "1813-10-10T00:00:00Z",
+   "fame": 181
+  },
+  {
+   "id": "Q7747",
+   "subject": "Wladimir Wladimirowitsch Putin",
+   "value": "1952-10-07T00:00:00Z",
+   "fame": 317
+  },
+  {
+   "id": "Q7235",
+   "subject": "Sophokles",
+   "value": "-0495-01-01T00:00:00Z",
+   "fame": 218
+  },
+  {
+   "id": "Q11812",
+   "subject": "Thomas Jefferson",
+   "value": "1743-04-13T00:00:00Z",
+   "fame": 225
+  },
+  {
+   "id": "Q8016",
+   "subject": "Winston Churchill",
+   "value": "1874-11-30T00:00:00Z",
+   "fame": 266
+  },
+  {
+   "id": "Q22686",
+   "subject": "Donald Trump",
+   "value": "1946-06-14T00:00:00Z",
+   "fame": 340
+  },
+  {
+   "id": "Q535",
+   "subject": "Victor Hugo",
+   "value": "1802-02-26T00:00:00Z",
+   "fame": 269
+  },
+  {
+   "id": "Q8409",
+   "subject": "Alexander der Große",
+   "value": "-0355-07-15T00:00:00Z",
+   "fame": 267
+  },
+  {
+   "id": "Q11813",
+   "subject": "James Madison",
+   "value": "1751-03-16T00:00:00Z",
+   "fame": 177
+  },
+  {
+   "id": "Q855",
+   "subject": "Josef Stalin",
+   "value": "1878-12-18T00:00:00Z",
+   "fame": 281
+  },
+  {
+   "id": "Q989",
+   "subject": "Johannes Paul II.",
+   "value": "1920-05-18T00:00:00Z",
+   "fame": 210
+  },
+  {
+   "id": "Q33866",
+   "subject": "Theodore Roosevelt",
+   "value": "1858-10-27T00:00:00Z",
+   "fame": 196
+  },
+  {
+   "id": "Q7416",
+   "subject": "Margaret Thatcher",
+   "value": "1925-10-13T00:00:00Z",
+   "fame": 211
+  },
+  {
+   "id": "Q8023",
+   "subject": "Nelson Mandela",
+   "value": "1918-07-18T00:00:00Z",
+   "fame": 299
+  },
+  {
+   "id": "Q33391",
+   "subject": "Leo Trotzki",
+   "value": "1879-11-07T00:00:00Z",
+   "fame": 187
+  },
+  {
+   "id": "Q23530",
+   "subject": "Dmitri Anatoljewitsch Medwedew",
+   "value": "1965-09-14T00:00:00Z",
+   "fame": 170
+  },
+  {
+   "id": "Q36740",
+   "subject": "Aung San Suu Kyi",
+   "value": "1945-06-19T00:00:00Z",
+   "fame": 173
+  },
+  {
+   "id": "Q43723",
+   "subject": "Benjamin Netanjahu",
+   "value": "1949-10-21T00:00:00Z",
+   "fame": 175
+  },
+  {
+   "id": "Q1067",
+   "subject": "Dante Alighieri",
+   "value": "1265-05-01T00:00:00Z",
+   "fame": 273
+  },
+  {
+   "id": "Q1048",
+   "subject": "Gaius Iulius Caesar",
+   "value": "-0099-07-01T00:00:00Z",
+   "fame": 286
+  },
+  {
+   "id": "Q43274",
+   "subject": "Charles III.",
+   "value": "1948-11-14T00:00:00Z",
+   "fame": 177
+  },
+  {
+   "id": "Q34296",
+   "subject": "Woodrow Wilson",
+   "value": "1856-12-28T00:00:00Z",
+   "fame": 191
+  },
+  {
+   "id": "Q1254",
+   "subject": "Kofi Annan",
+   "value": "1938-04-08T00:00:00Z",
+   "fame": 178
+  },
+  {
+   "id": "Q8768",
+   "subject": "Henry Ford",
+   "value": "1863-07-30T00:00:00Z",
+   "fame": 206
+  },
+  {
+   "id": "Q7742",
+   "subject": "Ludwig XIV.",
+   "value": "1638-09-05T00:00:00Z",
+   "fame": 186
+  },
+  {
+   "id": "Q1149",
+   "subject": "Indira Gandhi",
+   "value": "1917-11-19T00:00:00Z",
+   "fame": 175
+  },
+  {
+   "id": "Q37388",
+   "subject": "Francis Bacon",
+   "value": "1561-02-01T00:00:00Z",
+   "fame": 188
+  },
+  {
+   "id": "Q1399",
+   "subject": "Niccolò Machiavelli",
+   "value": "1469-05-12T00:00:00Z",
+   "fame": 231
+  },
+  {
+   "id": "Q8027",
+   "subject": "Martin Luther King",
+   "value": "1929-01-15T00:00:00Z",
+   "fame": 254
+  },
+  {
+   "id": "Q8440",
+   "subject": "Hugo Chávez",
+   "value": "1954-07-28T00:00:00Z",
+   "fame": 187
+  },
+  {
+   "id": "Q35314",
+   "subject": "Nikita Sergejewitsch Chruschtschow",
+   "value": "1894-04-15T00:00:00Z",
+   "fame": 171
+  },
+  {
+   "id": "Q35314",
+   "subject": "Nikita Sergejewitsch Chruschtschow",
+   "value": "1894-04-17T00:00:00Z",
+   "fame": 171
+  },
+  {
+   "id": "Q34969",
+   "subject": "Benjamin Franklin",
+   "value": "1706-01-17T00:00:00Z",
+   "fame": 217
+  },
+  {
+   "id": "Q1124",
+   "subject": "Bill Clinton",
+   "value": "1946-08-19T00:00:00Z",
+   "fame": 225
+  },
+  {
+   "id": "Q8589",
+   "subject": "Ashoka",
+   "value": "-0303-01-01T00:00:00Z",
+   "fame": 180
+  },
+  {
+   "id": "Q1316",
+   "subject": "Saddam Hussein",
+   "value": "1937-04-28T00:00:00Z",
+   "fame": 172
+  },
+  {
+   "id": "Q1394",
+   "subject": "Wladimir Iljitsch Lenin",
+   "value": "1870-04-22T00:00:00Z",
+   "fame": 297
+  },
+  {
+   "id": "Q39259",
+   "subject": "Recep Tayyip Erdoğan",
+   "value": "1954-02-26T00:00:00Z",
+   "fame": 186
+  },
+  {
+   "id": "Q8605",
+   "subject": "Simón Bolívar",
+   "value": "1783-07-24T00:00:00Z",
+   "fame": 177
+  },
+  {
+   "id": "Q1405",
+   "subject": "Augustus",
+   "value": "-0062-09-21T00:00:00Z",
+   "fame": 248
+  },
+  {
+   "id": "Q8442",
+   "subject": "Otto von Bismarck",
+   "value": "1815-04-01T00:00:00Z",
+   "fame": 221
+  },
+  {
+   "id": "Q317521",
+   "subject": "Elon Musk",
+   "value": "1971-06-28T00:00:00Z",
+   "fame": 205
+  },
+  {
+   "id": "Q450675",
+   "subject": "Franziskus",
+   "value": "1936-12-17T00:00:00Z",
+   "fame": 240
+  },
+  {
+   "id": "Q3052772",
+   "subject": "Emmanuel Macron",
+   "value": "1977-12-21T00:00:00Z",
+   "fame": 205
+  },
+  {
+   "id": "Q3874799",
+   "subject": "Wolodymyr Selenskyj",
+   "value": "1978-01-25T00:00:00Z",
+   "fame": 215
+  },
+  {
+   "id": "Q10853588",
+   "subject": "Kamala Harris",
+   "value": "1964-10-20T00:00:00Z",
+   "fame": 194
+  }
+ ],
+ "description": [
+  {
+   "id": "Q1035",
+   "subject": "Charles Darwin",
+   "value": "britischer Naturforscher, Begründer der modernen Evolutionstheorie (1809–1882)",
+   "fame": 281,
+   "dead": true
+  },
+  {
+   "id": "Q1048",
+   "subject": "Gaius Iulius Caesar",
+   "value": "römischer Staatsmann, Feldherr und Autor (100 v. Chr. bis 44 v. Chr.)",
+   "fame": 286,
+   "dead": true
+  },
+  {
+   "id": "Q157",
+   "subject": "François Hollande",
+   "value": "Jurist, französischer Politiker, Staatspräsident 2012–2017",
+   "fame": 217,
+   "dead": false
+  },
+  {
+   "id": "Q1124",
+   "subject": "Bill Clinton",
+   "value": "42. Präsident der Vereinigten Staaten von Amerika",
+   "fame": 225,
+   "dead": false
+  },
+  {
+   "id": "Q1067",
+   "subject": "Dante Alighieri",
+   "value": "florentinischer Dichter und Philosoph (1265–1321)",
+   "fame": 273,
+   "dead": true
+  },
+  {
+   "id": "Q126513",
+   "subject": "Steve Irwin",
+   "value": "australischer Dokumentarfilmer, Abenteurer und Zoodirektor (1962–2006)",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q131248",
+   "subject": "Lee Kuan Yew",
+   "value": "singapurischer Politiker",
+   "fame": 123,
+   "dead": true
+  },
+  {
+   "id": "Q1149",
+   "subject": "Indira Gandhi",
+   "value": "Ehemalige Premierministerin Indiens",
+   "fame": 175,
+   "dead": true
+  },
+  {
+   "id": "Q1001",
+   "subject": "Mohandas Karamchand Gandhi",
+   "value": "indischer politischer sowie religiöser Führer und Rechtsanwalt (1869–1948)",
+   "fame": 288,
+   "dead": true
+  },
+  {
+   "id": "Q127234",
+   "subject": "Albert A. Michelson",
+   "value": "US-amerikanischer Physiker und Nobelpreisträger",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q11104",
+   "subject": "Alhazen",
+   "value": "arabischer Mathematiker, Optiker und Astronom",
+   "fame": 107,
+   "dead": true
+  },
+  {
+   "id": "Q131333",
+   "subject": "George Eliot",
+   "value": "englische Schriftstellerin (1819–1880)",
+   "fame": 140,
+   "dead": true
+  },
+  {
+   "id": "Q1340",
+   "subject": "Antonio Vivaldi",
+   "value": "venezianischer Komponist, Violinist und römisch-katholischer Priester",
+   "fame": 171,
+   "dead": true
+  },
+  {
+   "id": "Q134085",
+   "subject": "Jean Perrin",
+   "value": "französischer Physiker",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q11256",
+   "subject": "Fidel Castro",
+   "value": "Regierungschef und Staatspräsident Kubas",
+   "fame": 208,
+   "dead": true
+  },
+  {
+   "id": "Q1430",
+   "subject": "Mark Aurel",
+   "value": "römischer Kaiser und Philosoph (121-180)",
+   "fame": 178,
+   "dead": true
+  },
+  {
+   "id": "Q1151",
+   "subject": "Hector Berlioz",
+   "value": "französischer Komponist und Musikkritiker",
+   "fame": 135,
+   "dead": true
+  },
+  {
+   "id": "Q134958",
+   "subject": "Taras Schewtschenko",
+   "value": "ukrainischer Dichter und Maler",
+   "fame": 139,
+   "dead": true
+  },
+  {
+   "id": "Q1394",
+   "subject": "Wladimir Iljitsch Lenin",
+   "value": "russischer Revolutionär und Politiker (1870–1924)",
+   "fame": 297,
+   "dead": true
+  },
+  {
+   "id": "Q131729",
+   "subject": "William Lawrence Bragg",
+   "value": "australisch-britischer Physiker",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q1496",
+   "subject": "Ferdinand Magellan",
+   "value": "portugiesischer Seefahrer",
+   "fame": 198,
+   "dead": true
+  },
+  {
+   "id": "Q11641",
+   "subject": "Grace Hopper",
+   "value": "US-amerikanische Informatikerin und Computerpionierin",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q131733",
+   "subject": "Henry Cavendish",
+   "value": "britischer Naturwissenschaftler",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q1203",
+   "subject": "John Lennon",
+   "value": "britischer Musiker (1940–1980)",
+   "fame": 186,
+   "dead": true
+  },
+  {
+   "id": "Q11758",
+   "subject": "Ludwik Lejzer Zamenhof",
+   "value": "Begründer der Plansprache Esperanto",
+   "fame": 142,
+   "dead": true
+  },
+  {
+   "id": "Q131761",
+   "subject": "Humphry Davy",
+   "value": "englischer Chemiker",
+   "fame": 102,
+   "dead": true
+  },
+  {
+   "id": "Q11806",
+   "subject": "John Adams",
+   "value": "US-amerikanischer Politiker und zweiter Präsident der USA (1797–1801)",
+   "fame": 187,
+   "dead": true
+  },
+  {
+   "id": "Q1511",
+   "subject": "Richard Wagner",
+   "value": "deutscher Komponist, Schriftsteller, Regisseur und Dirigent (1813–1883)",
+   "fame": 207,
+   "dead": true
+  },
+  {
+   "id": "Q127330",
+   "subject": "Frank Zappa",
+   "value": "US-amerikanischer Musiker und Komponist (1940–1993)",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q11359",
+   "subject": "Aryabhata",
+   "value": "indischer Mathematiker und Astronom",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q1253",
+   "subject": "Ban Ki-moon",
+   "value": "südkoreanischer Diplomat und Politiker, achter Generalsekretär der Vereinten Nationen",
+   "fame": 153,
+   "dead": false
+  },
+  {
+   "id": "Q140694",
+   "subject": "Alexis de Tocqueville",
+   "value": "französischer Publizist und Politiker",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q127398",
+   "subject": "Maimonides",
+   "value": "jüdischer Philosoph, Arzt, Autor und Rechtsgelehrter",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q142794",
+   "subject": "Neymar",
+   "value": "brasilianischer Fußballspieler",
+   "fame": 160,
+   "dead": false
+  },
+  {
+   "id": "Q1254",
+   "subject": "Kofi Annan",
+   "value": "ghanaischer Diplomat und UN-Generalsekretär",
+   "fame": 178,
+   "dead": true
+  },
+  {
+   "id": "Q127641",
+   "subject": "Vitus Bering",
+   "value": "russischer Marineoffizier dänischer Herkunft, Entdecker",
+   "fame": 84,
+   "dead": true
+  },
+  {
+   "id": "Q131805",
+   "subject": "John Dewey",
+   "value": "US-amerikanischer Philosoph und Pädagoge",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q128736",
+   "subject": "John Forbes Nash Jr.",
+   "value": "Mathematiker und US-Ökonom",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q1512",
+   "subject": "Robert Louis Stevenson",
+   "value": "schottischer Schriftsteller",
+   "fame": 156,
+   "dead": true
+  },
+  {
+   "id": "Q132157",
+   "subject": "Zenon von Elea",
+   "value": "griechischer Philosoph",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q129199",
+   "subject": "Nikolai Iwanowitsch Lobatschewski",
+   "value": "russischer Mathematiker",
+   "fame": 100,
+   "dead": true
+  },
+  {
+   "id": "Q132524",
+   "subject": "Ayn Rand",
+   "value": "US-amerikanische Schriftstellerin und Philosophin russischer Herkunft",
+   "fame": 127,
+   "dead": true
+  },
+  {
+   "id": "Q1267",
+   "subject": "Dag Hammarskjöld",
+   "value": "schwedischer Politiker, UN-Generalsekretär (1905-1961)",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q1541",
+   "subject": "Marcus Tullius Cicero",
+   "value": "römischer Politiker, Anwalt, Schriftsteller und Philosoph",
+   "fame": 204,
+   "dead": true
+  },
+  {
+   "id": "Q11571",
+   "subject": "Cristiano Ronaldo",
+   "value": "portugiesischer Fußballspieler",
+   "fame": 215,
+   "dead": false
+  },
+  {
+   "id": "Q129772",
+   "subject": "Xenophon",
+   "value": "Schriftsteller und Philosoph der Antike",
+   "fame": 128,
+   "dead": true
+  },
+  {
+   "id": "Q11812",
+   "subject": "Thomas Jefferson",
+   "value": "dritter Präsident der Vereinigten Staaten (1801–1809)",
+   "fame": 225,
+   "dead": true
+  },
+  {
+   "id": "Q1585",
+   "subject": "Georg Simon Ohm",
+   "value": "deutscher Physiker",
+   "fame": 103,
+   "dead": true
+  },
+  {
+   "id": "Q1268",
+   "subject": "Frédéric Chopin",
+   "value": "polnischer Komponist, Pianist und Klavierpädagoge",
+   "fame": 201,
+   "dead": true
+  },
+  {
+   "id": "Q129817",
+   "subject": "Russell Crowe",
+   "value": "neuseeländisch-australischer Schauspieler",
+   "fame": 125,
+   "dead": false
+  },
+  {
+   "id": "Q1589",
+   "subject": "Luigi Galvani",
+   "value": "italienischer Arzt, Anatom und Biophysiker",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q132537",
+   "subject": "Robert Oppenheimer",
+   "value": "US-amerikanischer Physiker (1904–1967)",
+   "fame": 130,
+   "dead": true
+  },
+  {
+   "id": "Q1398",
+   "subject": "Vergil",
+   "value": "römischer Dichter",
+   "fame": 248,
+   "dead": true
+  },
+  {
+   "id": "Q1618",
+   "subject": "Charles Lindbergh",
+   "value": "US-amerikanischer Luftfahrtpionier",
+   "fame": 89,
+   "dead": true
+  },
+  {
+   "id": "Q1276",
+   "subject": "Leonard Cohen",
+   "value": "kanadischer Sänger und Dichter (1934–2016)",
+   "fame": 131,
+   "dead": true
+  },
+  {
+   "id": "Q1631",
+   "subject": "Édith Piaf",
+   "value": "französische Sängerin",
+   "fame": 147,
+   "dead": true
+  },
+  {
+   "id": "Q11813",
+   "subject": "James Madison",
+   "value": "US-amerikanischer Politiker",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q132964",
+   "subject": "Wladimir Wladimirowitsch Majakowski",
+   "value": "russischer Dichter, Vertreter des russischen Futurismus",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q11584",
+   "subject": "Iker Casillas",
+   "value": "spanischer Fußballspieler",
+   "fame": 101,
+   "dead": false
+  },
+  {
+   "id": "Q1290",
+   "subject": "Blaise Pascal",
+   "value": "französischer Mathematiker, Physiker, Literat, Theologe und Philosoph",
+   "fame": 197,
+   "dead": true
+  },
+  {
+   "id": "Q1399",
+   "subject": "Niccolò Machiavelli",
+   "value": "florentinischer Politiker und Diplomat",
+   "fame": 231,
+   "dead": true
+  },
+  {
+   "id": "Q130377",
+   "subject": "Bartolomeu Dias",
+   "value": "portugiesischer Seefahrer und Entdecker",
+   "fame": 82,
+   "dead": true
+  },
+  {
+   "id": "Q1744",
+   "subject": "Madonna",
+   "value": "US-amerikanische Sängerin und Songwriterin",
+   "fame": 195,
+   "dead": false
+  },
+  {
+   "id": "Q11613",
+   "subject": "Harry S. Truman",
+   "value": "33. Präsident der Vereinigten Staaten",
+   "fame": 201,
+   "dead": true
+  },
+  {
+   "id": "Q1316",
+   "subject": "Saddam Hussein",
+   "value": "Staatspräsident des Irak (1979–2003)",
+   "fame": 172,
+   "dead": true
+  },
+  {
+   "id": "Q130975",
+   "subject": "Robert Andrews Millikan",
+   "value": "amerikanischer Physiker, Nobelpreis für Physik 1923",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q133060",
+   "subject": "Willem Barents",
+   "value": "niederländischer Seefahrer und Entdecker",
+   "fame": 79,
+   "dead": true
+  },
+  {
+   "id": "Q1325",
+   "subject": "Friedrich August Hayek",
+   "value": "österreichischer und britischer Ökonom und Sozialphilosoph",
+   "fame": 113,
+   "dead": true
+  },
+  {
+   "id": "Q144535",
+   "subject": "Herbert Spencer",
+   "value": "englischer Philosoph und Soziologe",
+   "fame": 121,
+   "dead": true
+  },
+  {
+   "id": "Q1401",
+   "subject": "Francesco Petrarca",
+   "value": "italienischer Dichter und Geschichtsschreiber (1304-1374)",
+   "fame": 165,
+   "dead": true
+  },
+  {
+   "id": "Q133232",
+   "subject": "Gabriel Lippmann",
+   "value": "französischer Physiker und Nobelpreisträger für Physik",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q148109",
+   "subject": "Subrahmanyan Chandrasekhar",
+   "value": "indisch-amerikanischer Astrophysiker (1910-1995)",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q1402",
+   "subject": "Giovanni Boccaccio",
+   "value": "italienischer Schriftsteller, Demokrat, Dichter und bedeutender Vertreter des Humanismus (1313–1375)",
+   "fame": 151,
+   "dead": true
+  },
+  {
+   "id": "Q1779",
+   "subject": "Louis Armstrong",
+   "value": "US-amerikanischer Jazzmusiker, Trompeter und Sänger (1901–1971)",
+   "fame": 182,
+   "dead": true
+  },
+  {
+   "id": "Q150526",
+   "subject": "Santiago Ramón y Cajal",
+   "value": "spanischer Mediziner und Nobelpreisträger für Medizin 1906",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q131117",
+   "subject": "Maria Montessori",
+   "value": "italienische Ärztin, Reformpädagogin, Philosophin und Philanthropin",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q1339",
+   "subject": "Johann Sebastian Bach",
+   "value": "deutscher Komponist des Barocks (1685–1750)",
+   "fame": 259,
+   "dead": true
+  },
+  {
+   "id": "Q11637",
+   "subject": "Judy Garland",
+   "value": "US-amerikanische Filmschauspielerin und Sängerin (1922–1969)",
+   "fame": 153,
+   "dead": true
+  },
+  {
+   "id": "Q10261",
+   "subject": "Pythagoras",
+   "value": "griechischer Philosoph und Mathematiker",
+   "fame": 212,
+   "dead": true
+  },
+  {
+   "id": "Q11815",
+   "subject": "James Monroe",
+   "value": "fünfter Präsident der Vereinigten Staaten (1817−1825)",
+   "fame": 159,
+   "dead": true
+  },
+  {
+   "id": "Q131149",
+   "subject": "Henry David Thoreau",
+   "value": "US-amerikanischer Pädagoge, Schriftsteller und Philosoph (1817-1862)",
+   "fame": 148,
+   "dead": true
+  },
+  {
+   "id": "Q1405",
+   "subject": "Augustus",
+   "value": "erster römischer Kaiser",
+   "fame": 248,
+   "dead": true
+  },
+  {
+   "id": "Q133337",
+   "subject": "Solon",
+   "value": "Staatsmann und Philosoph der Antike",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q133622",
+   "subject": "Thor Heyerdahl",
+   "value": "norwegischer Anthropologe und Abenteurer (1914-2002)",
+   "fame": 89,
+   "dead": true
+  },
+  {
+   "id": "Q11816",
+   "subject": "John Quincy Adams",
+   "value": "sechster Präsident der Vereinigten Staaten 1825–29; erreichte jedoch weniger Stimmen als Andrew Jackson (1767–1848)",
+   "fame": 167,
+   "dead": true
+  },
+  {
+   "id": "Q133747",
+   "subject": "William Henry Bragg",
+   "value": "britischer Physiker",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q125057",
+   "subject": "Richard Francis Burton",
+   "value": "britischer Forschungsreisender, Übersetzer, Orientalist",
+   "fame": 72,
+   "dead": true
+  },
+  {
+   "id": "Q11820",
+   "subject": "Martin Van Buren",
+   "value": "US-amerikanischer Politiker, achter Präsident der Vereinigten Staaten (1837–1841)",
+   "fame": 147,
+   "dead": true
+  },
+  {
+   "id": "Q125121",
+   "subject": "Aretha Franklin",
+   "value": "US-amerikanische Soul-Sängerin und Pianistin (1942–2018)",
+   "fame": 118,
+   "dead": true
+  },
+  {
+   "id": "Q11826",
+   "subject": "al-Biruni",
+   "value": "Universalgelehrter aus Choresm",
+   "fame": 111,
+   "dead": true
+  },
+  {
+   "id": "Q11903",
+   "subject": "Hypatia",
+   "value": "griechische spätantike Mathematikerin, Astronomin und Philosophin",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q125249",
+   "subject": "William James",
+   "value": "US-amerikanischer Psychologe und Philosoph (1842–1910)",
+   "fame": 126,
+   "dead": true
+  },
+  {
+   "id": "Q12881",
+   "subject": "Paulo Coelho",
+   "value": "brasilianischer Schriftsteller und Autor",
+   "fame": 134,
+   "dead": false
+  },
+  {
+   "id": "Q150989",
+   "subject": "Frédéric Joliot-Curie",
+   "value": "französischer Physiker und Nobelpreisträger",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q151403",
+   "subject": "Thomas Carlyle",
+   "value": "schottischer Essayist und Historiker",
+   "fame": 120,
+   "dead": true
+  },
+  {
+   "id": "Q125551",
+   "subject": "Parmenides",
+   "value": "vorsokratischer griechischer Philosoph",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q151269",
+   "subject": "Robert Lewandowski",
+   "value": "polnischer Fußballspieler",
+   "fame": 106,
+   "dead": false
+  },
+  {
+   "id": "Q151564",
+   "subject": "Frederick Sanger",
+   "value": "britischer Biochemiker und zweifacher Nobelpreisträger für Chemie",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q155786",
+   "subject": "Dennis Gábor",
+   "value": "ungarischer Ingenieur",
+   "fame": 88,
+   "dead": true
+  },
+  {
+   "id": "Q10520",
+   "subject": "David Beckham",
+   "value": "englischer Fußballspieler",
+   "fame": 140,
+   "dead": false
+  },
+  {
+   "id": "Q126462",
+   "subject": "Thomas Paine",
+   "value": "amerikanischer Schriftsteller und Erfinder (1737–1809)",
+   "fame": 137,
+   "dead": true
+  },
+  {
+   "id": "Q155790",
+   "subject": "Eugene Paul Wigner",
+   "value": "US-amerikanischer Physiker ungarisch-jüdischer Herkunft und Nobelpreisträger (1902–1995)",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q151911",
+   "subject": "Jöns Jakob Berzelius",
+   "value": "schwedischer Chemiker",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q131405",
+   "subject": "Louis Daguerre",
+   "value": "französischer Maler, Pionier der Fotografie und Erfinder der Daguerreotypie",
+   "fame": 83,
+   "dead": true
+  },
+  {
+   "id": "Q11975",
+   "subject": "Britney Spears",
+   "value": "US-amerikanische Popsängerin, Songschreiberin, Schauspielerin und Mannequin (* 1981)",
+   "fame": 149,
+   "dead": false
+  },
+  {
+   "id": "Q155794",
+   "subject": "Hans Bethe",
+   "value": "deutsch-amerikanischer Physiker",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q12897",
+   "subject": "Pelé",
+   "value": "brasilianischer Fußballspieler (1940–2022)",
+   "fame": 185,
+   "dead": true
+  },
+  {
+   "id": "Q15869",
+   "subject": "Freddie Mercury",
+   "value": "britischer Sänger, Songwriter und Musiker, Frontmann der Rockband Queen (1946–1991)",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q131721",
+   "subject": "Johannes Diderik van der Waals",
+   "value": "niederländischer Physiker",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q17163",
+   "subject": "Johan Cruyff",
+   "value": "niederländischer Fußballspieler und -trainer (1947–2016)",
+   "fame": 129,
+   "dead": true
+  },
+  {
+   "id": "Q1362169",
+   "subject": "Agnez Mo",
+   "value": "indonesische Sängerin und Schauspielerin",
+   "fame": 149,
+   "dead": false
+  },
+  {
+   "id": "Q13526",
+   "subject": "Thomas Robert Malthus",
+   "value": "britischer Ökonom und Bevölkerungstheoretiker (1766-1834)",
+   "fame": 107,
+   "dead": true
+  },
+  {
+   "id": "Q172844",
+   "subject": "Pjotr Leonidowitsch Kapiza",
+   "value": "russischer Physiker",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q164004",
+   "subject": "Alexander Porfirjewitsch Borodin",
+   "value": "russischer Komponist, Chemiker und Mediziner (1833-1887)",
+   "fame": 92,
+   "dead": true
+  },
+  {
+   "id": "Q164047",
+   "subject": "Alexander Pope",
+   "value": "englischer Dichter, Übersetzer und Schriftsteller",
+   "fame": 123,
+   "dead": true
+  },
+  {
+   "id": "Q152306",
+   "subject": "Carl Gustaf Emil Mannerheim",
+   "value": "finnischer Offizier und Staatsmann, sechster Präsident Finnlands (1944–1946)",
+   "fame": 88,
+   "dead": true
+  },
+  {
+   "id": "Q174432",
+   "subject": "Pedro Álvares Cabral",
+   "value": "portugiesischer Seefahrer",
+   "fame": 82,
+   "dead": true
+  },
+  {
+   "id": "Q155855",
+   "subject": "Karel Čapek",
+   "value": "tschechischer Schriftsteller",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q1771279",
+   "subject": "Maryam Mirzakhani",
+   "value": "iranisch-US-amerikanische Mathematikerin",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q174880",
+   "subject": "Teresa von Ávila",
+   "value": "Karmelitin, Mystikerin, Kirchenlehrerin und Heilige der katholischen Kirche",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q152318",
+   "subject": "Swetlana Jewgenjewna Sawizkaja",
+   "value": "sowjetische Kosmonautin",
+   "fame": 69,
+   "dead": false
+  },
+  {
+   "id": "Q155914",
+   "subject": "Peter Simon Pallas",
+   "value": "deutschsprachiger Naturforscher und Geograph (1741–1811)",
+   "fame": 66,
+   "dead": true
+  },
+  {
+   "id": "Q15873",
+   "subject": "Brian May",
+   "value": "britischer Musiker und Astrophysiker",
+   "fame": 91,
+   "dead": false
+  },
+  {
+   "id": "Q11998",
+   "subject": "Kylie Minogue",
+   "value": "australische Sängerin",
+   "fame": 125,
+   "dead": false
+  },
+  {
+   "id": "Q17293",
+   "subject": "Tenzin Gyatso",
+   "value": "14. Dalai Lama und Friedensnobelpreisträger",
+   "fame": 170,
+   "dead": false
+  },
+  {
+   "id": "Q102490",
+   "subject": "Evangelista Torricelli",
+   "value": "italienischer Physiker und Mathematiker",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q14277",
+   "subject": "Wilhelm Herschel",
+   "value": "deutsch-britischer Astronom, Musiker, Komponist (1738 - 1822)",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q15897",
+   "subject": "Amy Winehouse",
+   "value": "britische Sängerin und Songschreiberin (1983–2011)",
+   "fame": 131,
+   "dead": true
+  },
+  {
+   "id": "Q17455",
+   "subject": "John von Neumann",
+   "value": "ungarisch-amerikanischer Chemiker, Mathematiker und Physiker (1903-1957)",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q102527",
+   "subject": "Robert Falcon Scott",
+   "value": "britischer Polarforscher",
+   "fame": 82,
+   "dead": true
+  },
+  {
+   "id": "Q14278",
+   "subject": "John Herschel",
+   "value": "britischer Astronom",
+   "fame": 88,
+   "dead": true
+  },
+  {
+   "id": "Q159592",
+   "subject": "John Napier",
+   "value": "schottischer Mathematiker",
+   "fame": 85,
+   "dead": true
+  },
+  {
+   "id": "Q152384",
+   "subject": "Joan Miró",
+   "value": "spanischer Maler, Grafiker, Bildhauer und Keramiker",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q178344",
+   "subject": "Luis Walter Alvarez",
+   "value": "amerikanischer Physiker",
+   "fame": 83,
+   "dead": true
+  },
+  {
+   "id": "Q15948",
+   "subject": "Émile Durkheim",
+   "value": "französischer Soziologe und Ethnologe (1858-1917)",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q10853588",
+   "subject": "Kamala Harris",
+   "value": "49. Vizepräsidentin der Vereinigten Staaten von 2021 bis 2025",
+   "fame": 194,
+   "dead": false
+  },
+  {
+   "id": "Q159636",
+   "subject": "Joseph Priestley",
+   "value": "englisch-US-amerikanischer Theologe, Philosoph, Chemiker und Physiker",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q179126",
+   "subject": "John Ruskin",
+   "value": "englischer Schriftsteller, Maler, Kunsthistoriker und Sozialphilosoph (1819–1900)",
+   "fame": 118,
+   "dead": true
+  },
+  {
+   "id": "Q153185",
+   "subject": "Joseph Louis Gay-Lussac",
+   "value": "französischer Chemiker und Physiker",
+   "fame": 83,
+   "dead": true
+  },
+  {
+   "id": "Q179167",
+   "subject": "Henry Hudson",
+   "value": "englischer Seefahrer",
+   "fame": 71,
+   "dead": true
+  },
+  {
+   "id": "Q160362",
+   "subject": "Theophrastos von Eresos",
+   "value": "griechischer Philosoph und Naturforscher",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q17457",
+   "subject": "Donald E. Knuth",
+   "value": "US-amerikanischer Informatiker, emeritierter Professor für Informatik an der Stanford University",
+   "fame": 95,
+   "dead": false
+  },
+  {
+   "id": "Q165792",
+   "subject": "Edmund Burke",
+   "value": "britisch-irischer konservativer Staatsphilosoph und Politiker",
+   "fame": 124,
+   "dead": true
+  },
+  {
+   "id": "Q113704154",
+   "subject": "Lamine Yamal",
+   "value": "spanischer Fußballspieler",
+   "fame": 103,
+   "dead": false
+  },
+  {
+   "id": "Q160460",
+   "subject": "al-Farabi",
+   "value": "muslimischer Gelehrter und Philosoph",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q12003",
+   "subject": "Cher",
+   "value": "US-amerikanische Sängerin und Schauspielerin (* 1946)",
+   "fame": 121,
+   "dead": false
+  },
+  {
+   "id": "Q12658",
+   "subject": "Wilhelm Ostwald",
+   "value": "balten-deutscher Chemiker und Nobelpreisträger (1853-1932)",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q17515",
+   "subject": "Diego Maradona",
+   "value": "argentinischer Fußballspieler und -trainer (1960–2020)",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q167852",
+   "subject": "Dschābir ibn Ḥayyān",
+   "value": "persischer Alchemist, Historizität zweifelhaft",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q160518",
+   "subject": "Gustaf Dalén",
+   "value": "schwedischer Physiker und Nobelpreisträger der Physik 1912",
+   "fame": 85,
+   "dead": true
+  },
+  {
+   "id": "Q102585",
+   "subject": "Johann Gottlieb Fichte",
+   "value": "deutscher Philosoph",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q169234",
+   "subject": "Rhazes",
+   "value": "persischer Arzt, Naturwissenschaftler, Philosoph und Schriftsteller",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q102822",
+   "subject": "Jacobus Henricus van ’t Hoff",
+   "value": "niederländischer Chemiker und Nobelpreisträger",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q12674",
+   "subject": "Rudolf Diesel",
+   "value": "deutscher Ingenieur und Erfinder des nach ihm benannten Verbrennungsmotors (1858–1913)",
+   "fame": 95,
+   "dead": true
+  },
+  {
+   "id": "Q14345",
+   "subject": "Roh Moo-hyun",
+   "value": "südkoreanischer Politiker; Präsident von Südkorea (2003-2008)",
+   "fame": 86,
+   "dead": true
+  },
+  {
+   "id": "Q15975",
+   "subject": "Charles de Secondat, Baron de Montesquieu",
+   "value": "französischer Schriftsteller und Staatsphilosoph",
+   "fame": 164,
+   "dead": true
+  },
+  {
+   "id": "Q102830",
+   "subject": "Frederick Soddy",
+   "value": "englischer Chemiker und Nobelpreisträger",
+   "fame": 84,
+   "dead": true
+  },
+  {
+   "id": "Q153232",
+   "subject": "Jean-Baptiste Le Rond d’Alembert",
+   "value": "französischer Mathematiker, Physiker und Philosoph der Aufklärung",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q179277",
+   "subject": "Giovanni Pierluigi da Palestrina",
+   "value": "italienischer Komponist und Erneuerer der Kirchenmusik",
+   "fame": 120,
+   "dead": true
+  },
+  {
+   "id": "Q15031",
+   "subject": "Xi Jinping",
+   "value": "Generalsekretär der Kommunistischen Partei Chinas und Staatsoberhaupt der Volksrepublik China (* 1953)",
+   "fame": 192,
+   "dead": false
+  },
+  {
+   "id": "Q102851",
+   "subject": "Boethius",
+   "value": "spätantiker römischer Philosoph und Staatsmann",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q153670",
+   "subject": "Primo Levi",
+   "value": "italienischer Schriftsteller und Chemiker",
+   "fame": 92,
+   "dead": true
+  },
+  {
+   "id": "Q103835",
+   "subject": "Peter Debye",
+   "value": "niederländischer Physiker und Chemiker, Chemienobelpreisträger",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q179282",
+   "subject": "Steven Weinberg",
+   "value": "US-amerikanischer Physiker",
+   "fame": 96,
+   "dead": true
+  },
+  {
+   "id": "Q160627",
+   "subject": "Alfred Russel Wallace",
+   "value": "britischer Zoologe und Evolutionsforscher (1823–1913)",
+   "fame": 107,
+   "dead": true
+  },
+  {
+   "id": "Q162005",
+   "subject": "Paul Allen",
+   "value": "US-amerikanischer Geschäftsmann und Philanthrop, Mitbegründer von Microsoft",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q12706",
+   "subject": "Maxim Gorki",
+   "value": "russischer Schriftsteller (1868–1936)",
+   "fame": 182,
+   "dead": true
+  },
+  {
+   "id": "Q104668",
+   "subject": "Witali Lasarewitsch Ginsburg",
+   "value": "russischer Physiker und Nobelpreisträger",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q169577",
+   "subject": "Ernest Lawrence",
+   "value": "US-amerikanischer Atomphysiker",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q162900",
+   "subject": "Charles Thomson Rees Wilson",
+   "value": "schottischer Physiker",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q17714",
+   "subject": "Stephen Hawking",
+   "value": "britischer theoretischer Physiker (1942–2018)",
+   "fame": 205,
+   "dead": true
+  },
+  {
+   "id": "Q106529",
+   "subject": "Alain Delon",
+   "value": "französischer Schauspieler",
+   "fame": 140,
+   "dead": true
+  },
+  {
+   "id": "Q171195",
+   "subject": "Nagarjuna",
+   "value": "indischer buddhistischer Philosoph",
+   "fame": 126,
+   "dead": true
+  },
+  {
+   "id": "Q12718",
+   "subject": "Auguste Comte",
+   "value": "französischer Mathematiker, Philosoph, Religionskritiker, Begründer der Soziologie (1798-1857)",
+   "fame": 134,
+   "dead": true
+  },
+  {
+   "id": "Q163366",
+   "subject": "Ezra Pound",
+   "value": "amerikanischer Dichter",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q16397",
+   "subject": "Bruce Lee",
+   "value": "chinesisch-amerikanischer Schauspieler und Kampfkünstler (1940–1973)",
+   "fame": 170,
+   "dead": true
+  },
+  {
+   "id": "Q154269",
+   "subject": "Alexei Archipowitsch Leonow",
+   "value": "sowjetisch-russischer Kosmonaut und der erste Mensch, der sein Raumschiff verließ und frei im Weltraum schwebte (1934–2019)",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q163415",
+   "subject": "William Bradford Shockley",
+   "value": "amerikanischer Physiker und Nobelpreisträger für die Entdeckung des Transistoreffekts (1910–1989)",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q12807",
+   "subject": "Umberto Eco",
+   "value": "italienischer Schriftsteller",
+   "fame": 151,
+   "dead": true
+  },
+  {
+   "id": "Q16571",
+   "subject": "Justus von Liebig",
+   "value": "deutscher Chemiker",
+   "fame": 86,
+   "dead": true
+  },
+  {
+   "id": "Q154782",
+   "subject": "Adelbert von Chamisso",
+   "value": "deutscher Naturforscher und Dichter (1781–1838)",
+   "fame": 69,
+   "dead": true
+  },
+  {
+   "id": "Q163900",
+   "subject": "Franz Xaver",
+   "value": "christlicher Missionar und Mitbegründer der Jesuiten",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q122701",
+   "subject": "William Thomson, 1. Baron Kelvin",
+   "value": "britischer Physiker",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q155759",
+   "subject": "Igor Jewgenjewitsch Tamm",
+   "value": "russischer Physiker und Nobelpreisträger",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q16867",
+   "subject": "Edgar Allan Poe",
+   "value": "US-amerikanischer Schriftsteller",
+   "fame": 225,
+   "dead": true
+  },
+  {
+   "id": "Q123280",
+   "subject": "Francis Crick",
+   "value": "britischer Physiker und Biochemiker und Mitentdecker der Molekularstruktur der Desoxyribonukleinsäure",
+   "fame": 97,
+   "dead": true
+  },
+  {
+   "id": "Q17892",
+   "subject": "Sappho",
+   "value": "griechische Dichterin der Antike",
+   "fame": 152,
+   "dead": true
+  },
+  {
+   "id": "Q155777",
+   "subject": "Yukawa Hideki",
+   "value": "japanischer Physiker",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q171421",
+   "subject": "Henry Morton Stanley",
+   "value": "britisch-amerikanischer Journalist, Afrikaforscher und Buchautor",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q101638",
+   "subject": "Mary Wollstonecraft",
+   "value": "britische Schriftstellerin, Übersetzerin, Philosophin und Frauenrechtlerin",
+   "fame": 132,
+   "dead": true
+  },
+  {
+   "id": "Q171677",
+   "subject": "Roger Bacon",
+   "value": "englischer Philosoph",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q172254",
+   "subject": "Ilja Iljitsch Metschnikow",
+   "value": "russisch-französischer Biologe, Begründer der Phagozytenlehre, Nobelpreisträger (1845–1916)",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q102034",
+   "subject": "Ronald Ross",
+   "value": "englischer Mediziner, Träger des Nobelpreis für Medizin (1902) und Künstler (1857–1932)",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q180468",
+   "subject": "Albert Szent-Györgyi",
+   "value": "ungarischer Biochemiker",
+   "fame": 83,
+   "dead": true
+  },
+  {
+   "id": "Q172345",
+   "subject": "Erik der Rote",
+   "value": "Gründer der ersten Wikinger-Siedlungen in Grönland",
+   "fame": 67,
+   "dead": true
+  },
+  {
+   "id": "Q172599",
+   "subject": "Giacomo Leopardi",
+   "value": "italienischer Dichter und Philologe",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q172840",
+   "subject": "Murray Gell-Mann",
+   "value": "US-amerikanischer Physiker",
+   "fame": 92,
+   "dead": true
+  },
+  {
+   "id": "Q1354960",
+   "subject": "Mohamed Salah",
+   "value": "ägyptischer Fußballspieler",
+   "fame": 106,
+   "dead": false
+  },
+  {
+   "id": "Q102139",
+   "subject": "Margrethe II.",
+   "value": "Königin von Dänemark (1972–2024)",
+   "fame": 111,
+   "dead": false
+  },
+  {
+   "id": "Q102289",
+   "subject": "Richard Buckminster Fuller",
+   "value": "US-amerikanischer Wissenschaftler, Architekt, Konstrukteur, Designer und Schriftsteller",
+   "fame": 89,
+   "dead": true
+  },
+  {
+   "id": "Q296",
+   "subject": "Claude Monet",
+   "value": "französischer Maler des Impressionismus (1840–1926)",
+   "fame": 160,
+   "dead": true
+  },
+  {
+   "id": "Q23",
+   "subject": "George Washington",
+   "value": "Gründungsvater und erster Präsident der Vereinigten Staaten von Amerika (1732–1799)",
+   "fame": 275,
+   "dead": true
+  },
+  {
+   "id": "Q255",
+   "subject": "Ludwig van Beethoven",
+   "value": "deutscher Komponist (1770–1827)",
+   "fame": 275,
+   "dead": true
+  },
+  {
+   "id": "Q207",
+   "subject": "George W. Bush",
+   "value": "43. Präsident der Vereinigten Staaten von 2001 bis 2009",
+   "fame": 282,
+   "dead": false
+  },
+  {
+   "id": "Q254",
+   "subject": "Wolfgang Amadeus Mozart",
+   "value": "Musiker und Komponist der Wiener Klassik (1756—1791)",
+   "fame": 275,
+   "dead": true
+  },
+  {
+   "id": "Q36591",
+   "subject": "Vladimir Nabokov",
+   "value": "Russisch-amerikanischer Schriftsteller, Literaturwissenschaftler und Schmetterlingsforscher",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q36661",
+   "subject": "Henrik Ibsen",
+   "value": "norwegischer Schriftsteller (1828–1906)",
+   "fame": 172,
+   "dead": true
+  },
+  {
+   "id": "Q37160",
+   "subject": "David Hume",
+   "value": "schottischer Philosoph, Ökonom und Historiker (1711-1776)",
+   "fame": 159,
+   "dead": true
+  },
+  {
+   "id": "Q2042",
+   "subject": "Charles de Gaulle",
+   "value": "französischer General und Staatsmann (1890–1970)",
+   "fame": 224,
+   "dead": true
+  },
+  {
+   "id": "Q2677",
+   "subject": "Wilhelm II.",
+   "value": "als König von Preußen letzter Deutscher Kaiser von 1888 bis 1918 (1859–1941)",
+   "fame": 130,
+   "dead": true
+  },
+  {
+   "id": "Q1835",
+   "subject": "Zinédine Zidane",
+   "value": "französischer Fußballspieler und -trainer",
+   "fame": 148,
+   "dead": false
+  },
+  {
+   "id": "Q2685",
+   "subject": "Arnold Schwarzenegger",
+   "value": "Österreicher und US-amerikanischer Bodybuilder, Schauspieler und Politiker",
+   "fame": 155,
+   "dead": false
+  },
+  {
+   "id": "Q36740",
+   "subject": "Aung San Suu Kyi",
+   "value": "Politikerin aus Myanmar, Friedensnobelpreis 1991",
+   "fame": 173,
+   "dead": false
+  },
+  {
+   "id": "Q19526",
+   "subject": "Maya Angelou",
+   "value": "US-amerikanische Schriftstellerin, Professorin und Menschenrechtlerin (1928–2014)",
+   "fame": 148,
+   "dead": true
+  },
+  {
+   "id": "Q2808",
+   "subject": "Elton John",
+   "value": "britischer Sänger und Pianist",
+   "fame": 119,
+   "dead": false
+  },
+  {
+   "id": "Q2054",
+   "subject": "Seneca",
+   "value": "römischer Philosoph, Dramatiker, Naturforscher, Politiker und Stoiker (1–65)",
+   "fame": 160,
+   "dead": true
+  },
+  {
+   "id": "Q37175",
+   "subject": "Johnny Depp",
+   "value": "US-amerikanischer Schauspieler und Musiker",
+   "fame": 149,
+   "dead": false
+  },
+  {
+   "id": "Q36844",
+   "subject": "Rihanna",
+   "value": "barbadische Sängerin und Schauspielerin",
+   "fame": 159,
+   "dead": false
+  },
+  {
+   "id": "Q38823",
+   "subject": "Ruhollah Chomeini",
+   "value": "schiitischer Geistlicher, politischer und spiritueller Führer der islamischen Revolution im Iran (1900–1989)",
+   "fame": 134,
+   "dead": true
+  },
+  {
+   "id": "Q39212",
+   "subject": "John Steinbeck",
+   "value": "US-amerikanischer Autor",
+   "fame": 151,
+   "dead": true
+  },
+  {
+   "id": "Q37193",
+   "subject": "Robert Koch",
+   "value": "deutscher Mediziner und Mikrobiologe (1843–1910)",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q297",
+   "subject": "Diego Velázquez",
+   "value": "spanischer Maler des Barock (1599–1660)",
+   "fame": 170,
+   "dead": true
+  },
+  {
+   "id": "Q38193",
+   "subject": "Arthur Schopenhauer",
+   "value": "deutscher Philosoph",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q19581",
+   "subject": "Rafael Correa",
+   "value": "ecuadorianischer Wirtschaftswissenschaftler, Politiker und ehemaliger Präsident Ecuadors",
+   "fame": 173,
+   "dead": false
+  },
+  {
+   "id": "Q37327",
+   "subject": "Samuel Beckett",
+   "value": "irischer Schriftsteller, Literaturnobelpreisträger",
+   "fame": 140,
+   "dead": true
+  },
+  {
+   "id": "Q39246",
+   "subject": "Richard Feynman",
+   "value": "US-amerikanischer Physiker und Nobelpreisträger des Jahres 1965 (1918–1988)",
+   "fame": 159,
+   "dead": true
+  },
+  {
+   "id": "Q39803",
+   "subject": "Mario Vargas Llosa",
+   "value": "peruanischer Schriftsteller, Politiker und Literaturnobelpreisgewinner von 2010",
+   "fame": 131,
+   "dead": true
+  },
+  {
+   "id": "Q38203",
+   "subject": "Helen Keller",
+   "value": "amerikanische Schriftstellerin",
+   "fame": 170,
+   "dead": true
+  },
+  {
+   "id": "Q301",
+   "subject": "El Greco",
+   "value": "spanischer Maler griechischer Herkunft (1541–1614)",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q39259",
+   "subject": "Recep Tayyip Erdoğan",
+   "value": "Präsident der Türkei seit 2014",
+   "fame": 186,
+   "dead": false
+  },
+  {
+   "id": "Q37388",
+   "subject": "Francis Bacon",
+   "value": "englischer Philosoph, Staatsmann und Naturwissenschaftler",
+   "fame": 188,
+   "dead": true
+  },
+  {
+   "id": "Q2071",
+   "subject": "David Lynch",
+   "value": "US-amerikanischer Filmregisseur (1946–2025)",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q39829",
+   "subject": "Stephen King",
+   "value": "US-amerikanischer Schriftsteller und Autor",
+   "fame": 148,
+   "dead": false
+  },
+  {
+   "id": "Q37459",
+   "subject": "Nicole Kidman",
+   "value": "US-amerikanisch-australische Schauspielerin",
+   "fame": 135,
+   "dead": false
+  },
+  {
+   "id": "Q36949",
+   "subject": "Robert De Niro",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 141,
+   "dead": false
+  },
+  {
+   "id": "Q19825",
+   "subject": "Cecil Rhodes",
+   "value": "Gründer des Staates Rhodesien",
+   "fame": 96,
+   "dead": true
+  },
+  {
+   "id": "Q39444",
+   "subject": "Ronaldinho",
+   "value": "brasilianischer Fußballspieler",
+   "fame": 115,
+   "dead": false
+  },
+  {
+   "id": "Q2161",
+   "subject": "Tacitus",
+   "value": "römischer Historiograph und Senator",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q39599",
+   "subject": "Christiaan Huygens",
+   "value": "niederländischer Astronom, Mathematiker, Physiker und Musiktheoretiker (1629–1695)",
+   "fame": 121,
+   "dead": true
+  },
+  {
+   "id": "Q36970",
+   "subject": "Jackie Chan",
+   "value": "chinesischer Schauspieler",
+   "fame": 164,
+   "dead": false
+  },
+  {
+   "id": "Q37562",
+   "subject": "Donatello",
+   "value": "italienischer Bildhauer der frühen italienischen Renaissance",
+   "fame": 108,
+   "dead": true
+  },
+  {
+   "id": "Q38222",
+   "subject": "George Lucas",
+   "value": "US-amerikanischer Produzent, Drehbuchautor und Regisseur",
+   "fame": 135,
+   "dead": false
+  },
+  {
+   "id": "Q180704",
+   "subject": "Iron Man",
+   "value": "Figur des Comicverlages Marvel Comics",
+   "fame": 84,
+   "dead": false
+  },
+  {
+   "id": "Q39607",
+   "subject": "Antoine Lavoisier",
+   "value": "französischer Chemiker, Naturwissenschaftler und Ökonom",
+   "fame": 129,
+   "dead": true
+  },
+  {
+   "id": "Q37571",
+   "subject": "Jackson Pollock",
+   "value": "US-amerikanischer Maler",
+   "fame": 119,
+   "dead": true
+  },
+  {
+   "id": "Q303",
+   "subject": "Elvis Presley",
+   "value": "US-amerikanischer Sänger und Schauspieler (1935–1977)",
+   "fame": 217,
+   "dead": true
+  },
+  {
+   "id": "Q37621",
+   "subject": "Thomas Hobbes",
+   "value": "englischer Mathematiker, Staatstheoretiker und Philosoph (1588-1679)",
+   "fame": 161,
+   "dead": true
+  },
+  {
+   "id": "Q19837",
+   "subject": "Steve Jobs",
+   "value": "US-amerikanischer Unternehmer und Mitgründer von Apple (1955–2011)",
+   "fame": 233,
+   "dead": true
+  },
+  {
+   "id": "Q38257",
+   "subject": "Enya",
+   "value": "irische Musikerin",
+   "fame": 114,
+   "dead": false
+  },
+  {
+   "id": "Q19878",
+   "subject": "Muammar al-Gaddafi",
+   "value": "Staatsoberhaupt von Libyen (1969–2011)",
+   "fame": 186,
+   "dead": true
+  },
+  {
+   "id": "Q37693",
+   "subject": "Paul Gauguin",
+   "value": "französischer Maler des Synthetismus, Wegbereiter des Expressionismus (1848–1903)",
+   "fame": 138,
+   "dead": true
+  },
+  {
+   "id": "Q22670",
+   "subject": "Friedrich Schiller",
+   "value": "deutscher Dichter, Philosoph und Historiker",
+   "fame": 184,
+   "dead": true
+  },
+  {
+   "id": "Q37767",
+   "subject": "T. S. Eliot",
+   "value": "Lyriker, Dramatiker und Essayist, Nobelpreisträger",
+   "fame": 160,
+   "dead": true
+  },
+  {
+   "id": "Q38337",
+   "subject": "Alexandre Dumas der Ältere",
+   "value": "französischer Schriftsteller",
+   "fame": 175,
+   "dead": true
+  },
+  {
+   "id": "Q37876",
+   "subject": "Natalie Portman",
+   "value": "israelisch-US-amerikanische Schauspielerin (* 1981)",
+   "fame": 139,
+   "dead": false
+  },
+  {
+   "id": "Q2831",
+   "subject": "Michael Jackson",
+   "value": "US-amerikanischer Sänger, Songwriter, Musikproduzent und Tänzer (1958–2009)",
+   "fame": 326,
+   "dead": true
+  },
+  {
+   "id": "Q181383",
+   "subject": "Mahathir Mohamad",
+   "value": "malaysischer Politiker, Premierminister von Malaysia",
+   "fame": 163,
+   "dead": false
+  },
+  {
+   "id": "Q2263",
+   "subject": "Tom Hanks",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 137,
+   "dead": false
+  },
+  {
+   "id": "Q37970",
+   "subject": "Gregor Mendel",
+   "value": "österreichischer Mönch und Genetiker",
+   "fame": 136,
+   "dead": true
+  },
+  {
+   "id": "Q37030",
+   "subject": "Thomas Mann",
+   "value": "deutscher Schriftsteller und Nobelpreisträger (1875–1955)",
+   "fame": 167,
+   "dead": true
+  },
+  {
+   "id": "Q38082",
+   "subject": "Lewis Carroll",
+   "value": "britischer Schriftsteller, Mathematiker und Fotograf",
+   "fame": 157,
+   "dead": true
+  },
+  {
+   "id": "Q182546",
+   "subject": "Robert Goddard",
+   "value": "amerikanischer Wissenschaftler und Raketenpionier (1882–1945)",
+   "fame": 84,
+   "dead": true
+  },
+  {
+   "id": "Q38111",
+   "subject": "Leonardo DiCaprio",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 150,
+   "dead": false
+  },
+  {
+   "id": "Q307",
+   "subject": "Galileo Galilei",
+   "value": "italienischer Philosoph, Mathematiker, Physiker und Astronom (1564–1642)",
+   "fame": 271,
+   "dead": true
+  },
+  {
+   "id": "Q2494",
+   "subject": "Benedikt XVI.",
+   "value": "265. Papst der römisch-katholischen Kirche",
+   "fame": 200,
+   "dead": true
+  },
+  {
+   "id": "Q39637",
+   "subject": "Nicolas Appert",
+   "value": "französischer Konditor und Erfinder (1749–1841)",
+   "fame": 86,
+   "dead": true
+  },
+  {
+   "id": "Q22686",
+   "subject": "Donald Trump",
+   "value": "45. und 47. Präsident der Vereinigten Staaten",
+   "fame": 340,
+   "dead": false
+  },
+  {
+   "id": "Q39792",
+   "subject": "Jack Nicholson",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 130,
+   "dead": false
+  },
+  {
+   "id": "Q1912",
+   "subject": "Karim Benzema",
+   "value": "französischer Fußballspieler",
+   "fame": 108,
+   "dead": false
+  },
+  {
+   "id": "Q2908",
+   "subject": "Antoine de Saint-Exupéry",
+   "value": "französischer Schriftsteller und Pilot (1900–1944)",
+   "fame": 172,
+   "dead": true
+  },
+  {
+   "id": "Q2599",
+   "subject": "Paul McCartney",
+   "value": "britischer Sänger, Songwriter und Musiker",
+   "fame": 149,
+   "dead": false
+  },
+  {
+   "id": "Q37064",
+   "subject": "Alexander Fleming",
+   "value": "britischer Bakteriologe, Nobelpreisträger, Erstbeschreiber des von Florey & Chain entwickelten Penicillins (1881–1955)",
+   "fame": 137,
+   "dead": true
+  },
+  {
+   "id": "Q3335",
+   "subject": "George Orwell",
+   "value": "britischer Schriftsteller, Essayist und Journalist (1903–1950)",
+   "fame": 215,
+   "dead": true
+  },
+  {
+   "id": "Q37103",
+   "subject": "Florence Nightingale",
+   "value": "britische Krankenpflegerin, Begründerin der modernen westlichen Krankenpflege",
+   "fame": 153,
+   "dead": true
+  },
+  {
+   "id": "Q23215",
+   "subject": "Adele",
+   "value": "britische Sängerin",
+   "fame": 138,
+   "dead": false
+  },
+  {
+   "id": "Q38370",
+   "subject": "Heinrich VIII.",
+   "value": "König von England (1509-1547) und Herr bzw. König von Irland (1509-1541 bzw. 1541-1547)",
+   "fame": 120,
+   "dead": true
+  },
+  {
+   "id": "Q2001",
+   "subject": "Stanley Kubrick",
+   "value": "US-amerikanischer Regisseur, Produzent und Drehbuchautor (1928–1999)",
+   "fame": 162,
+   "dead": true
+  },
+  {
+   "id": "Q38392",
+   "subject": "William Faulkner",
+   "value": "US-amerikanischer Schriftsteller",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q329",
+   "subject": "Nicolas Sarkozy",
+   "value": "ehem. Staatspräsident der Französischen Republik",
+   "fame": 193,
+   "dead": false
+  },
+  {
+   "id": "Q18143",
+   "subject": "Gao Xingjian",
+   "value": "chinesisch-französischer Schriftsteller, Regisseur und Künstler",
+   "fame": 106,
+   "dead": false
+  },
+  {
+   "id": "Q18391",
+   "subject": "Elie Wiesel",
+   "value": "US-amerikanischer Schriftsteller und Überlebender des Holocausts (1928–2016)",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q38757",
+   "subject": "Bertolt Brecht",
+   "value": "deutscher Dramatiker und Lyriker (1898–1956)",
+   "fame": 157,
+   "dead": true
+  },
+  {
+   "id": "Q19080",
+   "subject": "Vasco Núñez de Balboa",
+   "value": "spanischer Entdecker, Konquistador und Abenteurer",
+   "fame": 61,
+   "dead": true
+  },
+  {
+   "id": "Q23505",
+   "subject": "George H. W. Bush",
+   "value": "US-amerikanischer Politiker der Republikanischen Partei und 41. Präsident der USA",
+   "fame": 198,
+   "dead": true
+  },
+  {
+   "id": "Q352",
+   "subject": "Adolf Hitler",
+   "value": "deutscher Politiker, von 1933 bis 1945 Diktator des Deutschen Reiches",
+   "fame": 330,
+   "dead": true
+  },
+  {
+   "id": "Q37150",
+   "subject": "Lana Del Rey",
+   "value": "US-amerikanische Singer-Songwriterin",
+   "fame": 162,
+   "dead": false
+  },
+  {
+   "id": "Q23380",
+   "subject": "Jean-Auguste-Dominique Ingres",
+   "value": "französischer Maler des Klassizismus (1780–1867)",
+   "fame": 135,
+   "dead": true
+  },
+  {
+   "id": "Q26517",
+   "subject": "Luis Suárez",
+   "value": "uruguayischer Fußballspieler",
+   "fame": 113,
+   "dead": false
+  },
+  {
+   "id": "Q23530",
+   "subject": "Dmitri Anatoljewitsch Medwedew",
+   "value": "russischer Jurist und Politiker; ehemaliger Präsident und Ministerpräsident Russlands",
+   "fame": 170,
+   "dead": false
+  },
+  {
+   "id": "Q189307",
+   "subject": "Reinhold Messner",
+   "value": "italienischer Extrembergsteiger, Abenteurer, Politiker (Verdi Grüne Vërc), MdEP (* 1944)",
+   "fame": 61,
+   "dead": false
+  },
+  {
+   "id": "Q189971",
+   "subject": "Pytheas",
+   "value": "Händler, Geograph und einer der großen Entdecker der Antike",
+   "fame": 61,
+   "dead": true
+  },
+  {
+   "id": "Q2643",
+   "subject": "George Harrison",
+   "value": "englischer Musiker und Komponist (1943–2001)",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q191026",
+   "subject": "Francis Galton",
+   "value": "britischer Naturforscher und Schriftsteller",
+   "fame": 74,
+   "dead": true
+  },
+  {
+   "id": "Q23434",
+   "subject": "Ernest Hemingway",
+   "value": "US-amerikanischer Schriftsteller, Reporter und Kriegsberichterstatter",
+   "fame": 210,
+   "dead": true
+  },
+  {
+   "id": "Q192112",
+   "subject": "Peter Higgs",
+   "value": "britischer theoretischer Physiker und Physik-Nobelpreisträger des Jahres 2013 (1929–2024)",
+   "fame": 96,
+   "dead": true
+  },
+  {
+   "id": "Q183126",
+   "subject": "Ramakrishna",
+   "value": "Hinduistischer Mystiker",
+   "fame": 115,
+   "dead": true
+  },
+  {
+   "id": "Q37151",
+   "subject": "Sunzi",
+   "value": "chinesischer General und Militärstratege",
+   "fame": 166,
+   "dead": true
+  },
+  {
+   "id": "Q199654",
+   "subject": "Barbara McClintock",
+   "value": "US-amerikanische Genetikerin und Nobelpreisträgerin",
+   "fame": 95,
+   "dead": true
+  },
+  {
+   "id": "Q183144",
+   "subject": "Epiktet",
+   "value": "griechischer Philosoph der Stoa",
+   "fame": 119,
+   "dead": true
+  },
+  {
+   "id": "Q23441",
+   "subject": "Octave Mirbeau",
+   "value": "französischer Journalist, Kunstkritiker und Romanautor",
+   "fame": 161,
+   "dead": true
+  },
+  {
+   "id": "Q200101",
+   "subject": "Jonas Salk",
+   "value": "US-amerikanischer Arzt und Immunologe",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q27645",
+   "subject": "Michail Alexandrowitsch Bakunin",
+   "value": "russischer Revolutionär und Anarchist",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q183167",
+   "subject": "G. K. Chesterton",
+   "value": "englischer Schriftsteller (1874-1936)",
+   "fame": 119,
+   "dead": true
+  },
+  {
+   "id": "Q213195",
+   "subject": "Burrhus Frederic Skinner",
+   "value": "US-amerikanischer Vertreter des Behaviorismus, prägte den Begriff „operante Konditionierung“ (1904–1990)",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q30449",
+   "subject": "Avril Lavigne",
+   "value": "kanadische Musikerin",
+   "fame": 138,
+   "dead": false
+  },
+  {
+   "id": "Q200405",
+   "subject": "John Hurt",
+   "value": "britischer Schauspieler (1940–2017)",
+   "fame": 66,
+   "dead": true
+  },
+  {
+   "id": "Q234491",
+   "subject": "Junko Tabei",
+   "value": "japanische Bergsteigerin",
+   "fame": 63,
+   "dead": true
+  },
+  {
+   "id": "Q183279",
+   "subject": "Schores Iwanowitsch Alfjorow",
+   "value": "russischer Physiker (1930–2019)",
+   "fame": 82,
+   "dead": true
+  },
+  {
+   "id": "Q214926",
+   "subject": "Nikolai Iwanowitsch Wawilow",
+   "value": "russischer Botaniker und Genetiker",
+   "fame": 62,
+   "dead": true
+  },
+  {
+   "id": "Q221310",
+   "subject": "Anggun",
+   "value": "indonesisch-französische Rock- und Pop-Sängerin",
+   "fame": 151,
+   "dead": false
+  },
+  {
+   "id": "Q183372",
+   "subject": "Alfred North Whitehead",
+   "value": "britischer Philosoph und Mathematiker",
+   "fame": 100,
+   "dead": true
+  },
+  {
+   "id": "Q234679",
+   "subject": "Charlotte Rampling",
+   "value": "britische Schauspielerin (geb. 1946)",
+   "fame": 131,
+   "dead": false
+  },
+  {
+   "id": "Q33866",
+   "subject": "Theodore Roosevelt",
+   "value": "US-amerikanischer Politiker, 26. Präsident der Vereinigten Staaten",
+   "fame": 196,
+   "dead": true
+  },
+  {
+   "id": "Q183492",
+   "subject": "Margaret Atwood",
+   "value": "kanadische Schriftstellerin (* 1939)",
+   "fame": 110,
+   "dead": false
+  },
+  {
+   "id": "Q34474",
+   "subject": "Alexander Issajewitsch Solschenizyn",
+   "value": "russischer Schriftsteller, Dramatiker, Historiker und Literaturnobelpreisträger (1918–2008)",
+   "fame": 160,
+   "dead": true
+  },
+  {
+   "id": "Q30487",
+   "subject": "Michail Sergejewitsch Gorbatschow",
+   "value": "letzter Präsident der UdSSR (1931–2022)",
+   "fame": 204,
+   "dead": true
+  },
+  {
+   "id": "Q33977",
+   "subject": "Jules Verne",
+   "value": "französischer Schriftsteller",
+   "fame": 190,
+   "dead": true
+  },
+  {
+   "id": "Q34597",
+   "subject": "James A. Garfield",
+   "value": "US-amerikanischer Politiker, 20. Präsident der Vereinigten Staaten",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q34981",
+   "subject": "Isaac Asimov",
+   "value": "US-amerikanischer Science-Fiction-Schriftsteller (1920–1992)",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q184366",
+   "subject": "Thomas Henry Huxley",
+   "value": "englischer Biologe, Bildungsorganisator und Hauptvertreter des Agnostizismus",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q184530",
+   "subject": "Gerolamo Cardano",
+   "value": "italienischer Arzt und Mathematiker",
+   "fame": 81,
+   "dead": true
+  },
+  {
+   "id": "Q184535",
+   "subject": "Sofja Wassiljewna Kowalewskaja",
+   "value": "russische Mathematikerin (1850–1891)",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q34012",
+   "subject": "Marlon Brando",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 159,
+   "dead": true
+  },
+  {
+   "id": "Q35149",
+   "subject": "Wilhelm Conrad Röntgen",
+   "value": "deutscher Physiker und Nobelpreisträger",
+   "fame": 158,
+   "dead": true
+  },
+  {
+   "id": "Q30755",
+   "subject": "Auguste Rodin",
+   "value": "französischer Bildhauer und Zeichner (1840–1917)",
+   "fame": 131,
+   "dead": true
+  },
+  {
+   "id": "Q184566",
+   "subject": "Charles Hard Townes",
+   "value": "US-amerikanischer Physiker und Nobelpreisträger",
+   "fame": 84,
+   "dead": true
+  },
+  {
+   "id": "Q34660",
+   "subject": "Joanne K. Rowling",
+   "value": "britische Schriftstellerin, Autorin der Harry-Potter-Romane",
+   "fame": 184,
+   "dead": false
+  },
+  {
+   "id": "Q185718",
+   "subject": "Alexander Wassiljewitsch Koltschak",
+   "value": "russischer Admiral und einer der Anführer der Weißen Armee im Russischen Bürgerkrieg",
+   "fame": 75,
+   "dead": true
+  },
+  {
+   "id": "Q34189",
+   "subject": "Pablo Neruda",
+   "value": "chilenischer Schriftsteller",
+   "fame": 168,
+   "dead": true
+  },
+  {
+   "id": "Q30875",
+   "subject": "Oscar Wilde",
+   "value": "irischer Schriftsteller",
+   "fame": 225,
+   "dead": true
+  },
+  {
+   "id": "Q35171",
+   "subject": "Grover Cleveland",
+   "value": "US-amerikanischer Politiker, 22. sowie 24. Präsident der Vereinigten Staaten",
+   "fame": 148,
+   "dead": true
+  },
+  {
+   "id": "Q185832",
+   "subject": "Emanuel Swedenborg",
+   "value": "schwedischer Wissenschaftler, Mystiker und Theologe",
+   "fame": 88,
+   "dead": true
+  },
+  {
+   "id": "Q185974",
+   "subject": "Juan Ponce de León",
+   "value": "spanischer Konquistador",
+   "fame": 63,
+   "dead": true
+  },
+  {
+   "id": "Q201510",
+   "subject": "Juan Sebastián Elcano",
+   "value": "baskisch-spanischer Entdecker",
+   "fame": 65,
+   "dead": true
+  },
+  {
+   "id": "Q186585",
+   "subject": "Robert Edwin Peary",
+   "value": "US-amerikanischer Ingenieur und Polarforscher",
+   "fame": 65,
+   "dead": true
+  },
+  {
+   "id": "Q202308",
+   "subject": "Evliya Çelebi",
+   "value": "osmanischer Schriftsteller",
+   "fame": 64,
+   "dead": true
+  },
+  {
+   "id": "Q189144",
+   "subject": "Walter Raleigh",
+   "value": "englischer Seefahrer, Entdecker und Schriftsteller",
+   "fame": 73,
+   "dead": true
+  },
+  {
+   "id": "Q32732",
+   "subject": "Malala Yousafzai",
+   "value": "pakistanische Bloggerin und Kinderrechtsaktivistin",
+   "fame": 159,
+   "dead": false
+  },
+  {
+   "id": "Q202943",
+   "subject": "Brahmagupta",
+   "value": "indischer Mathematiker",
+   "fame": 129,
+   "dead": true
+  },
+  {
+   "id": "Q35236",
+   "subject": "Herbert Hoover",
+   "value": "31. Präsident der Vereinigten Staaten (1874–1964)",
+   "fame": 164,
+   "dead": true
+  },
+  {
+   "id": "Q229264",
+   "subject": "Georges-Louis Leclerc de Buffon",
+   "value": "französischer Naturforscher",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q34253",
+   "subject": "Linus Torvalds",
+   "value": "finnisch-US-amerikanischer Programmierer",
+   "fame": 155,
+   "dead": false
+  },
+  {
+   "id": "Q32927",
+   "subject": "Waleri Jakowlewitsch Leontjew",
+   "value": "russischer Sänger Volkskünstler Russlands",
+   "fame": 128,
+   "dead": false
+  },
+  {
+   "id": "Q34661",
+   "subject": "Gustav Klimt",
+   "value": "österreichischer Maler und Vertreter des Wiener Jugendstils (1862–1918)",
+   "fame": 108,
+   "dead": true
+  },
+  {
+   "id": "Q23685",
+   "subject": "Jimmy Carter",
+   "value": "US-amerikanischer Politiker; 39. Präsident der Vereinigten Staaten von 1977 bis 1981 (1924–2024)",
+   "fame": 202,
+   "dead": true
+  },
+  {
+   "id": "Q34286",
+   "subject": "Alexander Graham Bell",
+   "value": "britisch-US-amerikanischer Wissenschaftler und Erfinder (1847–1922)",
+   "fame": 162,
+   "dead": true
+  },
+  {
+   "id": "Q35314",
+   "subject": "Nikita Sergejewitsch Chruschtschow",
+   "value": "sowjetischer Politiker und Regierungschef (1894-1971)",
+   "fame": 171,
+   "dead": true
+  },
+  {
+   "id": "Q34670",
+   "subject": "Albert Camus",
+   "value": "französischer Schriftsteller, Philosoph und Journalist",
+   "fame": 206,
+   "dead": true
+  },
+  {
+   "id": "Q33391",
+   "subject": "Leo Trotzki",
+   "value": "sowjetischer Revolutionär, Politiker und Gründer der Roten Armee (1879–1940)",
+   "fame": 187,
+   "dead": true
+  },
+  {
+   "id": "Q203647",
+   "subject": "Harald III.",
+   "value": "König von Norwegen",
+   "fame": 61,
+   "dead": true
+  },
+  {
+   "id": "Q241248",
+   "subject": "Orhan Pamuk",
+   "value": "türkischer Journalist und Schriftsteller; Literaturnobelpreisträger",
+   "fame": 140,
+   "dead": false
+  },
+  {
+   "id": "Q204397",
+   "subject": "Afonso de Albuquerque",
+   "value": "portugiesischer Politiker und Seefahrer; Gouverneur von Indien",
+   "fame": 69,
+   "dead": true
+  },
+  {
+   "id": "Q231690",
+   "subject": "Bhimrao Ramji Ambedkar",
+   "value": "indischer Politiker und Sozialreformer",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q266613",
+   "subject": "Wayne Rooney",
+   "value": "englischer Fußballspieler",
+   "fame": 101,
+   "dead": false
+  },
+  {
+   "id": "Q23810",
+   "subject": "Alfred Nobel",
+   "value": "schwedischer Chemiker und Erfinder des Dynamits, Stifter des Nobelpreises (1833–1896)",
+   "fame": 193,
+   "dead": true
+  },
+  {
+   "id": "Q34296",
+   "subject": "Woodrow Wilson",
+   "value": "US-amerikanischer Politiker, 28. Präsident der Vereinigten Staaten (1913–1921)",
+   "fame": 191,
+   "dead": true
+  },
+  {
+   "id": "Q233340",
+   "subject": "Matteo Ricci",
+   "value": "italienischer Jesuit und China-Missionar (1552-1610)",
+   "fame": 65,
+   "dead": true
+  },
+  {
+   "id": "Q33477",
+   "subject": "Eugène Delacroix",
+   "value": "französischer Maler (1798–1863)",
+   "fame": 124,
+   "dead": true
+  },
+  {
+   "id": "Q35332",
+   "subject": "Brad Pitt",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 149,
+   "dead": false
+  },
+  {
+   "id": "Q33550",
+   "subject": "Friedrich II. von Preußen",
+   "value": "König von Preußen",
+   "fame": 124,
+   "dead": true
+  },
+  {
+   "id": "Q34787",
+   "subject": "Friedrich Engels",
+   "value": "deutscher Philosoph, Soziologe und Ökonom (1820–1895)",
+   "fame": 202,
+   "dead": true
+  },
+  {
+   "id": "Q33760",
+   "subject": "Bertrand Russell",
+   "value": "britischer Mathematiker und Philosoph",
+   "fame": 187,
+   "dead": true
+  },
+  {
+   "id": "Q204733",
+   "subject": "Gerty Cori",
+   "value": "böhmisch-US-amerikanische Biochemikerin, Nobelpreisträgerin",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q25089",
+   "subject": "Woody Allen",
+   "value": "US-amerikanischer Regisseur, Drehbuchautor, Autor, Schauspieler und Komiker",
+   "fame": 158,
+   "dead": false
+  },
+  {
+   "id": "Q205707",
+   "subject": "Bradley Cooper",
+   "value": "US-amerikanischer Schauspieler",
+   "fame": 135,
+   "dead": false
+  },
+  {
+   "id": "Q271878",
+   "subject": "George Curzon, 1. Marquess Curzon of Kedleston",
+   "value": "britischer Staatsmann und Aussenminister",
+   "fame": 63,
+   "dead": true
+  },
+  {
+   "id": "Q25820",
+   "subject": "Thomas Young",
+   "value": "englischer Augenarzt und Physiker (1773-1829)",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q33817",
+   "subject": "Edmund Hillary",
+   "value": "neuseeländischer Bergsteiger und Expeditionsleiter",
+   "fame": 135,
+   "dead": true
+  },
+  {
+   "id": "Q34836",
+   "subject": "Ulysses S. Grant",
+   "value": "US-amerikanischer General, Politiker und 18. Präsident der Vereinigten Staaten",
+   "fame": 161,
+   "dead": true
+  },
+  {
+   "id": "Q25973",
+   "subject": "Hermann Hesse",
+   "value": "deutsch-schweizerischer Schriftsteller und Literatur-Nobelpreisträger (1877-1962)",
+   "fame": 164,
+   "dead": true
+  },
+  {
+   "id": "Q208993",
+   "subject": "Nicholas Roerich",
+   "value": "russischer Maler und Schriftsteller",
+   "fame": 73,
+   "dead": true
+  },
+  {
+   "id": "Q34389",
+   "subject": "Whitney Houston",
+   "value": "US-amerikanische Sängerin und Schauspielerin (1963–2012)",
+   "fame": 137,
+   "dead": true
+  },
+  {
+   "id": "Q327195",
+   "subject": "Edgar von Wahl",
+   "value": "deutsch-baltischer Sprachenschöpfer",
+   "fame": 108,
+   "dead": true
+  },
+  {
+   "id": "Q379580",
+   "subject": "John Muir",
+   "value": "schottisch-US-amerikanischer Universalgelehrter",
+   "fame": 61,
+   "dead": true
+  },
+  {
+   "id": "Q192442",
+   "subject": "Nikolai Michailowitsch Prschewalski",
+   "value": "russischer Militär und Forschungsreisender",
+   "fame": 60,
+   "dead": true
+  },
+  {
+   "id": "Q35548",
+   "subject": "Paul Cézanne",
+   "value": "französischer Maler (1839–1906)",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q34436",
+   "subject": "Scarlett Johansson",
+   "value": "US-amerikanische Schauspielerin",
+   "fame": 158,
+   "dead": false
+  },
+  {
+   "id": "Q193803",
+   "subject": "Roger Penrose",
+   "value": "englischer Mathematiker und theoretischer Physiker",
+   "fame": 92,
+   "dead": false
+  },
+  {
+   "id": "Q34851",
+   "subject": "Elizabeth Taylor",
+   "value": "britisch-US-amerikanische Schauspielerin (1932–2011)",
+   "fame": 148,
+   "dead": true
+  },
+  {
+   "id": "Q35648",
+   "subject": "William Howard Taft",
+   "value": "US-amerikanischer Politiker und Jurist, 27. Präsident der USA und Oberster Bundesrichter",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q383541",
+   "subject": "Basshunter",
+   "value": "schwedischer Sänger, Musikproduzent und DJ",
+   "fame": 221,
+   "dead": false
+  },
+  {
+   "id": "Q29564107",
+   "subject": "Billie Eilish",
+   "value": "amerikanische Sängerin-Songschreiberin",
+   "fame": 127,
+   "dead": false
+  },
+  {
+   "id": "Q34460",
+   "subject": "Gwyneth Paltrow",
+   "value": "US-amerikanische Schauspielerin",
+   "fame": 132,
+   "dead": false
+  },
+  {
+   "id": "Q34943",
+   "subject": "Claudius Ptolemäus",
+   "value": "griechischer Mathematiker, Musiktheoretiker, Geograph und Astronom",
+   "fame": 139,
+   "dead": true
+  },
+  {
+   "id": "Q317521",
+   "subject": "Elon Musk",
+   "value": "südafrikanisch-kanadisch-US-amerikanischer Unternehmer",
+   "fame": 205,
+   "dead": false
+  },
+  {
+   "id": "Q34969",
+   "subject": "Benjamin Franklin",
+   "value": "amerikanischer Drucker, Verleger, Schriftsteller, Naturwissenschaftler, Erfinder und Staatsmann",
+   "fame": 217,
+   "dead": true
+  },
+  {
+   "id": "Q34970",
+   "subject": "D. H. Lawrence",
+   "value": "englischer Schriftsteller",
+   "fame": 108,
+   "dead": true
+  },
+  {
+   "id": "Q35900",
+   "subject": "Omar Khayyām",
+   "value": "persischer Mathematiker, Astronom, Philosoph und Dichter",
+   "fame": 169,
+   "dead": true
+  },
+  {
+   "id": "Q35802",
+   "subject": "Baruch de Spinoza",
+   "value": "niederländischer Philosoph des Rationalismus (1632–1677)",
+   "fame": 179,
+   "dead": true
+  },
+  {
+   "id": "Q35811",
+   "subject": "Zarathustra",
+   "value": "Priester, Religionsstifter des Zoroastrismus",
+   "fame": 143,
+   "dead": true
+  },
+  {
+   "id": "Q36233",
+   "subject": "Václav Havel",
+   "value": "tschechischer Schriftsteller und Politiker",
+   "fame": 145,
+   "dead": true
+  },
+  {
+   "id": "Q36268",
+   "subject": "Brigitte Bardot",
+   "value": "französische Schauspielerin, Sängerin und Tierschutzaktivistin",
+   "fame": 153,
+   "dead": true
+  },
+  {
+   "id": "Q36303",
+   "subject": "Thales",
+   "value": "griechischer Philosoph, Mathematiker und Astronom",
+   "fame": 162,
+   "dead": true
+  },
+  {
+   "id": "Q36330",
+   "subject": "Giordano Bruno",
+   "value": "italienischer Philosoph (1548–1600)",
+   "fame": 151,
+   "dead": true
+  },
+  {
+   "id": "Q36488",
+   "subject": "Guglielmo Marconi",
+   "value": "italienischer Radiopionier und Unternehmer",
+   "fame": 130,
+   "dead": true
+  },
+  {
+   "id": "Q36517",
+   "subject": "Francis Drake",
+   "value": "englischer Freibeuter, Entdecker, Admiral, erster englischer Weltumsegler",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q3052772",
+   "subject": "Emmanuel Macron",
+   "value": "Präsident der Französischen Republik und Kofürst von Andorra",
+   "fame": 205,
+   "dead": false
+  },
+  {
+   "id": "Q3099714",
+   "subject": "Justin Trudeau",
+   "value": "23. Premierminister Kanadas (2015–2025)",
+   "fame": 142,
+   "dead": false
+  },
+  {
+   "id": "Q3874799",
+   "subject": "Wolodymyr Selenskyj",
+   "value": "Präsident der Ukraine",
+   "fame": 215,
+   "dead": false
+  },
+  {
+   "id": "Q21621995",
+   "subject": "Kylian Mbappé",
+   "value": "französischer Fußballspieler",
+   "fame": 135,
+   "dead": false
+  },
+  {
+   "id": "Q410",
+   "subject": "Carl Sagan",
+   "value": "US-amerikanischer Naturwissenschaftler und Fernsehmoderator (1934–1996)",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q448",
+   "subject": "Denis Diderot",
+   "value": "französischer Schriftsteller und Philosoph (1713–1784)",
+   "fame": 150,
+   "dead": true
+  },
+  {
+   "id": "Q517",
+   "subject": "Napoleon Bonaparte",
+   "value": "französischer General, Staatsmann und Kaiser",
+   "fame": 289,
+   "dead": true
+  },
+  {
+   "id": "Q409",
+   "subject": "Bob Marley",
+   "value": "jamaikanischer Sänger, Gitarrist und Songwriter (1945–1981)",
+   "fame": 166,
+   "dead": true
+  },
+  {
+   "id": "Q504",
+   "subject": "Émile Zola",
+   "value": "französischer Schriftsteller und Journalist des 19. Jahrhunderts",
+   "fame": 167,
+   "dead": true
+  },
+  {
+   "id": "Q444",
+   "subject": "Lech Wałęsa",
+   "value": "polnischer Gewerkschafter und Staatspräsident Polens (geb. 1943)",
+   "fame": 176,
+   "dead": false
+  },
+  {
+   "id": "Q501",
+   "subject": "Charles Baudelaire",
+   "value": "französischer Schriftsteller",
+   "fame": 179,
+   "dead": true
+  },
+  {
+   "id": "Q529",
+   "subject": "Louis Pasteur",
+   "value": "französischer Chemiker und Mikrobiologe (1822–1895)",
+   "fame": 216,
+   "dead": true
+  },
+  {
+   "id": "Q4724",
+   "subject": "Le Corbusier",
+   "value": "schweizerisch-französischer Architekt, Stadtplaner, Maler, Zeichner, Bildhauer und Möbeldesigner (1886–1965)",
+   "fame": 200,
+   "dead": true
+  },
+  {
+   "id": "Q5432",
+   "subject": "Francisco de Goya",
+   "value": "spanischer Maler und Grafiker (1746–1828)",
+   "fame": 189,
+   "dead": true
+  },
+  {
+   "id": "Q5598",
+   "subject": "Rembrandt van Rijn",
+   "value": "niederländischer Maler und Kupferstecher (1606–1669)",
+   "fame": 208,
+   "dead": true
+  },
+  {
+   "id": "Q5105",
+   "subject": "Céline Dion",
+   "value": "franko-kanadische Popsängerin",
+   "fame": 163,
+   "dead": false
+  },
+  {
+   "id": "Q535",
+   "subject": "Victor Hugo",
+   "value": "französischer Poet und Autor (1802–1885)",
+   "fame": 269,
+   "dead": true
+  },
+  {
+   "id": "Q5577",
+   "subject": "Salvador Dalí",
+   "value": "spanischer Maler, Grafiker, Schriftsteller, Bildhauer und Bühnenbildner (1904–1989)",
+   "fame": 248,
+   "dead": true
+  },
+  {
+   "id": "Q44519",
+   "subject": "Selma Lagerlöf",
+   "value": "schwedische Schriftstellerin (1858-1940)",
+   "fame": 157,
+   "dead": true
+  },
+  {
+   "id": "Q42511",
+   "subject": "H. G. Wells",
+   "value": "englischer Schriftsteller",
+   "fame": 170,
+   "dead": true
+  },
+  {
+   "id": "Q567",
+   "subject": "Angela Merkel",
+   "value": "deutsche Politikerin (CDU), 8. Bundeskanzlerin der Bundesrepublik Deutschland",
+   "fame": 222,
+   "dead": false
+  },
+  {
+   "id": "Q43718",
+   "subject": "Nikolai Wassiljewitsch Gogol",
+   "value": "russischer Schriftsteller ukrainischer Herkunft (1809–1852)",
+   "fame": 158,
+   "dead": true
+  },
+  {
+   "id": "Q44980",
+   "subject": "Alex Ferguson",
+   "value": "schottischer Fußballspieler und -trainer",
+   "fame": 115,
+   "dead": false
+  },
+  {
+   "id": "Q42544",
+   "subject": "Thomas Morus",
+   "value": "Humanist und Lordkanzler von England (1478–1535)",
+   "fame": 133,
+   "dead": true
+  },
+  {
+   "id": "Q4261",
+   "subject": "Michel Platini",
+   "value": "französischer Fußballspieler, -trainer und -funktionär",
+   "fame": 104,
+   "dead": false
+  },
+  {
+   "id": "Q43723",
+   "subject": "Benjamin Netanjahu",
+   "value": "israelischer Politiker (Likud)",
+   "fame": 175,
+   "dead": false
+  },
+  {
+   "id": "Q43274",
+   "subject": "Charles III.",
+   "value": "König des Vereinigten Königreichs (seit 2022)",
+   "fame": 177,
+   "dead": false
+  },
+  {
+   "id": "Q42574",
+   "subject": "James Cameron",
+   "value": "kanadischer Regisseur",
+   "fame": 120,
+   "dead": false
+  },
+  {
+   "id": "Q4441",
+   "subject": "Emily Dickinson",
+   "value": "US-amerikanische Dichterin",
+   "fame": 147,
+   "dead": true
+  },
+  {
+   "id": "Q42775",
+   "subject": "Johnny Cash",
+   "value": "US-amerikanischer Country-Sänger (1932–2003)",
+   "fame": 119,
+   "dead": true
+  },
+  {
+   "id": "Q5679",
+   "subject": "George Gordon Byron",
+   "value": "britischer Dichter (1788-1824)",
+   "fame": 221,
+   "dead": true
+  },
+  {
+   "id": "Q5599",
+   "subject": "Peter Paul Rubens",
+   "value": "flämischer Barockmaler (1577–1640)",
+   "fame": 176,
+   "dead": true
+  },
+  {
+   "id": "Q4457",
+   "subject": "Franz Beckenbauer",
+   "value": "deutscher Fußballspieler, -trainer und -funktionär (1945–2024)",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q42786",
+   "subject": "Audrey Hepburn",
+   "value": "britisch-niederländische Schauspielerin und Model (1929–1993)",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q5682",
+   "subject": "Miguel de Cervantes",
+   "value": "spanischer Schriftsteller, Dichter und Dramatiker",
+   "fame": 251,
+   "dead": true
+  },
+  {
+   "id": "Q5603",
+   "subject": "Andy Warhol",
+   "value": "amerikanischer Grafiker, Künstler, Filmemacher und Verleger (1928–1987)",
+   "fame": 181,
+   "dead": true
+  },
+  {
+   "id": "Q42831",
+   "subject": "Iwan Sergejewitsch Turgenew",
+   "value": "russischer Schriftsteller",
+   "fame": 153,
+   "dead": true
+  },
+  {
+   "id": "Q43347",
+   "subject": "Dschalal ad-Din ar-Rumi",
+   "value": "persischer Mystiker, Begründer des Mevlevi-Derwisch-Ordens",
+   "fame": 161,
+   "dead": true
+  },
+  {
+   "id": "Q42838",
+   "subject": "Leif Eriksson",
+   "value": "isländischer Entdecker",
+   "fame": 103,
+   "dead": true
+  },
+  {
+   "id": "Q43353",
+   "subject": "Aristophanes",
+   "value": "griechischer Komödiendichter",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q43729",
+   "subject": "Andrés Iniesta",
+   "value": "spanischer Fußballspieler",
+   "fame": 105,
+   "dead": false
+  },
+  {
+   "id": "Q5683",
+   "subject": "Geoffrey Chaucer",
+   "value": "englischer Schriftsteller und Dichter",
+   "fame": 184,
+   "dead": true
+  },
+  {
+   "id": "Q4573",
+   "subject": "Sean Connery",
+   "value": "britischer Schauspieler (1930–2020)",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q42985",
+   "subject": "Iwan Petrowitsch Pawlow",
+   "value": "russischer Mediziner und Nobelpreisträger",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q5582",
+   "subject": "Vincent van Gogh",
+   "value": "niederländischer Maler und Zeichner (1853–1890)",
+   "fame": 268,
+   "dead": true
+  },
+  {
+   "id": "Q45546",
+   "subject": "William Wordsworth",
+   "value": "britischer Dichter (1770-1850)",
+   "fame": 141,
+   "dead": true
+  },
+  {
+   "id": "Q43917",
+   "subject": "Eduard Buchner",
+   "value": "deutscher Chemiker und Nobelpreisträger",
+   "fame": 81,
+   "dead": true
+  },
+  {
+   "id": "Q43182",
+   "subject": "Eratosthenes",
+   "value": "griechischer Mathematiker, Geograph, Astronom, Historiker, Philologe, Dichter, Leiter der Bibliothek von Alexandria",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q43936",
+   "subject": "Wilhelm von Ockham",
+   "value": "Franziskaner, Philosoph und Scholastiker",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q4604",
+   "subject": "Konfuzius",
+   "value": "chinesischer Lehrer, Politiker und Philosoph",
+   "fame": 316,
+   "dead": true
+  },
+  {
+   "id": "Q45575",
+   "subject": "Dennis Ritchie",
+   "value": "US-amerikanischer Informatiker, Mit-Entwickler des Unix-Betriebssystems und der Programmiersprache C",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q43203",
+   "subject": "Clint Eastwood",
+   "value": "US-amerikanischer Schauspieler und Filmemacher (1930–2026)",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q44301",
+   "subject": "Jim Morrison",
+   "value": "US-amerikanischer Sänger und Poet (1943–1971)",
+   "fame": 150,
+   "dead": true
+  },
+  {
+   "id": "Q44306",
+   "subject": "Salman Rushdie",
+   "value": "britisch-indischer Schriftsteller und Essayist",
+   "fame": 130,
+   "dead": false
+  },
+  {
+   "id": "Q5685",
+   "subject": "Anton Pawlowitsch Tschechow",
+   "value": "russischer Schriftsteller, Kurzgeschichtenautor und Dramatiker (1860–1904)",
+   "fame": 240,
+   "dead": true
+  },
+  {
+   "id": "Q5586",
+   "subject": "Katsushika Hokusai",
+   "value": "japanischer Künstler",
+   "fame": 178,
+   "dead": true
+  },
+  {
+   "id": "Q5152",
+   "subject": "Mustafa Kemal Atatürk",
+   "value": "1. Präsident der Türkei von 1923 bis 1938 (1881–1938)",
+   "fame": 253,
+   "dead": true
+  },
+  {
+   "id": "Q5604",
+   "subject": "Frank Lloyd Wright",
+   "value": "berühmter amerikanischer Architekt; prägte den Prairie Style; Usonia (1867–1959)",
+   "fame": 180,
+   "dead": true
+  },
+  {
+   "id": "Q43393",
+   "subject": "Robert Boyle",
+   "value": "irischer Physiker und Chemiker",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q4605",
+   "subject": "Sarah Bernhardt",
+   "value": "französische Schauspielerin",
+   "fame": 195,
+   "dead": true
+  },
+  {
+   "id": "Q43423",
+   "subject": "Äsop",
+   "value": "griechischer Dichter von Fabeln und Gleichnissen",
+   "fame": 168,
+   "dead": true
+  },
+  {
+   "id": "Q45765",
+   "subject": "Jack London",
+   "value": "US-amerikanischer Schriftsteller, Journalist und Aktivist",
+   "fame": 147,
+   "dead": true
+  },
+  {
+   "id": "Q45901",
+   "subject": "Thierry Henry",
+   "value": "französischer Fußballspieler",
+   "fame": 104,
+   "dead": false
+  },
+  {
+   "id": "Q44403",
+   "subject": "Heinrich Heine",
+   "value": "deutscher Dichter und Publizist",
+   "fame": 169,
+   "dead": true
+  },
+  {
+   "id": "Q4612",
+   "subject": "Marlene Dietrich",
+   "value": "deutsch-amerikanische Schauspielerin und Sängerin (1901–1992)",
+   "fame": 204,
+   "dead": true
+  },
+  {
+   "id": "Q45936",
+   "subject": "Strabon",
+   "value": "altgriechischer Geschichtsschreiber und Geograph des 1. Jahrhunderts",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q44412",
+   "subject": "Hans Christian Ørsted",
+   "value": "dänischer Physiker und Chemiker",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q5669",
+   "subject": "Sandro Botticelli",
+   "value": "italienischer Maler und Zeichner (1445–1510)",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q5208",
+   "subject": "Huang Xianfan",
+   "value": "chinesischer Historiker, Ethnologe, Folklorist, Anthropologe und Pädagoge",
+   "fame": 172,
+   "dead": true
+  },
+  {
+   "id": "Q46096",
+   "subject": "Felix Mendelssohn Bartholdy",
+   "value": "deutscher Komponist, Pianist und Dirigent",
+   "fame": 124,
+   "dead": true
+  },
+  {
+   "id": "Q5588",
+   "subject": "Frida Kahlo",
+   "value": "mexikanische Malerin (1907–1954)",
+   "fame": 202,
+   "dead": true
+  },
+  {
+   "id": "Q5670",
+   "subject": "Abu Nuwas",
+   "value": "erster urbaner Dichter der arabischen Literatur, Hofpoet",
+   "fame": 164,
+   "dead": true
+  },
+  {
+   "id": "Q5686",
+   "subject": "Charles Dickens",
+   "value": "englischer Schriftsteller (1812–1870)",
+   "fame": 252,
+   "dead": true
+  },
+  {
+   "id": "Q5264",
+   "subject": "Hippokrates von Kos",
+   "value": "Arzt des Altertums",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q43444",
+   "subject": "Gustave Flaubert",
+   "value": "französischer Schriftsteller (1821–1880)",
+   "fame": 160,
+   "dead": true
+  },
+  {
+   "id": "Q4616",
+   "subject": "Marilyn Monroe",
+   "value": "US-amerikanische Filmschauspielerin, Sängerin und Fotomodell",
+   "fame": 244,
+   "dead": true
+  },
+  {
+   "id": "Q43216",
+   "subject": "Epikur",
+   "value": "Philosoph der Antike",
+   "fame": 152,
+   "dead": true
+  },
+  {
+   "id": "Q44461",
+   "subject": "Richard Dawkins",
+   "value": "britischer Zoologe, Biologe und Autor (* 1941)",
+   "fame": 136,
+   "dead": false
+  },
+  {
+   "id": "Q43252",
+   "subject": "Sophia Loren",
+   "value": "italienische Schauspielerin",
+   "fame": 133,
+   "dead": false
+  },
+  {
+   "id": "Q43476",
+   "subject": "Amedeo Avogadro",
+   "value": "italienischer Physiker und Chemiker",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q5752",
+   "subject": "Pjotr Alexejewitsch Kropotkin",
+   "value": "russischer Anarchist, Geograph und Schriftsteller",
+   "fame": 121,
+   "dead": true
+  },
+  {
+   "id": "Q44481",
+   "subject": "Pierre-Simon Laplace",
+   "value": "französischer Mathematiker, Physiker und Astronom (1749–1827)",
+   "fame": 128,
+   "dead": true
+  },
+  {
+   "id": "Q5673",
+   "subject": "Hans Christian Andersen",
+   "value": "dänischer Dichter und Schriftsteller",
+   "fame": 246,
+   "dead": true
+  },
+  {
+   "id": "Q5816",
+   "subject": "Mao Zedong",
+   "value": "chinesischer Diktator, Revolutionär und Vorsitzender der Kommunistischen Partei Chinas (1893–1976)",
+   "fame": 237,
+   "dead": true
+  },
+  {
+   "id": "Q5383",
+   "subject": "David Bowie",
+   "value": "britischer Musiker, Sänger, Produzent, Schauspieler und Maler (1947–2016)",
+   "fame": 136,
+   "dead": true
+  },
+  {
+   "id": "Q5589",
+   "subject": "Henri Matisse",
+   "value": "französischer Maler und Bildhauer (1869–1954)",
+   "fame": 183,
+   "dead": true
+  },
+  {
+   "id": "Q4617",
+   "subject": "Corbin Bleu",
+   "value": "US-amerikanischer Schauspieler, Sänger, Tänzer und Model",
+   "fame": 226,
+   "dead": false
+  },
+  {
+   "id": "Q39837",
+   "subject": "Averroës",
+   "value": "spanisch-arabischer Philosoph und Arzt",
+   "fame": 132,
+   "dead": true
+  },
+  {
+   "id": "Q5676",
+   "subject": "Matsuo Bashō",
+   "value": "japanischer Dichter",
+   "fame": 203,
+   "dead": true
+  },
+  {
+   "id": "Q5592",
+   "subject": "Michelangelo",
+   "value": "italienischer Bildhauer, Maler, Baumeister und Dichter (1475–1564)",
+   "fame": 260,
+   "dead": true
+  },
+  {
+   "id": "Q46373",
+   "subject": "Edgar Degas",
+   "value": "französischer Maler und Bildhauer (1834–1917)",
+   "fame": 120,
+   "dead": true
+  },
+  {
+   "id": "Q4636",
+   "subject": "Barbra Streisand",
+   "value": "US-amerikanische Sängerin und Schauspielerin",
+   "fame": 111,
+   "dead": false
+  },
+  {
+   "id": "Q39931",
+   "subject": "Pierre-Auguste Renoir",
+   "value": "französischer Maler des Impressionismus (1841–1919)",
+   "fame": 116,
+   "dead": true
+  },
+  {
+   "id": "Q47551",
+   "subject": "Tizian",
+   "value": "führender Vertreter der venezianischen Malerschule des 16. Jahrhunderts (um 1490–1576)",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q46599",
+   "subject": "Michail Jurjewitsch Lermontow",
+   "value": "Russischer Dichter, Prosaschriftsteller, Dramatiker, Künstler, Militär (Teilnehmer am Krieg im Kaukasus); Er ist neben Puschkin der bedeutendste russische Dichter und Schriftsteller (1814–1841)",
+   "fame": 129,
+   "dead": true
+  },
+  {
+   "id": "Q47674",
+   "subject": "Amerigo Vespucci",
+   "value": "Navigator und Seefahrer, Namensgeber des Kontinents Amerika",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q55800",
+   "subject": "Oprah Winfrey",
+   "value": "US-amerikanische Talkshow-Moderatorin",
+   "fame": 138,
+   "dead": false
+  },
+  {
+   "id": "Q39978",
+   "subject": "Nostradamus",
+   "value": "französischer Arzt und Seher",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q4700",
+   "subject": "Claude Debussy",
+   "value": "französischer Komponist (1862–1918)",
+   "fame": 132,
+   "dead": true
+  },
+  {
+   "id": "Q40599",
+   "subject": "Édouard Manet",
+   "value": "französischer Maler (1832–1883)",
+   "fame": 119,
+   "dead": true
+  },
+  {
+   "id": "Q5597",
+   "subject": "Raffael",
+   "value": "italienischer Maler und Architekt (1483–1520)",
+   "fame": 197,
+   "dead": true
+  },
+  {
+   "id": "Q56016",
+   "subject": "Katharine Hepburn",
+   "value": "US-amerikanische Schauspielerin",
+   "fame": 134,
+   "dead": true
+  },
+  {
+   "id": "Q46633",
+   "subject": "Charles Babbage",
+   "value": "englischer Mathematiker, Philosoph, Erfinder und Politischer Ökonom (1791-1871)",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q40939",
+   "subject": "Aischylos",
+   "value": "griechischer Tragödiendichter",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q40715",
+   "subject": "Jennifer Lopez",
+   "value": "US-amerikanische Sängerin und Schauspielerin",
+   "fame": 140,
+   "dead": false
+  },
+  {
+   "id": "Q46739",
+   "subject": "Octavio Paz",
+   "value": "mexikanischer Schriftsteller, Diplomat und Nobelpreisträger",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q43499",
+   "subject": "Erasmus von Rotterdam",
+   "value": "niederländischer Humanist",
+   "fame": 156,
+   "dead": true
+  },
+  {
+   "id": "Q46830",
+   "subject": "Robert Hooke",
+   "value": "englischer Universalgelehrter",
+   "fame": 103,
+   "dead": true
+  },
+  {
+   "id": "Q40946",
+   "subject": "Daniel Defoe",
+   "value": "englischer Schriftsteller und Journalist",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q41284",
+   "subject": "John Dalton",
+   "value": "englischer Naturforscher und Physiker",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q43522",
+   "subject": "Antonie van Leeuwenhoek",
+   "value": "niederländischer Naturforscher und Mikroskopbauer",
+   "fame": 109,
+   "dead": true
+  },
+  {
+   "id": "Q46896",
+   "subject": "Zlatan Ibrahimović",
+   "value": "schwedischer Fußballspieler und -funktionär",
+   "fame": 120,
+   "dead": false
+  },
+  {
+   "id": "Q40791",
+   "subject": "Sandra Bullock",
+   "value": "US-amerikanische Schauspielerin, Filmproduzentin und Synchronsprecherin",
+   "fame": 130,
+   "dead": false
+  },
+  {
+   "id": "Q41155",
+   "subject": "Heraklit",
+   "value": "griechischer vorsokratischer Philosoph",
+   "fame": 147,
+   "dead": true
+  },
+  {
+   "id": "Q41309",
+   "subject": "Franz Liszt",
+   "value": "ungarischer Komponist und Pianist der Romantik",
+   "fame": 127,
+   "dead": true
+  },
+  {
+   "id": "Q57068",
+   "subject": "Wilhelm Wien",
+   "value": "deutscher Physiker; Nobelpreisträger für Physik (1911)",
+   "fame": 96,
+   "dead": true
+  },
+  {
+   "id": "Q41163",
+   "subject": "Al Pacino",
+   "value": "US-amerikanischer Schauspieler, Filmregisseur und Filmproduzent",
+   "fame": 135,
+   "dead": false
+  },
+  {
+   "id": "Q40909",
+   "subject": "Virginia Woolf",
+   "value": "britische Schriftstellerin",
+   "fame": 178,
+   "dead": true
+  },
+  {
+   "id": "Q40096",
+   "subject": "Will Smith",
+   "value": "US-amerikanischer Schauspieler, Filmproduzent und Rapper",
+   "fame": 137,
+   "dead": false
+  },
+  {
+   "id": "Q57072",
+   "subject": "Otto M. Stern",
+   "value": "deutsch-amerikanischer Physiker (1888–1969)",
+   "fame": 89,
+   "dead": true
+  },
+  {
+   "id": "Q42207",
+   "subject": "Michelangelo Merisi da Caravaggio",
+   "value": "italienischer Maler (1571–1610)",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q47737",
+   "subject": "Khalil Gibran",
+   "value": "libanesischer Künstler und Dichter",
+   "fame": 158,
+   "dead": true
+  },
+  {
+   "id": "Q41166",
+   "subject": "Jonathan Swift",
+   "value": "englisch-irischer Schriftsteller und Satiriker",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q57073",
+   "subject": "Daniel Gabriel Fahrenheit",
+   "value": "polnisch-Litauischer Physiker und Erfinder von Messinstrumenten",
+   "fame": 83,
+   "dead": true
+  },
+  {
+   "id": "Q57075",
+   "subject": "Fritz Haber",
+   "value": "deutscher Chemiker, Pionier der chemischen Kriegsführung und Nobelpreisträger",
+   "fame": 95,
+   "dead": true
+  },
+  {
+   "id": "Q40213",
+   "subject": "William Butler Yeats",
+   "value": "irischer Dichter",
+   "fame": 155,
+   "dead": true
+  },
+  {
+   "id": "Q47842",
+   "subject": "Cixi",
+   "value": "chinesische Nebenfrau des Mandschu-Kaisers Xianfeng und Kaiserinmutter",
+   "fame": 102,
+   "dead": true
+  },
+  {
+   "id": "Q41314",
+   "subject": "Bobby Fischer",
+   "value": "US-amerikanischer Schachspieler, Schachweltmeister 1972 bis 1975",
+   "fame": 118,
+   "dead": true
+  },
+  {
+   "id": "Q57077",
+   "subject": "Ferdinand Braun",
+   "value": "deutscher Physiker, Nobelpreis für Physik 1909",
+   "fame": 97,
+   "dead": true
+  },
+  {
+   "id": "Q41173",
+   "subject": "Demi Lovato",
+   "value": "US-amerikanische Schauspielerin und Sängerin",
+   "fame": 134,
+   "dead": false
+  },
+  {
+   "id": "Q48226",
+   "subject": "Ralph Waldo Emerson",
+   "value": "US-amerikanischer Pastor, Philosoph und Schriftsteller",
+   "fame": 157,
+   "dead": true
+  },
+  {
+   "id": "Q40224",
+   "subject": "Carl Benz",
+   "value": "deutscher Ingenieur und Automobilpionier (1844–1929)",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q41390",
+   "subject": "Kurt Gödel",
+   "value": "österreichisch-amerikanischer Mathematiker und Logiker (1906–1978)",
+   "fame": 115,
+   "dead": true
+  },
+  {
+   "id": "Q42247",
+   "subject": "Sully Prudhomme",
+   "value": "französischer Dichter, erster Nobelpreisträger für Literatur (1901)",
+   "fame": 124,
+   "dead": true
+  },
+  {
+   "id": "Q48246",
+   "subject": "Ernst Haeckel",
+   "value": "deutscher Mediziner, Zoologe, Philosoph, Zeichner und Freidenker (1834–1919)",
+   "fame": 106,
+   "dead": true
+  },
+  {
+   "id": "Q42299",
+   "subject": "Bernhard Riemann",
+   "value": "deutscher Mathematiker",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q41406",
+   "subject": "Edvard Munch",
+   "value": "norwegischer Maler und Grafiker (1863–1944)",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q48305",
+   "subject": "Euripides",
+   "value": "klassischer griechischer Dichter",
+   "fame": 159,
+   "dead": true
+  },
+  {
+   "id": "Q56068",
+   "subject": "Jennifer Doudna",
+   "value": "US-amerikanische Biochemikerin und Molekularbiologin",
+   "fame": 87,
+   "dead": false
+  },
+  {
+   "id": "Q41408",
+   "subject": "Federico García Lorca",
+   "value": "spanischer Autor",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q48373",
+   "subject": "David Livingstone",
+   "value": "schottischer Missionar und Entdecker (1813–1873)",
+   "fame": 102,
+   "dead": true
+  },
+  {
+   "id": "Q47087",
+   "subject": "Arthur C. Clarke",
+   "value": "britischer Science-Fiction-Schriftsteller und Physiker (1917–2008)",
+   "fame": 128,
+   "dead": true
+  },
+  {
+   "id": "Q42443",
+   "subject": "Anatole France",
+   "value": "französischer Schriftsteller und Nobelpreisträger (1844-1924)",
+   "fame": 162,
+   "dead": true
+  },
+  {
+   "id": "Q56189",
+   "subject": "Lise Meitner",
+   "value": "österreichische Kernphysikerin",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q42455",
+   "subject": "Björk",
+   "value": "isländische Sängerin, Komponistin, Songwriterin und Schauspielerin",
+   "fame": 110,
+   "dead": false
+  },
+  {
+   "id": "Q48983",
+   "subject": "Linus Pauling",
+   "value": "US-amerikanischer Chemiker und zweifacher Nobelpreisträger",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q41488",
+   "subject": "Wole Soyinka",
+   "value": "nigerianischer Schriftsteller (geb. 1934)",
+   "fame": 114,
+   "dead": false
+  },
+  {
+   "id": "Q47154",
+   "subject": "Lukrez",
+   "value": "Philosoph der Antike",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q56226",
+   "subject": "Kim Jong-un",
+   "value": "Machthaber von Nordkorea",
+   "fame": 179,
+   "dead": false
+  },
+  {
+   "id": "Q40504",
+   "subject": "Jim Carrey",
+   "value": "kanadisch-US-amerikanischer Filmschauspieler und Komiker",
+   "fame": 126,
+   "dead": false
+  },
+  {
+   "id": "Q41502",
+   "subject": "Henryk Sienkiewicz",
+   "value": "polnischer Schriftsteller und Nobelpreisträger für Literatur 1905",
+   "fame": 140,
+   "dead": true
+  },
+  {
+   "id": "Q49034",
+   "subject": "Hedy Lamarr",
+   "value": "österreichisch-US-amerikanische Schauspielerin und Erfinderin (1914–2000)",
+   "fame": 104,
+   "dead": true
+  },
+  {
+   "id": "Q40523",
+   "subject": "Julia Roberts",
+   "value": "US-amerikanische Schauspielerin",
+   "fame": 133,
+   "dead": false
+  },
+  {
+   "id": "Q57089",
+   "subject": "Paul Ehrlich",
+   "value": "deutscher Chemiker, Mediziner und Serologe, Begründer der Chemotherapie",
+   "fame": 86,
+   "dead": true
+  },
+  {
+   "id": "Q41513",
+   "subject": "William Blake",
+   "value": "englischer Maler und Dichter",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q41223",
+   "subject": "Boris Leonidowitsch Pasternak",
+   "value": "russischer Dichter und Schriftsteller",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q57100",
+   "subject": "Maria Goeppert-Mayer",
+   "value": "deutsch-amerikanische Physikerin",
+   "fame": 103,
+   "dead": true
+  },
+  {
+   "id": "Q41523",
+   "subject": "Plutarch",
+   "value": "griechischer Schriftsteller",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q57125",
+   "subject": "Walther Nernst",
+   "value": "deutscher Physiker und Physikochemiker; erhielt den Nobelpreis für Chemie 1920",
+   "fame": 84,
+   "dead": true
+  },
+  {
+   "id": "Q47162",
+   "subject": "Romain Rolland",
+   "value": "französischer Schriftsteller (1866-1944)",
+   "fame": 141,
+   "dead": true
+  },
+  {
+   "id": "Q41239",
+   "subject": "Konstantin Eduardowitsch Ziolkowski",
+   "value": "sowjetischer Raumfahrtpionier (1857-1935)",
+   "fame": 104,
+   "dead": true
+  },
+  {
+   "id": "Q40912",
+   "subject": "Frank Sinatra",
+   "value": "US-amerikanischer Sänger und Schauspieler (1915–1998)",
+   "fame": 141,
+   "dead": true
+  },
+  {
+   "id": "Q41257",
+   "subject": "Heinrich Hertz",
+   "value": "deutscher Physiker",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q57336",
+   "subject": "Ali Chamenei",
+   "value": "politischer und religiöser Führer des Iran von 1989 bis 2026 (1939–2026)",
+   "fame": 162,
+   "dead": true
+  },
+  {
+   "id": "Q41532",
+   "subject": "Carl Gustav Jung",
+   "value": "Begründer der analytischen Psychologie (1875–1961)",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q42458",
+   "subject": "Anaximander",
+   "value": "vorsokratischer griechischer Philosoph",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q47285",
+   "subject": "Joseph John Thomson",
+   "value": "englischer Physiker, Entdecker des Elektrons",
+   "fame": 121,
+   "dead": true
+  },
+  {
+   "id": "Q42493",
+   "subject": "Katy Perry",
+   "value": "US-amerikanische Sängerin",
+   "fame": 139,
+   "dead": false
+  },
+  {
+   "id": "Q57063",
+   "subject": "Philipp Lenard",
+   "value": "österreichisch-deutscher Physiker (1862–1947), Nobelpreis für Physik 1905",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q49285",
+   "subject": "Sally Ride",
+   "value": "US-amerikanische Astrophysikerin und Astronautin",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q41533",
+   "subject": "Frank Lampard",
+   "value": "englischer Fußballspieler und -trainer",
+   "fame": 104,
+   "dead": false
+  },
+  {
+   "id": "Q49325",
+   "subject": "Albert Schweitzer",
+   "value": "elsässischer Arzt, Theologe, Musiker und Philosoph (1875-1965)",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q57065",
+   "subject": "Otto Hahn",
+   "value": "deutscher Chemiker und Nobelpreisträger (1879–1968)",
+   "fame": 96,
+   "dead": true
+  },
+  {
+   "id": "Q47434",
+   "subject": "Edmond Halley",
+   "value": "englischer Astronom, Mathematiker, Geophysiker, Meteorologe und Physiker",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q57066",
+   "subject": "James Franck",
+   "value": "deutsch-amerikanischer Physiker (1882–1964)",
+   "fame": 88,
+   "dead": true
+  },
+  {
+   "id": "Q41568",
+   "subject": "Michel de Montaigne",
+   "value": "französischer Philosoph und Autor (1533–1592)",
+   "fame": 141,
+   "dead": true
+  },
+  {
+   "id": "Q47478",
+   "subject": "Vivekananda",
+   "value": "hinduistischer Mönch und Gelehrter",
+   "fame": 139,
+   "dead": true
+  },
+  {
+   "id": "Q49496",
+   "subject": "Jean de La Fontaine",
+   "value": "französischer Schriftsteller und Poet (1621-1695)",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q49747",
+   "subject": "Maurice Maeterlinck",
+   "value": "belgischer Schriftsteller",
+   "fame": 132,
+   "dead": true
+  },
+  {
+   "id": "Q57067",
+   "subject": "Max von Laue",
+   "value": "deutscher Physiker und Kristallograph, Nobelpreis für Physik 1914",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q41585",
+   "subject": "David Hilbert",
+   "value": "deutscher Mathematiker",
+   "fame": 166,
+   "dead": true
+  },
+  {
+   "id": "Q50020",
+   "subject": "John Stuart Mill",
+   "value": "englischer Philosoph, Ökonom und liberaler Denker (1806–1873)",
+   "fame": 152,
+   "dead": true
+  },
+  {
+   "id": "Q57384",
+   "subject": "Wernher von Braun",
+   "value": "deutsch-amerikanischer Raketentechniker und Raumfahrtpionier",
+   "fame": 108,
+   "dead": true
+  },
+  {
+   "id": "Q47480",
+   "subject": "Paul Dirac",
+   "value": "britischer Physiker und Mitbegründer des Gebiets der Quantenphysik",
+   "fame": 125,
+   "dead": true
+  },
+  {
+   "id": "Q58586",
+   "subject": "Edmund Husserl",
+   "value": "österreichisch-deutscher Philosoph, Begründer der Phänomenologie",
+   "fame": 102,
+   "dead": true
+  },
+  {
+   "id": "Q41264",
+   "subject": "Jan Vermeer",
+   "value": "holländischer Maler (1632–1675)",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q41688",
+   "subject": "Hendrik Antoon Lorentz",
+   "value": "niederländischer Mathematiker und Physiker, Nobelpreis für Physik 1902",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q450675",
+   "subject": "Franziskus",
+   "value": "266. Papst der römisch-katholischen Kirche von 2013 bis 2025 (1936–2025)",
+   "fame": 240,
+   "dead": true
+  },
+  {
+   "id": "Q47484",
+   "subject": "André Gide",
+   "value": "französischer Schriftsteller; Literaturnobelpreisträger 1947 (1869–1951)",
+   "fame": 145,
+   "dead": true
+  },
+  {
+   "id": "Q58720",
+   "subject": "Michail Wassiljewitsch Lomonossow",
+   "value": "russischer Universalgelehrter, Schriftsteller, Sprachwissenschaftler und Historiker, Chemiker und Astronom (1711-1765)",
+   "fame": 111,
+   "dead": true
+  },
+  {
+   "id": "Q41980",
+   "subject": "Demokrit",
+   "value": "griechischer Philosoph",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q41269",
+   "subject": "Henri Becquerel",
+   "value": "französischer Physiker",
+   "fame": 111,
+   "dead": true
+  },
+  {
+   "id": "Q455462",
+   "subject": "Antoine Griezmann",
+   "value": "französischer Fußballspieler",
+   "fame": 101,
+   "dead": false
+  },
+  {
+   "id": "Q42063",
+   "subject": "Xuanzang",
+   "value": "chinesisch-buddhistischer Pilgermönch",
+   "fame": 78,
+   "dead": true
+  },
+  {
+   "id": "Q42156",
+   "subject": "Henri Bergson",
+   "value": "französischer Philosoph und Nobelpreisträger",
+   "fame": 139,
+   "dead": true
+  },
+  {
+   "id": "Q462843",
+   "subject": "Tu Youyou",
+   "value": "chinesische Pharmakologin",
+   "fame": 98,
+   "dead": false
+  },
+  {
+   "id": "Q42188",
+   "subject": "Abel Tasman",
+   "value": "niederländischer Seefahrer und Entdecker",
+   "fame": 103,
+   "dead": true
+  },
+  {
+   "id": "Q483382",
+   "subject": "Steve Wozniak",
+   "value": "US-amerikanischer Computerpionier, Computeringenieur und Unternehmer; Mitgründer von Apple",
+   "fame": 105,
+   "dead": false
+  },
+  {
+   "id": "Q483837",
+   "subject": "Luka Modrić",
+   "value": "kroatischer Fußballspieler",
+   "fame": 114,
+   "dead": false
+  },
+  {
+   "id": "Q484141",
+   "subject": "Muhammad Iqbal",
+   "value": "indisch-islamischer Schriftsteller, Nationaldichter und geistiger Vater Pakistans",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q485365",
+   "subject": "Bear Grylls",
+   "value": "englischer Abenteurer",
+   "fame": 65,
+   "dead": false
+  },
+  {
+   "id": "Q529207",
+   "subject": "Ronaldo",
+   "value": "brasilianischer Fußballspieler",
+   "fame": 125,
+   "dead": false
+  },
+  {
+   "id": "Q531814",
+   "subject": "Kaká",
+   "value": "brasilianischer Fußballspieler (1982-)",
+   "fame": 100,
+   "dead": false
+  },
+  {
+   "id": "Q56855591",
+   "subject": "Donna Strickland",
+   "value": "kanadische Physikerin, Nobelpreisträgerin 2018",
+   "fame": 91,
+   "dead": false
+  },
+  {
+   "id": "Q91",
+   "subject": "Abraham Lincoln",
+   "value": "16. Präsident der Vereinigten Staaten von 1861 bis 1865 (1809–1865)",
+   "fame": 299,
+   "dead": true
+  },
+  {
+   "id": "Q76",
+   "subject": "Barack Obama",
+   "value": "44. Präsident der Vereinigten Staaten (2009–2017)",
+   "fame": 343,
+   "dead": false
+  },
+  {
+   "id": "Q680",
+   "subject": "Alessandro Volta",
+   "value": "italienischer Physiker, Begründer der Elektrizitätslehre, Erfinder der Batterie",
+   "fame": 118,
+   "dead": true
+  },
+  {
+   "id": "Q619",
+   "subject": "Nikolaus Kopernikus",
+   "value": "Astronom, Mathematiker, preußischer Politiker und Kirchenfunktionär der Renaissance",
+   "fame": 215,
+   "dead": true
+  },
+  {
+   "id": "Q80",
+   "subject": "Tim Berners-Lee",
+   "value": "britischer Informatiker, Erfinder des World Wide Web",
+   "fame": 165,
+   "dead": false
+  },
+  {
+   "id": "Q687",
+   "subject": "Molière",
+   "value": "französischer Schauspieler, Theaterdirektor und Dramatiker (1622–1673)",
+   "fame": 227,
+   "dead": true
+  },
+  {
+   "id": "Q905",
+   "subject": "Franz Kafka",
+   "value": "österreichisch-tschechischer Schriftsteller (1883–1924)",
+   "fame": 244,
+   "dead": true
+  },
+  {
+   "id": "Q675",
+   "subject": "André-Marie Ampère",
+   "value": "französischer Physiker und Mathematiker",
+   "fame": 120,
+   "dead": true
+  },
+  {
+   "id": "Q762",
+   "subject": "Leonardo da Vinci",
+   "value": "italienischer Maler, Bildhauer, Architekt, Anatom, Ingenieur und Naturphilosoph (1452–1519)",
+   "fame": 309,
+   "dead": true
+  },
+  {
+   "id": "Q7011",
+   "subject": "Kalidasa",
+   "value": "indischer Dichter",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q909",
+   "subject": "Jorge Luis Borges",
+   "value": "argentinischer Schriftsteller",
+   "fame": 196,
+   "dead": true
+  },
+  {
+   "id": "Q8958",
+   "subject": "Johannes Gutenberg",
+   "value": "Erfinder des Buchdrucks mit beweglichen Lettern",
+   "fame": 184,
+   "dead": true
+  },
+  {
+   "id": "Q9294",
+   "subject": "Ibn Chaldūn",
+   "value": "islamischer Philosoph, Soziologe und Historiker",
+   "fame": 169,
+   "dead": true
+  },
+  {
+   "id": "Q7071",
+   "subject": "Li Bai",
+   "value": "chinesischer Dichter der Tang-Dynastie",
+   "fame": 199,
+   "dead": true
+  },
+  {
+   "id": "Q913",
+   "subject": "Sokrates",
+   "value": "antiker griechischer Philosoph",
+   "fame": 278,
+   "dead": true
+  },
+  {
+   "id": "Q765",
+   "subject": "Dario Fo",
+   "value": "italienischer satirischer Theaterautor, Regisseur, Komponist, Erzähler und Schauspieler",
+   "fame": 109,
+   "dead": true
+  },
+  {
+   "id": "Q9312",
+   "subject": "Immanuel Kant",
+   "value": "deutscher Philosoph der Aufklärung (1724–1804)",
+   "fame": 257,
+   "dead": true
+  },
+  {
+   "id": "Q8962",
+   "subject": "James Prescott Joule",
+   "value": "britischer Physiker (1818-1889)",
+   "fame": 138,
+   "dead": true
+  },
+  {
+   "id": "Q9049",
+   "subject": "Noam Chomsky",
+   "value": "US-amerikanischer Sprachwissenschaftler, Publizist und Aktivist",
+   "fame": 191,
+   "dead": false
+  },
+  {
+   "id": "Q855",
+   "subject": "Josef Stalin",
+   "value": "sowjetischer Diktator, Generalsekretär des ZK der Bolschewiki und KPdSU (1878–1953)",
+   "fame": 281,
+   "dead": true
+  },
+  {
+   "id": "Q6279",
+   "subject": "Joe Biden",
+   "value": "46. Präsident der Vereinigten Staaten von 2021 bis 2025",
+   "fame": 280,
+   "dead": false
+  },
+  {
+   "id": "Q926",
+   "subject": "Roald Amundsen",
+   "value": "norwegischer Polarforscher",
+   "fame": 191,
+   "dead": true
+  },
+  {
+   "id": "Q7231",
+   "subject": "Rosa Luxemburg",
+   "value": "polnisch-deutsche marxistische Revolutionärin (1871–1919)",
+   "fame": 195,
+   "dead": true
+  },
+  {
+   "id": "Q6512",
+   "subject": "Søren Kierkegaard",
+   "value": "dänischer Philosoph, Essayist, Theologe und religiöser Schriftsteller",
+   "fame": 173,
+   "dead": true
+  },
+  {
+   "id": "Q7235",
+   "subject": "Sophokles",
+   "value": "klassischer griechischer Dichter",
+   "fame": 218,
+   "dead": true
+  },
+  {
+   "id": "Q8963",
+   "subject": "Johannes Kepler",
+   "value": "deutscher Naturphilosoph, Mathematiker, Astronom, Astrologe, Optiker und evangelischer Theologe",
+   "fame": 188,
+   "dead": true
+  },
+  {
+   "id": "Q7091",
+   "subject": "Évariste Galois",
+   "value": "französischer Mathematiker, Schöpfer der Galoistheorie (1811–1832)",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q859",
+   "subject": "Platon",
+   "value": "antiker griechischer Philosoph",
+   "fame": 304,
+   "dead": true
+  },
+  {
+   "id": "Q935",
+   "subject": "Isaac Newton",
+   "value": "englischer Naturforscher und Verwaltungsbeamter",
+   "fame": 305,
+   "dead": true
+  },
+  {
+   "id": "Q7241",
+   "subject": "Rabindranath Tagore",
+   "value": "bengalischer Dichter und Philosoph",
+   "fame": 251,
+   "dead": true
+  },
+  {
+   "id": "Q9061",
+   "subject": "Karl Marx",
+   "value": "deutscher Philosoph, Ökonom und Journalist (1818–1883)",
+   "fame": 314,
+   "dead": true
+  },
+  {
+   "id": "Q9021",
+   "subject": "Max Planck",
+   "value": "deutscher Physiker, Nobelpreisträger (1858–1947)",
+   "fame": 185,
+   "dead": true
+  },
+  {
+   "id": "Q6538",
+   "subject": "Günter Grass",
+   "value": "deutscher Schriftsteller, Bildhauer, Maler und Grafiker (1927–2015)",
+   "fame": 137,
+   "dead": true
+  },
+  {
+   "id": "Q6691",
+   "subject": "Homer",
+   "value": "mutmaßlicher Autor der Ilias und Odyssee",
+   "fame": 274,
+   "dead": true
+  },
+  {
+   "id": "Q9095",
+   "subject": "James Clerk Maxwell",
+   "value": "schottischer Physiker",
+   "fame": 166,
+   "dead": true
+  },
+  {
+   "id": "Q7099",
+   "subject": "Emmy Noether",
+   "value": "deutsche Mathematikerin des frühen 20. Jahrhunderts",
+   "fame": 97,
+   "dead": true
+  },
+  {
+   "id": "Q5878",
+   "subject": "Gabriel García Márquez",
+   "value": "kolumbianischer Schriftsteller, Journalist und Literaturnobelpreisträger (1927-2014)",
+   "fame": 211,
+   "dead": true
+  },
+  {
+   "id": "Q7104",
+   "subject": "Paul Henri Thiry d’Holbach",
+   "value": "Philosoph der französischen Aufklärung (1723-1789)",
+   "fame": 82,
+   "dead": true
+  },
+  {
+   "id": "Q868",
+   "subject": "Aristoteles",
+   "value": "klassischer griechischer Philosoph",
+   "fame": 321,
+   "dead": true
+  },
+  {
+   "id": "Q7176",
+   "subject": "Nagib Mahfuz",
+   "value": "ägyptischer Schriftsteller",
+   "fame": 175,
+   "dead": true
+  },
+  {
+   "id": "Q7243",
+   "subject": "Lew Nikolajewitsch Tolstoi",
+   "value": "russischer Schriftsteller",
+   "fame": 283,
+   "dead": true
+  },
+  {
+   "id": "Q5879",
+   "subject": "Johann Wolfgang von Goethe",
+   "value": "deutscher Dichter, Dramatiker, Naturforscher und Politiker (1749–1832)",
+   "fame": 281,
+   "dead": true
+  },
+  {
+   "id": "Q5928",
+   "subject": "Jimi Hendrix",
+   "value": "US-amerikanischer Gitarrist und Sänger",
+   "fame": 136,
+   "dead": true
+  },
+  {
+   "id": "Q9327",
+   "subject": "Guy de Maupassant",
+   "value": "französischer Schriftsteller und Journalist",
+   "fame": 157,
+   "dead": true
+  },
+  {
+   "id": "Q9106",
+   "subject": "Dmitri Iwanowitsch Mendelejew",
+   "value": "russischer Chemiker und Mitbegründer des Periodensystems der Elemente",
+   "fame": 181,
+   "dead": true
+  },
+  {
+   "id": "Q6101",
+   "subject": "Marco Polo",
+   "value": "venezianischer Händler und Asienreisender",
+   "fame": 215,
+   "dead": true
+  },
+  {
+   "id": "Q9333",
+   "subject": "Laozi",
+   "value": "chinesischer Philosoph",
+   "fame": 218,
+   "dead": true
+  },
+  {
+   "id": "Q6694",
+   "subject": "Alexander von Humboldt",
+   "value": "deutscher Forschungsreisender (1769–1859)",
+   "fame": 141,
+   "dead": true
+  },
+  {
+   "id": "Q873",
+   "subject": "Meryl Streep",
+   "value": "US-amerikanische Schauspielerin",
+   "fame": 137,
+   "dead": false
+  },
+  {
+   "id": "Q6722",
+   "subject": "Carl Friedrich Gauß",
+   "value": "deutscher Mathematiker, Statistiker, Astronom, Geodät und Physiker",
+   "fame": 204,
+   "dead": true
+  },
+  {
+   "id": "Q7245",
+   "subject": "Mark Twain",
+   "value": "US-amerikanischer Schriftsteller",
+   "fame": 253,
+   "dead": true
+  },
+  {
+   "id": "Q7192",
+   "subject": "Qin Shihuangdi",
+   "value": "Gründer der chinesischen Qin-Dynastie sowie des chinesischen Kaiserreiches",
+   "fame": 200,
+   "dead": true
+  },
+  {
+   "id": "Q8747",
+   "subject": "Euklid",
+   "value": "griechischer Mathematiker",
+   "fame": 204,
+   "dead": true
+  },
+  {
+   "id": "Q9036",
+   "subject": "Nikola Tesla",
+   "value": "Erfinder und Forscher im Bereich Elektrotechnik (1856–1943)",
+   "fame": 221,
+   "dead": true
+  },
+  {
+   "id": "Q6105",
+   "subject": "Hebe Camargo",
+   "value": "brasilianische Fernsehmoderatorin, Sängerin und Schauspielerin (1929–2012)",
+   "fame": 151,
+   "dead": true
+  },
+  {
+   "id": "Q9038",
+   "subject": "Al-Chwarizmi",
+   "value": "Persischer Universalgelehrter, Mathematiker, Astronom und Geograph",
+   "fame": 168,
+   "dead": true
+  },
+  {
+   "id": "Q7259",
+   "subject": "Ada Lovelace",
+   "value": "englische Mathematikerin (1815–1852)",
+   "fame": 138,
+   "dead": true
+  },
+  {
+   "id": "Q7199",
+   "subject": "Marcel Proust",
+   "value": "französischer Schriftsteller und Kritiker",
+   "fame": 194,
+   "dead": true
+  },
+  {
+   "id": "Q6107",
+   "subject": "Tupac Shakur",
+   "value": "US-amerikanischer Rapper (1971–1996)",
+   "fame": 136,
+   "dead": true
+  },
+  {
+   "id": "Q8750",
+   "subject": "Michael Faraday",
+   "value": "englischer Naturforscher",
+   "fame": 182,
+   "dead": true
+  },
+  {
+   "id": "Q7294",
+   "subject": "Johannes Brahms",
+   "value": "deutscher Komponist, Pianist und Dirigent",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q6197",
+   "subject": "Horaz",
+   "value": "römischer Dichter",
+   "fame": 173,
+   "dead": true
+  },
+  {
+   "id": "Q9123",
+   "subject": "Ernest Rutherford",
+   "value": "britischer Physiker neuseeländischer Herkunft, Nobelpreisträger für Chemie (1908)",
+   "fame": 175,
+   "dead": true
+  },
+  {
+   "id": "Q9041",
+   "subject": "James Watt",
+   "value": "schottischer Erfinder",
+   "fame": 162,
+   "dead": true
+  },
+  {
+   "id": "Q882",
+   "subject": "Charlie Chaplin",
+   "value": "britischer Schauspieler und Filmregisseur",
+   "fame": 265,
+   "dead": true
+  },
+  {
+   "id": "Q8772",
+   "subject": "Joseph Fourier",
+   "value": "französischer Mathematiker und Physiker (1768 - 1830)",
+   "fame": 133,
+   "dead": true
+  },
+  {
+   "id": "Q6733",
+   "subject": "Edward Teller",
+   "value": "ungarisch-amerikanischer Physiker",
+   "fame": 84,
+   "dead": true
+  },
+  {
+   "id": "Q8778",
+   "subject": "Galenos",
+   "value": "griechischer Arzt und Anatom",
+   "fame": 137,
+   "dead": true
+  },
+  {
+   "id": "Q9358",
+   "subject": "Friedrich Nietzsche",
+   "value": "deutscher Philosoph und klassischer Philologe (1844–1900)",
+   "fame": 257,
+   "dead": true
+  },
+  {
+   "id": "Q6882",
+   "subject": "James Joyce",
+   "value": "irischer Schriftsteller (1882–1941)",
+   "fame": 210,
+   "dead": true
+  },
+  {
+   "id": "Q8873",
+   "subject": "Satyajit Ray",
+   "value": "indischer Filmregisseur",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q9130",
+   "subject": "Erwin Schrödinger",
+   "value": "österreichischer Physiker und Wissenschaftstheoretiker",
+   "fame": 166,
+   "dead": true
+  },
+  {
+   "id": "Q6240",
+   "subject": "Hafis",
+   "value": "persischer Dichter",
+   "fame": 165,
+   "dead": true
+  },
+  {
+   "id": "Q9200",
+   "subject": "Paulus von Tarsus",
+   "value": "Apostel und Missionar des Christentums",
+   "fame": 197,
+   "dead": true
+  },
+  {
+   "id": "Q7298",
+   "subject": "Antonín Dvořák",
+   "value": "tschechischer Komponist",
+   "fame": 153,
+   "dead": true
+  },
+  {
+   "id": "Q9045",
+   "subject": "Chanakya",
+   "value": "Minister und engster Berater des ersten Kaisers des Maurya-Reiches",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q8753",
+   "subject": "Enrico Fermi",
+   "value": "italienisch-US-amerikanischer Kernphysiker",
+   "fame": 174,
+   "dead": true
+  },
+  {
+   "id": "Q7302",
+   "subject": "Georg Friedrich Händel",
+   "value": "deutsch-britischer Komponist des Barocks (1685–1759)",
+   "fame": 164,
+   "dead": true
+  },
+  {
+   "id": "Q9047",
+   "subject": "Gottfried Wilhelm Leibniz",
+   "value": "deutscher Philosoph und Wissenschaftler",
+   "fame": 208,
+   "dead": true
+  },
+  {
+   "id": "Q7200",
+   "subject": "Alexander Sergejewitsch Puschkin",
+   "value": "russischer Autor und Dichter (1799–1837)",
+   "fame": 245,
+   "dead": true
+  },
+  {
+   "id": "Q58978",
+   "subject": "Max Born",
+   "value": "deutscher Mathematiker und Physiker, Nobelpreisträger für Physik (1882–1970)",
+   "fame": 120,
+   "dead": true
+  },
+  {
+   "id": "Q8877",
+   "subject": "Steven Spielberg",
+   "value": "US-amerikanischer Filmregisseur, -produzent und Drehbuchautor",
+   "fame": 172,
+   "dead": false
+  },
+  {
+   "id": "Q7304",
+   "subject": "Gustav Mahler",
+   "value": "österreichischer Komponist und Dirigent (1860-1911)",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q59180",
+   "subject": "Diogenes von Sinope",
+   "value": "griechischer Philosoph, Schüler des Antisthenes",
+   "fame": 122,
+   "dead": true
+  },
+  {
+   "id": "Q892",
+   "subject": "J. R. R. Tolkien",
+   "value": "britischer Schriftsteller und Philologe (1892–1973)",
+   "fame": 206,
+   "dead": true
+  },
+  {
+   "id": "Q7311",
+   "subject": "Giacomo Puccini",
+   "value": "italienischer Komponist",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q70991",
+   "subject": "Hildegard von Bingen",
+   "value": "deutsche Benediktinerin, Äbtissin von Rupertsberg und Eibingen, Ärztin, Mystikerin, Naturforscherin, Musikerin, Theologin, Kirchenlehrerin",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q79000",
+   "subject": "Pieter Zeeman",
+   "value": "niederländischer Physiker; Nobelpreis für Physik 1902",
+   "fame": 102,
+   "dead": true
+  },
+  {
+   "id": "Q7324",
+   "subject": "James Cook",
+   "value": "britischer Seefahrer, Kartograf und Entdecker",
+   "fame": 186,
+   "dead": true
+  },
+  {
+   "id": "Q60025",
+   "subject": "Hannah Arendt",
+   "value": "deutsch-US-amerikanische Politologin und Philosophin (1906–1975)",
+   "fame": 128,
+   "dead": true
+  },
+  {
+   "id": "Q71031",
+   "subject": "Robert Wilhelm Bunsen",
+   "value": "deutscher Chemiker (1811–1899)",
+   "fame": 81,
+   "dead": true
+  },
+  {
+   "id": "Q60028",
+   "subject": "Gottlob Frege",
+   "value": "deutscher Mathematiker, Logiker und Philosoph",
+   "fame": 92,
+   "dead": true
+  },
+  {
+   "id": "Q79037",
+   "subject": "Spider-Man",
+   "value": "Comic-Superheld",
+   "fame": 128,
+   "dead": false
+  },
+  {
+   "id": "Q60040",
+   "subject": "Hernando de Soto",
+   "value": "spanischer Seefahrer und Konquistador",
+   "fame": 71,
+   "dead": true
+  },
+  {
+   "id": "Q7546",
+   "subject": "Ingmar Bergman",
+   "value": "schwedischer Drehbuchautor und Regisseur (1918–2007)",
+   "fame": 167,
+   "dead": true
+  },
+  {
+   "id": "Q60052",
+   "subject": "Gustav Robert Kirchhoff",
+   "value": "deutscher Physiker",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q7326",
+   "subject": "Hernán Cortés",
+   "value": "spanischer Konquistador",
+   "fame": 174,
+   "dead": true
+  },
+  {
+   "id": "Q8763",
+   "subject": "Leonardo Fibonacci",
+   "value": "Rechenmeister in Pisa und bedeutendster Mathematiker des Mittelalters",
+   "fame": 126,
+   "dead": true
+  },
+  {
+   "id": "Q8768",
+   "subject": "Henry Ford",
+   "value": "US-amerikanischer Gründer des Automobilherstellers Ford Motor Company",
+   "fame": 206,
+   "dead": true
+  },
+  {
+   "id": "Q68060",
+   "subject": "Gianluigi Buffon",
+   "value": "italienischer Fußballtorhüter",
+   "fame": 114,
+   "dead": false
+  },
+  {
+   "id": "Q8016",
+   "subject": "Winston Churchill",
+   "value": "britischer Staatsmann des 20. Jahrhunderts und Literaturnobelpreisträger",
+   "fame": 266,
+   "dead": true
+  },
+  {
+   "id": "Q7312",
+   "subject": "Franz Schubert",
+   "value": "österreichischer Komponist",
+   "fame": 175,
+   "dead": true
+  },
+  {
+   "id": "Q68529",
+   "subject": "Samuel de Champlain",
+   "value": "französischer Forschungsreisender und Kolonisator (1574-1635)",
+   "fame": 75,
+   "dead": true
+  },
+  {
+   "id": "Q7604",
+   "subject": "Leonhard Euler",
+   "value": "Schweizer Mathematiker, Physiker, Ingenieur und Philosoph (1707–1783)",
+   "fame": 192,
+   "dead": true
+  },
+  {
+   "id": "Q70554",
+   "subject": "Emil Fischer",
+   "value": "deutscher Chemiker und Nobelpreisträger",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q7724",
+   "subject": "August Strindberg",
+   "value": "schwedischer Schriftsteller und Künstler",
+   "fame": 119,
+   "dead": true
+  },
+  {
+   "id": "Q79969",
+   "subject": "Emma Goldman",
+   "value": "US-amerikanische Anarchistin und Friedensaktivistin",
+   "fame": 128,
+   "dead": true
+  },
+  {
+   "id": "Q60429",
+   "subject": "C. V. Raman",
+   "value": "indischer Physiker, Entdecker der Ramanstreuung und Nobelpreisträger für Physik",
+   "fame": 117,
+   "dead": true
+  },
+  {
+   "id": "Q7327",
+   "subject": "Juri Alexejewitsch Gagarin",
+   "value": "sowjetischer Kosmonaut, der erste Mensch im Weltraum (1934–1968)",
+   "fame": 206,
+   "dead": true
+  },
+  {
+   "id": "Q72984",
+   "subject": "Bing Crosby",
+   "value": "US-amerikanischer Sänger und Schauspieler",
+   "fame": 123,
+   "dead": true
+  },
+  {
+   "id": "Q7314",
+   "subject": "Igor Strawinsky",
+   "value": "russisch-französisch-US-amerikanischer Komponist (1882–1971)",
+   "fame": 170,
+   "dead": true
+  },
+  {
+   "id": "Q75655",
+   "subject": "Pierre de Fermat",
+   "value": "französischer Mathematiker und Jurist",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q8018",
+   "subject": "Augustinus von Hippo",
+   "value": "lateinischer Kirchenlehrer der Spätantike, Heiliger",
+   "fame": 230,
+   "dead": true
+  },
+  {
+   "id": "Q7328",
+   "subject": "Vasco da Gama",
+   "value": "portugiesischer Seefahrer der Renaissance",
+   "fame": 185,
+   "dead": true
+  },
+  {
+   "id": "Q8442",
+   "subject": "Otto von Bismarck",
+   "value": "deutscher Politiker und Staatsmann",
+   "fame": 221,
+   "dead": true
+  },
+  {
+   "id": "Q7315",
+   "subject": "Pjotr Iljitsch Tschaikowski",
+   "value": "russischer Komponist",
+   "fame": 193,
+   "dead": true
+  },
+  {
+   "id": "Q75698",
+   "subject": "Samuel F. B. Morse",
+   "value": "US-amerikanischer Erfinder und Professor für Malerei, Plastik und Zeichenkunst",
+   "fame": 98,
+   "dead": true
+  },
+  {
+   "id": "Q76323",
+   "subject": "Alfred Wegener",
+   "value": "deutscher Meteorologe, Polar- und Geowissenschaftler",
+   "fame": 87,
+   "dead": true
+  },
+  {
+   "id": "Q60684",
+   "subject": "Novalis",
+   "value": "deutscher Dichter der Frühromantik",
+   "fame": 115,
+   "dead": true
+  },
+  {
+   "id": "Q76420",
+   "subject": "Georg Cantor",
+   "value": "deutscher Mathematiker",
+   "fame": 115,
+   "dead": true
+  },
+  {
+   "id": "Q61064",
+   "subject": "Wassily Kandinsky",
+   "value": "russischer Maler und Graphiker (1866–1944)",
+   "fame": 104,
+   "dead": true
+  },
+  {
+   "id": "Q7331",
+   "subject": "Ibn Battuta",
+   "value": "Muslimischer Rechtsgelehrter und Weltreisender",
+   "fame": 169,
+   "dead": true
+  },
+  {
+   "id": "Q8023",
+   "subject": "Nelson Mandela",
+   "value": "südafrikanischer Freiheitskämpfer, Präsident Südafrikas, Friedensnobelpreisträger (1918–2013)",
+   "fame": 299,
+   "dead": true
+  },
+  {
+   "id": "Q7742",
+   "subject": "Ludwig XIV.",
+   "value": "König von Frankreich und Navarra von 1643 bis 1715",
+   "fame": 186,
+   "dead": true
+  },
+  {
+   "id": "Q8446",
+   "subject": "Kurt Cobain",
+   "value": "US-amerikanischer Rockmusiker (1967–1994)",
+   "fame": 129,
+   "dead": true
+  },
+  {
+   "id": "Q80900",
+   "subject": "Pearl S. Buck",
+   "value": "US-amerikanische Schriftstellerin",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q7333",
+   "subject": "Zheng He",
+   "value": "chinesischer Admiral",
+   "fame": 154,
+   "dead": true
+  },
+  {
+   "id": "Q80905",
+   "subject": "Donald Arthur Glaser",
+   "value": "US-amerikanischer Physiker, Neurobiologe und Nobelpreisträger",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q7317",
+   "subject": "Giuseppe Verdi",
+   "value": "italienischer Komponist der Romantik (1813–1901)",
+   "fame": 181,
+   "dead": true
+  },
+  {
+   "id": "Q80956",
+   "subject": "Svante Arrhenius",
+   "value": "schwedischer Physiker, Chemiker und Nobelpreisträger",
+   "fame": 104,
+   "dead": true
+  },
+  {
+   "id": "Q7349",
+   "subject": "Joseph Haydn",
+   "value": "österreicher Komponist der Wiener Klassik",
+   "fame": 161,
+   "dead": true
+  },
+  {
+   "id": "Q80966",
+   "subject": "Cate Blanchett",
+   "value": "australische Schauspielerin",
+   "fame": 134,
+   "dead": false
+  },
+  {
+   "id": "Q79983",
+   "subject": "José Mourinho",
+   "value": "portugiesischer Fußballtrainer und ehemaliger Fußballspieler",
+   "fame": 113,
+   "dead": false
+  },
+  {
+   "id": "Q62891",
+   "subject": "Heike Kamerlingh Onnes",
+   "value": "niederländischer Physiker, Nobelpreis für Physik 1913 (1853-1926)",
+   "fame": 91,
+   "dead": true
+  },
+  {
+   "id": "Q7351",
+   "subject": "Robert Schumann",
+   "value": "Komponist, Musikkritiker und Dirigent (1810-1856)",
+   "fame": 131,
+   "dead": true
+  },
+  {
+   "id": "Q65932",
+   "subject": "Anthony Hopkins",
+   "value": "walisischer Schauspieler",
+   "fame": 122,
+   "dead": false
+  },
+  {
+   "id": "Q80064",
+   "subject": "Elias Canetti",
+   "value": "deutschsprachiger Schriftsteller und Literatur-Nobelpreisträger (1905–1994)",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q81130",
+   "subject": "Anders Celsius",
+   "value": "schwedischer Astronom, Mathematiker und Physiker",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q80222",
+   "subject": "Joseph-Louis Lagrange",
+   "value": "italienischer Mathematiker und Astronom, wirkte in Berlin und Paris (1736–1813)",
+   "fame": 104,
+   "dead": true
+  },
+  {
+   "id": "Q76422",
+   "subject": "Ludwig Feuerbach",
+   "value": "deutscher Philosoph",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q81438",
+   "subject": "Walt Whitman",
+   "value": "Schriftsetzer, Lehrer, US-amerikanischer Dichter (1819-1892)",
+   "fame": 152,
+   "dead": true
+  },
+  {
+   "id": "Q76474",
+   "subject": "Walther Bothe",
+   "value": "deutscher Physiker und Nobelpreisträger",
+   "fame": 80,
+   "dead": true
+  },
+  {
+   "id": "Q7321",
+   "subject": "Jacques Cartier",
+   "value": "französischer Entdecker und Seefahrer",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q80471",
+   "subject": "Miroslav Klose",
+   "value": "deutscher Fußballspieler und -trainer",
+   "fame": 102,
+   "dead": false
+  },
+  {
+   "id": "Q81447",
+   "subject": "Aldous Huxley",
+   "value": "britischer Schriftsteller",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q7371",
+   "subject": "Federico Fellini",
+   "value": "italienischer Filmemacher",
+   "fame": 165,
+   "dead": true
+  },
+  {
+   "id": "Q7747",
+   "subject": "Wladimir Wladimirowitsch Putin",
+   "value": "Präsident Russlands (1999–2008, seit 2012)",
+   "fame": 317,
+   "dead": false
+  },
+  {
+   "id": "Q8573",
+   "subject": "Sun Yat-sen",
+   "value": "chinesischer Revolutionsführer und Staatsmann (1866–1925)",
+   "fame": 158,
+   "dead": true
+  },
+  {
+   "id": "Q7322",
+   "subject": "Christoph Kolumbus",
+   "value": "Seefahrer aus Genua in spanischen Diensten († 1506)",
+   "fame": 245,
+   "dead": true
+  },
+  {
+   "id": "Q7374",
+   "subject": "Alfred Hitchcock",
+   "value": "britischer Filmregisseur (1899–1980)",
+   "fame": 190,
+   "dead": true
+  },
+  {
+   "id": "Q8003",
+   "subject": "Sergei Michailowitsch Eisenstein",
+   "value": "sowjetischer Regisseur",
+   "fame": 150,
+   "dead": true
+  },
+  {
+   "id": "Q8589",
+   "subject": "Ashoka",
+   "value": "Herrscher der altindischen Dynastie der Maurya",
+   "fame": 180,
+   "dead": true
+  },
+  {
+   "id": "Q80621",
+   "subject": "Edvard Grieg",
+   "value": "norwegischer Komponist",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q66107",
+   "subject": "Henry Kissinger",
+   "value": "US-amerikanischer Diplomat, Politiker (Republikaner) und Friedensnobelpreisträger (1923–2023)",
+   "fame": 145,
+   "dead": true
+  },
+  {
+   "id": "Q7416",
+   "subject": "Margaret Thatcher",
+   "value": "britische Politikerin und Premierministerin des Vereinigten Königreiches (1979–1990)",
+   "fame": 211,
+   "dead": true
+  },
+  {
+   "id": "Q8027",
+   "subject": "Martin Luther King",
+   "value": "US-amerikanischer Baptistenpastor, Bürgerrechtler und Friedensnobelpreisträger (1929–1968)",
+   "fame": 254,
+   "dead": true
+  },
+  {
+   "id": "Q76754",
+   "subject": "Fabian Gottlieb von Bellingshausen",
+   "value": "deutschbaltischer Seefahrer und russischer Offizier",
+   "fame": 61,
+   "dead": true
+  },
+  {
+   "id": "Q81716",
+   "subject": "Charles Augustin de Coulomb",
+   "value": "französischer Physiker",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q78516",
+   "subject": "Anna Jurjewna Netrebko",
+   "value": "russisch-österreichische Opernsängerin",
+   "fame": 169,
+   "dead": false
+  },
+  {
+   "id": "Q7474",
+   "subject": "Rosalind Franklin",
+   "value": "britische Biochemikerin, klärte die Struktur der DNA-Doppelhelix auf",
+   "fame": 118,
+   "dead": true
+  },
+  {
+   "id": "Q7487",
+   "subject": "Dorothy Crowfoot Hodgkin",
+   "value": "britische Biochemikerin und Nobelpreisträgerin",
+   "fame": 109,
+   "dead": true
+  },
+  {
+   "id": "Q8409",
+   "subject": "Alexander der Große",
+   "value": "makedonischer Feldherr und König (356–323 v. Chr.)",
+   "fame": 267,
+   "dead": true
+  },
+  {
+   "id": "Q78520",
+   "subject": "Victor Franz Hess",
+   "value": "österreichisch-US-amerikanischer Physiker",
+   "fame": 83,
+   "dead": true
+  },
+  {
+   "id": "Q7504",
+   "subject": "Irène Joliot-Curie",
+   "value": "französische Physikerin und Chemikerin",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q8605",
+   "subject": "Simón Bolívar",
+   "value": "südamerikanischer Unabhängigkeitskämpfer",
+   "fame": 177,
+   "dead": true
+  },
+  {
+   "id": "Q8006",
+   "subject": "Akira Kurosawa",
+   "value": "japanischer Regisseur",
+   "fame": 178,
+   "dead": true
+  },
+  {
+   "id": "Q7542",
+   "subject": "Prince",
+   "value": "US-amerikanischer Sänger, Musiker, Komponist, Songwriter und Schauspieler (1958–2016)",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q81731",
+   "subject": "Murasaki Shikibu",
+   "value": "Hofdame und Schriftstellerin in Japan",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q8011",
+   "subject": "Avicenna",
+   "value": "persischer Arzt, Naturwissenschaftler, Philosoph, Dichter, Jurist bzw. Faqīh, Mathematiker, Astronom, Alchemist, Musiktheoretiker und Politiker",
+   "fame": 195,
+   "dead": true
+  },
+  {
+   "id": "Q8440",
+   "subject": "Hugo Chávez",
+   "value": "Präsident von Venezuela (1999–2013); Revolutionär und Offizier",
+   "fame": 187,
+   "dead": true
+  },
+  {
+   "id": "Q8620",
+   "subject": "Kwame Nkrumah",
+   "value": "ghanaischer Denker, Politiker und Staatsmann",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q82049",
+   "subject": "George Berkeley",
+   "value": "irischer Theologe und Philosoph der Aufklärung",
+   "fame": 113,
+   "dead": true
+  },
+  {
+   "id": "Q92764",
+   "subject": "Sergey Brin",
+   "value": "US-amerikanischer Informatiker und Unternehmer",
+   "fame": 99,
+   "dead": false
+  },
+  {
+   "id": "Q8704",
+   "subject": "Walt Disney",
+   "value": "US-amerikanischer Animator, Produzent, Regisseur, Drehbuchautor, Synchronsprecher und Unternehmer, Gründer der Walt Disney Company (1901–1966)",
+   "fame": 219,
+   "dead": true
+  },
+  {
+   "id": "Q93182",
+   "subject": "Louis Braille",
+   "value": "Erfinder der nach ihm benannten Brailleschrift",
+   "fame": 90,
+   "dead": true
+  },
+  {
+   "id": "Q82083",
+   "subject": "John Keats",
+   "value": "britischer Dichter der Romantik",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q93284",
+   "subject": "Marc Chagall",
+   "value": "belarussisch-französischer Maler (1887–1985)",
+   "fame": 104,
+   "dead": true
+  },
+  {
+   "id": "Q82122",
+   "subject": "Jean-Baptiste de Lamarck",
+   "value": "französischer Botaniker und Zoologe",
+   "fame": 112,
+   "dead": true
+  },
+  {
+   "id": "Q80732",
+   "subject": "Tenzing Norgay",
+   "value": "einer der beiden Erstbesteiger des Mount Everest",
+   "fame": 94,
+   "dead": true
+  },
+  {
+   "id": "Q82409",
+   "subject": "Samuel Taylor Coleridge",
+   "value": "englischer Dichter, Kritiker und Philosoph",
+   "fame": 123,
+   "dead": true
+  },
+  {
+   "id": "Q80884",
+   "subject": "James Chadwick",
+   "value": "englischer Physiker",
+   "fame": 99,
+   "dead": true
+  },
+  {
+   "id": "Q93343",
+   "subject": "Percy Bysshe Shelley",
+   "value": "englischer Schriftsteller",
+   "fame": 144,
+   "dead": true
+  },
+  {
+   "id": "Q8739",
+   "subject": "Archimedes",
+   "value": "antiker griechischer Mathematiker, Physiker und Ingenieur",
+   "fame": 248,
+   "dead": true
+  },
+  {
+   "id": "Q82778",
+   "subject": "Plinius der Ältere",
+   "value": "römischer Gelehrter und Geschichtsschreiber",
+   "fame": 127,
+   "dead": true
+  },
+  {
+   "id": "Q83003",
+   "subject": "Antonio Gramsci",
+   "value": "italienischer Schriftsteller, Politiker und Philosoph sowie ein Theoretiker des Kommunismus (1891–1937)",
+   "fame": 128,
+   "dead": true
+  },
+  {
+   "id": "Q83041",
+   "subject": "Anaxagoras",
+   "value": "griechischer Philosoph",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q8743",
+   "subject": "Thomas Alva Edison",
+   "value": "US-amerikanischer Erfinder und Unternehmer",
+   "fame": 257,
+   "dead": true
+  },
+  {
+   "id": "Q855252",
+   "subject": "Bhumibol Adulyadej",
+   "value": "ehemaliger König von Thailand",
+   "fame": 145,
+   "dead": true
+  },
+  {
+   "id": "Q83158",
+   "subject": "Jean Cocteau",
+   "value": "französischer Schriftsteller, Regisseur, Maler und Choreograf",
+   "fame": 124,
+   "dead": true
+  },
+  {
+   "id": "Q6109517",
+   "subject": "Leo XIV.",
+   "value": "267. Papst der römisch-katholischen Kirche",
+   "fame": 177,
+   "dead": false
+  },
+  {
+   "id": "Q83163",
+   "subject": "S. Ramanujan",
+   "value": "indischer Mathematiker und Autodidakt (1887-1920)",
+   "fame": 111,
+   "dead": true
+  },
+  {
+   "id": "Q83233",
+   "subject": "Jacques-Yves Cousteau",
+   "value": "französischer Meeresforscher",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q83297",
+   "subject": "John William Strutt, 3. Baron Rayleigh",
+   "value": "englischer Physiker, Nobelpreis für Physik 1904",
+   "fame": 95,
+   "dead": true
+  },
+  {
+   "id": "Q83331",
+   "subject": "Louis de Broglie",
+   "value": "französischer Physiker",
+   "fame": 101,
+   "dead": true
+  },
+  {
+   "id": "Q83333",
+   "subject": "James Watson",
+   "value": "US-amerikanischer Biochemiker und Nobelpreisträger (1928–2025)",
+   "fame": 110,
+   "dead": true
+  },
+  {
+   "id": "Q83338",
+   "subject": "Robin Williams",
+   "value": "US-amerikanischer Schauspieler und Komiker (1951–2014)",
+   "fame": 163,
+   "dead": true
+  },
+  {
+   "id": "Q83396",
+   "subject": "Eleanor Roosevelt",
+   "value": "US-amerikanische Menschenrechtsaktivistin; Gattin von Franklin D. Roosevelt",
+   "fame": 151,
+   "dead": true
+  },
+  {
+   "id": "Q83488",
+   "subject": "Mesut Özil",
+   "value": "deutscher Fußballspieler",
+   "fame": 107,
+   "dead": false
+  },
+  {
+   "id": "Q84296",
+   "subject": "Ludwig Boltzmann",
+   "value": "österreichischer Physiker",
+   "fame": 89,
+   "dead": true
+  },
+  {
+   "id": "Q84405",
+   "subject": "Karl Landsteiner",
+   "value": "österreichischer Pathologe, Serologe und Nobelpreisträger",
+   "fame": 86,
+   "dead": true
+  },
+  {
+   "id": "Q937",
+   "subject": "Albert Einstein",
+   "value": "theoretischer Physiker (1879–1955); Entwickler der Relativitätstheorie, Nobelpreis für Physik 1922",
+   "fame": 323,
+   "dead": true
+  },
+  {
+   "id": "Q949",
+   "subject": "John Bardeen",
+   "value": "US-amerikanischer Physiker und zweifacher Nobelpreisträger",
+   "fame": 95,
+   "dead": true
+  },
+  {
+   "id": "Q9391",
+   "subject": "Ludwig Wittgenstein",
+   "value": "österreichisch-britischer Philosoph (1889–1951)",
+   "fame": 176,
+   "dead": true
+  },
+  {
+   "id": "Q997",
+   "subject": "Andrei Dmitrijewitsch Sacharow",
+   "value": "russischer Physiker (1921–1989)",
+   "fame": 114,
+   "dead": true
+  },
+  {
+   "id": "Q989",
+   "subject": "Johannes Paul II.",
+   "value": "264. Papst der römisch-katholischen Kirche",
+   "fame": 210,
+   "dead": true
+  },
+  {
+   "id": "Q9397",
+   "subject": "Zhu Xi",
+   "value": "bedeutendster Neokonfuzianer Chinas (1130–1200)",
+   "fame": 132,
+   "dead": true
+  },
+  {
+   "id": "Q9372",
+   "subject": "Sima Qian",
+   "value": "chinesischer Historiker und Schriftsteller",
+   "fame": 146,
+   "dead": true
+  },
+  {
+   "id": "Q991",
+   "subject": "Fjodor Michailowitsch Dostojewski",
+   "value": "russischer Schriftsteller des 19. Jahrhunderts",
+   "fame": 258,
+   "dead": true
+  },
+  {
+   "id": "Q9438",
+   "subject": "Thomas von Aquin",
+   "value": "mittelalterlicher Philosoph und Theologe",
+   "fame": 210,
+   "dead": true
+  },
+  {
+   "id": "Q9441",
+   "subject": "Siddhartha Gautama",
+   "value": "historischer Buddha, spirituelle Person im Buddhismus",
+   "fame": 280,
+   "dead": true
+  },
+  {
+   "id": "Q9535",
+   "subject": "Shah Rukh Khan",
+   "value": "indischer Filmschauspieler",
+   "fame": 137,
+   "dead": false
+  },
+  {
+   "id": "Q9546",
+   "subject": "Al-Ghazali",
+   "value": "persischer islamischer Theologe (c.1055/6–1111)",
+   "fame": 149,
+   "dead": true
+  },
+  {
+   "id": "Q9582",
+   "subject": "Gerald Ford",
+   "value": "US-amerikanischer Politiker, 38. Präsident der Vereinigten Staaten",
+   "fame": 175,
+   "dead": true
+  },
+  {
+   "id": "Q9588",
+   "subject": "Richard Nixon",
+   "value": "US-amerikanischer Politiker, 37. Präsident der Vereinigten Staaten",
+   "fame": 194,
+   "dead": true
+  },
+  {
+   "id": "Q9640",
+   "subject": "Lyndon B. Johnson",
+   "value": "US-amerikanischer Politiker und 36. Präsident der Vereinigten Staaten",
+   "fame": 176,
+   "dead": true
+  },
+  {
+   "id": "Q9696",
+   "subject": "John F. Kennedy",
+   "value": "US-amerikanischer Politiker, 35. Präsident der Vereinigten Staaten",
+   "fame": 253,
+   "dead": true
+  },
+  {
+   "id": "Q9711",
+   "subject": "Honoré de Balzac",
+   "value": "französischer Schriftsteller",
+   "fame": 178,
+   "dead": true
+  },
+  {
+   "id": "Q9916",
+   "subject": "Dwight D. Eisenhower",
+   "value": "US-amerikanischer General, Politiker und 34. Präsident der Vereinigten Staaten",
+   "fame": 192,
+   "dead": true
+  },
+  {
+   "id": "Q9960",
+   "subject": "Ronald Reagan",
+   "value": "US-amerikanischer Schauspieler und Politiker, 40. Präsident der Vereinigten Staaten",
+   "fame": 306,
+   "dead": true
+  },
+  {
+   "id": "Q93996",
+   "subject": "Ernst Mach",
+   "value": "österreichischer Physiker, Philosoph und Wissenschaftstheoretiker (1838-1916)",
+   "fame": 92,
+   "dead": true
+  },
+  {
+   "id": "Q950726",
+   "subject": "William Ramsay",
+   "value": "schottischer Chemiker und Nobelpreisträger",
+   "fame": 93,
+   "dead": true
+  },
+  {
+   "id": "Q957543",
+   "subject": "Ernest Shackleton",
+   "value": "britischer Polarforscher",
+   "fame": 76,
+   "dead": true
+  }
  ]
 }

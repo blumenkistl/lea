@@ -65,7 +65,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <header><h1>LEA</h1><div id="stats">wacht auf …</div></header>
 <div class="stage"><main>
 <section class="wide"><h2>Training</h2>
-<p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang einige Minuten.</p>
+<p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang bis zu 20 Minuten.</p>
 <fieldset class="row" id="categories"><legend>Wissensgebiete</legend></fieldset>
 <div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button></div>
 <div id="progress" hidden><div class="row"><span id="progress-name"></span><span id="progress-count"></span></div>
@@ -84,7 +84,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <details><summary>Was Lea sich gemerkt hat</summary><ul class="sentences" id="remembered"></ul></details>
 </section>
 <section><h2>Fragen</h2>
-<p class="muted">Lea antwortet mit einem Satz, den sie gelesen hat. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Nenne den vollen Namen, „er“ und „sie“ versteht sie noch nicht.</p>
+<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Nenne den vollen Namen, „er“ und „sie“ versteht sie noch nicht.</p>
 <form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
 <div id="question-error" class="error" role="alert"></div>
 <div id="conversation" aria-live="polite"></div>
@@ -168,7 +168,7 @@ function renderEntry(entry, isLatest) {
   box.append(el('div', written(entry.question)));
   if (entry.doubt) box.append(el('div', followUp(entry.doubt), 'asks'),
     el('div', `Gesagt hätte sie: ${entry.answer}`, 'muted'));
-  else box.append(el('div', entry.answer, 'answer'));
+  else box.append(el('div', [entry.answer, ...(entry.more || [])].join(' '), 'answer'));
   if (entry.doubt) box.append(el('div', entry.recalled
     ? `${['babble', 'slip'].includes(entry.doubt.kind) ? 'Erinnert sich an' : 'Am ehesten passt'}: ${written(entry.recalled)}`
     : 'Erinnert sich an keinen passenden Satz.', 'muted'));
@@ -321,7 +321,7 @@ function countFacts() {
   $('train-button').disabled = !names.length;
 }
 const PHASES = {exam: ['Prüfung', 'Schritten'], practice: ['Üben (endet früher, wenn Lea besteht)', 'Fragen'],
-  reading: ['Übrige Fakten vorlesen', 'Fakten']};
+  reading: ['Übrige Fakten vorlesen', 'Fakten'], telling: ['Zusammengehöriges am Stück erzählen', 'Themen']};
 function renderProgress(progress) {
   $('progress').hidden = !progress;
   if (!progress) return;

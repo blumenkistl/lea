@@ -227,7 +227,7 @@ def facts() -> list[dict]:
             about = after[0] if after else within
             asked = {"bedeutet": "Was bedeutet", "entsteht": "Wie entsteht"}.get(verb, f"Was {verb}")
             marked = f"{' '.join(subject.split()[:-1])} *{subject.split()[-1]}".strip()
-            out.append({"topic": topic, "sentence": f"{marked} {predicate} .",
+            out.append({"topic": topic, "subject": within, "sentence": f"{marked} {predicate} .",
                         "questions": [f"{asked} {within} ?", f"Was weißt du über {about} ?",
                                       f"Erzähl mir etwas über {about} .",
                                       f"Kannst du mir {about} erklären ?"],

@@ -11,7 +11,7 @@ import time
 
 import numpy as np
 
-from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, taught
+from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, rings, taught
 from lea import Lea, LeaError, same, written
 
 NEW = 6  # facts read per round
@@ -57,7 +57,7 @@ class Trainer:
                 "new_wording": round(right[True] / len(told), 3)}
 
     def _show(self, phase: str, done: int, total: int) -> None:
-        """What the page's progress bar shows: "exam", "practice" or "reading"."""
+        """What the page's progress bar shows: "exam", "practice", "reading" or "telling"."""
         self.progress = {"phase": phase, "done": min(done, total), "total": total}
 
     def _read(self, facts: list[Fact]) -> None:
@@ -129,6 +129,15 @@ class Trainer:
             self._show("reading", at, len(rest))
             with lea.lock:
                 self._read(rest[at:at + 10])
+        # and what belongs together once more in a row, in a ring, so that she can start anywhere
+        groups = [g for g in rings(chosen) if all(lea.holds(f.words) for f in g)]
+        for at, group in enumerate(groups):
+            if self.stop_requested.is_set():
+                break
+            self._show("telling", at, len(groups))
+            with lea.lock:
+                for before, fact in zip(group, [*group[1:], group[0]], strict=True):
+                    lea.hear_next(list(before.words), None if fact is before else list(fact.words))
         lea.save()
 
     # --- for the page ---------------------------------------------------------------------------

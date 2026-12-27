@@ -24,6 +24,7 @@ class Fact:
     marked: int
     questions: tuple[str, ...]
     topic: str
+    about: str = ""  # what the sentence is about; sentences about one thing are told together
 
     @property
     def value(self) -> str:
@@ -42,13 +43,15 @@ def held_out(word: str) -> bool:
 def load(path: Path) -> list[Fact]:
     rows = json.loads(path.read_text(encoding="utf-8"))["facts"]
     return [Fact(tuple(tokenize(r["sentence"].replace("*", ""))),
-                 len(tokenize(r["sentence"].split("*")[0])), tuple(r["questions"]), r["topic"])
+                 len(tokenize(r["sentence"].split("*")[0])), tuple(r["questions"]), r["topic"],
+                 r.get("wikidata") or r.get("subject", ""))
             for r in rows]
 
 
 FILES = sorted(FOLDER.glob("*.json"))
 TITLES = {p.stem: json.loads(p.read_text(encoding="utf-8"))["title"] for p in FILES}
 CATEGORIES = {p.stem: load(p) for p in FILES}
+RING = 5  # sentences told about one thing
 SIZES = {"small": 0.2, "medium": 0.5, "large": 1.0}  # the share of each topic, best known first
 
 
@@ -59,6 +62,14 @@ def choose(categories: list[str], size: str = "large") -> list[Fact]:
         for fact in CATEGORIES[name]:
             topics.setdefault(fact.topic, []).append(fact)
     return [f for facts in topics.values() for f in facts[: max(1, round(SIZES[size] * len(facts)))]]
+
+
+def rings(facts: list[Fact]) -> list[list[Fact]]:
+    """Facts about the same thing, one per topic, in the order she is to tell them."""
+    groups: dict[str, dict[str, Fact]] = {}
+    for i, fact in enumerate(facts):
+        groups.setdefault(fact.about or f"alone {i}", {}).setdefault(fact.topic, fact)
+    return [list(group.values())[:RING] for group in groups.values()]
 
 
 def taught(facts: list[Fact]) -> list[Fact]:
