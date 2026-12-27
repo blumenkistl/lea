@@ -202,4 +202,11 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Einträge und Antworten bitgleich zum Neuhören. Greift auf Interna von `Brain` zu; bei neuem Cadence prüfen.
 - `experiments/telling.py`, `pieces.py`, `pieces_search.py`, `rephrasing.py` setzen auf `lea.py` von Commit 03eb5a2 auf.
 - Wikidata liefert alte Daten gregorianisch: Kepler steht mit 1572 statt 1571 im Wissen.
+- Umformen (Versuch, nicht eingebaut; `experiments/rephrasing.txt`): "Sag anders : <Satz>" -> dieselben Wörter in
+  anderer Reihenfolge, Cadence unverändert, kein Eintrag enthält die Lösung. Nach 6.000 Lektionen, je 3 Seeds, ganzer
+  Satz richtig (geübt / neu mit bekannten Wörtern / neu mit neuem Wort): 128 Neuronen 19/27/9 %, 256 62/47/31 %,
+  512 77/60/42 %. Hier zählt die Größe, anders als beim Wiedergeben. Lange ohne Fortschritt, dann Sprung ab 3.000
+  bis 5.000 Lektionen. Nur geübte Satzarten geprüft; ob sie eine neue Satzart umformt, ist offen.
+- 27.12.: Auf Wunsch des Nutzers hat Lea jetzt 512 Neuronen im mittleren Bereich (`MIDDLE`, Format 5), direkt
+  übernommen. Training mit Wortstücken und Erzählen in dieser Größe ist nicht gemessen; der Nutzer testet selbst.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

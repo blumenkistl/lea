@@ -414,6 +414,7 @@ function renderHud(brain, running) {
     for (const key of ['association', 'motor']) {
       const part = el('div'), cells = el('div', null, 'cells');
       cells.setAttribute('aria-hidden', 'true');
+      if (last.cells[key].length > 128) cells.style.gridTemplateColumns = 'repeat(32,1fr)';
       for (const activity of last.cells[key]) {
         const cell = el('i');
         cell.style.opacity = .08 + .92 * activity;

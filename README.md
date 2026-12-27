@@ -51,7 +51,10 @@ about a subject with several sentences, 87 % of the tellings were free of errors
 
 **Measured size** (`experiments/sentences.txt`, 4 seeds each, 480 questions per brain): with 128, 256 and
 512 neurons in the middle region 96.0, 96.4 and 96.8 % of the answers were the right sentence word
-for word. The differences lie within the spread of the seeds, so Lea keeps 128.
+for word. The differences lie within the spread of the seeds. Saying a sentence in another order is
+different (`experiments/rephrasing.txt`, 3 seeds each): sentences never practised, of words she had
+said, came out right in 27, 47 and 60 %. Lea therefore has 512; the results for pieces and telling
+above were measured with 128 and have not been repeated.
 
 Limits: 50,000 words, 100,000 records (one per word read, roughly 13,000 sentences, fewer with telling), the full name in
 every sentence and question. She retells sentences she has heard and composes none of her own. No

@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
-from lea import CHOICES, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
+from lea import CHOICES, MIDDLE, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
 from server import make_handler
 from trainer import Trainer
 
@@ -128,7 +128,7 @@ def test_word_forms_and_slips_of_the_pen_are_no_reason_to_ask_back(lea):
 def test_an_older_life_is_kept_and_a_new_one_begins(tmp_path):
     old = tmp_path / "life"
     old.mkdir()
-    (old / "life.json").write_text('{"format": 2}')
+    (old / "life.json").write_text('{"format": 4}')
     lea = Lea(old)
     assert lea.put_away == tmp_path / "life-old-1" and (lea.put_away / "life.json").exists()
     assert not lea.state["sentences"] and Lea(old).put_away is None
@@ -212,7 +212,7 @@ def test_the_page_gets_the_readings_of_the_latest_answer(lea):
     vitals = json.loads(json.dumps(lea.vitals()))
     assert vitals["neurons"] > 3000 and vitals["records"] == 19 and vitals["sentences"] == 2
     assert vitals["latest"]["settled"] and 0 <= vitals["latest"]["certainty"] <= 1
-    assert len(vitals["latest"]["cells"]["association"]) == 128
+    assert len(vitals["latest"]["cells"]["association"]) == MIDDLE
     assert lea.twin().latest is None
 
 

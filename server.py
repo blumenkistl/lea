@@ -96,7 +96,7 @@ if __name__ == "__main__":
     life = Lea(args.life)
     server.RequestHandlerClass = make_handler(life, Trainer(life), args.port)
     if life.put_away:
-        print("Lea hört jetzt auch Wortstücke und wurde dafür neu geboren. "
+        print("Lea hat jetzt ein größeres Brain und wurde dafür neu geboren. "
               f"Die alte liegt in {life.put_away}")
     print(f"Lea ist wach: http://localhost:{args.port}  (beenden mit Strg+C)", flush=True)
     try:

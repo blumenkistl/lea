@@ -67,7 +67,8 @@ STOP = "."
 TURN = fx.WIDTH + PARTS * CHOICES  # the channel of the turn, after form and spelling
 OWN = TURN + 1  # her own voice is heard on channels of its own
 INPUTS = OWN + fx.WIDTH
-FORMAT = 4  # of ``life.json``; lives of format 3 heard whole words only and told one sentence
+MIDDLE = 512  # neurons between hearing and memory on one side and speaking on the other
+FORMAT = 5  # of ``life.json``; a brain cannot grow, and lives of format 4 have 128 in the middle
 # German question words and articles say nothing about which sentence is meant. Every further
 # helper word is learned from confirmed answers (``Lea.confirm``).
 GRAMMAR = """wer wen wem wessen was wann wo woher wohin wie warum welche welcher welches welchen
@@ -181,7 +182,7 @@ class Lea:
 
     def _be_born(self, seed: int) -> None:
         self.brain = Brain.compose(
-            INPUTS, PARTS * CHOICES, slots=(CHOICES,) * PARTS, modules=(128,), seed=seed,
+            INPUTS, PARTS * CHOICES, slots=(CHOICES,) * PARTS, modules=(MIDDLE,), seed=seed,
             backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
             longterm_fade=False, longterm_distinct=0.1, longterm_match=0.5, longterm_best=True,
             longterm_motor=0.05)
