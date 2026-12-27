@@ -99,7 +99,7 @@ TERMS = [("das Ergebnis einer Addition", "Summe"), ("das Ergebnis einer Subtrakt
          ("ein Viereck mit vier gleichen Seiten und rechten Winkeln", "Quadrat"),
          ("ein Dreieck mit drei gleichen Seiten", "gleichseitig"),
          ("ein Dreieck mit zwei gleichen Seiten", "gleichschenklig"),
-         ("einen Winkel unter 90 Grad", "spitz"), ("einen Winkel über 90 Grad", "stumpf"),
+         ("einen Winkel kleiner als 90 Grad", "spitz"), ("einen Winkel größer als 90 Grad", "stumpf"),
          ("eine nur durch sich selbst teilbare Zahl", "Primzahl"),
          ("eine durch zwei teilbare Zahl", "gerade"),
          ("Geraden ohne gemeinsamen Schnittpunkt", "parallel"),

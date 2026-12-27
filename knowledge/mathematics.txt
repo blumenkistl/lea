@@ -100,8 +100,8 @@ Die Zahl aus Kreisumfang geteilt durch Durchmesser nennt man Pi.
 Ein Viereck mit vier gleichen Seiten und rechten Winkeln nennt man Quadrat.
 Ein Dreieck mit drei gleichen Seiten nennt man gleichseitig.
 Ein Dreieck mit zwei gleichen Seiten nennt man gleichschenklig.
-Einen Winkel unter 90 Grad nennt man spitz.
-Einen Winkel über 90 Grad nennt man stumpf.
+Einen Winkel kleiner als 90 Grad nennt man spitz.
+Einen Winkel größer als 90 Grad nennt man stumpf.
 Eine nur durch sich selbst teilbare Zahl nennt man Primzahl.
 Eine durch zwei teilbare Zahl nennt man gerade.
 Geraden ohne gemeinsamen Schnittpunkt nennt man parallel.

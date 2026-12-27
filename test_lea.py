@@ -86,10 +86,10 @@ def test_a_failed_change_returns_to_the_saved_life(lea, monkeypatch):
     assert json.dumps(lea.state) == before and lea.brain.longterm.counts["writes"] == 12
 
 
-def test_a_word_is_written_as_she_mostly_saw_it(lea):
-    for text in ("Das Buch der Woche.", "Hier ist der Fluss.", "Das Buch Der Fluss."):
+def test_a_little_word_loses_the_capital_of_a_title(lea):
+    for text in ("Das Buch Der Fluss.", "Das Buch Der Berg.", "Hier ist der Fluss."):
         lea.hear_sentence([*tokenize(text)], "user")
-    assert lea._cases["der"].most_common(1)[0][0] == "der"
+    assert lea._written("der") == "der" and lea._written("buch") == "Buch"
     assert lea.twin()._cases == lea._cases
 
 

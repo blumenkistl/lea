@@ -179,5 +179,10 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   richtig bei 128 96,0 %, 256 96,4 %, 512 96,8 %. Kein klarer Unterschied, darum bleibt 128. Lange Listensätze
   (9 bis 16 Namen) gelangen in 29 von 36 Fällen fehlerfrei.
 - Listen gehen nur als fertig vorgelesener Satz ("Die Hauptstädte ... lauten ..."), nicht durch Verknüpfen.
+- Grundwissen (`basics.py`, von Hand, 181 Erklärungen) mit offenen Frageformen ("Was weißt du über ...?").
+  Je 4 Seeds (`experiments/open_questions.txt`), ganzer Satz richtig im Mittel der vier Formen: neue Lea 93 %,
+  trainierte Lea mit allen Gebieten nachtrainiert 95 % (4/4 bestanden, 120-720 Fragen). Nur "Grundwissen"
+  nachtrainiert: 2/4 bestanden, die Prüfung sank teils auf 54 %. Also immer alle Gebiete anhaken.
+  Alte Leben kennen noch "Einer flog über ..." und "Winkel über 90 Grad"; "über den Mond" führt dort hin.
 - Messläufe: Thread-Variablen vor `import numpy` setzen, sonst bremsen sich die Prozesse aus.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme und Wortformen, eigene Sätze.

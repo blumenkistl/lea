@@ -922,19 +922,19 @@
   },
   {
    "topic": "terms",
-   "sentence": "Einen Winkel unter 90 Grad nennt man *spitz .",
+   "sentence": "Einen Winkel kleiner als 90 Grad nennt man *spitz .",
    "questions": [
-    "Wie nennt man einen Winkel unter 90 Grad ?",
-    "Sag mir : wie nennt man einen Winkel unter 90 Grad ?"
+    "Wie nennt man einen Winkel kleiner als 90 Grad ?",
+    "Sag mir : wie nennt man einen Winkel kleiner als 90 Grad ?"
    ],
    "answer": "spitz"
   },
   {
    "topic": "terms",
-   "sentence": "Einen Winkel über 90 Grad nennt man *stumpf .",
+   "sentence": "Einen Winkel größer als 90 Grad nennt man *stumpf .",
    "questions": [
-    "Wie nennt man einen Winkel über 90 Grad ?",
-    "Sag mir : wie nennt man einen Winkel über 90 Grad ?"
+    "Wie nennt man einen Winkel größer als 90 Grad ?",
+    "Sag mir : wie nennt man einen Winkel größer als 90 Grad ?"
    ],
    "answer": "stumpf"
   },

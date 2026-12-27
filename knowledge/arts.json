@@ -284,26 +284,6 @@
   },
   {
    "topic": "painting_artist",
-   "sentence": "Das Gemälde Wanderer über dem Nebelmeer malte Caspar David *Friedrich .",
-   "questions": [
-    "Wer malte das Gemälde Wanderer über dem Nebelmeer ?"
-   ],
-   "answer": "Friedrich",
-   "wikidata": "Q311243",
-   "fame": 48
-  },
-  {
-   "topic": "painting_artist",
-   "sentence": "Das Gemälde Wanderer über dem Nebelmeer ist von Caspar David *Friedrich .",
-   "questions": [
-    "Von wem ist das Gemälde Wanderer über dem Nebelmeer ?"
-   ],
-   "answer": "Friedrich",
-   "wikidata": "Q311243",
-   "fame": 48
-  },
-  {
-   "topic": "painting_artist",
    "sentence": "Das Gemälde Das Floß der Medusa malte Théodore *Géricault .",
    "questions": [
     "Wer malte das Gemälde Das Floß der Medusa ?"
@@ -460,26 +440,6 @@
    ],
    "answer": "Gogh",
    "wikidata": "Q2282256",
-   "fame": 43
-  },
-  {
-   "topic": "painting_artist",
-   "sentence": "Das Gemälde Krähen über Weizenfeld malte Vincent van *Gogh .",
-   "questions": [
-    "Wer malte das Gemälde Krähen über Weizenfeld ?"
-   ],
-   "answer": "Gogh",
-   "wikidata": "Q634122",
-   "fame": 43
-  },
-  {
-   "topic": "painting_artist",
-   "sentence": "Das Gemälde Krähen über Weizenfeld ist von Vincent van *Gogh .",
-   "questions": [
-    "Von wem ist das Gemälde Krähen über Weizenfeld ?"
-   ],
-   "answer": "Gogh",
-   "wikidata": "Q634122",
    "fame": 43
   },
   {
@@ -1000,26 +960,6 @@
    ],
    "answer": "Vinci",
    "wikidata": "Q783215",
-   "fame": 35
-  },
-  {
-   "topic": "painting_artist",
-   "sentence": "Das Gemälde Das Gewitter malte *Giorgione .",
-   "questions": [
-    "Wer malte das Gemälde Das Gewitter ?"
-   ],
-   "answer": "Giorgione",
-   "wikidata": "Q930137",
-   "fame": 35
-  },
-  {
-   "topic": "painting_artist",
-   "sentence": "Das Gemälde Das Gewitter ist von *Giorgione .",
-   "questions": [
-    "Von wem ist das Gemälde Das Gewitter ?"
-   ],
-   "answer": "Giorgione",
-   "wikidata": "Q930137",
    "fame": 35
   },
   {
@@ -1904,26 +1844,6 @@
   },
   {
    "topic": "book_author",
-   "sentence": "Das Buch Farm der Tiere schrieb George *Orwell .",
-   "questions": [
-    "Wer schrieb das Buch Farm der Tiere ?"
-   ],
-   "answer": "Orwell",
-   "wikidata": "Q1396889",
-   "fame": 124
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Farm der Tiere ist von George *Orwell .",
-   "questions": [
-    "Von wem ist das Buch Farm der Tiere ?"
-   ],
-   "answer": "Orwell",
-   "wikidata": "Q1396889",
-   "fame": 124
-  },
-  {
-   "topic": "book_author",
    "sentence": "Das Buch Der Traum der Roten Kammer schrieb Cao *Xueqin .",
    "questions": [
     "Wer schrieb das Buch Der Traum der Roten Kammer ?"
@@ -2684,26 +2604,6 @@
   },
   {
    "topic": "book_author",
-   "sentence": "Das Buch Reise um die Erde in 80 Tagen schrieb Jules *Verne .",
-   "questions": [
-    "Wer schrieb das Buch Reise um die Erde in 80 Tagen ?"
-   ],
-   "answer": "Verne",
-   "wikidata": "Q1219561",
-   "fame": 79
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Reise um die Erde in 80 Tagen ist von Jules *Verne .",
-   "questions": [
-    "Von wem ist das Buch Reise um die Erde in 80 Tagen ?"
-   ],
-   "answer": "Verne",
-   "wikidata": "Q1219561",
-   "fame": 79
-  },
-  {
-   "topic": "book_author",
    "sentence": "Das Buch Der Meister und Margarita schrieb Michail *Bulgakow .",
    "questions": [
     "Wer schrieb das Buch Der Meister und Margarita ?"
@@ -2901,26 +2801,6 @@
    "answer": "Boccaccio",
    "wikidata": "Q16438",
    "fame": 76
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Die Geschichte der Drei Reiche schrieb Luo *Guanzhong .",
-   "questions": [
-    "Wer schrieb das Buch Die Geschichte der Drei Reiche ?"
-   ],
-   "answer": "Guanzhong",
-   "wikidata": "Q70806",
-   "fame": 75
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Die Geschichte der Drei Reiche ist von Luo *Guanzhong .",
-   "questions": [
-    "Von wem ist das Buch Die Geschichte der Drei Reiche ?"
-   ],
-   "answer": "Guanzhong",
-   "wikidata": "Q70806",
-   "fame": 75
   },
   {
    "topic": "book_author",
@@ -3324,26 +3204,6 @@
   },
   {
    "topic": "book_author",
-   "sentence": "Das Buch Eine Geschichte aus zwei Städten schrieb Charles *Dickens .",
-   "questions": [
-    "Wer schrieb das Buch Eine Geschichte aus zwei Städten ?"
-   ],
-   "answer": "Dickens",
-   "wikidata": "Q308918",
-   "fame": 67
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Eine Geschichte aus zwei Städten ist von Charles *Dickens .",
-   "questions": [
-    "Von wem ist das Buch Eine Geschichte aus zwei Städten ?"
-   ],
-   "answer": "Dickens",
-   "wikidata": "Q308918",
-   "fame": 67
-  },
-  {
-   "topic": "book_author",
    "sentence": "Das Buch Der Name der Rose schrieb Umberto *Eco .",
    "questions": [
     "Wer schrieb das Buch Der Name der Rose ?"
@@ -3460,26 +3320,6 @@
    ],
    "answer": "Rushdie",
    "wikidata": "Q191288",
-   "fame": 64
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Die Reise zum Mittelpunkt der Erde schrieb Jules *Verne .",
-   "questions": [
-    "Wer schrieb das Buch Die Reise zum Mittelpunkt der Erde ?"
-   ],
-   "answer": "Verne",
-   "wikidata": "Q219457",
-   "fame": 64
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Die Reise zum Mittelpunkt der Erde ist von Jules *Verne .",
-   "questions": [
-    "Von wem ist das Buch Die Reise zum Mittelpunkt der Erde ?"
-   ],
-   "answer": "Verne",
-   "wikidata": "Q219457",
    "fame": 64
   },
   {
@@ -4480,26 +4320,6 @@
    ],
    "answer": "Hitchcock",
    "wikidata": "Q163038",
-   "fame": 78
-  },
-  {
-   "topic": "film_director",
-   "sentence": "Den Film Einer flog über das Kuckucksnest drehte Miloš *Forman .",
-   "questions": [
-    "Wer drehte den Film Einer flog über das Kuckucksnest ?"
-   ],
-   "answer": "Forman",
-   "wikidata": "Q171669",
-   "fame": 78
-  },
-  {
-   "topic": "film_director",
-   "sentence": "Der Film Einer flog über das Kuckucksnest ist von Miloš *Forman .",
-   "questions": [
-    "Von wem ist der Film Einer flog über das Kuckucksnest ?"
-   ],
-   "answer": "Forman",
-   "wikidata": "Q171669",
    "fame": 78
   },
   {

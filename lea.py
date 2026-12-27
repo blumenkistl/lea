@@ -64,6 +64,8 @@ FORMAT = 3  # of ``life.json``; lives of format 2 answered with one word
 # helper word is learned from confirmed answers (``Lea.confirm``).
 GRAMMAR = """wer wen wem wessen was wann wo woher wohin wie warum welche welcher welches welchen
 welchem der die das den dem des ein eine einen einem einer ist""".split()
+# never nouns: a capital in the middle of a sentence was a title's
+LITTLE = {*GRAMMAR, *"im vom zum am und oder von drei zwei sieben man zurück the".split()}
 SILENCE = np.zeros((1, INPUTS))
 
 
@@ -282,11 +284,14 @@ class Lea:
         choice = np.asarray(self.brain.act(SILENCE, greedy=True)).reshape(-1)
         number = int(np.ravel_multi_index(tuple(choice), (CHOICES,) * PARTS))
         key = self._by_spelling.get(number)
-        if key is None:
-            return None
-        # written as she mostly saw it; its first sighting may have been a sentence's capital
+        return None if key is None else self._written(key)
+
+    def _written(self, key: str) -> str:
+        """As she mostly saw it; a little word in lower case, as its capital was a title's."""
         seen = self._cases.get(key)
-        return seen.most_common(1)[0][0] if seen else self.state["spellings"][key][1]
+        if not seen:
+            return self.state["spellings"][key][1]
+        return key if key in LITTLE and key in seen else seen.most_common(1)[0][0]
 
     def answer(self, question: list[str]) -> list[str | None]:
         """What she says to the question, up to the full stop or the first babbled word."""

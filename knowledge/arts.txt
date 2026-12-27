@@ -26,8 +26,6 @@ Das Gemälde Der Garten der Lüste malte Hieronymus Bosch.
 Das Gemälde Der Garten der Lüste ist von Hieronymus Bosch.
 Das Gemälde Die Beständigkeit der Erinnerung malte Salvador Dalí.
 Das Gemälde Die Beständigkeit der Erinnerung ist von Salvador Dalí.
-Das Gemälde Wanderer über dem Nebelmeer malte Caspar David Friedrich.
-Das Gemälde Wanderer über dem Nebelmeer ist von Caspar David Friedrich.
 Das Gemälde Das Floß der Medusa malte Théodore Géricault.
 Das Gemälde Das Floß der Medusa ist von Théodore Géricault.
 Das Gemälde Die Erschießung der Aufständischen malte Francisco de Goya.
@@ -44,8 +42,6 @@ Das Gemälde Arnolfini-Porträt malte Jan van Eyck.
 Das Gemälde Arnolfini-Porträt ist von Jan van Eyck.
 Das Gemälde Schwertlilien malte Vincent van Gogh.
 Das Gemälde Schwertlilien ist von Vincent van Gogh.
-Das Gemälde Krähen über Weizenfeld malte Vincent van Gogh.
-Das Gemälde Krähen über Weizenfeld ist von Vincent van Gogh.
 Das Gemälde Olympia malte Édouard Manet.
 Das Gemälde Olympia ist von Édouard Manet.
 Das Gemälde Der Schwur der Horatier malte Jacques-Louis David.
@@ -98,8 +94,6 @@ Das Gemälde Porträt einer Dame malte Leonardo da Vinci.
 Das Gemälde Porträt einer Dame ist von Leonardo da Vinci.
 Das Gemälde Johannes der Täufer malte Leonardo da Vinci.
 Das Gemälde Johannes der Täufer ist von Leonardo da Vinci.
-Das Gemälde Das Gewitter malte Giorgione.
-Das Gemälde Das Gewitter ist von Giorgione.
 Das Gemälde Anbetung der Könige malte Leonardo da Vinci.
 Das Gemälde Anbetung der Könige ist von Leonardo da Vinci.
 Das Gemälde Die große Odaliske malte Jean-Auguste-Dominique Ingres.
@@ -188,8 +182,6 @@ Das Buch Göttliche Komödie schrieb Dante Alighieri.
 Das Buch Göttliche Komödie ist von Dante Alighieri.
 Das Buch Alice im Wunderland schrieb Lewis Carroll.
 Das Buch Alice im Wunderland ist von Lewis Carroll.
-Das Buch Farm der Tiere schrieb George Orwell.
-Das Buch Farm der Tiere ist von George Orwell.
 Das Buch Der Traum der Roten Kammer schrieb Cao Xueqin.
 Das Buch Der Traum der Roten Kammer ist von Cao Xueqin.
 Das Buch Genji Monogatari schrieb Murasaki Shikibu.
@@ -266,8 +258,6 @@ Das Buch Sturmhöhe schrieb Emily Brontë.
 Das Buch Sturmhöhe ist von Emily Brontë.
 Das Buch Das Tagebuch der Anne Frank schrieb Anne Frank.
 Das Buch Das Tagebuch der Anne Frank ist von Anne Frank.
-Das Buch Reise um die Erde in 80 Tagen schrieb Jules Verne.
-Das Buch Reise um die Erde in 80 Tagen ist von Jules Verne.
 Das Buch Der Meister und Margarita schrieb Michail Bulgakow.
 Das Buch Der Meister und Margarita ist von Michail Bulgakow.
 Das Buch Warten auf Godot schrieb Samuel Beckett.
@@ -288,8 +278,6 @@ Das Buch Dracula schrieb Bram Stoker.
 Das Buch Dracula ist von Bram Stoker.
 Das Buch Decamerone schrieb Giovanni Boccaccio.
 Das Buch Decamerone ist von Giovanni Boccaccio.
-Das Buch Die Geschichte der Drei Reiche schrieb Luo Guanzhong.
-Das Buch Die Geschichte der Drei Reiche ist von Luo Guanzhong.
 Das Buch Theogonie schrieb Hesiod.
 Das Buch Theogonie ist von Hesiod.
 Das Buch Rolandslied schrieb Turold.
@@ -330,8 +318,6 @@ Das Buch Im Westen nichts Neues schrieb Erich Maria Remarque.
 Das Buch Im Westen nichts Neues ist von Erich Maria Remarque.
 Das Buch Panchatantra schrieb Vishnu Sharma.
 Das Buch Panchatantra ist von Vishnu Sharma.
-Das Buch Eine Geschichte aus zwei Städten schrieb Charles Dickens.
-Das Buch Eine Geschichte aus zwei Städten ist von Charles Dickens.
 Das Buch Der Name der Rose schrieb Umberto Eco.
 Das Buch Der Name der Rose ist von Umberto Eco.
 Das Buch Gespräche des Konfuzius schrieb Anonymus.
@@ -344,8 +330,6 @@ Das Buch Die Leiden des jungen Werthers schrieb Johann Wolfgang von Goethe.
 Das Buch Die Leiden des jungen Werthers ist von Johann Wolfgang von Goethe.
 Das Buch Die satanischen Verse schrieb Salman Rushdie.
 Das Buch Die satanischen Verse ist von Salman Rushdie.
-Das Buch Die Reise zum Mittelpunkt der Erde schrieb Jules Verne.
-Das Buch Die Reise zum Mittelpunkt der Erde ist von Jules Verne.
 Das Buch Höhlengleichnis schrieb Platon.
 Das Buch Höhlengleichnis ist von Platon.
 Das Buch Vom Winde verweht schrieb Margaret Mitchell.
@@ -446,8 +430,6 @@ Den Film Der Pianist drehte Roman Polański.
 Der Film Der Pianist ist von Roman Polański.
 Den Film Psycho drehte Alfred Hitchcock.
 Der Film Psycho ist von Alfred Hitchcock.
-Den Film Einer flog über das Kuckucksnest drehte Miloš Forman.
-Der Film Einer flog über das Kuckucksnest ist von Miloš Forman.
 Den Film Ben Hur drehte William Wyler.
 Der Film Ben Hur ist von William Wyler.
 Den Film Lawrence von Arabien drehte David Lean.

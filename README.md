@@ -23,6 +23,7 @@ move that directory away to start with a newborn Lea.
 | `page.html` | the page, in the look of cadence.floatingpragma.ai; its texts are German |
 | `wikidata.py`, `knowledge.py` | general knowledge: the download, and its sentences and questions |
 | `mathematics.py` | the category mathematics, generated |
+| `basics.py` | the category Grundwissen: what common words mean, written by hand, with open questions |
 | `experiments/` | separate trials and the results of measurements |
 | `knowledge/*.json` | the facts by category; the trainer offers every file it finds here |
 | `knowledge/*.txt` | the same sentences to read, or to upload on the page |

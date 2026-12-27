@@ -1,0 +1,1997 @@
+{
+ "title": "Grundwissen",
+ "source": "written by hand",
+ "facts": [
+  {
+   "topic": "subjects",
+   "sentence": "*Mathematik ist die Wissenschaft von Zahlen , Formen und Mustern .",
+   "questions": [
+    "Was ist Mathematik ?",
+    "Was weißt du über Mathematik ?",
+    "Erzähl mir etwas über Mathematik .",
+    "Kannst du mir Mathematik erklären ?"
+   ],
+   "answer": "Mathematik"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Physik ist die Wissenschaft von Kräften , Bewegung und Materie .",
+   "questions": [
+    "Was ist Physik ?",
+    "Was weißt du über Physik ?",
+    "Erzähl mir etwas über Physik .",
+    "Kannst du mir Physik erklären ?"
+   ],
+   "answer": "Physik"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Chemie ist die Wissenschaft von den Stoffen und ihren Reaktionen .",
+   "questions": [
+    "Was ist Chemie ?",
+    "Was weißt du über Chemie ?",
+    "Erzähl mir etwas über Chemie .",
+    "Kannst du mir Chemie erklären ?"
+   ],
+   "answer": "Chemie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Biologie ist die Wissenschaft von den Lebewesen .",
+   "questions": [
+    "Was ist Biologie ?",
+    "Was weißt du über Biologie ?",
+    "Erzähl mir etwas über Biologie .",
+    "Kannst du mir Biologie erklären ?"
+   ],
+   "answer": "Biologie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Astronomie ist die Wissenschaft von den Himmelskörpern .",
+   "questions": [
+    "Was ist Astronomie ?",
+    "Was weißt du über Astronomie ?",
+    "Erzähl mir etwas über Astronomie .",
+    "Kannst du mir Astronomie erklären ?"
+   ],
+   "answer": "Astronomie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Geografie ist die Wissenschaft von der Erdoberfläche .",
+   "questions": [
+    "Was ist Geografie ?",
+    "Was weißt du über Geografie ?",
+    "Erzähl mir etwas über Geografie .",
+    "Kannst du mir Geografie erklären ?"
+   ],
+   "answer": "Geografie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Medizin ist die Wissenschaft von Krankheiten und ihrer Heilung .",
+   "questions": [
+    "Was ist Medizin ?",
+    "Was weißt du über Medizin ?",
+    "Erzähl mir etwas über Medizin .",
+    "Kannst du mir Medizin erklären ?"
+   ],
+   "answer": "Medizin"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Informatik ist die Wissenschaft von der Verarbeitung von Daten .",
+   "questions": [
+    "Was ist Informatik ?",
+    "Was weißt du über Informatik ?",
+    "Erzähl mir etwas über Informatik .",
+    "Kannst du mir Informatik erklären ?"
+   ],
+   "answer": "Informatik"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Philosophie ist die Suche nach dem Sinn des Daseins .",
+   "questions": [
+    "Was ist Philosophie ?",
+    "Was weißt du über Philosophie ?",
+    "Erzähl mir etwas über Philosophie .",
+    "Kannst du mir Philosophie erklären ?"
+   ],
+   "answer": "Philosophie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Psychologie ist die Wissenschaft vom Erleben und Verhalten .",
+   "questions": [
+    "Was ist Psychologie ?",
+    "Was weißt du über Psychologie ?",
+    "Erzähl mir etwas über Psychologie .",
+    "Kannst du mir Psychologie erklären ?"
+   ],
+   "answer": "Psychologie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Statistik ist das Sammeln und Auswerten von Daten .",
+   "questions": [
+    "Was ist Statistik ?",
+    "Was weißt du über Statistik ?",
+    "Erzähl mir etwas über Statistik .",
+    "Kannst du mir Statistik erklären ?"
+   ],
+   "answer": "Statistik"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Archäologie ist die Erforschung alter Kulturen durch Ausgrabungen .",
+   "questions": [
+    "Was ist Archäologie ?",
+    "Was weißt du über Archäologie ?",
+    "Erzähl mir etwas über Archäologie .",
+    "Kannst du mir Archäologie erklären ?"
+   ],
+   "answer": "Archäologie"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Kunst ist das schöpferische Gestalten von Werken .",
+   "questions": [
+    "Was ist Kunst ?",
+    "Was weißt du über Kunst ?",
+    "Erzähl mir etwas über Kunst .",
+    "Kannst du mir Kunst erklären ?"
+   ],
+   "answer": "Kunst"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Musik ist das Gestalten mit Tönen und Klängen .",
+   "questions": [
+    "Was ist Musik ?",
+    "Was weißt du über Musik ?",
+    "Erzähl mir etwas über Musik .",
+    "Kannst du mir Musik erklären ?"
+   ],
+   "answer": "Musik"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Literatur ist die Gesamtheit geschriebener Werke .",
+   "questions": [
+    "Was ist Literatur ?",
+    "Was weißt du über Literatur ?",
+    "Erzähl mir etwas über Literatur .",
+    "Kannst du mir Literatur erklären ?"
+   ],
+   "answer": "Literatur"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Malerei ist das Schaffen von Bildern mit Farben .",
+   "questions": [
+    "Was ist Malerei ?",
+    "Was weißt du über Malerei ?",
+    "Erzähl mir etwas über Malerei .",
+    "Kannst du mir Malerei erklären ?"
+   ],
+   "answer": "Malerei"
+  },
+  {
+   "topic": "subjects",
+   "sentence": "*Architektur ist die Lehre vom Entwerfen von Gebäuden .",
+   "questions": [
+    "Was ist Architektur ?",
+    "Was weißt du über Architektur ?",
+    "Erzähl mir etwas über Architektur .",
+    "Kannst du mir Architektur erklären ?"
+   ],
+   "answer": "Architektur"
+  },
+  {
+   "topic": "space",
+   "sentence": "*Planeten sind große Himmelskörper , die einen Stern umkreisen .",
+   "questions": [
+    "Was sind Planeten ?",
+    "Was weißt du über Planeten ?",
+    "Erzähl mir etwas über Planeten .",
+    "Kannst du mir Planeten erklären ?"
+   ],
+   "answer": "Planeten"
+  },
+  {
+   "topic": "space",
+   "sentence": "Die *Sonne ist der Stern im Zentrum unseres Sonnensystems .",
+   "questions": [
+    "Was ist die Sonne ?",
+    "Was weißt du über die Sonne ?",
+    "Erzähl mir etwas über die Sonne .",
+    "Kannst du mir die Sonne erklären ?"
+   ],
+   "answer": "Sonne"
+  },
+  {
+   "topic": "space",
+   "sentence": "Der *Mond ist der natürliche Begleiter der Erde .",
+   "questions": [
+    "Was ist der Mond ?",
+    "Was weißt du über den Mond ?",
+    "Erzähl mir etwas über den Mond .",
+    "Kannst du mir den Mond erklären ?"
+   ],
+   "answer": "Mond"
+  },
+  {
+   "topic": "space",
+   "sentence": "Die *Erde ist der dritte Planet des Sonnensystems .",
+   "questions": [
+    "Was ist die Erde ?",
+    "Was weißt du über die Erde ?",
+    "Erzähl mir etwas über die Erde .",
+    "Kannst du mir die Erde erklären ?"
+   ],
+   "answer": "Erde"
+  },
+  {
+   "topic": "space",
+   "sentence": "*Galaxien sind riesige Ansammlungen von Sternen .",
+   "questions": [
+    "Was sind Galaxien ?",
+    "Was weißt du über Galaxien ?",
+    "Erzähl mir etwas über Galaxien .",
+    "Kannst du mir Galaxien erklären ?"
+   ],
+   "answer": "Galaxien"
+  },
+  {
+   "topic": "space",
+   "sentence": "Die *Milchstraße ist unsere Heimatgalaxie .",
+   "questions": [
+    "Was ist die Milchstraße ?",
+    "Was weißt du über die Milchstraße ?",
+    "Erzähl mir etwas über die Milchstraße .",
+    "Kannst du mir die Milchstraße erklären ?"
+   ],
+   "answer": "Milchstraße"
+  },
+  {
+   "topic": "space",
+   "sentence": "*Kometen sind Himmelskörper aus gefrorenem Gas und Staub .",
+   "questions": [
+    "Was sind Kometen ?",
+    "Was weißt du über Kometen ?",
+    "Erzähl mir etwas über Kometen .",
+    "Kannst du mir Kometen erklären ?"
+   ],
+   "answer": "Kometen"
+  },
+  {
+   "topic": "space",
+   "sentence": "Das *Universum ist die Gesamtheit von Raum , Zeit und Materie .",
+   "questions": [
+    "Was ist das Universum ?",
+    "Was weißt du über das Universum ?",
+    "Erzähl mir etwas über das Universum .",
+    "Kannst du mir das Universum erklären ?"
+   ],
+   "answer": "Universum"
+  },
+  {
+   "topic": "space",
+   "sentence": "*Satelliten sind künstliche Flugkörper in einer Umlaufbahn .",
+   "questions": [
+    "Was sind Satelliten ?",
+    "Was weißt du über Satelliten ?",
+    "Erzähl mir etwas über Satelliten .",
+    "Kannst du mir Satelliten erklären ?"
+   ],
+   "answer": "Satelliten"
+  },
+  {
+   "topic": "space",
+   "sentence": "*Astronauten sind Menschen , die in den Weltraum fliegen .",
+   "questions": [
+    "Was sind Astronauten ?",
+    "Was weißt du über Astronauten ?",
+    "Erzähl mir etwas über Astronauten .",
+    "Kannst du mir Astronauten erklären ?"
+   ],
+   "answer": "Astronauten"
+  },
+  {
+   "topic": "space",
+   "sentence": "*Raketen sind Flugkörper mit eigenem Antrieb durch Rückstoß .",
+   "questions": [
+    "Was sind Raketen ?",
+    "Was weißt du über Raketen ?",
+    "Erzähl mir etwas über Raketen .",
+    "Kannst du mir Raketen erklären ?"
+   ],
+   "answer": "Raketen"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Vulkane sind Berge , aus denen Lava austreten kann .",
+   "questions": [
+    "Was sind Vulkane ?",
+    "Was weißt du über Vulkane ?",
+    "Erzähl mir etwas über Vulkane .",
+    "Kannst du mir Vulkane erklären ?"
+   ],
+   "answer": "Vulkane"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Erdbeben sind plötzliche Erschütterungen des Bodens .",
+   "questions": [
+    "Was sind Erdbeben ?",
+    "Was weißt du über Erdbeben ?",
+    "Erzähl mir etwas über Erdbeben .",
+    "Kannst du mir Erdbeben erklären ?"
+   ],
+   "answer": "Erdbeben"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Gletscher sind große Eismassen , die langsam fließen .",
+   "questions": [
+    "Was sind Gletscher ?",
+    "Was weißt du über Gletscher ?",
+    "Erzähl mir etwas über Gletscher .",
+    "Kannst du mir Gletscher erklären ?"
+   ],
+   "answer": "Gletscher"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Wüsten sind sehr trockene Gebiete mit wenig Niederschlag .",
+   "questions": [
+    "Was sind Wüsten ?",
+    "Was weißt du über Wüsten ?",
+    "Erzähl mir etwas über Wüsten .",
+    "Kannst du mir Wüsten erklären ?"
+   ],
+   "answer": "Wüsten"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Inseln sind Landflächen , die ganz von Wasser umgeben sind .",
+   "questions": [
+    "Was sind Inseln ?",
+    "Was weißt du über Inseln ?",
+    "Erzähl mir etwas über Inseln .",
+    "Kannst du mir Inseln erklären ?"
+   ],
+   "answer": "Inseln"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Ozeane sind die größten Gewässer der Welt .",
+   "questions": [
+    "Was sind Ozeane ?",
+    "Was weißt du über Ozeane ?",
+    "Erzähl mir etwas über Ozeane .",
+    "Kannst du mir Ozeane erklären ?"
+   ],
+   "answer": "Ozeane"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Gebirge sind zusammenhängende Gebiete aus hohen Bergen .",
+   "questions": [
+    "Was sind Gebirge ?",
+    "Was weißt du über Gebirge ?",
+    "Erzähl mir etwas über Gebirge .",
+    "Kannst du mir Gebirge erklären ?"
+   ],
+   "answer": "Gebirge"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Regen ist Niederschlag in flüssiger Form .",
+   "questions": [
+    "Was ist Regen ?",
+    "Was weißt du über Regen ?",
+    "Erzähl mir etwas über Regen .",
+    "Kannst du mir Regen erklären ?"
+   ],
+   "answer": "Regen"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Schnee ist Niederschlag aus kleinen Eiskristallen .",
+   "questions": [
+    "Was ist Schnee ?",
+    "Was weißt du über Schnee ?",
+    "Erzähl mir etwas über Schnee .",
+    "Kannst du mir Schnee erklären ?"
+   ],
+   "answer": "Schnee"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Wolken sind Ansammlungen feiner Wassertröpfchen am Himmel .",
+   "questions": [
+    "Was sind Wolken ?",
+    "Was weißt du über Wolken ?",
+    "Erzähl mir etwas über Wolken .",
+    "Kannst du mir Wolken erklären ?"
+   ],
+   "answer": "Wolken"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Wind ist bewegte Luft .",
+   "questions": [
+    "Was ist Wind ?",
+    "Was weißt du über Wind ?",
+    "Erzähl mir etwas über Wind .",
+    "Kannst du mir Wind erklären ?"
+   ],
+   "answer": "Wind"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Gewitter sind Unwetter mit Blitz und Donner .",
+   "questions": [
+    "Was sind Gewitter ?",
+    "Was weißt du über Gewitter ?",
+    "Erzähl mir etwas über Gewitter .",
+    "Kannst du mir Gewitter erklären ?"
+   ],
+   "answer": "Gewitter"
+  },
+  {
+   "topic": "nature",
+   "sentence": "Der *Regenbogen entsteht durch Sonnenlicht in Wassertropfen .",
+   "questions": [
+    "Wie entsteht der Regenbogen ?",
+    "Was weißt du über den Regenbogen ?",
+    "Erzähl mir etwas über den Regenbogen .",
+    "Kannst du mir den Regenbogen erklären ?"
+   ],
+   "answer": "Regenbogen"
+  },
+  {
+   "topic": "nature",
+   "sentence": "Das *Klima ist der typische Verlauf der Witterung in vielen Jahren .",
+   "questions": [
+    "Was ist das Klima ?",
+    "Was weißt du über das Klima ?",
+    "Erzähl mir etwas über das Klima .",
+    "Kannst du mir das Klima erklären ?"
+   ],
+   "answer": "Klima"
+  },
+  {
+   "topic": "nature",
+   "sentence": "Das *Wetter ist der Zustand der Luft an einem bestimmten Ort .",
+   "questions": [
+    "Was ist das Wetter ?",
+    "Was weißt du über das Wetter ?",
+    "Erzähl mir etwas über das Wetter .",
+    "Kannst du mir das Wetter erklären ?"
+   ],
+   "answer": "Wetter"
+  },
+  {
+   "topic": "nature",
+   "sentence": "Der *Klimawandel ist die langfristige Erwärmung der Welt durch Treibhausgase .",
+   "questions": [
+    "Was ist der Klimawandel ?",
+    "Was weißt du über den Klimawandel ?",
+    "Erzähl mir etwas über den Klimawandel .",
+    "Kannst du mir den Klimawandel erklären ?"
+   ],
+   "answer": "Klimawandel"
+  },
+  {
+   "topic": "nature",
+   "sentence": "Die *Atmosphäre ist die schützende Hülle aus Luft .",
+   "questions": [
+    "Was ist die Atmosphäre ?",
+    "Was weißt du über die Atmosphäre ?",
+    "Erzähl mir etwas über die Atmosphäre .",
+    "Kannst du mir die Atmosphäre erklären ?"
+   ],
+   "answer": "Atmosphäre"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Ebbe ist das Sinken des Wassers am Meer .",
+   "questions": [
+    "Was ist Ebbe ?",
+    "Was weißt du über Ebbe ?",
+    "Erzähl mir etwas über Ebbe .",
+    "Kannst du mir Ebbe erklären ?"
+   ],
+   "answer": "Ebbe"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Flut ist das Steigen des Wassers am Meer .",
+   "questions": [
+    "Was ist Flut ?",
+    "Was weißt du über Flut ?",
+    "Erzähl mir etwas über Flut .",
+    "Kannst du mir Flut erklären ?"
+   ],
+   "answer": "Flut"
+  },
+  {
+   "topic": "nature",
+   "sentence": "*Wälder sind große Flächen mit vielen Bäumen .",
+   "questions": [
+    "Was sind Wälder ?",
+    "Was weißt du über Wälder ?",
+    "Erzähl mir etwas über Wälder .",
+    "Kannst du mir Wälder erklären ?"
+   ],
+   "answer": "Wälder"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Tiere sind Lebewesen , die sich von anderen Lebewesen ernähren .",
+   "questions": [
+    "Was sind Tiere ?",
+    "Was weißt du über Tiere ?",
+    "Erzähl mir etwas über Tiere .",
+    "Kannst du mir Tiere erklären ?"
+   ],
+   "answer": "Tiere"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Pflanzen sind Lebewesen , die mit Sonnenlicht wachsen .",
+   "questions": [
+    "Was sind Pflanzen ?",
+    "Was weißt du über Pflanzen ?",
+    "Erzähl mir etwas über Pflanzen .",
+    "Kannst du mir Pflanzen erklären ?"
+   ],
+   "answer": "Pflanzen"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Pilze sind Lebewesen wie Hefe und Champignons .",
+   "questions": [
+    "Was sind Pilze ?",
+    "Was weißt du über Pilze ?",
+    "Erzähl mir etwas über Pilze .",
+    "Kannst du mir Pilze erklären ?"
+   ],
+   "answer": "Pilze"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Bakterien sind winzige Lebewesen aus einer einzigen Zelle .",
+   "questions": [
+    "Was sind Bakterien ?",
+    "Was weißt du über Bakterien ?",
+    "Erzähl mir etwas über Bakterien .",
+    "Kannst du mir Bakterien erklären ?"
+   ],
+   "answer": "Bakterien"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Viren sind winzige Krankheitserreger ohne eigenen Stoffwechsel .",
+   "questions": [
+    "Was sind Viren ?",
+    "Was weißt du über Viren ?",
+    "Erzähl mir etwas über Viren .",
+    "Kannst du mir Viren erklären ?"
+   ],
+   "answer": "Viren"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Säugetiere sind Wirbeltiere , die ihren Nachwuchs mit Milch säugen .",
+   "questions": [
+    "Was sind Säugetiere ?",
+    "Was weißt du über Säugetiere ?",
+    "Erzähl mir etwas über Säugetiere .",
+    "Kannst du mir Säugetiere erklären ?"
+   ],
+   "answer": "Säugetiere"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Vögel sind Wirbeltiere mit Federn und Flügeln .",
+   "questions": [
+    "Was sind Vögel ?",
+    "Was weißt du über Vögel ?",
+    "Erzähl mir etwas über Vögel .",
+    "Kannst du mir Vögel erklären ?"
+   ],
+   "answer": "Vögel"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Fische sind Wirbeltiere , die im Wasser mit Kiemen atmen .",
+   "questions": [
+    "Was sind Fische ?",
+    "Was weißt du über Fische ?",
+    "Erzähl mir etwas über Fische .",
+    "Kannst du mir Fische erklären ?"
+   ],
+   "answer": "Fische"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Insekten sind Gliedertiere mit sechs Beinen .",
+   "questions": [
+    "Was sind Insekten ?",
+    "Was weißt du über Insekten ?",
+    "Erzähl mir etwas über Insekten .",
+    "Kannst du mir Insekten erklären ?"
+   ],
+   "answer": "Insekten"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Spinnen sind Gliedertiere mit acht Beinen .",
+   "questions": [
+    "Was sind Spinnen ?",
+    "Was weißt du über Spinnen ?",
+    "Erzähl mir etwas über Spinnen .",
+    "Kannst du mir Spinnen erklären ?"
+   ],
+   "answer": "Spinnen"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Reptilien sind Wirbeltiere mit trockener , schuppiger Haut .",
+   "questions": [
+    "Was sind Reptilien ?",
+    "Was weißt du über Reptilien ?",
+    "Erzähl mir etwas über Reptilien .",
+    "Kannst du mir Reptilien erklären ?"
+   ],
+   "answer": "Reptilien"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Amphibien sind Wirbeltiere , die an Land und im Wasser leben .",
+   "questions": [
+    "Was sind Amphibien ?",
+    "Was weißt du über Amphibien ?",
+    "Erzähl mir etwas über Amphibien .",
+    "Kannst du mir Amphibien erklären ?"
+   ],
+   "answer": "Amphibien"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Dinosaurier waren Urzeittiere , die vor Millionen Jahren lebten .",
+   "questions": [
+    "Was waren Dinosaurier ?",
+    "Was weißt du über Dinosaurier ?",
+    "Erzähl mir etwas über Dinosaurier .",
+    "Kannst du mir Dinosaurier erklären ?"
+   ],
+   "answer": "Dinosaurier"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Bäume sind große Gewächse mit einem Stamm aus Holz .",
+   "questions": [
+    "Was sind Bäume ?",
+    "Was weißt du über Bäume ?",
+    "Erzähl mir etwas über Bäume .",
+    "Kannst du mir Bäume erklären ?"
+   ],
+   "answer": "Bäume"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Blumen sind Gewächse mit auffälligen Blüten .",
+   "questions": [
+    "Was sind Blumen ?",
+    "Was weißt du über Blumen ?",
+    "Erzähl mir etwas über Blumen .",
+    "Kannst du mir Blumen erklären ?"
+   ],
+   "answer": "Blumen"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Bienen sind Nutztiere , die Honig herstellen .",
+   "questions": [
+    "Was sind Bienen ?",
+    "Was weißt du über Bienen ?",
+    "Erzähl mir etwas über Bienen .",
+    "Kannst du mir Bienen erklären ?"
+   ],
+   "answer": "Bienen"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Hunde sind Haustiere , die vom Wolf abstammen .",
+   "questions": [
+    "Was sind Hunde ?",
+    "Was weißt du über Hunde ?",
+    "Erzähl mir etwas über Hunde .",
+    "Kannst du mir Hunde erklären ?"
+   ],
+   "answer": "Hunde"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Katzen sind Haustiere , die gern Mäuse jagen .",
+   "questions": [
+    "Was sind Katzen ?",
+    "Was weißt du über Katzen ?",
+    "Erzähl mir etwas über Katzen .",
+    "Kannst du mir Katzen erklären ?"
+   ],
+   "answer": "Katzen"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Pferde sind Huftiere , auf denen Menschen reiten .",
+   "questions": [
+    "Was sind Pferde ?",
+    "Was weißt du über Pferde ?",
+    "Erzähl mir etwas über Pferde .",
+    "Kannst du mir Pferde erklären ?"
+   ],
+   "answer": "Pferde"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Wale sind riesige Meerestiere , die Luft atmen .",
+   "questions": [
+    "Was sind Wale ?",
+    "Was weißt du über Wale ?",
+    "Erzähl mir etwas über Wale .",
+    "Kannst du mir Wale erklären ?"
+   ],
+   "answer": "Wale"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Pinguine sind Seevögel ohne Flugfähigkeit .",
+   "questions": [
+    "Was sind Pinguine ?",
+    "Was weißt du über Pinguine ?",
+    "Erzähl mir etwas über Pinguine .",
+    "Kannst du mir Pinguine erklären ?"
+   ],
+   "answer": "Pinguine"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Elefanten sind die größten Landtiere der Welt .",
+   "questions": [
+    "Was sind Elefanten ?",
+    "Was weißt du über Elefanten ?",
+    "Erzähl mir etwas über Elefanten .",
+    "Kannst du mir Elefanten erklären ?"
+   ],
+   "answer": "Elefanten"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Zellen sind die kleinsten Bausteine aller Lebewesen .",
+   "questions": [
+    "Was sind Zellen ?",
+    "Was weißt du über Zellen ?",
+    "Erzähl mir etwas über Zellen .",
+    "Kannst du mir Zellen erklären ?"
+   ],
+   "answer": "Zellen"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Fotosynthese ist die Bildung von Zucker mit Hilfe von Sonnenlicht .",
+   "questions": [
+    "Was ist Fotosynthese ?",
+    "Was weißt du über Fotosynthese ?",
+    "Erzähl mir etwas über Fotosynthese .",
+    "Kannst du mir Fotosynthese erklären ?"
+   ],
+   "answer": "Fotosynthese"
+  },
+  {
+   "topic": "life",
+   "sentence": "Die *Evolution ist die allmähliche Entwicklung der Arten .",
+   "questions": [
+    "Was ist die Evolution ?",
+    "Was weißt du über die Evolution ?",
+    "Erzähl mir etwas über die Evolution .",
+    "Kannst du mir die Evolution erklären ?"
+   ],
+   "answer": "Evolution"
+  },
+  {
+   "topic": "life",
+   "sentence": "*Gene sind Abschnitte der Erbinformation .",
+   "questions": [
+    "Was sind Gene ?",
+    "Was weißt du über Gene ?",
+    "Erzähl mir etwas über Gene .",
+    "Kannst du mir Gene erklären ?"
+   ],
+   "answer": "Gene"
+  },
+  {
+   "topic": "body",
+   "sentence": "Das *Herz ist ein Muskel , der den Kreislauf antreibt .",
+   "questions": [
+    "Was ist das Herz ?",
+    "Was weißt du über das Herz ?",
+    "Erzähl mir etwas über das Herz .",
+    "Kannst du mir das Herz erklären ?"
+   ],
+   "answer": "Herz"
+  },
+  {
+   "topic": "body",
+   "sentence": "Das *Gehirn ist das Organ , mit dem wir denken .",
+   "questions": [
+    "Was ist das Gehirn ?",
+    "Was weißt du über das Gehirn ?",
+    "Erzähl mir etwas über das Gehirn .",
+    "Kannst du mir das Gehirn erklären ?"
+   ],
+   "answer": "Gehirn"
+  },
+  {
+   "topic": "body",
+   "sentence": "Die *Lunge ist das Organ , mit dem wir atmen .",
+   "questions": [
+    "Was ist die Lunge ?",
+    "Was weißt du über die Lunge ?",
+    "Erzähl mir etwas über die Lunge .",
+    "Kannst du mir die Lunge erklären ?"
+   ],
+   "answer": "Lunge"
+  },
+  {
+   "topic": "body",
+   "sentence": "Die *Haut ist das größte Organ des Menschen .",
+   "questions": [
+    "Was ist die Haut ?",
+    "Was weißt du über die Haut ?",
+    "Erzähl mir etwas über die Haut .",
+    "Kannst du mir die Haut erklären ?"
+   ],
+   "answer": "Haut"
+  },
+  {
+   "topic": "body",
+   "sentence": "Der *Magen ist das Organ , in dem Nahrung verdaut wird .",
+   "questions": [
+    "Was ist der Magen ?",
+    "Was weißt du über den Magen ?",
+    "Erzähl mir etwas über den Magen .",
+    "Kannst du mir den Magen erklären ?"
+   ],
+   "answer": "Magen"
+  },
+  {
+   "topic": "body",
+   "sentence": "Die *Leber ist das Organ , das Giftstoffe abbaut .",
+   "questions": [
+    "Was ist die Leber ?",
+    "Was weißt du über die Leber ?",
+    "Erzähl mir etwas über die Leber .",
+    "Kannst du mir die Leber erklären ?"
+   ],
+   "answer": "Leber"
+  },
+  {
+   "topic": "body",
+   "sentence": "Die *Nieren sind Organe , die Harn bilden .",
+   "questions": [
+    "Was sind die Nieren ?",
+    "Was weißt du über die Nieren ?",
+    "Erzähl mir etwas über die Nieren .",
+    "Kannst du mir die Nieren erklären ?"
+   ],
+   "answer": "Nieren"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Knochen sind die harten Teile des Skeletts .",
+   "questions": [
+    "Was sind Knochen ?",
+    "Was weißt du über Knochen ?",
+    "Erzähl mir etwas über Knochen .",
+    "Kannst du mir Knochen erklären ?"
+   ],
+   "answer": "Knochen"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Muskeln sind Gewebe , die den Körper bewegen .",
+   "questions": [
+    "Was sind Muskeln ?",
+    "Was weißt du über Muskeln ?",
+    "Erzähl mir etwas über Muskeln .",
+    "Kannst du mir Muskeln erklären ?"
+   ],
+   "answer": "Muskeln"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Nerven sind Bahnen , die Signale im Körper leiten .",
+   "questions": [
+    "Was sind Nerven ?",
+    "Was weißt du über Nerven ?",
+    "Erzähl mir etwas über Nerven .",
+    "Kannst du mir Nerven erklären ?"
+   ],
+   "answer": "Nerven"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Blut ist die rote Flüssigkeit in unseren Adern .",
+   "questions": [
+    "Was ist Blut ?",
+    "Was weißt du über Blut ?",
+    "Erzähl mir etwas über Blut .",
+    "Kannst du mir Blut erklären ?"
+   ],
+   "answer": "Blut"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Vitamine sind lebenswichtige Stoffe in der Nahrung .",
+   "questions": [
+    "Was sind Vitamine ?",
+    "Was weißt du über Vitamine ?",
+    "Erzähl mir etwas über Vitamine .",
+    "Kannst du mir Vitamine erklären ?"
+   ],
+   "answer": "Vitamine"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Fieber ist eine erhöhte Körpertemperatur .",
+   "questions": [
+    "Was ist Fieber ?",
+    "Was weißt du über Fieber ?",
+    "Erzähl mir etwas über Fieber .",
+    "Kannst du mir Fieber erklären ?"
+   ],
+   "answer": "Fieber"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Impfungen sind vorbeugende Maßnahmen gegen Krankheiten .",
+   "questions": [
+    "Was sind Impfungen ?",
+    "Was weißt du über Impfungen ?",
+    "Erzähl mir etwas über Impfungen .",
+    "Kannst du mir Impfungen erklären ?"
+   ],
+   "answer": "Impfungen"
+  },
+  {
+   "topic": "body",
+   "sentence": "*Schlaf ist ein Zustand der Ruhe und Erholung .",
+   "questions": [
+    "Was ist Schlaf ?",
+    "Was weißt du über Schlaf ?",
+    "Erzähl mir etwas über Schlaf .",
+    "Kannst du mir Schlaf erklären ?"
+   ],
+   "answer": "Schlaf"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Atome sind die Grundbausteine der Materie .",
+   "questions": [
+    "Was sind Atome ?",
+    "Was weißt du über Atome ?",
+    "Erzähl mir etwas über Atome .",
+    "Kannst du mir Atome erklären ?"
+   ],
+   "answer": "Atome"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Moleküle sind Verbindungen aus mehreren Atomen .",
+   "questions": [
+    "Was sind Moleküle ?",
+    "Was weißt du über Moleküle ?",
+    "Erzähl mir etwas über Moleküle .",
+    "Kannst du mir Moleküle erklären ?"
+   ],
+   "answer": "Moleküle"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Elektronen sind negativ geladene Teilchen .",
+   "questions": [
+    "Was sind Elektronen ?",
+    "Was weißt du über Elektronen ?",
+    "Erzähl mir etwas über Elektronen .",
+    "Kannst du mir Elektronen erklären ?"
+   ],
+   "answer": "Elektronen"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Protonen sind positiv geladene Teilchen .",
+   "questions": [
+    "Was sind Protonen ?",
+    "Was weißt du über Protonen ?",
+    "Erzähl mir etwas über Protonen .",
+    "Kannst du mir Protonen erklären ?"
+   ],
+   "answer": "Protonen"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Metalle sind Stoffe , die elektrischen Strom gut leiten .",
+   "questions": [
+    "Was sind Metalle ?",
+    "Was weißt du über Metalle ?",
+    "Erzähl mir etwas über Metalle .",
+    "Kannst du mir Metalle erklären ?"
+   ],
+   "answer": "Metalle"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Energie ist das Arbeitsvermögen eines Körpers .",
+   "questions": [
+    "Was ist Energie ?",
+    "Was weißt du über Energie ?",
+    "Erzähl mir etwas über Energie .",
+    "Kannst du mir Energie erklären ?"
+   ],
+   "answer": "Energie"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Elektrizität ist die Bewegung elektrischer Ladungen .",
+   "questions": [
+    "Was ist Elektrizität ?",
+    "Was weißt du über Elektrizität ?",
+    "Erzähl mir etwas über Elektrizität .",
+    "Kannst du mir Elektrizität erklären ?"
+   ],
+   "answer": "Elektrizität"
+  },
+  {
+   "topic": "matter",
+   "sentence": "Die *Schwerkraft ist die Kraft , mit der sich Massen anziehen .",
+   "questions": [
+    "Was ist die Schwerkraft ?",
+    "Was weißt du über die Schwerkraft ?",
+    "Erzähl mir etwas über die Schwerkraft .",
+    "Kannst du mir die Schwerkraft erklären ?"
+   ],
+   "answer": "Schwerkraft"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Licht ist sichtbare elektromagnetische Strahlung .",
+   "questions": [
+    "Was ist Licht ?",
+    "Was weißt du über Licht ?",
+    "Erzähl mir etwas über Licht .",
+    "Kannst du mir Licht erklären ?"
+   ],
+   "answer": "Licht"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Schall ist eine Schwingung , die sich durch Luft ausbreitet .",
+   "questions": [
+    "Was ist Schall ?",
+    "Was weißt du über Schall ?",
+    "Erzähl mir etwas über Schall .",
+    "Kannst du mir Schall erklären ?"
+   ],
+   "answer": "Schall"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Magnete sind Körper , die Eisen anziehen .",
+   "questions": [
+    "Was sind Magnete ?",
+    "Was weißt du über Magnete ?",
+    "Erzähl mir etwas über Magnete .",
+    "Kannst du mir Magnete erklären ?"
+   ],
+   "answer": "Magnete"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Eis ist gefrorenes Wasser .",
+   "questions": [
+    "Was ist Eis ?",
+    "Was weißt du über Eis ?",
+    "Erzähl mir etwas über Eis .",
+    "Kannst du mir Eis erklären ?"
+   ],
+   "answer": "Eis"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Dampf ist gasförmiges Wasser .",
+   "questions": [
+    "Was ist Dampf ?",
+    "Was weißt du über Dampf ?",
+    "Erzähl mir etwas über Dampf .",
+    "Kannst du mir Dampf erklären ?"
+   ],
+   "answer": "Dampf"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Feuer ist eine Verbrennung mit sichtbarer Flamme .",
+   "questions": [
+    "Was ist Feuer ?",
+    "Was weißt du über Feuer ?",
+    "Erzähl mir etwas über Feuer .",
+    "Kannst du mir Feuer erklären ?"
+   ],
+   "answer": "Feuer"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Rost ist verwittertes Eisen .",
+   "questions": [
+    "Was ist Rost ?",
+    "Was weißt du über Rost ?",
+    "Erzähl mir etwas über Rost .",
+    "Kannst du mir Rost erklären ?"
+   ],
+   "answer": "Rost"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Plastik ist ein künstlicher Stoff aus Erdöl .",
+   "questions": [
+    "Was ist Plastik ?",
+    "Was weißt du über Plastik ?",
+    "Erzähl mir etwas über Plastik .",
+    "Kannst du mir Plastik erklären ?"
+   ],
+   "answer": "Plastik"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Glas ist ein durchsichtiger Stoff aus geschmolzenem Sand .",
+   "questions": [
+    "Was ist Glas ?",
+    "Was weißt du über Glas ?",
+    "Erzähl mir etwas über Glas .",
+    "Kannst du mir Glas erklären ?"
+   ],
+   "answer": "Glas"
+  },
+  {
+   "topic": "matter",
+   "sentence": "*Papier ist ein dünnes Material aus Pflanzenfasern .",
+   "questions": [
+    "Was ist Papier ?",
+    "Was weißt du über Papier ?",
+    "Erzähl mir etwas über Papier .",
+    "Kannst du mir Papier erklären ?"
+   ],
+   "answer": "Papier"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Primzahlen sind Zahlen mit genau zwei Teilern .",
+   "questions": [
+    "Was sind Primzahlen ?",
+    "Was weißt du über Primzahlen ?",
+    "Erzähl mir etwas über Primzahlen .",
+    "Kannst du mir Primzahlen erklären ?"
+   ],
+   "answer": "Primzahlen"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Brüche sind Teile eines Ganzen .",
+   "questions": [
+    "Was sind Brüche ?",
+    "Was weißt du über Brüche ?",
+    "Erzähl mir etwas über Brüche .",
+    "Kannst du mir Brüche erklären ?"
+   ],
+   "answer": "Brüche"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Dreiecke sind Figuren mit genau drei Ecken .",
+   "questions": [
+    "Was sind Dreiecke ?",
+    "Was weißt du über Dreiecke ?",
+    "Erzähl mir etwas über Dreiecke .",
+    "Kannst du mir Dreiecke erklären ?"
+   ],
+   "answer": "Dreiecke"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Quadrate sind Vierecke mit gleich langen Seiten und rechten Winkeln .",
+   "questions": [
+    "Was sind Quadrate ?",
+    "Was weißt du über Quadrate ?",
+    "Erzähl mir etwas über Quadrate .",
+    "Kannst du mir Quadrate erklären ?"
+   ],
+   "answer": "Quadrate"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Kreise sind runde Figuren mit einem Mittelpunkt .",
+   "questions": [
+    "Was sind Kreise ?",
+    "Was weißt du über Kreise ?",
+    "Erzähl mir etwas über Kreise .",
+    "Kannst du mir Kreise erklären ?"
+   ],
+   "answer": "Kreise"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "Der *Durchschnitt ist die Summe aller Werte geteilt durch ihre Anzahl .",
+   "questions": [
+    "Was ist der Durchschnitt ?",
+    "Was weißt du über den Durchschnitt ?",
+    "Erzähl mir etwas über den Durchschnitt .",
+    "Kannst du mir den Durchschnitt erklären ?"
+   ],
+   "answer": "Durchschnitt"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Prozent bedeutet ein Hundertstel vom Ganzen .",
+   "questions": [
+    "Was bedeutet Prozent ?",
+    "Was weißt du über Prozent ?",
+    "Erzähl mir etwas über Prozent .",
+    "Kannst du mir Prozent erklären ?"
+   ],
+   "answer": "Prozent"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "*Gleichungen sind Aussagen mit einem Gleichheitszeichen .",
+   "questions": [
+    "Was sind Gleichungen ?",
+    "Was weißt du über Gleichungen ?",
+    "Erzähl mir etwas über Gleichungen .",
+    "Kannst du mir Gleichungen erklären ?"
+   ],
+   "answer": "Gleichungen"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "Die *Addition ist das Zusammenzählen von Zahlen .",
+   "questions": [
+    "Was ist die Addition ?",
+    "Was weißt du über die Addition ?",
+    "Erzähl mir etwas über die Addition .",
+    "Kannst du mir die Addition erklären ?"
+   ],
+   "answer": "Addition"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "Die *Subtraktion ist das Abziehen einer Zahl .",
+   "questions": [
+    "Was ist die Subtraktion ?",
+    "Was weißt du über die Subtraktion ?",
+    "Erzähl mir etwas über die Subtraktion .",
+    "Kannst du mir die Subtraktion erklären ?"
+   ],
+   "answer": "Subtraktion"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "Die *Multiplikation ist das Malnehmen von Zahlen .",
+   "questions": [
+    "Was ist die Multiplikation ?",
+    "Was weißt du über die Multiplikation ?",
+    "Erzähl mir etwas über die Multiplikation .",
+    "Kannst du mir die Multiplikation erklären ?"
+   ],
+   "answer": "Multiplikation"
+  },
+  {
+   "topic": "numbers",
+   "sentence": "Die *Division ist das Teilen einer Zahl .",
+   "questions": [
+    "Was ist die Division ?",
+    "Was weißt du über die Division ?",
+    "Erzähl mir etwas über die Division .",
+    "Kannst du mir die Division erklären ?"
+   ],
+   "answer": "Division"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Demokratie ist eine Staatsform , in der das Volk wählt .",
+   "questions": [
+    "Was ist Demokratie ?",
+    "Was weißt du über Demokratie ?",
+    "Erzähl mir etwas über Demokratie .",
+    "Kannst du mir Demokratie erklären ?"
+   ],
+   "answer": "Demokratie"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Diktatur ist eine Staatsform , in der einer allein herrscht .",
+   "questions": [
+    "Was ist Diktatur ?",
+    "Was weißt du über Diktatur ?",
+    "Erzähl mir etwas über Diktatur .",
+    "Kannst du mir Diktatur erklären ?"
+   ],
+   "answer": "Diktatur"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Monarchien sind Staaten mit einem König oder Kaiser .",
+   "questions": [
+    "Was sind Monarchien ?",
+    "Was weißt du über Monarchien ?",
+    "Erzähl mir etwas über Monarchien .",
+    "Kannst du mir Monarchien erklären ?"
+   ],
+   "answer": "Monarchien"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Republiken sind Staaten ohne König .",
+   "questions": [
+    "Was sind Republiken ?",
+    "Was weißt du über Republiken ?",
+    "Erzähl mir etwas über Republiken .",
+    "Kannst du mir Republiken erklären ?"
+   ],
+   "answer": "Republiken"
+  },
+  {
+   "topic": "society",
+   "sentence": "Die *Verfassung ist das oberste Gesetz eines Staates .",
+   "questions": [
+    "Was ist die Verfassung ?",
+    "Was weißt du über die Verfassung ?",
+    "Erzähl mir etwas über die Verfassung .",
+    "Kannst du mir die Verfassung erklären ?"
+   ],
+   "answer": "Verfassung"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Gesetze sind verbindliche Regeln für alle Bürger .",
+   "questions": [
+    "Was sind Gesetze ?",
+    "Was weißt du über Gesetze ?",
+    "Erzähl mir etwas über Gesetze .",
+    "Kannst du mir Gesetze erklären ?"
+   ],
+   "answer": "Gesetze"
+  },
+  {
+   "topic": "society",
+   "sentence": "Das *Parlament ist die gewählte Vertretung des Volkes .",
+   "questions": [
+    "Was ist das Parlament ?",
+    "Was weißt du über das Parlament ?",
+    "Erzähl mir etwas über das Parlament .",
+    "Kannst du mir das Parlament erklären ?"
+   ],
+   "answer": "Parlament"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Wahlen sind Abstimmungen , bei denen Bürger ihre Vertreter bestimmen .",
+   "questions": [
+    "Was sind Wahlen ?",
+    "Was weißt du über Wahlen ?",
+    "Erzähl mir etwas über Wahlen .",
+    "Kannst du mir Wahlen erklären ?"
+   ],
+   "answer": "Wahlen"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Steuern sind Abgaben , mit denen der Staat seine Aufgaben bezahlt .",
+   "questions": [
+    "Was sind Steuern ?",
+    "Was weißt du über Steuern ?",
+    "Erzähl mir etwas über Steuern .",
+    "Kannst du mir Steuern erklären ?"
+   ],
+   "answer": "Steuern"
+  },
+  {
+   "topic": "society",
+   "sentence": "Die *Polizei ist die Behörde für Sicherheit und Ordnung .",
+   "questions": [
+    "Was ist die Polizei ?",
+    "Was weißt du über die Polizei ?",
+    "Erzähl mir etwas über die Polizei .",
+    "Kannst du mir die Polizei erklären ?"
+   ],
+   "answer": "Polizei"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Gerichte sind Behörden , in denen Richter urteilen .",
+   "questions": [
+    "Was sind Gerichte ?",
+    "Was weißt du über Gerichte ?",
+    "Erzähl mir etwas über Gerichte .",
+    "Kannst du mir Gerichte erklären ?"
+   ],
+   "answer": "Gerichte"
+  },
+  {
+   "topic": "society",
+   "sentence": "Die *Menschenrechte sind Rechte , die jedem Menschen zustehen .",
+   "questions": [
+    "Was sind die Menschenrechte ?",
+    "Was weißt du über die Menschenrechte ?",
+    "Erzähl mir etwas über die Menschenrechte .",
+    "Kannst du mir die Menschenrechte erklären ?"
+   ],
+   "answer": "Menschenrechte"
+  },
+  {
+   "topic": "society",
+   "sentence": "Die Europäische *Union ist ein Bündnis europäischer Staaten .",
+   "questions": [
+    "Was ist die Europäische Union ?",
+    "Was weißt du über die Europäische Union ?",
+    "Erzähl mir etwas über die Europäische Union .",
+    "Kannst du mir die Europäische Union erklären ?"
+   ],
+   "answer": "Union"
+  },
+  {
+   "topic": "society",
+   "sentence": "Die Vereinten *Nationen sind ein Zusammenschluss nahezu aller Staaten .",
+   "questions": [
+    "Was sind die Vereinten Nationen ?",
+    "Was weißt du über die Vereinten Nationen ?",
+    "Erzähl mir etwas über die Vereinten Nationen .",
+    "Kannst du mir die Vereinten Nationen erklären ?"
+   ],
+   "answer": "Nationen"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Geld ist ein Mittel zum Bezahlen .",
+   "questions": [
+    "Was ist Geld ?",
+    "Was weißt du über Geld ?",
+    "Erzähl mir etwas über Geld .",
+    "Kannst du mir Geld erklären ?"
+   ],
+   "answer": "Geld"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Banken sind Unternehmen , die Kredite vergeben .",
+   "questions": [
+    "Was sind Banken ?",
+    "Was weißt du über Banken ?",
+    "Erzähl mir etwas über Banken .",
+    "Kannst du mir Banken erklären ?"
+   ],
+   "answer": "Banken"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Inflation ist ein allgemeiner Anstieg der Preise .",
+   "questions": [
+    "Was ist Inflation ?",
+    "Was weißt du über Inflation ?",
+    "Erzähl mir etwas über Inflation .",
+    "Kannst du mir Inflation erklären ?"
+   ],
+   "answer": "Inflation"
+  },
+  {
+   "topic": "society",
+   "sentence": "Der *Handel ist der Austausch von Gütern .",
+   "questions": [
+    "Was ist der Handel ?",
+    "Was weißt du über den Handel ?",
+    "Erzähl mir etwas über den Handel .",
+    "Kannst du mir den Handel erklären ?"
+   ],
+   "answer": "Handel"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Religionen sind Glaubensgemeinschaften mit heiligen Schriften .",
+   "questions": [
+    "Was sind Religionen ?",
+    "Was weißt du über Religionen ?",
+    "Erzähl mir etwas über Religionen .",
+    "Kannst du mir Religionen erklären ?"
+   ],
+   "answer": "Religionen"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Schulen sind Einrichtungen , in denen Kinder lernen .",
+   "questions": [
+    "Was sind Schulen ?",
+    "Was weißt du über Schulen ?",
+    "Erzähl mir etwas über Schulen .",
+    "Kannst du mir Schulen erklären ?"
+   ],
+   "answer": "Schulen"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Universitäten sind Hochschulen für Forschung und Lehre .",
+   "questions": [
+    "Was sind Universitäten ?",
+    "Was weißt du über Universitäten ?",
+    "Erzähl mir etwas über Universitäten .",
+    "Kannst du mir Universitäten erklären ?"
+   ],
+   "answer": "Universitäten"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Bibliotheken sind Orte , an denen man Bücher ausleihen kann .",
+   "questions": [
+    "Was sind Bibliotheken ?",
+    "Was weißt du über Bibliotheken ?",
+    "Erzähl mir etwas über Bibliotheken .",
+    "Kannst du mir Bibliotheken erklären ?"
+   ],
+   "answer": "Bibliotheken"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Museen sind Einrichtungen , die Ausstellungen zeigen .",
+   "questions": [
+    "Was sind Museen ?",
+    "Was weißt du über Museen ?",
+    "Erzähl mir etwas über Museen .",
+    "Kannst du mir Museen erklären ?"
+   ],
+   "answer": "Museen"
+  },
+  {
+   "topic": "society",
+   "sentence": "*Sprachen sind Systeme aus Wörtern und Regeln .",
+   "questions": [
+    "Was sind Sprachen ?",
+    "Was weißt du über Sprachen ?",
+    "Erzähl mir etwas über Sprachen .",
+    "Kannst du mir Sprachen erklären ?"
+   ],
+   "answer": "Sprachen"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Computer sind Maschinen , die Daten automatisch verarbeiten .",
+   "questions": [
+    "Was sind Computer ?",
+    "Was weißt du über Computer ?",
+    "Erzähl mir etwas über Computer .",
+    "Kannst du mir Computer erklären ?"
+   ],
+   "answer": "Computer"
+  },
+  {
+   "topic": "technology",
+   "sentence": "Das *Internet ist ein weltweites Netz aus Computern .",
+   "questions": [
+    "Was ist das Internet ?",
+    "Was weißt du über das Internet ?",
+    "Erzähl mir etwas über das Internet .",
+    "Kannst du mir das Internet erklären ?"
+   ],
+   "answer": "Internet"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Programme sind Folgen von Befehlen für Rechner .",
+   "questions": [
+    "Was sind Programme ?",
+    "Was weißt du über Programme ?",
+    "Erzähl mir etwas über Programme .",
+    "Kannst du mir Programme erklären ?"
+   ],
+   "answer": "Programme"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Roboter sind Maschinen , die Aufgaben selbstständig ausführen .",
+   "questions": [
+    "Was sind Roboter ?",
+    "Was weißt du über Roboter ?",
+    "Erzähl mir etwas über Roboter .",
+    "Kannst du mir Roboter erklären ?"
+   ],
+   "answer": "Roboter"
+  },
+  {
+   "topic": "technology",
+   "sentence": "Künstliche *Intelligenz ist lernfähige Software .",
+   "questions": [
+    "Was ist Künstliche Intelligenz ?",
+    "Was weißt du über Künstliche Intelligenz ?",
+    "Erzähl mir etwas über Künstliche Intelligenz .",
+    "Kannst du mir Künstliche Intelligenz erklären ?"
+   ],
+   "answer": "Intelligenz"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Telefone sind Geräte zum Sprechen aus der Ferne .",
+   "questions": [
+    "Was sind Telefone ?",
+    "Was weißt du über Telefone ?",
+    "Erzähl mir etwas über Telefone .",
+    "Kannst du mir Telefone erklären ?"
+   ],
+   "answer": "Telefone"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Kameras sind Geräte zum Fotografieren .",
+   "questions": [
+    "Was sind Kameras ?",
+    "Was weißt du über Kameras ?",
+    "Erzähl mir etwas über Kameras .",
+    "Kannst du mir Kameras erklären ?"
+   ],
+   "answer": "Kameras"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Autos sind Fahrzeuge mit vier Rädern und Motor .",
+   "questions": [
+    "Was sind Autos ?",
+    "Was weißt du über Autos ?",
+    "Erzähl mir etwas über Autos .",
+    "Kannst du mir Autos erklären ?"
+   ],
+   "answer": "Autos"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Fahrräder sind Fahrzeuge , die mit Pedalen angetrieben werden .",
+   "questions": [
+    "Was sind Fahrräder ?",
+    "Was weißt du über Fahrräder ?",
+    "Erzähl mir etwas über Fahrräder .",
+    "Kannst du mir Fahrräder erklären ?"
+   ],
+   "answer": "Fahrräder"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Flugzeuge sind Luftfahrzeuge mit Tragflächen .",
+   "questions": [
+    "Was sind Flugzeuge ?",
+    "Was weißt du über Flugzeuge ?",
+    "Erzähl mir etwas über Flugzeuge .",
+    "Kannst du mir Flugzeuge erklären ?"
+   ],
+   "answer": "Flugzeuge"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Schiffe sind große Fahrzeuge für das Wasser .",
+   "questions": [
+    "Was sind Schiffe ?",
+    "Was weißt du über Schiffe ?",
+    "Erzähl mir etwas über Schiffe .",
+    "Kannst du mir Schiffe erklären ?"
+   ],
+   "answer": "Schiffe"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Brücken sind Bauwerke , die Hindernisse überspannen .",
+   "questions": [
+    "Was sind Brücken ?",
+    "Was weißt du über Brücken ?",
+    "Erzähl mir etwas über Brücken .",
+    "Kannst du mir Brücken erklären ?"
+   ],
+   "answer": "Brücken"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Motoren sind Maschinen , die Bewegung erzeugen .",
+   "questions": [
+    "Was sind Motoren ?",
+    "Was weißt du über Motoren ?",
+    "Erzähl mir etwas über Motoren .",
+    "Kannst du mir Motoren erklären ?"
+   ],
+   "answer": "Motoren"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Batterien sind Speicher für elektrischen Strom .",
+   "questions": [
+    "Was sind Batterien ?",
+    "Was weißt du über Batterien ?",
+    "Erzähl mir etwas über Batterien .",
+    "Kannst du mir Batterien erklären ?"
+   ],
+   "answer": "Batterien"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Mikroskope sind Geräte , die kleine Dinge vergrößern .",
+   "questions": [
+    "Was sind Mikroskope ?",
+    "Was weißt du über Mikroskope ?",
+    "Erzähl mir etwas über Mikroskope .",
+    "Kannst du mir Mikroskope erklären ?"
+   ],
+   "answer": "Mikroskope"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Fernrohre sind Geräte , die ferne Dinge näher zeigen .",
+   "questions": [
+    "Was sind Fernrohre ?",
+    "Was weißt du über Fernrohre ?",
+    "Erzähl mir etwas über Fernrohre .",
+    "Kannst du mir Fernrohre erklären ?"
+   ],
+   "answer": "Fernrohre"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Uhren sind Geräte , die die Uhrzeit anzeigen .",
+   "questions": [
+    "Was sind Uhren ?",
+    "Was weißt du über Uhren ?",
+    "Erzähl mir etwas über Uhren .",
+    "Kannst du mir Uhren erklären ?"
+   ],
+   "answer": "Uhren"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Thermometer sind Geräte , die Temperatur messen .",
+   "questions": [
+    "Was sind Thermometer ?",
+    "Was weißt du über Thermometer ?",
+    "Erzähl mir etwas über Thermometer .",
+    "Kannst du mir Thermometer erklären ?"
+   ],
+   "answer": "Thermometer"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Kraftwerke sind Anlagen , die Strom erzeugen .",
+   "questions": [
+    "Was sind Kraftwerke ?",
+    "Was weißt du über Kraftwerke ?",
+    "Erzähl mir etwas über Kraftwerke .",
+    "Kannst du mir Kraftwerke erklären ?"
+   ],
+   "answer": "Kraftwerke"
+  },
+  {
+   "topic": "technology",
+   "sentence": "*Windräder sind Anlagen , die Windkraft in Strom umwandeln .",
+   "questions": [
+    "Was sind Windräder ?",
+    "Was weißt du über Windräder ?",
+    "Erzähl mir etwas über Windräder .",
+    "Kannst du mir Windräder erklären ?"
+   ],
+   "answer": "Windräder"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Brot ist ein Lebensmittel aus Mehl , Wasser und Hefe .",
+   "questions": [
+    "Was ist Brot ?",
+    "Was weißt du über Brot ?",
+    "Erzähl mir etwas über Brot .",
+    "Kannst du mir Brot erklären ?"
+   ],
+   "answer": "Brot"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Käse ist ein Lebensmittel aus Milch .",
+   "questions": [
+    "Was ist Käse ?",
+    "Was weißt du über Käse ?",
+    "Erzähl mir etwas über Käse .",
+    "Kannst du mir Käse erklären ?"
+   ],
+   "answer": "Käse"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Kaffee ist ein Getränk aus gerösteten Bohnen .",
+   "questions": [
+    "Was ist Kaffee ?",
+    "Was weißt du über Kaffee ?",
+    "Erzähl mir etwas über Kaffee .",
+    "Kannst du mir Kaffee erklären ?"
+   ],
+   "answer": "Kaffee"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Tee ist ein Getränk aus getrockneten Blättern .",
+   "questions": [
+    "Was ist Tee ?",
+    "Was weißt du über Tee ?",
+    "Erzähl mir etwas über Tee .",
+    "Kannst du mir Tee erklären ?"
+   ],
+   "answer": "Tee"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Schokolade ist eine Süßigkeit aus Kakao .",
+   "questions": [
+    "Was ist Schokolade ?",
+    "Was weißt du über Schokolade ?",
+    "Erzähl mir etwas über Schokolade .",
+    "Kannst du mir Schokolade erklären ?"
+   ],
+   "answer": "Schokolade"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Obst sind essbare Früchte wie Äpfel und Birnen .",
+   "questions": [
+    "Was sind Obst ?",
+    "Was weißt du über Obst ?",
+    "Erzähl mir etwas über Obst .",
+    "Kannst du mir Obst erklären ?"
+   ],
+   "answer": "Obst"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Gemüse sind essbare Pflanzenteile wie Karotten und Bohnen .",
+   "questions": [
+    "Was sind Gemüse ?",
+    "Was weißt du über Gemüse ?",
+    "Erzähl mir etwas über Gemüse .",
+    "Kannst du mir Gemüse erklären ?"
+   ],
+   "answer": "Gemüse"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Weihnachten ist das Fest der Geburt Jesu .",
+   "questions": [
+    "Was ist Weihnachten ?",
+    "Was weißt du über Weihnachten ?",
+    "Erzähl mir etwas über Weihnachten .",
+    "Kannst du mir Weihnachten erklären ?"
+   ],
+   "answer": "Weihnachten"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Ostern ist das Fest der Auferstehung Jesu .",
+   "questions": [
+    "Was ist Ostern ?",
+    "Was weißt du über Ostern ?",
+    "Erzähl mir etwas über Ostern .",
+    "Kannst du mir Ostern erklären ?"
+   ],
+   "answer": "Ostern"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Fußball ist ein Ballspiel mit elf Spielern je Mannschaft .",
+   "questions": [
+    "Was ist Fußball ?",
+    "Was weißt du über Fußball ?",
+    "Erzähl mir etwas über Fußball .",
+    "Kannst du mir Fußball erklären ?"
+   ],
+   "answer": "Fußball"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Schach ist ein Brettspiel für zwei Personen .",
+   "questions": [
+    "Was ist Schach ?",
+    "Was weißt du über Schach ?",
+    "Erzähl mir etwas über Schach .",
+    "Kannst du mir Schach erklären ?"
+   ],
+   "answer": "Schach"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "Die Olympischen *Spiele sind ein sportlicher Wettkampf der ganzen Welt .",
+   "questions": [
+    "Was sind die Olympischen Spiele ?",
+    "Was weißt du über die Olympischen Spiele ?",
+    "Erzähl mir etwas über die Olympischen Spiele .",
+    "Kannst du mir die Olympischen Spiele erklären ?"
+   ],
+   "answer": "Spiele"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Häuser sind Gebäude , in denen Menschen wohnen .",
+   "questions": [
+    "Was sind Häuser ?",
+    "Was weißt du über Häuser ?",
+    "Erzähl mir etwas über Häuser .",
+    "Kannst du mir Häuser erklären ?"
+   ],
+   "answer": "Häuser"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Zeitungen sind gedruckte Nachrichten .",
+   "questions": [
+    "Was sind Zeitungen ?",
+    "Was weißt du über Zeitungen ?",
+    "Erzähl mir etwas über Zeitungen .",
+    "Kannst du mir Zeitungen erklären ?"
+   ],
+   "answer": "Zeitungen"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Wörterbücher sind Nachschlagewerke für Wörter .",
+   "questions": [
+    "Was sind Wörterbücher ?",
+    "Was weißt du über Wörterbücher ?",
+    "Erzähl mir etwas über Wörterbücher .",
+    "Kannst du mir Wörterbücher erklären ?"
+   ],
+   "answer": "Wörterbücher"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Ärzte sind Menschen , die Kranke behandeln .",
+   "questions": [
+    "Was sind Ärzte ?",
+    "Was weißt du über Ärzte ?",
+    "Erzähl mir etwas über Ärzte .",
+    "Kannst du mir Ärzte erklären ?"
+   ],
+   "answer": "Ärzte"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Lehrer sind Menschen , die andere unterrichten .",
+   "questions": [
+    "Was sind Lehrer ?",
+    "Was weißt du über Lehrer ?",
+    "Erzähl mir etwas über Lehrer .",
+    "Kannst du mir Lehrer erklären ?"
+   ],
+   "answer": "Lehrer"
+  },
+  {
+   "topic": "daily_life",
+   "sentence": "*Bauern sind Menschen , die Felder bestellen .",
+   "questions": [
+    "Was sind Bauern ?",
+    "Was weißt du über Bauern ?",
+    "Erzähl mir etwas über Bauern .",
+    "Kannst du mir Bauern erklären ?"
+   ],
+   "answer": "Bauern"
+  }
+ ]
+}

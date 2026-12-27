@@ -38,7 +38,9 @@ WATERS = {"die": """Nordsee Ostsee Donau Elbe Oder Weichsel Wolga Rhone Saône S
 # A word that only one sentence holds weighs most in the brain's search. In a name such as "Bal du
 # moulin" or "Tirich Mir" an everyday word would draw every question that says "weißt du".
 EVERYDAY = set("""ich du er es wir ihr mich mir dich dir uns euch wer wem wen was wo wann wie sag weißt
-kannst sagen bitte zu""".split())
+kannst sagen bitte zu über etwas erzähl""".split())
+# titles that would answer "Was ist die Erde ?" and the like instead of the category basics
+UNWANTED = {"geschichte", "erde", "gewitter", "tiere"}
 PLAIN_WORDS = {"in", "er", "es", "am", "im"}  # chemical symbols that are also everyday words
 
 
@@ -197,7 +199,7 @@ def build(raw: dict) -> list[dict]:
                 continue  # more than one value, or two things of one name
             subject = SHORT.get(row["subject"], row["subject"])
             if (not CLEAN.fullmatch(subject) or subject.isdigit()
-                    or EVERYDAY & set(subject.lower().split())):
+                    or (EVERYDAY | UNWANTED) & set(subject.lower().split())):
                 continue
             if topic in ("symbol", "atomic_number"):
                 number = {r["value"] for r in merged["atomic_number"].get(row["id"], [])}
