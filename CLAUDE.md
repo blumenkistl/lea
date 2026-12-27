@@ -209,4 +209,10 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   bis 5.000 Lektionen. Nur geübte Satzarten geprüft; ob sie eine neue Satzart umformt, ist offen.
 - 27.12.: Auf Wunsch des Nutzers hat Lea jetzt 512 Neuronen im mittleren Bereich (`MIDDLE`, Format 5), direkt
   übernommen. Training mit Wortstücken und Erzählen in dieser Größe ist nicht gemessen; der Nutzer testet selbst.
+- Alltägliche Fragewörter ("kennst du", "gibt es", "nenn mir") stehen fest in `ASKING` und lösen keine Nachfrage aus:
+  Eine Lea, die schnell besteht, übt seltene Frageformen nie. Dazu 19 Listen als "Ich kenne die Schriftsteller ...",
+  sonst kommt auf "Welche Schriftsteller kennst du?" ein einzelner Berufssatz. An zwei Kopien der Lea des Nutzers (512):
+  Listenfragen richtig 93-95 % nach bloßem Vorlesen, 96-100 % nach Training (240 und 480 Fragen); andere Fragen
+  95 -> 97 und 99 %. Acht Fragen nach nie Erzähltem: keine falsche Antwort ohne Nachfrage. "Welche Flüsse kennst du?"
+  geht noch nicht. Die erste Lea mit 512 Neuronen bestand nach 486 Fragen.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

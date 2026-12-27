@@ -11,7 +11,20 @@
     "Was sind die berühmtesten Schriftsteller ?",
     "Nenne berühmte Schriftsteller .",
     "Welche Schriftsteller sind berühmt ?",
-    "Kennst du berühmte Schriftsteller ?"
+    "Kennst du berühmte Schriftsteller ?",
+    "Nenne mir berühmte Schriftsteller .",
+    "Nenn mir ein paar berühmte Schriftsteller .",
+    "Welche berühmten Schriftsteller gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Schriftsteller",
+   "sentence": "Ich kenne die *Schriftsteller Goethe , Shakespeare , Tolstoi , Kafka und Cervantes .",
+   "questions": [
+    "Welche Schriftsteller kennst du ?",
+    "Kennst du Schriftsteller ?",
+    "Welche Schriftsteller kennst du denn ?"
    ]
   },
   {
@@ -23,7 +36,20 @@
     "Was sind die berühmtesten Schriftstellerinnen ?",
     "Nenne berühmte Schriftstellerinnen .",
     "Welche Schriftstellerinnen sind berühmt ?",
-    "Kennst du berühmte Schriftstellerinnen ?"
+    "Kennst du berühmte Schriftstellerinnen ?",
+    "Nenne mir berühmte Schriftstellerinnen .",
+    "Nenn mir ein paar berühmte Schriftstellerinnen .",
+    "Welche berühmten Schriftstellerinnen gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Schriftstellerinnen",
+   "sentence": "Ich kenne die *Schriftstellerinnen Astrid Lindgren , Agatha Christie , Jane Austen und Selma Lagerlöf .",
+   "questions": [
+    "Welche Schriftstellerinnen kennst du ?",
+    "Kennst du Schriftstellerinnen ?",
+    "Welche Schriftstellerinnen kennst du denn ?"
    ]
   },
   {
@@ -35,7 +61,20 @@
     "Was sind die berühmtesten Physiker ?",
     "Nenne berühmte Physiker .",
     "Welche Physiker sind berühmt ?",
-    "Kennst du berühmte Physiker ?"
+    "Kennst du berühmte Physiker ?",
+    "Nenne mir berühmte Physiker .",
+    "Nenn mir ein paar berühmte Physiker .",
+    "Welche berühmten Physiker gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Physiker",
+   "sentence": "Ich kenne die *Physiker Einstein , Newton , Planck , Maxwell und Hawking .",
+   "questions": [
+    "Welche Physiker kennst du ?",
+    "Kennst du Physiker ?",
+    "Welche Physiker kennst du denn ?"
    ]
   },
   {
@@ -47,7 +86,20 @@
     "Was sind die berühmtesten Chemiker ?",
     "Nenne berühmte Chemiker .",
     "Welche Chemiker sind berühmt ?",
-    "Kennst du berühmte Chemiker ?"
+    "Kennst du berühmte Chemiker ?",
+    "Nenne mir berühmte Chemiker .",
+    "Nenn mir ein paar berühmte Chemiker .",
+    "Welche berühmten Chemiker gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Chemiker",
+   "sentence": "Ich kenne die *Chemiker Mendelejew , Lavoisier , Nobel und Pasteur .",
+   "questions": [
+    "Welche Chemiker kennst du ?",
+    "Kennst du Chemiker ?",
+    "Welche Chemiker kennst du denn ?"
    ]
   },
   {
@@ -59,7 +111,20 @@
     "Was sind die berühmtesten Mathematiker ?",
     "Nenne berühmte Mathematiker .",
     "Welche Mathematiker sind berühmt ?",
-    "Kennst du berühmte Mathematiker ?"
+    "Kennst du berühmte Mathematiker ?",
+    "Nenne mir berühmte Mathematiker .",
+    "Nenn mir ein paar berühmte Mathematiker .",
+    "Welche berühmten Mathematiker gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Mathematiker",
+   "sentence": "Ich kenne die *Mathematiker Euklid , Archimedes , Gauß und Euler .",
+   "questions": [
+    "Welche Mathematiker kennst du ?",
+    "Kennst du Mathematiker ?",
+    "Welche Mathematiker kennst du denn ?"
    ]
   },
   {
@@ -71,7 +136,20 @@
     "Was sind die berühmtesten Mathematikerinnen ?",
     "Nenne berühmte Mathematikerinnen .",
     "Welche Mathematikerinnen sind berühmt ?",
-    "Kennst du berühmte Mathematikerinnen ?"
+    "Kennst du berühmte Mathematikerinnen ?",
+    "Nenne mir berühmte Mathematikerinnen .",
+    "Nenn mir ein paar berühmte Mathematikerinnen .",
+    "Welche berühmten Mathematikerinnen gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Mathematikerinnen",
+   "sentence": "Ich kenne die *Mathematikerinnen Emmy Noether , Ada Lovelace und Hypatia .",
+   "questions": [
+    "Welche Mathematikerinnen kennst du ?",
+    "Kennst du Mathematikerinnen ?",
+    "Welche Mathematikerinnen kennst du denn ?"
    ]
   },
   {
@@ -83,7 +161,20 @@
     "Was sind die berühmtesten Philosophen ?",
     "Nenne berühmte Philosophen .",
     "Welche Philosophen sind berühmt ?",
-    "Kennst du berühmte Philosophen ?"
+    "Kennst du berühmte Philosophen ?",
+    "Nenne mir berühmte Philosophen .",
+    "Nenn mir ein paar berühmte Philosophen .",
+    "Welche berühmten Philosophen gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Philosophen",
+   "sentence": "Ich kenne die *Philosophen Sokrates , Platon , Aristoteles , Kant und Nietzsche .",
+   "questions": [
+    "Welche Philosophen kennst du ?",
+    "Kennst du Philosophen ?",
+    "Welche Philosophen kennst du denn ?"
    ]
   },
   {
@@ -95,7 +186,20 @@
     "Was sind die berühmtesten Maler ?",
     "Nenne berühmte Maler .",
     "Welche Maler sind berühmt ?",
-    "Kennst du berühmte Maler ?"
+    "Kennst du berühmte Maler ?",
+    "Nenne mir berühmte Maler .",
+    "Nenn mir ein paar berühmte Maler .",
+    "Welche berühmten Maler gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Maler",
+   "sentence": "Ich kenne die *Maler Leonardo da Vinci , Rembrandt , Van Gogh , Picasso und Monet .",
+   "questions": [
+    "Welche Maler kennst du ?",
+    "Kennst du Maler ?",
+    "Welche Maler kennst du denn ?"
    ]
   },
   {
@@ -107,7 +211,20 @@
     "Was sind die berühmtesten Komponisten ?",
     "Nenne berühmte Komponisten .",
     "Welche Komponisten sind berühmt ?",
-    "Kennst du berühmte Komponisten ?"
+    "Kennst du berühmte Komponisten ?",
+    "Nenne mir berühmte Komponisten .",
+    "Nenn mir ein paar berühmte Komponisten .",
+    "Welche berühmten Komponisten gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Komponisten",
+   "sentence": "Ich kenne die *Komponisten Mozart , Beethoven , Bach , Vivaldi und Chopin .",
+   "questions": [
+    "Welche Komponisten kennst du ?",
+    "Kennst du Komponisten ?",
+    "Welche Komponisten kennst du denn ?"
    ]
   },
   {
@@ -119,7 +236,20 @@
     "Was sind die berühmtesten Schauspieler ?",
     "Nenne berühmte Schauspieler .",
     "Welche Schauspieler sind berühmt ?",
-    "Kennst du berühmte Schauspieler ?"
+    "Kennst du berühmte Schauspieler ?",
+    "Nenne mir berühmte Schauspieler .",
+    "Nenn mir ein paar berühmte Schauspieler .",
+    "Welche berühmten Schauspieler gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Schauspieler",
+   "sentence": "Ich kenne die *Schauspieler Charlie Chaplin , Marlon Brando und Tom Hanks .",
+   "questions": [
+    "Welche Schauspieler kennst du ?",
+    "Kennst du Schauspieler ?",
+    "Welche Schauspieler kennst du denn ?"
    ]
   },
   {
@@ -131,7 +261,20 @@
     "Was sind die berühmtesten Schauspielerinnen ?",
     "Nenne berühmte Schauspielerinnen .",
     "Welche Schauspielerinnen sind berühmt ?",
-    "Kennst du berühmte Schauspielerinnen ?"
+    "Kennst du berühmte Schauspielerinnen ?",
+    "Nenne mir berühmte Schauspielerinnen .",
+    "Nenn mir ein paar berühmte Schauspielerinnen .",
+    "Welche berühmten Schauspielerinnen gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Schauspielerinnen",
+   "sentence": "Ich kenne die *Schauspielerinnen Marilyn Monroe , Marlene Dietrich und Audrey Hepburn .",
+   "questions": [
+    "Welche Schauspielerinnen kennst du ?",
+    "Kennst du Schauspielerinnen ?",
+    "Welche Schauspielerinnen kennst du denn ?"
    ]
   },
   {
@@ -143,7 +286,20 @@
     "Was sind die berühmtesten Sänger ?",
     "Nenne berühmte Sänger .",
     "Welche Sänger sind berühmt ?",
-    "Kennst du berühmte Sänger ?"
+    "Kennst du berühmte Sänger ?",
+    "Nenne mir berühmte Sänger .",
+    "Nenn mir ein paar berühmte Sänger .",
+    "Welche berühmten Sänger gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Sänger",
+   "sentence": "Ich kenne die *Sänger Elvis Presley , Michael Jackson und Freddie Mercury .",
+   "questions": [
+    "Welche Sänger kennst du ?",
+    "Kennst du Sänger ?",
+    "Welche Sänger kennst du denn ?"
    ]
   },
   {
@@ -155,7 +311,20 @@
     "Was sind die berühmtesten Sängerinnen ?",
     "Nenne berühmte Sängerinnen .",
     "Welche Sängerinnen sind berühmt ?",
-    "Kennst du berühmte Sängerinnen ?"
+    "Kennst du berühmte Sängerinnen ?",
+    "Nenne mir berühmte Sängerinnen .",
+    "Nenn mir ein paar berühmte Sängerinnen .",
+    "Welche berühmten Sängerinnen gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Sängerinnen",
+   "sentence": "Ich kenne die *Sängerinnen Madonna , Whitney Houston und Céline Dion .",
+   "questions": [
+    "Welche Sängerinnen kennst du ?",
+    "Kennst du Sängerinnen ?",
+    "Welche Sängerinnen kennst du denn ?"
    ]
   },
   {
@@ -167,7 +336,20 @@
     "Was sind die berühmtesten Fußballspieler ?",
     "Nenne berühmte Fußballspieler .",
     "Welche Fußballspieler sind berühmt ?",
-    "Kennst du berühmte Fußballspieler ?"
+    "Kennst du berühmte Fußballspieler ?",
+    "Nenne mir berühmte Fußballspieler .",
+    "Nenn mir ein paar berühmte Fußballspieler .",
+    "Welche berühmten Fußballspieler gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Fußballspieler",
+   "sentence": "Ich kenne die *Fußballspieler Pelé , Maradona , Messi und Zidane .",
+   "questions": [
+    "Welche Fußballspieler kennst du ?",
+    "Kennst du Fußballspieler ?",
+    "Welche Fußballspieler kennst du denn ?"
    ]
   },
   {
@@ -179,7 +361,20 @@
     "Was sind die berühmtesten Seefahrer ?",
     "Nenne berühmte Seefahrer .",
     "Welche Seefahrer sind berühmt ?",
-    "Kennst du berühmte Seefahrer ?"
+    "Kennst du berühmte Seefahrer ?",
+    "Nenne mir berühmte Seefahrer .",
+    "Nenn mir ein paar berühmte Seefahrer .",
+    "Welche berühmten Seefahrer gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Seefahrer",
+   "sentence": "Ich kenne die *Seefahrer Kolumbus , Magellan , Vasco da Gama und James Cook .",
+   "questions": [
+    "Welche Seefahrer kennst du ?",
+    "Kennst du Seefahrer ?",
+    "Welche Seefahrer kennst du denn ?"
    ]
   },
   {
@@ -191,7 +386,20 @@
     "Was sind die berühmtesten Erfinder ?",
     "Nenne berühmte Erfinder .",
     "Welche Erfinder sind berühmt ?",
-    "Kennst du berühmte Erfinder ?"
+    "Kennst du berühmte Erfinder ?",
+    "Nenne mir berühmte Erfinder .",
+    "Nenn mir ein paar berühmte Erfinder .",
+    "Welche berühmten Erfinder gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Erfinder",
+   "sentence": "Ich kenne die *Erfinder Edison , Tesla , Gutenberg und James Watt .",
+   "questions": [
+    "Welche Erfinder kennst du ?",
+    "Kennst du Erfinder ?",
+    "Welche Erfinder kennst du denn ?"
    ]
   },
   {
@@ -203,7 +411,20 @@
     "Was sind die berühmtesten Astronomen ?",
     "Nenne berühmte Astronomen .",
     "Welche Astronomen sind berühmt ?",
-    "Kennst du berühmte Astronomen ?"
+    "Kennst du berühmte Astronomen ?",
+    "Nenne mir berühmte Astronomen .",
+    "Nenn mir ein paar berühmte Astronomen .",
+    "Welche berühmten Astronomen gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Astronomen",
+   "sentence": "Ich kenne die *Astronomen Kopernikus , Kepler , Galilei und Halley .",
+   "questions": [
+    "Welche Astronomen kennst du ?",
+    "Kennst du Astronomen ?",
+    "Welche Astronomen kennst du denn ?"
    ]
   },
   {
@@ -215,7 +436,20 @@
     "Was sind die berühmtesten Naturforscher ?",
     "Nenne berühmte Naturforscher .",
     "Welche Naturforscher sind berühmt ?",
-    "Kennst du berühmte Naturforscher ?"
+    "Kennst du berühmte Naturforscher ?",
+    "Nenne mir berühmte Naturforscher .",
+    "Nenn mir ein paar berühmte Naturforscher .",
+    "Welche berühmten Naturforscher gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Naturforscher",
+   "sentence": "Ich kenne die *Naturforscher Darwin , Humboldt und Linné .",
+   "questions": [
+    "Welche Naturforscher kennst du ?",
+    "Kennst du Naturforscher ?",
+    "Welche Naturforscher kennst du denn ?"
    ]
   },
   {
@@ -227,7 +461,20 @@
     "Was sind die berühmtesten Polarforscher ?",
     "Nenne berühmte Polarforscher .",
     "Welche Polarforscher sind berühmt ?",
-    "Kennst du berühmte Polarforscher ?"
+    "Kennst du berühmte Polarforscher ?",
+    "Nenne mir berühmte Polarforscher .",
+    "Nenn mir ein paar berühmte Polarforscher .",
+    "Welche berühmten Polarforscher gibt es ?"
+   ]
+  },
+  {
+   "topic": "acquainted",
+   "answer": "Polarforscher",
+   "sentence": "Ich kenne die *Polarforscher Amundsen , Scott , Shackleton und Nansen .",
+   "questions": [
+    "Welche Polarforscher kennst du ?",
+    "Kennst du Polarforscher ?",
+    "Welche Polarforscher kennst du denn ?"
    ]
   },
   {

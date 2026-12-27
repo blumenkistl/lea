@@ -217,17 +217,21 @@ def test_the_page_gets_the_readings_of_the_latest_answer(lea):
 
 
 def test_every_question_leads_to_a_sentence_with_its_answer():
-    """More knowledge must not hide the old: the brain's search by weighed words, over all files."""
+    """More knowledge must not hide the old: the brain's search by weighed words and their pieces,
+    over all files."""
+    def heard(tokens):
+        return {w.lower() for w in tokens} | {"piece " + p for w in tokens for p in pieces(w)}
+
     facts = choose(list(CATEGORIES))
     holding = defaultdict(set)
     for i, fact in enumerate(facts):
-        for word in fact.words:
-            holding[word.lower()].add(i)
+        for word in heard(fact.words):
+            holding[word].add(i)
     weight = {w: math.log((len(facts) + 1) / (len(at) + 1)) for w, at in holding.items()}
     lost = []
     for fact in facts:
         for question in fact.questions:
-            words = {w.lower() for w in tokenize(question)} & set(weight)
+            words = heard(tokenize(question)) & set(weight)
             least = 0.1 * max(weight[w] for w in words)
             shares = Counter()
             for word in words:

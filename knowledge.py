@@ -154,7 +154,8 @@ CATEGORIES = {  # file name: (title on the page, topics)
     "countries": ("Länder", ("states", "capital", "state_capital", "continent", "currency", "language")),
     "geography": ("Städte und Natur", ("city_country", "river_mouth", "mountain_country",
                                        "island_country", "lake_country")),
-    "people": ("Berühmte Personen", ("famous", "profession", "born_year", "died_year", "born_place")),
+    "people": ("Berühmte Personen", ("famous", "acquainted", "profession", "born_year", "died_year",
+                                     "born_place")),
     "arts": ("Kunst, Bücher und Filme", ("painting_artist", "book_author", "film_director")),
     "chemistry": ("Chemie", ("symbol", "atomic_number")),
 }
@@ -309,7 +310,13 @@ def professions(rows: list[dict]) -> list[dict]:
             "sentence": f"Berühmte *{plural} sind {' , '.join(first)} und {last} .",
             "questions": [f"Wer sind die berühmtesten {plural} ?", f"Was sind die berühmtesten {plural} ?",
                           f"Nenne berühmte {plural} .", f"Welche {plural} sind berühmt ?",
-                          f"Kennst du berühmte {plural} ?"]})
+                          f"Kennst du berühmte {plural} ?", f"Nenne mir berühmte {plural} .",
+                          f"Nenn mir ein paar berühmte {plural} .", f"Welche berühmten {plural} gibt es ?"]})
+        facts.append({  # without "berühmte" any one of them would do; now the whole list answers
+            "topic": "acquainted", "answer": plural,
+            "sentence": f"Ich kenne die *{plural} {' , '.join(first)} und {last} .",
+            "questions": [f"Welche {plural} kennst du ?", f"Kennst du {plural} ?",
+                          f"Welche {plural} kennst du denn ?"]})
     listed = len(facts)
     for row in sorted(rows, key=lambda r: (-r["fame"], r["id"])):
         name = row["subject"]

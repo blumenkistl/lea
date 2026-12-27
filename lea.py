@@ -69,10 +69,12 @@ OWN = TURN + 1  # her own voice is heard on channels of its own
 INPUTS = OWN + fx.WIDTH
 MIDDLE = 512  # neurons between hearing and memory on one side and speaking on the other
 FORMAT = 5  # of ``life.json``; a brain cannot grow, and lives of format 4 have 128 in the middle
-# German question words and articles say nothing about which sentence is meant. Every further
-# helper word is learned from confirmed answers (``Lea.confirm``).
+# German question words and articles say nothing about which sentence is meant, nor do the common
+# ways to ask. Every further helper word is learned from confirmed answers (``Lea.confirm``).
 GRAMMAR = """wer wen wem wessen was wann wo woher wohin wie warum welche welcher welches welchen
 welchem der die das den dem des ein eine einen einem einer ist""".split()
+ASKING = """du mir uns bitte denn mal ein paar gibt es kennst kennt weißt kannst könntest nenne nenn
+nennen sag sage sagen erzähl erzähle erzählen erklär erkläre erklären etwas über""".split()
 # never nouns: a capital in the middle of a sentence was a title's
 LITTLE = {*GRAMMAR, *"im vom zum am und oder von drei zwei sieben man zurück the".split()}
 # asked with one of these words she is listened to beyond the first full stop
@@ -469,7 +471,7 @@ class Lea:
                 "questions": len(state["conversation"]) + sum(r["asked"] for r in state["training"]),
                 "corrections": sum(e["correction"] is not None for e in state["conversation"])
                 + sum(r["corrected"] for r in state["training"]),
-                "helper_words": len(state["helper_words"]), "latest": self.latest}
+                "helper_words": len({*state["helper_words"], *ASKING}), "latest": self.latest}
 
     def recalled(self) -> int | None:
         """The sentence whose record the brain itself read for its latest word."""
@@ -480,7 +482,7 @@ class Lea:
     def missing(self, question: list[str], words: list[str]) -> list[str]:
         """The question's words, helper words aside, that these words do not hold. Another form and
         a slip of the pen count as held (``related``)."""
-        held = {*map(str.lower, words), *self.state["helper_words"]}
+        held = {*map(str.lower, words), *self.state["helper_words"], *ASKING}
         return [w for w in dict.fromkeys(question) if is_word(w) and w.lower() not in held
                 and not any(related(w, h, w.lower() in self._cases) for h in words)]
 
@@ -508,7 +510,7 @@ class Lea:
     def confirm(self, missing: list[str]) -> None:
         """The answer was right without these words, so they are helper words."""
         known = self.state["helper_words"]
-        known.extend(w.lower() for w in missing if w.lower() not in known)
+        known.extend(w.lower() for w in missing if w.lower() not in {*known, *ASKING})
 
     def set_lesson_rate(self, share: float) -> None:
         """How strongly a lesson changes the synapses, as a share of the library's own rate."""
