@@ -403,10 +403,10 @@ function renderHud(brain, running) {
       ['Hilfswörter', number(brain.helper_words)]])];
   const last = brain.latest;
   if (last) {
-    parts.push(list('Letzte Antwort', [
+    parts.push(list(last.certainty == null ? 'Beim Zuhören' : 'Letztes Sprechen', [
       ['Zur Ruhe gekommen', last.settled ? `ja, ${last.steps} Schritte` : 'nein'],
       ['Restfehler', last.residual.toExponential(1).replace('.', ',')],
-      ['Sicher beim Aussprechen', `${Math.floor(100 * last.certainty)} %`, last.certainty]]));
+      ...(last.certainty == null ? [] : [['Sicher beim Aussprechen', `${Math.floor(100 * last.certainty)} %`, last.certainty]])]));
     parts.push(list('Aktive Neuronen', Object.entries(REGIONS).filter(([key]) => last.regions[key]).map(([key, name]) => {
       const {active, neurons} = last.regions[key];
       return [name, `${number(active)} / ${number(neurons)}`, active / neurons];
@@ -423,7 +423,7 @@ function renderHud(brain, running) {
       part.append(el('h3', `${REGIONS[key]}: jedes Feld ein Neuron`), cells);
       parts.push(part);
     }
-  } else parts.push(el('p', 'Nach der nächsten Antwort siehst du hier, was im Brain passiert ist.', 'muted'));
+  } else parts.push(el('p', 'Sobald Lea zuhört oder spricht, siehst du hier, was im Brain passiert.', 'muted'));
   $('hud-body').replaceChildren(...parts);
   $('hud-live').hidden = !running;
 }

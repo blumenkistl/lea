@@ -160,6 +160,7 @@ class Lea:
         self.put_away: Path | None = None  # where an older life was moved to
         self.found: int | None = None  # the sentence read for the latest answer
         self._still_hears: tuple | None = None  # the words heard last, and the brain's state then
+        self._certainty = 1.0  # the lowest of the sentence she is saying
         self.latest: dict | None = None  # readings of the latest answer, for the page
         self.training = False  # set by the trainer: the page may not change Lea meanwhile
         self._put_away_old_life()
@@ -368,6 +369,7 @@ class Lea:
             raise LeaError("Leas Gedächtnis ist voll.")
         for i, word in enumerate(words):
             self._listen(words, words[:i], word)
+        self._take_readings(None)
         self.state["sentences"].append({"words": words, "source": source})
         number = len(self.state["sentences"]) - 1
         self._place(number, words)
@@ -384,6 +386,7 @@ class Lea:
             raise LeaError("Leas Gedächtnis ist voll.")
         for i, word in enumerate(spoken):
             self._listen(before if words is None else words, spoken[:i], word, before)
+        self._take_readings(None)
         self._note(number, len(spoken), after)
 
     def _next_word(self, question: list[str], said: list[str],
@@ -391,6 +394,11 @@ class Lea:
         """The word she says next, or None for babble."""
         self._listen(question, said, told=told)
         choice = np.asarray(self.brain.act(SILENCE, greedy=True)).reshape(-1)
+        agent = self.brain.basal_ganglia
+        chance = self._chance(np.asarray(agent.probabilities(agent.state, temperature=TEMPERATURE))
+                              .reshape(PARTS, CHOICES).argmax(1))
+        self._certainty = min(self._certainty, chance) if said else chance
+        self._take_readings(self._certainty)
         number = int(np.ravel_multi_index(tuple(choice), (CHOICES,) * PARTS))
         key = self._by_spelling.get(number)
         return None if key is None else self._written(key)
@@ -405,15 +413,11 @@ class Lea:
     def answer(self, question: list[str]) -> list[str | None]:
         """What she says to the question, up to the full stop or the first babbled word."""
         said: list[str | None] = []
-        self.found, certainty = None, 1.0
+        self.found = None
         while len(said) < LONGEST and (not said or said[-1] not in (STOP, None)):
             said.append(self._next_word(question, said))
             if len(said) == 1:
                 self.found = self.recalled()
-            certainty = min(certainty, self._chance(np.asarray(self.brain.basal_ganglia.probabilities(
-                self.brain.basal_ganglia.state, temperature=TEMPERATURE)).reshape(PARTS, CHOICES)
-                .argmax(1)))
-        self._take_readings(certainty)
         return said
 
     def go_on(self, question: list[str], first: list[str]) -> list[list[str | None]]:
@@ -441,7 +445,8 @@ class Lea:
         chances = actor.probabilities(actor.state, temperature=TEMPERATURE)[0]
         return float(np.prod(chances.reshape(PARTS, CHOICES)[np.arange(PARTS), parts]))
 
-    def _take_readings(self, certainty: float) -> None:
+    def _take_readings(self, certainty: float | None) -> None:
+        """For the page; ``certainty`` is None while she listens."""
         settled = self.brain.last_settlement
         activity = np.abs(np.asarray(self.brain.basal_ganglia.state.activation)).reshape(-1)
         regions = {name: activity[np.asarray(index)] for name, index in

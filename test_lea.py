@@ -207,7 +207,7 @@ def test_a_confirmed_wording_is_no_longer_asked_about(lea):
 
 
 def test_the_page_gets_the_readings_of_the_latest_answer(lea):
-    assert lea.vitals()["latest"] is None
+    assert lea.vitals()["latest"]["certainty"] is None  # she has only listened
     lea.ask("Wo wohnt Anna Gruber?")
     vitals = json.loads(json.dumps(lea.vitals()))
     assert vitals["neurons"] > 3000 and vitals["records"] == 19 and vitals["sentences"] == 2
