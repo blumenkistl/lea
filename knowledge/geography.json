@@ -3,6 +3,32 @@
  "source": "Wikidata (CC0)",
  "facts": [
   {
+   "topic": "known_rivers",
+   "answer": "Flüsse",
+   "sentence": "Ich kenne die *Flüsse Donau , Rhein , Elbe , Nil , Amazonas und Mississippi .",
+   "questions": [
+    "Welche Flüsse kennst du ?",
+    "Kennst du Flüsse ?",
+    "Welche Flüsse kennst du denn ?",
+    "Welche Flüsse gibt es ?",
+    "Nenne mir Flüsse .",
+    "Nenn mir ein paar Flüsse ."
+   ]
+  },
+  {
+   "topic": "known_mountains",
+   "answer": "Berge",
+   "sentence": "Ich kenne die *Berge Großglockner , Zugspitze , Matterhorn , Kilimandscharo und Mount Everest .",
+   "questions": [
+    "Welche Berge kennst du ?",
+    "Kennst du Berge ?",
+    "Welche Berge kennst du denn ?",
+    "Welche Berge gibt es ?",
+    "Nenne mir Berge .",
+    "Nenn mir ein paar Berge ."
+   ]
+  },
+  {
    "topic": "river_mouth",
    "sentence": "Der Fluss Nil mündet in das *Mittelmeer .",
    "questions": [

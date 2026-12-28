@@ -151,8 +151,10 @@ def make(topic: str, s: str, v: str, told_again: bool = False) -> tuple[str, lis
 
 
 CATEGORIES = {  # file name: (title on the page, topics)
-    "countries": ("Länder", ("states", "capital", "state_capital", "continent", "currency", "language")),
-    "geography": ("Städte und Natur", ("city_country", "river_mouth", "mountain_country",
+    "countries": ("Länder", ("states", "known_countries", "portrait", "capital", "state_capital",
+                             "continent", "currency", "language")),
+    "geography": ("Städte und Natur", ("known_rivers", "known_mountains", "city_country",
+                                       "river_mouth", "mountain_country",
                                        "island_country", "lake_country")),
     "people": ("Berühmte Personen", ("famous", "acquainted", "profession", "born_year", "died_year",
                                      "born_place")),
@@ -217,6 +219,37 @@ def build(raw: dict) -> list[dict]:
         made = without_doubles(made)
         facts += made[: LIMITS.get(topic)]
     return facts
+
+
+def portraits(facts: list[dict]) -> list[dict]:
+    """One sentence with all she knows about a country. Without it "Was weißt du über Österreich ?"
+    finds "Die Stadt Linz liegt in Österreich" as well as any other. No two words in a row come
+    twice, as her own last two words tell her where she is; and the words of the single questions,
+    such as "Währung" and "Kontinent", are left to the sentences that answer them."""
+    told = defaultdict(dict)
+    for fact in facts:
+        if fact["topic"] in ("capital", "continent", "currency", "language"):
+            told[fact["wikidata"]][fact["topic"]] = fact
+    out = []
+    for topics in told.values():
+        if not {"capital", "continent", "currency"} <= set(topics):
+            continue
+        whose, city = re.search(r"Hauptstadt (.+) ist (.+) \.", topics["capital"]["sentence"]).groups()
+        # "Was weißt du über Inseln ?" asks for no country, and "Staaten von ..." holds a second "von"
+        if "inseln" in whose or " von " in whose:
+            continue
+        about = whose.replace("der ", "die ").replace("des ", "den ").removeprefix("von ")
+        land = topics["continent"]["sentence"].split("*")[1].removesuffix(" .")
+        money = topics["currency"]["sentence"].split(" ist ")[1].removesuffix(" .")
+        speech = f" , man spricht {topics['language']['answer']}" if "language" in topics else ""
+        out.append({"topic": "portrait", "answer": tokenize(about)[-1], "fame": topics["capital"]["fame"],
+                    "sentence": f"Über {last_marked(about)} weiß ich einiges : " + (
+                        f"Die Hauptstadt ist {city}{speech} , Zahlungsmittel ist {money} und alles "
+                        f"befindet sich in {land} ."
+                    ).replace("*", ""),
+                    "questions": [f"Was weißt du über {about} ?", f"Erzähl mir etwas über {about} .",
+                                  f"Kannst du mir etwas über {about} erzählen ?"]})
+    return out
 
 
 STATES = {
@@ -298,6 +331,32 @@ Polarforscher: Amundsen, Scott, Shackleton, Nansen
 """
 
 
+PLACES = {  # topic: the list she tells when asked which ones she knows
+    "known_rivers": "Flüsse: Donau, Rhein, Elbe, Nil, Amazonas, Mississippi",
+    "known_mountains": "Berge: Großglockner, Zugspitze, Matterhorn, Kilimandscharo, Mount Everest",
+    "known_countries": "Länder: Österreich, Deutschland, Italien, Frankreich, Spanien, Polen, Japan, China",
+}
+
+
+def known(topic: str, line: str) -> dict:
+    """What she tells of a whole kind. Its names are hers to say, not all there are."""
+    plural, names = line.split(": ")
+    *first, last = names.split(", ")
+    return {"topic": topic, "answer": plural,
+            "sentence": f"Ich kenne die *{plural} {' , '.join(first)} und {last} .",
+            "questions": [f"Welche {plural} kennst du ?", f"Kennst du {plural} ?",
+                          f"Welche {plural} kennst du denn ?"]}
+
+
+def places() -> list[dict]:
+    facts = [known(topic, line) for topic, line in PLACES.items()]
+    for fact in facts:  # no other sentence lists them, so these lead here too
+        plural = fact["answer"]
+        fact["questions"] += [f"Welche {plural} gibt es ?", f"Nenne mir {plural} .",
+                              f"Nenn mir ein paar {plural} ."]
+    return facts
+
+
 def professions(rows: list[dict]) -> list[dict]:
     """Lists of famous people, and what a person did: the first profession in Wikidata's German
     description."""
@@ -312,11 +371,8 @@ def professions(rows: list[dict]) -> list[dict]:
                           f"Nenne berühmte {plural} .", f"Welche {plural} sind berühmt ?",
                           f"Kennst du berühmte {plural} ?", f"Nenne mir berühmte {plural} .",
                           f"Nenn mir ein paar berühmte {plural} .", f"Welche berühmten {plural} gibt es ?"]})
-        facts.append({  # without "berühmte" any one of them would do; now the whole list answers
-            "topic": "acquainted", "answer": plural,
-            "sentence": f"Ich kenne die *{plural} {' , '.join(first)} und {last} .",
-            "questions": [f"Welche {plural} kennst du ?", f"Kennst du {plural} ?",
-                          f"Welche {plural} kennst du denn ?"]})
+        # without "berühmte" any one of them would do; now the whole list answers
+        facts.append(known("acquainted", line))
     listed = len(facts)
     for row in sorted(rows, key=lambda r: (-r["fame"], r["id"])):
         name = row["subject"]
@@ -344,7 +400,8 @@ def write(name: str, title: str, facts: list[dict], source: str = "Wikidata (CC0
 
 if __name__ == "__main__":
     raw = json.loads((FOLDER / "raw" / "wikidata.json").read_text(encoding="utf-8"))
-    everything = states() + professions(raw["description"]) + build(raw)
+    built = build(raw)
+    everything = states() + places() + portraits(built) + professions(raw["description"]) + built
     for name, (title, topics) in CATEGORIES.items():
         facts = [f for f in everything if f["topic"] in topics]
         write(name, title, facts)

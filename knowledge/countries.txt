@@ -27,6 +27,152 @@ Die Hauptstadt von Schleswig-Holstein ist Kiel.
 Die Hauptstadt von Rheinland-Pfalz ist Mainz.
 Die Hauptstadt von Sachsen-Anhalt ist Magdeburg.
 Die Hauptstadt von Mecklenburg-Vorpommern ist Schwerin.
+Ich kenne die Länder Österreich, Deutschland, Italien, Frankreich, Spanien, Polen, Japan und China.
+Über Japan weiß ich einiges: Die Hauptstadt ist Tokio, man spricht Japanisch, Zahlungsmittel ist Yen und alles befindet sich in Asien.
+Über Italien weiß ich einiges: Die Hauptstadt ist Rom, man spricht Italienisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Deutschland weiß ich einiges: Die Hauptstadt ist Berlin, man spricht Deutsch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Indien weiß ich einiges: Die Hauptstadt ist Neu-Delhi, Zahlungsmittel ist Indische Rupie und alles befindet sich in Asien.
+Über China weiß ich einiges: Die Hauptstadt ist Peking, man spricht Hochchinesisch, Zahlungsmittel ist Renminbi und alles befindet sich in Asien.
+Über Finnland weiß ich einiges: Die Hauptstadt ist Helsinki, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Mexiko weiß ich einiges: Die Hauptstadt ist Mexiko-Stadt, Zahlungsmittel ist Mexikanischer Peso und alles befindet sich in Nordamerika.
+Über Australien weiß ich einiges: Die Hauptstadt ist Canberra, man spricht Englisch, Zahlungsmittel ist Australischer Dollar und alles befindet sich in Ozeanien.
+Über Kanada weiß ich einiges: Die Hauptstadt ist Ottawa, Zahlungsmittel ist kanadischer Dollar und alles befindet sich in Nordamerika.
+Über Großbritannien weiß ich einiges: Die Hauptstadt ist London, man spricht Englisch, Zahlungsmittel ist Pfund Sterling und alles befindet sich in Europa.
+Über Spanien weiß ich einiges: Die Hauptstadt ist Madrid, man spricht Spanisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Norwegen weiß ich einiges: Die Hauptstadt ist Oslo, Zahlungsmittel ist norwegische Krone und alles befindet sich in Europa.
+Über Ägypten weiß ich einiges: Die Hauptstadt ist Kairo, man spricht Arabisch, Zahlungsmittel ist ägyptisches Pfund und alles befindet sich in Afrika.
+Über Polen weiß ich einiges: Die Hauptstadt ist Warschau, man spricht Polnisch, Zahlungsmittel ist Złoty und alles befindet sich in Europa.
+Über die Ukraine weiß ich einiges: Die Hauptstadt ist Kiew, man spricht Ukrainisch, Zahlungsmittel ist Hrywnja und alles befindet sich in Europa.
+Über Albanien weiß ich einiges: Die Hauptstadt ist Tirana, man spricht Albanisch, Zahlungsmittel ist Albanischer Lek und alles befindet sich in Europa.
+Über Brasilien weiß ich einiges: Die Hauptstadt ist Brasília, man spricht Portugiesisch, Zahlungsmittel ist brasilianischer Real und alles befindet sich in Südamerika.
+Über die Schweiz weiß ich einiges: Die Hauptstadt ist Bern, Zahlungsmittel ist Schweizer Franken und alles befindet sich in Europa.
+Über Belgien weiß ich einiges: Die Hauptstadt ist Brüssel, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Israel weiß ich einiges: Die Hauptstadt ist Jerusalem, man spricht Hebräisch, Zahlungsmittel ist Schekel und alles befindet sich in Asien.
+Über den Iran weiß ich einiges: Die Hauptstadt ist Teheran, man spricht Persisch, Zahlungsmittel ist iranischer Rial und alles befindet sich in Asien.
+Über Griechenland weiß ich einiges: Die Hauptstadt ist Athen, man spricht Griechisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Algerien weiß ich einiges: Die Hauptstadt ist Algier, Zahlungsmittel ist algerischer Dinar und alles befindet sich in Afrika.
+Über Österreich weiß ich einiges: Die Hauptstadt ist Wien, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Portugal weiß ich einiges: Die Hauptstadt ist Lissabon, man spricht Portugiesisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Vietnam weiß ich einiges: Die Hauptstadt ist Hanoi, man spricht Vietnamesisch, Zahlungsmittel ist vietnamesischer Đồng und alles befindet sich in Asien.
+Über Schweden weiß ich einiges: Die Hauptstadt ist Stockholm, man spricht Schwedisch, Zahlungsmittel ist schwedische Krone und alles befindet sich in Europa.
+Über Kolumbien weiß ich einiges: Die Hauptstadt ist Bogotá, man spricht Spanisch, Zahlungsmittel ist kolumbianischer Peso und alles befindet sich in Südamerika.
+Über Indonesien weiß ich einiges: Die Hauptstadt ist Jakarta, man spricht Indonesisch, Zahlungsmittel ist indonesische Rupiah und alles befindet sich in Asien.
+Über Aserbaidschan weiß ich einiges: Die Hauptstadt ist Baku, man spricht Aserbaidschanisch, Zahlungsmittel ist Aserbaidschan-Manat und alles befindet sich in Asien.
+Über Afghanistan weiß ich einiges: Die Hauptstadt ist Kabul, Zahlungsmittel ist Afghani und alles befindet sich in Asien.
+Über Bulgarien weiß ich einiges: Die Hauptstadt ist Sofia, man spricht Bulgarisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Belarus weiß ich einiges: Die Hauptstadt ist Minsk, Zahlungsmittel ist Belarussischer Rubel und alles befindet sich in Europa.
+Über Kroatien weiß ich einiges: Die Hauptstadt ist Zagreb, man spricht Kroatisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Ungarn weiß ich einiges: Die Hauptstadt ist Budapest, man spricht Ungarisch, Zahlungsmittel ist Forint und alles befindet sich in Europa.
+Über Armenien weiß ich einiges: Die Hauptstadt ist Jerewan, man spricht Armenisch, Zahlungsmittel ist Dram und alles befindet sich in Asien.
+Über Pakistan weiß ich einiges: Die Hauptstadt ist Islamabad, Zahlungsmittel ist pakistanische Rupie und alles befindet sich in Asien.
+Über Island weiß ich einiges: Die Hauptstadt ist Reykjavík, man spricht Isländisch, Zahlungsmittel ist isländische Krone und alles befindet sich in Europa.
+Über Thailand weiß ich einiges: Die Hauptstadt ist Bangkok, man spricht Thailändisch, Zahlungsmittel ist Baht und alles befindet sich in Asien.
+Über Südkorea weiß ich einiges: Die Hauptstadt ist Seoul, Zahlungsmittel ist südkoreanischer Won und alles befindet sich in Asien.
+Über Tschechien weiß ich einiges: Die Hauptstadt ist Prag, man spricht Tschechisch, Zahlungsmittel ist tschechische Krone und alles befindet sich in Europa.
+Über Neuseeland weiß ich einiges: Die Hauptstadt ist Wellington, Zahlungsmittel ist Neuseeland-Dollar und alles befindet sich in Ozeanien.
+Über Estland weiß ich einiges: Die Hauptstadt ist Tallinn, man spricht Estnisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Litauen weiß ich einiges: Die Hauptstadt ist Vilnius, man spricht Litauisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Saudi-Arabien weiß ich einiges: Die Hauptstadt ist Riad, man spricht Arabisch, Zahlungsmittel ist Saudi-Rial und alles befindet sich in Asien.
+Über Georgien weiß ich einiges: Die Hauptstadt ist Tiflis, man spricht Georgisch, Zahlungsmittel ist georgischer Lari und alles befindet sich in Europa.
+Über Serbien weiß ich einiges: Die Hauptstadt ist Belgrad, man spricht Serbisch, Zahlungsmittel ist serbischer Dinar und alles befindet sich in Europa.
+Über den Irak weiß ich einiges: Die Hauptstadt ist Bagdad, Zahlungsmittel ist irakischer Dinar und alles befindet sich in Asien.
+Über Bangladesch weiß ich einiges: Die Hauptstadt ist Dhaka, man spricht Bengalisch, Zahlungsmittel ist Taka und alles befindet sich in Asien.
+Über Rumänien weiß ich einiges: Die Hauptstadt ist Bukarest, man spricht Rumänisch, Zahlungsmittel ist rumänischer Leu und alles befindet sich in Europa.
+Über die Vatikanstadt weiß ich einiges: Die Hauptstadt ist Vatikanstadt, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Irland weiß ich einiges: Die Hauptstadt ist Dublin, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über die Slowakei weiß ich einiges: Die Hauptstadt ist Bratislava, man spricht Slowakisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Syrien weiß ich einiges: Die Hauptstadt ist Damaskus, man spricht Arabisch, Zahlungsmittel ist syrische Lira und alles befindet sich in Asien.
+Über Kenia weiß ich einiges: Die Hauptstadt ist Nairobi, Zahlungsmittel ist Kenia-Schilling und alles befindet sich in Afrika.
+Über Marokko weiß ich einiges: Die Hauptstadt ist Rabat, Zahlungsmittel ist Marokkanischer Dirham und alles befindet sich in Afrika.
+Über den Sudan weiß ich einiges: Die Hauptstadt ist Chartum, Zahlungsmittel ist sudanesisches Pfund und alles befindet sich in Afrika.
+Über Lettland weiß ich einiges: Die Hauptstadt ist Riga, man spricht Lettisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über die Philippinen weiß ich einiges: Die Hauptstadt ist Manila, Zahlungsmittel ist philippinischer Peso und alles befindet sich in Asien.
+Über Libyen weiß ich einiges: Die Hauptstadt ist Tripolis, man spricht Arabisch, Zahlungsmittel ist libyscher Dinar und alles befindet sich in Afrika.
+Über Luxemburg weiß ich einiges: Die Hauptstadt ist Luxemburg, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Singapur weiß ich einiges: Die Hauptstadt ist Singapur, Zahlungsmittel ist Singapur-Dollar und alles befindet sich in Asien.
+Über Peru weiß ich einiges: Die Hauptstadt ist Lima, Zahlungsmittel ist Nuevo Sol und alles befindet sich in Südamerika.
+Über Slowenien weiß ich einiges: Die Hauptstadt ist Ljubljana, man spricht Slowenisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Moldau weiß ich einiges: Die Hauptstadt ist Kischinau, man spricht Rumänisch, Zahlungsmittel ist moldauischer Leu und alles befindet sich in Europa.
+Über den Libanon weiß ich einiges: Die Hauptstadt ist Beirut, man spricht Arabisch, Zahlungsmittel ist libanesisches Pfund und alles befindet sich in Asien.
+Über Tunesien weiß ich einiges: Die Hauptstadt ist Tunis, man spricht Arabisch, Zahlungsmittel ist tunesischer Dinar und alles befindet sich in Afrika.
+Über Malta weiß ich einiges: Die Hauptstadt ist Valletta, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Somalia weiß ich einiges: Die Hauptstadt ist Mogadischu, Zahlungsmittel ist Somalia-Schilling und alles befindet sich in Afrika.
+Über Nordmazedonien weiß ich einiges: Die Hauptstadt ist Skopje, Zahlungsmittel ist mazedonischer Denar und alles befindet sich in Europa.
+Über Zypern weiß ich einiges: Die Hauptstadt ist Nikosia, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Ghana weiß ich einiges: Die Hauptstadt ist Accra, man spricht Englisch, Zahlungsmittel ist Cedi und alles befindet sich in Afrika.
+Über Angola weiß ich einiges: Die Hauptstadt ist Luanda, man spricht Portugiesisch, Zahlungsmittel ist Kwanza und alles befindet sich in Afrika.
+Über Uruguay weiß ich einiges: Die Hauptstadt ist Montevideo, Zahlungsmittel ist uruguayischer Peso und alles befindet sich in Südamerika.
+Über Nepal weiß ich einiges: Die Hauptstadt ist Kathmandu, man spricht Nepali, Zahlungsmittel ist Nepalesische Rupie und alles befindet sich in Asien.
+Über Montenegro weiß ich einiges: Die Hauptstadt ist Podgorica, man spricht Montenegrinisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über die Mongolei weiß ich einiges: Die Hauptstadt ist Ulaanbaatar, man spricht Mongolisch, Zahlungsmittel ist Tögrög und alles befindet sich in Asien.
+Über Kirgisistan weiß ich einiges: Die Hauptstadt ist Bischkek, man spricht Kirgisisch, Zahlungsmittel ist Som und alles befindet sich in Asien.
+Über Madagaskar weiß ich einiges: Die Hauptstadt ist Antananarivo, Zahlungsmittel ist Ariary und alles befindet sich in Afrika.
+Über Monaco weiß ich einiges: Die Hauptstadt ist Monaco, man spricht Französisch, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Tansania weiß ich einiges: Die Hauptstadt ist Dodoma, Zahlungsmittel ist Tansania-Schilling und alles befindet sich in Afrika.
+Über Laos weiß ich einiges: Die Hauptstadt ist Vientiane, man spricht Laotisch, Zahlungsmittel ist Kip und alles befindet sich in Asien.
+Über Myanmar weiß ich einiges: Die Hauptstadt ist Naypyidaw, man spricht Birmanisch, Zahlungsmittel ist Kyat und alles befindet sich in Asien.
+Über Ecuador weiß ich einiges: Die Hauptstadt ist Quito, Zahlungsmittel ist US-Dollar und alles befindet sich in Südamerika.
+Über Taiwan weiß ich einiges: Die Hauptstadt ist Taipeh, Zahlungsmittel ist Neuer Taiwan-Dollar und alles befindet sich in Asien.
+Über Jordanien weiß ich einiges: Die Hauptstadt ist Amman, man spricht Arabisch, Zahlungsmittel ist jordanischer Dinar und alles befindet sich in Asien.
+Über Liechtenstein weiß ich einiges: Die Hauptstadt ist Vaduz, man spricht Deutsch, Zahlungsmittel ist Schweizer Franken und alles befindet sich in Europa.
+Über Botswana weiß ich einiges: Die Hauptstadt ist Gaborone, man spricht Englisch, Zahlungsmittel ist botswanischer Pula und alles befindet sich in Afrika.
+Über die Elfenbeinküste weiß ich einiges: Die Hauptstadt ist Yamoussoukro, man spricht Französisch, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Kamerun weiß ich einiges: Die Hauptstadt ist Yaoundé, Zahlungsmittel ist CFA-Franc BEAC und alles befindet sich in Afrika.
+Über Nordkorea weiß ich einiges: Die Hauptstadt ist Pjöngjang, Zahlungsmittel ist nordkoreanischer Won und alles befindet sich in Asien.
+Über Uganda weiß ich einiges: Die Hauptstadt ist Kampala, Zahlungsmittel ist Uganda-Schilling und alles befindet sich in Afrika.
+Über Paraguay weiß ich einiges: Die Hauptstadt ist Asunción, Zahlungsmittel ist Paraguayischer Guaraní und alles befindet sich in Südamerika.
+Über Kuba weiß ich einiges: Die Hauptstadt ist Havanna, man spricht Spanisch, Zahlungsmittel ist kubanischer Peso und alles befindet sich in Nordamerika.
+Über Mali weiß ich einiges: Die Hauptstadt ist Bamako, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Senegal weiß ich einiges: Die Hauptstadt ist Dakar, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Usbekistan weiß ich einiges: Die Hauptstadt ist Taschkent, Zahlungsmittel ist Soʻm und alles befindet sich in Asien.
+Über Sambia weiß ich einiges: Die Hauptstadt ist Lusaka, man spricht Englisch, Zahlungsmittel ist sambischer Kwacha und alles befindet sich in Afrika.
+Über Burkina Faso weiß ich einiges: Die Hauptstadt ist Ouagadougou, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Eritrea weiß ich einiges: Die Hauptstadt ist Asmara, Zahlungsmittel ist eritreischer Nakfa und alles befindet sich in Afrika.
+Über Tadschikistan weiß ich einiges: Die Hauptstadt ist Duschanbe, man spricht Tadschikisch, Zahlungsmittel ist Somoni und alles befindet sich in Asien.
+Über Benin weiß ich einiges: Die Hauptstadt ist Porto-Novo, man spricht Französisch, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Mauretanien weiß ich einiges: Die Hauptstadt ist Nouakchott, Zahlungsmittel ist Ouguiya und alles befindet sich in Afrika.
+Über Bahrain weiß ich einiges: Die Hauptstadt ist Manama, man spricht Arabisch, Zahlungsmittel ist Bahrain-Dinar und alles befindet sich in Asien.
+Über Kuwait weiß ich einiges: Die Hauptstadt ist Kuweit-Stadt, man spricht Arabisch, Zahlungsmittel ist Kuwait-Dinar und alles befindet sich in Asien.
+Über Bhutan weiß ich einiges: Die Hauptstadt ist Thimphu, man spricht Dzongkha, Zahlungsmittel ist Ngultrum und alles befindet sich in Asien.
+Über Mosambik weiß ich einiges: Die Hauptstadt ist Maputo, man spricht Portugiesisch, Zahlungsmittel ist Metical und alles befindet sich in Afrika.
+Über Ruanda weiß ich einiges: Die Hauptstadt ist Kigali, Zahlungsmittel ist Ruanda-Franc und alles befindet sich in Afrika.
+Über Burundi weiß ich einiges: Die Hauptstadt ist Gitega, Zahlungsmittel ist Burundi-Franc und alles befindet sich in Afrika.
+Über Guinea weiß ich einiges: Die Hauptstadt ist Conakry, Zahlungsmittel ist Franc Guinéen und alles befindet sich in Afrika.
+Über Guinea-Bissau weiß ich einiges: Die Hauptstadt ist Bissau, man spricht Portugiesisch, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Niger weiß ich einiges: Die Hauptstadt ist Niamey, man spricht Hausa, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Togo weiß ich einiges: Die Hauptstadt ist Lomé, man spricht Französisch, Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika.
+Über Gambia weiß ich einiges: Die Hauptstadt ist Banjul, man spricht Englisch, Zahlungsmittel ist Dalasi und alles befindet sich in Afrika.
+Über Honduras weiß ich einiges: Die Hauptstadt ist Tegucigalpa, man spricht Spanisch, Zahlungsmittel ist Lempira und alles befindet sich in Nordamerika.
+Über Dschibuti weiß ich einiges: Die Hauptstadt ist Dschibuti, Zahlungsmittel ist Dschibuti-Franc und alles befindet sich in Afrika.
+Über Turkmenistan weiß ich einiges: Die Hauptstadt ist Aschgabat, man spricht Turkmenisch, Zahlungsmittel ist Turkmenistan-Manat und alles befindet sich in Asien.
+Über Malawi weiß ich einiges: Die Hauptstadt ist Lilongwe, Zahlungsmittel ist Malawi-Kwacha und alles befindet sich in Afrika.
+Über Oman weiß ich einiges: Die Hauptstadt ist Maskat, man spricht Arabisch, Zahlungsmittel ist Omanischer Rial und alles befindet sich in Asien.
+Über Gabun weiß ich einiges: Die Hauptstadt ist Libreville, man spricht Französisch, Zahlungsmittel ist CFA-Franc BEAC und alles befindet sich in Afrika.
+Über Kap Verde weiß ich einiges: Die Hauptstadt ist Praia, Zahlungsmittel ist Kap-Verde-Escudo und alles befindet sich in Afrika.
+Über Sierra Leone weiß ich einiges: Die Hauptstadt ist Freetown, Zahlungsmittel ist Sierra-leonischer Leone und alles befindet sich in Afrika.
+Über Haiti weiß ich einiges: Die Hauptstadt ist Port-au-Prince, Zahlungsmittel ist Gourde und alles befindet sich in Nordamerika.
+Über Liberia weiß ich einiges: Die Hauptstadt ist Monrovia, man spricht Englisch, Zahlungsmittel ist Liberianischer Dollar und alles befindet sich in Afrika.
+Über Katar weiß ich einiges: Die Hauptstadt ist Doha, man spricht Arabisch, Zahlungsmittel ist Katar-Riyal und alles befindet sich in Asien.
+Über die Malediven weiß ich einiges: Die Hauptstadt ist Malé, man spricht Dhivehi, Zahlungsmittel ist Rufiyaa und alles befindet sich in Asien.
+Über Suriname weiß ich einiges: Die Hauptstadt ist Paramaribo, man spricht Niederländisch, Zahlungsmittel ist Suriname-Dollar und alles befindet sich in Südamerika.
+Über Guyana weiß ich einiges: Die Hauptstadt ist Georgetown, man spricht Englisch, Zahlungsmittel ist Guyana-Dollar und alles befindet sich in Südamerika.
+Über Kosovo weiß ich einiges: Die Hauptstadt ist Pristina, Zahlungsmittel ist Euro und alles befindet sich in Europa.
+Über Nicaragua weiß ich einiges: Die Hauptstadt ist Managua, man spricht Spanisch, Zahlungsmittel ist Córdoba Oro und alles befindet sich in Nordamerika.
+Über den Südsudan weiß ich einiges: Die Hauptstadt ist Juba, man spricht Englisch, Zahlungsmittel ist südsudanesisches Pfund und alles befindet sich in Afrika.
+Über die Komoren weiß ich einiges: Die Hauptstadt ist Moroni, Zahlungsmittel ist Komoren-Franc und alles befindet sich in Afrika.
+Über Jamaika weiß ich einiges: Die Hauptstadt ist Kingston, Zahlungsmittel ist Jamaika-Dollar und alles befindet sich in Nordamerika.
+Über Guatemala weiß ich einiges: Die Hauptstadt ist Guatemala-Stadt, man spricht Spanisch, Zahlungsmittel ist guatemaltekischer Quetzal und alles befindet sich in Nordamerika.
+Über Belize weiß ich einiges: Die Hauptstadt ist Belmopan, man spricht Englisch, Zahlungsmittel ist Belize-Dollar und alles befindet sich in Nordamerika.
+Über Fidschi weiß ich einiges: Die Hauptstadt ist Suva, Zahlungsmittel ist Fidschi-Dollar und alles befindet sich in Ozeanien.
+Über die Bahamas weiß ich einiges: Die Hauptstadt ist Nassau, man spricht Englisch, Zahlungsmittel ist Bahama-Dollar und alles befindet sich in Nordamerika.
+Über Barbados weiß ich einiges: Die Hauptstadt ist Bridgetown, man spricht Englisch, Zahlungsmittel ist Barbados-Dollar und alles befindet sich in Nordamerika.
+Über die Seychellen weiß ich einiges: Die Hauptstadt ist Victoria, Zahlungsmittel ist Seychellen-Rupie und alles befindet sich in Afrika.
+Über Dominica weiß ich einiges: Die Hauptstadt ist Roseau, man spricht Englisch, Zahlungsmittel ist Ostkaribischer Dollar und alles befindet sich in Nordamerika.
+Über Naoero weiß ich einiges: Die Hauptstadt ist Yaren, Zahlungsmittel ist Australischer Dollar und alles befindet sich in Ozeanien.
+Über Tonga weiß ich einiges: Die Hauptstadt ist Nukuʻalofa, Zahlungsmittel ist Paʻanga und alles befindet sich in Ozeanien.
+Über Samoa weiß ich einiges: Die Hauptstadt ist Apia, Zahlungsmittel ist samoanischer Tala und alles befindet sich in Ozeanien.
+Über Palau weiß ich einiges: Die Hauptstadt ist Ngerulmud, Zahlungsmittel ist US-Dollar und alles befindet sich in Ozeanien.
+Über die Salomonen weiß ich einiges: Die Hauptstadt ist Honiara, man spricht Englisch, Zahlungsmittel ist Salomonen-Dollar und alles befindet sich in Ozeanien.
 Die Hauptstadt der Türkei ist Ankara.
 Die Hauptstadt von Frankreich ist Paris.
 Die Hauptstadt von Russland ist Moskau.

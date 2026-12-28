@@ -1,0 +1,92 @@
+# Rephrasing lessons for copies of a trained Lea (512 in the middle), 8 lessons per round beside 6 or 24 ordinary
+# questions, at a share of the lesson rate. Per file: lessons, shares right on copies without feedback. 1 seed each.
+
+## lesson rate x0.1, 24 questions per round
+0 {'rephrased': 0.0, 'answered': 0.983}
+200 practised 0.0 first word 0.02 {'rephrased': 0.0, 'answered': 0.867} corrected 455 1239
+400 practised 0.0 first word 0.09 {'rephrased': 0.0, 'answered': 0.75} corrected 822 2265
+600 practised 0.0 first word 0.02 {'rephrased': 0.0, 'answered': 0.783} corrected 1159 3116
+800 practised 0.0 first word 0.13 {'rephrased': 0.0, 'answered': 0.883} corrected 1473 3964
+1000 practised 0.0 first word 0.2 {'rephrased': 0.0, 'answered': 0.95} corrected 1762 4823
+1200 practised 0.0 first word 0.31 {'rephrased': 0.0, 'answered': 0.85} corrected 2050 5507
+1400 practised 0.02 first word 0.18 {'rephrased': 0.0, 'answered': 0.85} corrected 2336 6183
+1600 practised 0.05 first word 0.22 {'rephrased': 0.0, 'answered': 0.767} corrected 2630 6844
+1800 practised 0.02 first word 0.24 {'rephrased': 0.0, 'answered': 0.9} corrected 2934 7503
+2000 practised 0.02 first word 0.36 {'rephrased': 0.0, 'answered': 1.0} corrected 3224 8156
+2200 practised 0.05 first word 0.33 {'rephrased': 0.0, 'answered': 0.933} corrected 3522 8733
+2400 practised 0.02 first word 0.42 {'rephrased': 0.0, 'answered': 0.9} corrected 3825 9297
+2600 practised 0.02 first word 0.31 {'rephrased': 0.0, 'answered': 0.917} corrected 4117 9727
+2800 practised 0.02 first word 0.38 {'rephrased': 0.0, 'answered': 0.95} corrected 4420 10155
+3000 practised 0.05 first word 0.36 {'rephrased': 0.0, 'answered': 0.917} corrected 4714 10581
+
+## lesson rate x0.1, 6 questions per round
+0 {'rephrased': 0.0, 'answered': 0.983}
+200 practised 0.0 first word 0.09 {'rephrased': 0.0, 'answered': 0.15} corrected 310 1045
+400 practised 0.0 first word 0.11 {'rephrased': 0.0, 'answered': 0.333} corrected 608 1923
+600 practised 0.0 first word 0.02 {'rephrased': 0.0, 'answered': 0.417} corrected 896 2623
+800 practised 0.0 first word 0.2 {'rephrased': 0.0, 'answered': 0.383} corrected 1171 3259
+1000 practised 0.02 first word 0.09 {'rephrased': 0.0, 'answered': 0.5} corrected 1451 3915
+1200 practised 0.02 first word 0.22 {'rephrased': 0.0, 'answered': 0.6} corrected 1728 4628
+1400 practised 0.05 first word 0.27 {'rephrased': 0.0, 'answered': 0.717} corrected 1993 5174
+1600 practised 0.05 first word 0.29 {'rephrased': 0.0, 'answered': 0.65} corrected 2258 5689
+1800 practised 0.07 first word 0.22 {'rephrased': 0.0, 'answered': 0.5} corrected 2521 6194
+2000 practised 0.1 first word 0.31 {'rephrased': 0.0, 'answered': 0.55} corrected 2783 6704
+2200 practised 0.07 first word 0.11 {'rephrased': 0.0, 'answered': 0.55} corrected 3048 7232
+2400 practised 0.15 first word 0.31 {'rephrased': 0.0, 'answered': 0.583} corrected 3286 7709
+2600 practised 0.32 first word 0.49 {'rephrased': 0.117, 'answered': 0.733} corrected 3506 8149
+2800 practised 0.32 first word 0.49 {'rephrased': 0.017, 'answered': 0.8} corrected 3717 8529
+3000 practised 0.27 first word 0.27 {'rephrased': 0.05, 'answered': 0.783} corrected 3927 8856
+
+## lesson rate x0.3, 24 questions per round
+0 {'rephrased': 0.0, 'answered': 0.983}
+200 practised 0.0 first word 0.0 {'rephrased': 0.0, 'answered': 0.767} corrected 413 1187
+400 practised 0.0 first word 0.11 {'rephrased': 0.0, 'answered': 0.9} corrected 742 2102
+600 practised 0.0 first word 0.13 {'rephrased': 0.0, 'answered': 0.95} corrected 1025 2819
+800 practised 0.02 first word 0.2 {'rephrased': 0.0, 'answered': 0.867} corrected 1278 3456
+1000 practised 0.02 first word 0.29 {'rephrased': 0.0, 'answered': 0.917} corrected 1534 4223
+1200 practised 0.05 first word 0.2 {'rephrased': 0.0, 'answered': 0.917} corrected 1786 4879
+1400 practised 0.0 first word 0.31 {'rephrased': 0.0, 'answered': 0.867} corrected 2037 5477
+1600 practised 0.07 first word 0.36 {'rephrased': 0.0, 'answered': 0.95} corrected 2264 6035
+1800 practised 0.07 first word 0.31 {'rephrased': 0.0, 'answered': 0.917} corrected 2507 6615
+2000 practised 0.07 first word 0.31 {'rephrased': 0.0, 'answered': 0.967} corrected 2745 7171
+2200 practised 0.07 first word 0.29 {'rephrased': 0.0, 'answered': 0.967} corrected 2971 7697
+2400 practised 0.02 first word 0.31 {'rephrased': 0.017, 'answered': 0.983} corrected 3192 8236
+2600 practised 0.07 first word 0.4 {'rephrased': 0.0, 'answered': 0.933} corrected 3416 8715
+2800 practised 0.12 first word 0.31 {'rephrased': 0.017, 'answered': 0.967} corrected 3645 9193
+3000 practised 0.2 first word 0.44 {'rephrased': 0.083, 'answered': 0.967} corrected 3856 9571
+
+## lesson rate x0.3, 6 questions per round
+0 {'rephrased': 0.0, 'answered': 0.983}
+200 practised 0.0 first word 0.0 {'rephrased': 0.0, 'answered': 0.317} corrected 311 1025
+400 practised 0.0 first word 0.13 {'rephrased': 0.0, 'answered': 0.617} corrected 598 1786
+600 practised 0.02 first word 0.11 {'rephrased': 0.0, 'answered': 0.683} corrected 851 2366
+800 practised 0.0 first word 0.2 {'rephrased': 0.0, 'answered': 0.7} corrected 1091 2889
+1000 practised 0.02 first word 0.29 {'rephrased': 0.0, 'answered': 0.867} corrected 1339 3391
+1200 practised 0.02 first word 0.36 {'rephrased': 0.0, 'answered': 0.767} corrected 1560 3902
+1400 practised 0.02 first word 0.36 {'rephrased': 0.0, 'answered': 0.767} corrected 1780 4483
+1600 practised 0.02 first word 0.38 {'rephrased': 0.0, 'answered': 0.883} corrected 2007 4946
+1800 practised 0.05 first word 0.42 {'rephrased': 0.0, 'answered': 0.933} corrected 2228 5391
+2000 practised 0.1 first word 0.4 {'rephrased': 0.0, 'answered': 0.817} corrected 2450 5820
+2200 practised 0.05 first word 0.42 {'rephrased': 0.0, 'answered': 0.817} corrected 2663 6230
+2400 practised 0.02 first word 0.42 {'rephrased': 0.0, 'answered': 0.833} corrected 2887 6661
+2600 practised 0.12 first word 0.44 {'rephrased': 0.0, 'answered': 0.717} corrected 3121 7104
+2800 practised 0.12 first word 0.56 {'rephrased': 0.05, 'answered': 0.733} corrected 3337 7523
+3000 practised 0.15 first word 0.6 {'rephrased': 0.05, 'answered': 0.917} corrected 3558 7931
+
+## lesson rate x1, 24 questions per round
+0 {'rephrased': 0.0, 'answered': 0.983}
+200 practised 0.0 first word 0.22 {'rephrased': 0.0, 'answered': 0.783} corrected 415 1184
+400 practised 0.0 first word 0.31 {'rephrased': 0.0, 'answered': 0.933} corrected 706 1981
+600 practised 0.0 first word 0.31 {'rephrased': 0.0, 'answered': 0.967} corrected 973 2614
+800 practised 0.0 first word 0.49 {'rephrased': 0.0, 'answered': 0.983} corrected 1204 3198
+1000 practised 0.02 first word 0.47 {'rephrased': 0.0, 'answered': 0.983} corrected 1457 3831
+1200 practised 0.02 first word 0.51 {'rephrased': 0.0, 'answered': 0.983} corrected 1672 4538
+1400 practised 0.02 first word 0.44 {'rephrased': 0.0, 'answered': 0.933} corrected 1898 5091
+1600 practised 0.02 first word 0.47 {'rephrased': 0.0, 'answered': 1.0} corrected 2118 5640
+1800 practised 0.05 first word 0.4 {'rephrased': 0.0, 'answered': 0.95} corrected 2328 6156
+2000 practised 0.05 first word 0.38 {'rephrased': 0.0, 'answered': 1.0} corrected 2546 6692
+2200 practised 0.07 first word 0.47 {'rephrased': 0.0, 'answered': 0.933} corrected 2756 7215
+2400 practised 0.07 first word 0.42 {'rephrased': 0.0, 'answered': 0.967} corrected 2963 7734
+2600 practised 0.02 first word 0.47 {'rephrased': 0.0, 'answered': 1.0} corrected 3168 8252
+2800 practised 0.07 first word 0.49 {'rephrased': 0.0, 'answered': 0.983} corrected 3376 8705
+3000 practised 0.07 first word 0.44 {'rephrased': 0.0, 'answered': 0.983} corrected 3590 9158

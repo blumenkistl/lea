@@ -260,6 +260,1614 @@
    "answer": "Schwerin"
   },
   {
+   "topic": "known_countries",
+   "answer": "Länder",
+   "sentence": "Ich kenne die *Länder Österreich , Deutschland , Italien , Frankreich , Spanien , Polen , Japan und China .",
+   "questions": [
+    "Welche Länder kennst du ?",
+    "Kennst du Länder ?",
+    "Welche Länder kennst du denn ?",
+    "Welche Länder gibt es ?",
+    "Nenne mir Länder .",
+    "Nenn mir ein paar Länder ."
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Japan",
+   "fame": 419,
+   "sentence": "Über *Japan weiß ich einiges : Die Hauptstadt ist Tokio , man spricht Japanisch , Zahlungsmittel ist Yen und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Japan ?",
+    "Erzähl mir etwas über Japan .",
+    "Kannst du mir etwas über Japan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Italien",
+   "fame": 408,
+   "sentence": "Über *Italien weiß ich einiges : Die Hauptstadt ist Rom , man spricht Italienisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Italien ?",
+    "Erzähl mir etwas über Italien .",
+    "Kannst du mir etwas über Italien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Deutschland",
+   "fame": 404,
+   "sentence": "Über *Deutschland weiß ich einiges : Die Hauptstadt ist Berlin , man spricht Deutsch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Deutschland ?",
+    "Erzähl mir etwas über Deutschland .",
+    "Kannst du mir etwas über Deutschland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Indien",
+   "fame": 404,
+   "sentence": "Über *Indien weiß ich einiges : Die Hauptstadt ist Neu-Delhi , Zahlungsmittel ist Indische Rupie und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Indien ?",
+    "Erzähl mir etwas über Indien .",
+    "Kannst du mir etwas über Indien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "China",
+   "fame": 402,
+   "sentence": "Über *China weiß ich einiges : Die Hauptstadt ist Peking , man spricht Hochchinesisch , Zahlungsmittel ist Renminbi und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über China ?",
+    "Erzähl mir etwas über China .",
+    "Kannst du mir etwas über China erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Finnland",
+   "fame": 402,
+   "sentence": "Über *Finnland weiß ich einiges : Die Hauptstadt ist Helsinki , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Finnland ?",
+    "Erzähl mir etwas über Finnland .",
+    "Kannst du mir etwas über Finnland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Mexiko",
+   "fame": 402,
+   "sentence": "Über *Mexiko weiß ich einiges : Die Hauptstadt ist Mexiko-Stadt , Zahlungsmittel ist Mexikanischer Peso und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Mexiko ?",
+    "Erzähl mir etwas über Mexiko .",
+    "Kannst du mir etwas über Mexiko erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Australien",
+   "fame": 401,
+   "sentence": "Über *Australien weiß ich einiges : Die Hauptstadt ist Canberra , man spricht Englisch , Zahlungsmittel ist Australischer Dollar und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Australien ?",
+    "Erzähl mir etwas über Australien .",
+    "Kannst du mir etwas über Australien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kanada",
+   "fame": 398,
+   "sentence": "Über *Kanada weiß ich einiges : Die Hauptstadt ist Ottawa , Zahlungsmittel ist kanadischer Dollar und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Kanada ?",
+    "Erzähl mir etwas über Kanada .",
+    "Kannst du mir etwas über Kanada erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Großbritannien",
+   "fame": 397,
+   "sentence": "Über *Großbritannien weiß ich einiges : Die Hauptstadt ist London , man spricht Englisch , Zahlungsmittel ist Pfund Sterling und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Großbritannien ?",
+    "Erzähl mir etwas über Großbritannien .",
+    "Kannst du mir etwas über Großbritannien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Spanien",
+   "fame": 396,
+   "sentence": "Über *Spanien weiß ich einiges : Die Hauptstadt ist Madrid , man spricht Spanisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Spanien ?",
+    "Erzähl mir etwas über Spanien .",
+    "Kannst du mir etwas über Spanien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Norwegen",
+   "fame": 394,
+   "sentence": "Über *Norwegen weiß ich einiges : Die Hauptstadt ist Oslo , Zahlungsmittel ist norwegische Krone und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Norwegen ?",
+    "Erzähl mir etwas über Norwegen .",
+    "Kannst du mir etwas über Norwegen erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Ägypten",
+   "fame": 393,
+   "sentence": "Über *Ägypten weiß ich einiges : Die Hauptstadt ist Kairo , man spricht Arabisch , Zahlungsmittel ist ägyptisches Pfund und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Ägypten ?",
+    "Erzähl mir etwas über Ägypten .",
+    "Kannst du mir etwas über Ägypten erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Polen",
+   "fame": 391,
+   "sentence": "Über *Polen weiß ich einiges : Die Hauptstadt ist Warschau , man spricht Polnisch , Zahlungsmittel ist Złoty und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Polen ?",
+    "Erzähl mir etwas über Polen .",
+    "Kannst du mir etwas über Polen erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Ukraine",
+   "fame": 389,
+   "sentence": "Über die *Ukraine weiß ich einiges : Die Hauptstadt ist Kiew , man spricht Ukrainisch , Zahlungsmittel ist Hrywnja und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über die Ukraine ?",
+    "Erzähl mir etwas über die Ukraine .",
+    "Kannst du mir etwas über die Ukraine erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Albanien",
+   "fame": 388,
+   "sentence": "Über *Albanien weiß ich einiges : Die Hauptstadt ist Tirana , man spricht Albanisch , Zahlungsmittel ist Albanischer Lek und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Albanien ?",
+    "Erzähl mir etwas über Albanien .",
+    "Kannst du mir etwas über Albanien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Brasilien",
+   "fame": 387,
+   "sentence": "Über *Brasilien weiß ich einiges : Die Hauptstadt ist Brasília , man spricht Portugiesisch , Zahlungsmittel ist brasilianischer Real und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Brasilien ?",
+    "Erzähl mir etwas über Brasilien .",
+    "Kannst du mir etwas über Brasilien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Schweiz",
+   "fame": 386,
+   "sentence": "Über die *Schweiz weiß ich einiges : Die Hauptstadt ist Bern , Zahlungsmittel ist Schweizer Franken und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über die Schweiz ?",
+    "Erzähl mir etwas über die Schweiz .",
+    "Kannst du mir etwas über die Schweiz erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Belgien",
+   "fame": 385,
+   "sentence": "Über *Belgien weiß ich einiges : Die Hauptstadt ist Brüssel , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Belgien ?",
+    "Erzähl mir etwas über Belgien .",
+    "Kannst du mir etwas über Belgien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Israel",
+   "fame": 380,
+   "sentence": "Über *Israel weiß ich einiges : Die Hauptstadt ist Jerusalem , man spricht Hebräisch , Zahlungsmittel ist Schekel und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Israel ?",
+    "Erzähl mir etwas über Israel .",
+    "Kannst du mir etwas über Israel erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Iran",
+   "fame": 378,
+   "sentence": "Über den *Iran weiß ich einiges : Die Hauptstadt ist Teheran , man spricht Persisch , Zahlungsmittel ist iranischer Rial und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über den Iran ?",
+    "Erzähl mir etwas über den Iran .",
+    "Kannst du mir etwas über den Iran erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Griechenland",
+   "fame": 377,
+   "sentence": "Über *Griechenland weiß ich einiges : Die Hauptstadt ist Athen , man spricht Griechisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Griechenland ?",
+    "Erzähl mir etwas über Griechenland .",
+    "Kannst du mir etwas über Griechenland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Algerien",
+   "fame": 374,
+   "sentence": "Über *Algerien weiß ich einiges : Die Hauptstadt ist Algier , Zahlungsmittel ist algerischer Dinar und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Algerien ?",
+    "Erzähl mir etwas über Algerien .",
+    "Kannst du mir etwas über Algerien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Österreich",
+   "fame": 372,
+   "sentence": "Über *Österreich weiß ich einiges : Die Hauptstadt ist Wien , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Österreich ?",
+    "Erzähl mir etwas über Österreich .",
+    "Kannst du mir etwas über Österreich erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Portugal",
+   "fame": 372,
+   "sentence": "Über *Portugal weiß ich einiges : Die Hauptstadt ist Lissabon , man spricht Portugiesisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Portugal ?",
+    "Erzähl mir etwas über Portugal .",
+    "Kannst du mir etwas über Portugal erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Vietnam",
+   "fame": 371,
+   "sentence": "Über *Vietnam weiß ich einiges : Die Hauptstadt ist Hanoi , man spricht Vietnamesisch , Zahlungsmittel ist vietnamesischer Đồng und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Vietnam ?",
+    "Erzähl mir etwas über Vietnam .",
+    "Kannst du mir etwas über Vietnam erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Schweden",
+   "fame": 369,
+   "sentence": "Über *Schweden weiß ich einiges : Die Hauptstadt ist Stockholm , man spricht Schwedisch , Zahlungsmittel ist schwedische Krone und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Schweden ?",
+    "Erzähl mir etwas über Schweden .",
+    "Kannst du mir etwas über Schweden erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kolumbien",
+   "fame": 367,
+   "sentence": "Über *Kolumbien weiß ich einiges : Die Hauptstadt ist Bogotá , man spricht Spanisch , Zahlungsmittel ist kolumbianischer Peso und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Kolumbien ?",
+    "Erzähl mir etwas über Kolumbien .",
+    "Kannst du mir etwas über Kolumbien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Indonesien",
+   "fame": 366,
+   "sentence": "Über *Indonesien weiß ich einiges : Die Hauptstadt ist Jakarta , man spricht Indonesisch , Zahlungsmittel ist indonesische Rupiah und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Indonesien ?",
+    "Erzähl mir etwas über Indonesien .",
+    "Kannst du mir etwas über Indonesien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Aserbaidschan",
+   "fame": 364,
+   "sentence": "Über *Aserbaidschan weiß ich einiges : Die Hauptstadt ist Baku , man spricht Aserbaidschanisch , Zahlungsmittel ist Aserbaidschan-Manat und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Aserbaidschan ?",
+    "Erzähl mir etwas über Aserbaidschan .",
+    "Kannst du mir etwas über Aserbaidschan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Afghanistan",
+   "fame": 364,
+   "sentence": "Über *Afghanistan weiß ich einiges : Die Hauptstadt ist Kabul , Zahlungsmittel ist Afghani und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Afghanistan ?",
+    "Erzähl mir etwas über Afghanistan .",
+    "Kannst du mir etwas über Afghanistan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Bulgarien",
+   "fame": 361,
+   "sentence": "Über *Bulgarien weiß ich einiges : Die Hauptstadt ist Sofia , man spricht Bulgarisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Bulgarien ?",
+    "Erzähl mir etwas über Bulgarien .",
+    "Kannst du mir etwas über Bulgarien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Belarus",
+   "fame": 360,
+   "sentence": "Über *Belarus weiß ich einiges : Die Hauptstadt ist Minsk , Zahlungsmittel ist Belarussischer Rubel und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Belarus ?",
+    "Erzähl mir etwas über Belarus .",
+    "Kannst du mir etwas über Belarus erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kroatien",
+   "fame": 358,
+   "sentence": "Über *Kroatien weiß ich einiges : Die Hauptstadt ist Zagreb , man spricht Kroatisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Kroatien ?",
+    "Erzähl mir etwas über Kroatien .",
+    "Kannst du mir etwas über Kroatien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Ungarn",
+   "fame": 358,
+   "sentence": "Über *Ungarn weiß ich einiges : Die Hauptstadt ist Budapest , man spricht Ungarisch , Zahlungsmittel ist Forint und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Ungarn ?",
+    "Erzähl mir etwas über Ungarn .",
+    "Kannst du mir etwas über Ungarn erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Armenien",
+   "fame": 358,
+   "sentence": "Über *Armenien weiß ich einiges : Die Hauptstadt ist Jerewan , man spricht Armenisch , Zahlungsmittel ist Dram und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Armenien ?",
+    "Erzähl mir etwas über Armenien .",
+    "Kannst du mir etwas über Armenien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Pakistan",
+   "fame": 358,
+   "sentence": "Über *Pakistan weiß ich einiges : Die Hauptstadt ist Islamabad , Zahlungsmittel ist pakistanische Rupie und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Pakistan ?",
+    "Erzähl mir etwas über Pakistan .",
+    "Kannst du mir etwas über Pakistan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Island",
+   "fame": 356,
+   "sentence": "Über *Island weiß ich einiges : Die Hauptstadt ist Reykjavík , man spricht Isländisch , Zahlungsmittel ist isländische Krone und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Island ?",
+    "Erzähl mir etwas über Island .",
+    "Kannst du mir etwas über Island erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Thailand",
+   "fame": 356,
+   "sentence": "Über *Thailand weiß ich einiges : Die Hauptstadt ist Bangkok , man spricht Thailändisch , Zahlungsmittel ist Baht und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Thailand ?",
+    "Erzähl mir etwas über Thailand .",
+    "Kannst du mir etwas über Thailand erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Südkorea",
+   "fame": 356,
+   "sentence": "Über *Südkorea weiß ich einiges : Die Hauptstadt ist Seoul , Zahlungsmittel ist südkoreanischer Won und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Südkorea ?",
+    "Erzähl mir etwas über Südkorea .",
+    "Kannst du mir etwas über Südkorea erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Tschechien",
+   "fame": 355,
+   "sentence": "Über *Tschechien weiß ich einiges : Die Hauptstadt ist Prag , man spricht Tschechisch , Zahlungsmittel ist tschechische Krone und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Tschechien ?",
+    "Erzähl mir etwas über Tschechien .",
+    "Kannst du mir etwas über Tschechien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Neuseeland",
+   "fame": 354,
+   "sentence": "Über *Neuseeland weiß ich einiges : Die Hauptstadt ist Wellington , Zahlungsmittel ist Neuseeland-Dollar und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Neuseeland ?",
+    "Erzähl mir etwas über Neuseeland .",
+    "Kannst du mir etwas über Neuseeland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Estland",
+   "fame": 353,
+   "sentence": "Über *Estland weiß ich einiges : Die Hauptstadt ist Tallinn , man spricht Estnisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Estland ?",
+    "Erzähl mir etwas über Estland .",
+    "Kannst du mir etwas über Estland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Litauen",
+   "fame": 352,
+   "sentence": "Über *Litauen weiß ich einiges : Die Hauptstadt ist Vilnius , man spricht Litauisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Litauen ?",
+    "Erzähl mir etwas über Litauen .",
+    "Kannst du mir etwas über Litauen erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Saudi-Arabien",
+   "fame": 352,
+   "sentence": "Über *Saudi-Arabien weiß ich einiges : Die Hauptstadt ist Riad , man spricht Arabisch , Zahlungsmittel ist Saudi-Rial und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Saudi-Arabien ?",
+    "Erzähl mir etwas über Saudi-Arabien .",
+    "Kannst du mir etwas über Saudi-Arabien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Georgien",
+   "fame": 351,
+   "sentence": "Über *Georgien weiß ich einiges : Die Hauptstadt ist Tiflis , man spricht Georgisch , Zahlungsmittel ist georgischer Lari und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Georgien ?",
+    "Erzähl mir etwas über Georgien .",
+    "Kannst du mir etwas über Georgien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Serbien",
+   "fame": 351,
+   "sentence": "Über *Serbien weiß ich einiges : Die Hauptstadt ist Belgrad , man spricht Serbisch , Zahlungsmittel ist serbischer Dinar und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Serbien ?",
+    "Erzähl mir etwas über Serbien .",
+    "Kannst du mir etwas über Serbien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Irak",
+   "fame": 351,
+   "sentence": "Über den *Irak weiß ich einiges : Die Hauptstadt ist Bagdad , Zahlungsmittel ist irakischer Dinar und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über den Irak ?",
+    "Erzähl mir etwas über den Irak .",
+    "Kannst du mir etwas über den Irak erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Bangladesch",
+   "fame": 349,
+   "sentence": "Über *Bangladesch weiß ich einiges : Die Hauptstadt ist Dhaka , man spricht Bengalisch , Zahlungsmittel ist Taka und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Bangladesch ?",
+    "Erzähl mir etwas über Bangladesch .",
+    "Kannst du mir etwas über Bangladesch erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Rumänien",
+   "fame": 348,
+   "sentence": "Über *Rumänien weiß ich einiges : Die Hauptstadt ist Bukarest , man spricht Rumänisch , Zahlungsmittel ist rumänischer Leu und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Rumänien ?",
+    "Erzähl mir etwas über Rumänien .",
+    "Kannst du mir etwas über Rumänien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Vatikanstadt",
+   "fame": 345,
+   "sentence": "Über die *Vatikanstadt weiß ich einiges : Die Hauptstadt ist Vatikanstadt , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über die Vatikanstadt ?",
+    "Erzähl mir etwas über die Vatikanstadt .",
+    "Kannst du mir etwas über die Vatikanstadt erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Irland",
+   "fame": 344,
+   "sentence": "Über *Irland weiß ich einiges : Die Hauptstadt ist Dublin , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Irland ?",
+    "Erzähl mir etwas über Irland .",
+    "Kannst du mir etwas über Irland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Slowakei",
+   "fame": 341,
+   "sentence": "Über die *Slowakei weiß ich einiges : Die Hauptstadt ist Bratislava , man spricht Slowakisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über die Slowakei ?",
+    "Erzähl mir etwas über die Slowakei .",
+    "Kannst du mir etwas über die Slowakei erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Syrien",
+   "fame": 339,
+   "sentence": "Über *Syrien weiß ich einiges : Die Hauptstadt ist Damaskus , man spricht Arabisch , Zahlungsmittel ist syrische Lira und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Syrien ?",
+    "Erzähl mir etwas über Syrien .",
+    "Kannst du mir etwas über Syrien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kenia",
+   "fame": 338,
+   "sentence": "Über *Kenia weiß ich einiges : Die Hauptstadt ist Nairobi , Zahlungsmittel ist Kenia-Schilling und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Kenia ?",
+    "Erzähl mir etwas über Kenia .",
+    "Kannst du mir etwas über Kenia erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Marokko",
+   "fame": 336,
+   "sentence": "Über *Marokko weiß ich einiges : Die Hauptstadt ist Rabat , Zahlungsmittel ist Marokkanischer Dirham und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Marokko ?",
+    "Erzähl mir etwas über Marokko .",
+    "Kannst du mir etwas über Marokko erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Sudan",
+   "fame": 335,
+   "sentence": "Über den *Sudan weiß ich einiges : Die Hauptstadt ist Chartum , Zahlungsmittel ist sudanesisches Pfund und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über den Sudan ?",
+    "Erzähl mir etwas über den Sudan .",
+    "Kannst du mir etwas über den Sudan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Lettland",
+   "fame": 335,
+   "sentence": "Über *Lettland weiß ich einiges : Die Hauptstadt ist Riga , man spricht Lettisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Lettland ?",
+    "Erzähl mir etwas über Lettland .",
+    "Kannst du mir etwas über Lettland erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Philippinen",
+   "fame": 335,
+   "sentence": "Über die *Philippinen weiß ich einiges : Die Hauptstadt ist Manila , Zahlungsmittel ist philippinischer Peso und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über die Philippinen ?",
+    "Erzähl mir etwas über die Philippinen .",
+    "Kannst du mir etwas über die Philippinen erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Libyen",
+   "fame": 334,
+   "sentence": "Über *Libyen weiß ich einiges : Die Hauptstadt ist Tripolis , man spricht Arabisch , Zahlungsmittel ist libyscher Dinar und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Libyen ?",
+    "Erzähl mir etwas über Libyen .",
+    "Kannst du mir etwas über Libyen erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Luxemburg",
+   "fame": 334,
+   "sentence": "Über *Luxemburg weiß ich einiges : Die Hauptstadt ist Luxemburg , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Luxemburg ?",
+    "Erzähl mir etwas über Luxemburg .",
+    "Kannst du mir etwas über Luxemburg erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Singapur",
+   "fame": 334,
+   "sentence": "Über *Singapur weiß ich einiges : Die Hauptstadt ist Singapur , Zahlungsmittel ist Singapur-Dollar und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Singapur ?",
+    "Erzähl mir etwas über Singapur .",
+    "Kannst du mir etwas über Singapur erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Peru",
+   "fame": 333,
+   "sentence": "Über *Peru weiß ich einiges : Die Hauptstadt ist Lima , Zahlungsmittel ist Nuevo Sol und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Peru ?",
+    "Erzähl mir etwas über Peru .",
+    "Kannst du mir etwas über Peru erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Slowenien",
+   "fame": 331,
+   "sentence": "Über *Slowenien weiß ich einiges : Die Hauptstadt ist Ljubljana , man spricht Slowenisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Slowenien ?",
+    "Erzähl mir etwas über Slowenien .",
+    "Kannst du mir etwas über Slowenien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Moldau",
+   "fame": 331,
+   "sentence": "Über *Moldau weiß ich einiges : Die Hauptstadt ist Kischinau , man spricht Rumänisch , Zahlungsmittel ist moldauischer Leu und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Moldau ?",
+    "Erzähl mir etwas über Moldau .",
+    "Kannst du mir etwas über Moldau erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Libanon",
+   "fame": 330,
+   "sentence": "Über den *Libanon weiß ich einiges : Die Hauptstadt ist Beirut , man spricht Arabisch , Zahlungsmittel ist libanesisches Pfund und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über den Libanon ?",
+    "Erzähl mir etwas über den Libanon .",
+    "Kannst du mir etwas über den Libanon erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Tunesien",
+   "fame": 330,
+   "sentence": "Über *Tunesien weiß ich einiges : Die Hauptstadt ist Tunis , man spricht Arabisch , Zahlungsmittel ist tunesischer Dinar und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Tunesien ?",
+    "Erzähl mir etwas über Tunesien .",
+    "Kannst du mir etwas über Tunesien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Malta",
+   "fame": 328,
+   "sentence": "Über *Malta weiß ich einiges : Die Hauptstadt ist Valletta , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Malta ?",
+    "Erzähl mir etwas über Malta .",
+    "Kannst du mir etwas über Malta erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Somalia",
+   "fame": 327,
+   "sentence": "Über *Somalia weiß ich einiges : Die Hauptstadt ist Mogadischu , Zahlungsmittel ist Somalia-Schilling und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Somalia ?",
+    "Erzähl mir etwas über Somalia .",
+    "Kannst du mir etwas über Somalia erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Nordmazedonien",
+   "fame": 327,
+   "sentence": "Über *Nordmazedonien weiß ich einiges : Die Hauptstadt ist Skopje , Zahlungsmittel ist mazedonischer Denar und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Nordmazedonien ?",
+    "Erzähl mir etwas über Nordmazedonien .",
+    "Kannst du mir etwas über Nordmazedonien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Zypern",
+   "fame": 327,
+   "sentence": "Über *Zypern weiß ich einiges : Die Hauptstadt ist Nikosia , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Zypern ?",
+    "Erzähl mir etwas über Zypern .",
+    "Kannst du mir etwas über Zypern erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Ghana",
+   "fame": 326,
+   "sentence": "Über *Ghana weiß ich einiges : Die Hauptstadt ist Accra , man spricht Englisch , Zahlungsmittel ist Cedi und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Ghana ?",
+    "Erzähl mir etwas über Ghana .",
+    "Kannst du mir etwas über Ghana erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Angola",
+   "fame": 326,
+   "sentence": "Über *Angola weiß ich einiges : Die Hauptstadt ist Luanda , man spricht Portugiesisch , Zahlungsmittel ist Kwanza und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Angola ?",
+    "Erzähl mir etwas über Angola .",
+    "Kannst du mir etwas über Angola erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Uruguay",
+   "fame": 325,
+   "sentence": "Über *Uruguay weiß ich einiges : Die Hauptstadt ist Montevideo , Zahlungsmittel ist uruguayischer Peso und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Uruguay ?",
+    "Erzähl mir etwas über Uruguay .",
+    "Kannst du mir etwas über Uruguay erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Nepal",
+   "fame": 325,
+   "sentence": "Über *Nepal weiß ich einiges : Die Hauptstadt ist Kathmandu , man spricht Nepali , Zahlungsmittel ist Nepalesische Rupie und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Nepal ?",
+    "Erzähl mir etwas über Nepal .",
+    "Kannst du mir etwas über Nepal erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Montenegro",
+   "fame": 323,
+   "sentence": "Über *Montenegro weiß ich einiges : Die Hauptstadt ist Podgorica , man spricht Montenegrinisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Montenegro ?",
+    "Erzähl mir etwas über Montenegro .",
+    "Kannst du mir etwas über Montenegro erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Mongolei",
+   "fame": 323,
+   "sentence": "Über die *Mongolei weiß ich einiges : Die Hauptstadt ist Ulaanbaatar , man spricht Mongolisch , Zahlungsmittel ist Tögrög und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über die Mongolei ?",
+    "Erzähl mir etwas über die Mongolei .",
+    "Kannst du mir etwas über die Mongolei erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kirgisistan",
+   "fame": 322,
+   "sentence": "Über *Kirgisistan weiß ich einiges : Die Hauptstadt ist Bischkek , man spricht Kirgisisch , Zahlungsmittel ist Som und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Kirgisistan ?",
+    "Erzähl mir etwas über Kirgisistan .",
+    "Kannst du mir etwas über Kirgisistan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Madagaskar",
+   "fame": 321,
+   "sentence": "Über *Madagaskar weiß ich einiges : Die Hauptstadt ist Antananarivo , Zahlungsmittel ist Ariary und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Madagaskar ?",
+    "Erzähl mir etwas über Madagaskar .",
+    "Kannst du mir etwas über Madagaskar erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Monaco",
+   "fame": 321,
+   "sentence": "Über *Monaco weiß ich einiges : Die Hauptstadt ist Monaco , man spricht Französisch , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Monaco ?",
+    "Erzähl mir etwas über Monaco .",
+    "Kannst du mir etwas über Monaco erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Tansania",
+   "fame": 321,
+   "sentence": "Über *Tansania weiß ich einiges : Die Hauptstadt ist Dodoma , Zahlungsmittel ist Tansania-Schilling und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Tansania ?",
+    "Erzähl mir etwas über Tansania .",
+    "Kannst du mir etwas über Tansania erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Laos",
+   "fame": 319,
+   "sentence": "Über *Laos weiß ich einiges : Die Hauptstadt ist Vientiane , man spricht Laotisch , Zahlungsmittel ist Kip und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Laos ?",
+    "Erzähl mir etwas über Laos .",
+    "Kannst du mir etwas über Laos erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Myanmar",
+   "fame": 319,
+   "sentence": "Über *Myanmar weiß ich einiges : Die Hauptstadt ist Naypyidaw , man spricht Birmanisch , Zahlungsmittel ist Kyat und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Myanmar ?",
+    "Erzähl mir etwas über Myanmar .",
+    "Kannst du mir etwas über Myanmar erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Ecuador",
+   "fame": 317,
+   "sentence": "Über *Ecuador weiß ich einiges : Die Hauptstadt ist Quito , Zahlungsmittel ist US-Dollar und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Ecuador ?",
+    "Erzähl mir etwas über Ecuador .",
+    "Kannst du mir etwas über Ecuador erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Taiwan",
+   "fame": 317,
+   "sentence": "Über *Taiwan weiß ich einiges : Die Hauptstadt ist Taipeh , Zahlungsmittel ist Neuer Taiwan-Dollar und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Taiwan ?",
+    "Erzähl mir etwas über Taiwan .",
+    "Kannst du mir etwas über Taiwan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Jordanien",
+   "fame": 316,
+   "sentence": "Über *Jordanien weiß ich einiges : Die Hauptstadt ist Amman , man spricht Arabisch , Zahlungsmittel ist jordanischer Dinar und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Jordanien ?",
+    "Erzähl mir etwas über Jordanien .",
+    "Kannst du mir etwas über Jordanien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Liechtenstein",
+   "fame": 315,
+   "sentence": "Über *Liechtenstein weiß ich einiges : Die Hauptstadt ist Vaduz , man spricht Deutsch , Zahlungsmittel ist Schweizer Franken und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Liechtenstein ?",
+    "Erzähl mir etwas über Liechtenstein .",
+    "Kannst du mir etwas über Liechtenstein erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Botswana",
+   "fame": 315,
+   "sentence": "Über *Botswana weiß ich einiges : Die Hauptstadt ist Gaborone , man spricht Englisch , Zahlungsmittel ist botswanischer Pula und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Botswana ?",
+    "Erzähl mir etwas über Botswana .",
+    "Kannst du mir etwas über Botswana erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Elfenbeinküste",
+   "fame": 314,
+   "sentence": "Über die *Elfenbeinküste weiß ich einiges : Die Hauptstadt ist Yamoussoukro , man spricht Französisch , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über die Elfenbeinküste ?",
+    "Erzähl mir etwas über die Elfenbeinküste .",
+    "Kannst du mir etwas über die Elfenbeinküste erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kamerun",
+   "fame": 314,
+   "sentence": "Über *Kamerun weiß ich einiges : Die Hauptstadt ist Yaoundé , Zahlungsmittel ist CFA-Franc BEAC und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Kamerun ?",
+    "Erzähl mir etwas über Kamerun .",
+    "Kannst du mir etwas über Kamerun erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Nordkorea",
+   "fame": 314,
+   "sentence": "Über *Nordkorea weiß ich einiges : Die Hauptstadt ist Pjöngjang , Zahlungsmittel ist nordkoreanischer Won und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Nordkorea ?",
+    "Erzähl mir etwas über Nordkorea .",
+    "Kannst du mir etwas über Nordkorea erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Uganda",
+   "fame": 313,
+   "sentence": "Über *Uganda weiß ich einiges : Die Hauptstadt ist Kampala , Zahlungsmittel ist Uganda-Schilling und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Uganda ?",
+    "Erzähl mir etwas über Uganda .",
+    "Kannst du mir etwas über Uganda erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Paraguay",
+   "fame": 313,
+   "sentence": "Über *Paraguay weiß ich einiges : Die Hauptstadt ist Asunción , Zahlungsmittel ist Paraguayischer Guaraní und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Paraguay ?",
+    "Erzähl mir etwas über Paraguay .",
+    "Kannst du mir etwas über Paraguay erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kuba",
+   "fame": 312,
+   "sentence": "Über *Kuba weiß ich einiges : Die Hauptstadt ist Havanna , man spricht Spanisch , Zahlungsmittel ist kubanischer Peso und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Kuba ?",
+    "Erzähl mir etwas über Kuba .",
+    "Kannst du mir etwas über Kuba erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Mali",
+   "fame": 312,
+   "sentence": "Über *Mali weiß ich einiges : Die Hauptstadt ist Bamako , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Mali ?",
+    "Erzähl mir etwas über Mali .",
+    "Kannst du mir etwas über Mali erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Senegal",
+   "fame": 310,
+   "sentence": "Über *Senegal weiß ich einiges : Die Hauptstadt ist Dakar , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Senegal ?",
+    "Erzähl mir etwas über Senegal .",
+    "Kannst du mir etwas über Senegal erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Usbekistan",
+   "fame": 310,
+   "sentence": "Über *Usbekistan weiß ich einiges : Die Hauptstadt ist Taschkent , Zahlungsmittel ist Soʻm und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Usbekistan ?",
+    "Erzähl mir etwas über Usbekistan .",
+    "Kannst du mir etwas über Usbekistan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Sambia",
+   "fame": 310,
+   "sentence": "Über *Sambia weiß ich einiges : Die Hauptstadt ist Lusaka , man spricht Englisch , Zahlungsmittel ist sambischer Kwacha und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Sambia ?",
+    "Erzähl mir etwas über Sambia .",
+    "Kannst du mir etwas über Sambia erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Faso",
+   "fame": 310,
+   "sentence": "Über Burkina *Faso weiß ich einiges : Die Hauptstadt ist Ouagadougou , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Burkina Faso ?",
+    "Erzähl mir etwas über Burkina Faso .",
+    "Kannst du mir etwas über Burkina Faso erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Eritrea",
+   "fame": 309,
+   "sentence": "Über *Eritrea weiß ich einiges : Die Hauptstadt ist Asmara , Zahlungsmittel ist eritreischer Nakfa und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Eritrea ?",
+    "Erzähl mir etwas über Eritrea .",
+    "Kannst du mir etwas über Eritrea erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Tadschikistan",
+   "fame": 308,
+   "sentence": "Über *Tadschikistan weiß ich einiges : Die Hauptstadt ist Duschanbe , man spricht Tadschikisch , Zahlungsmittel ist Somoni und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Tadschikistan ?",
+    "Erzähl mir etwas über Tadschikistan .",
+    "Kannst du mir etwas über Tadschikistan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Benin",
+   "fame": 308,
+   "sentence": "Über *Benin weiß ich einiges : Die Hauptstadt ist Porto-Novo , man spricht Französisch , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Benin ?",
+    "Erzähl mir etwas über Benin .",
+    "Kannst du mir etwas über Benin erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Mauretanien",
+   "fame": 307,
+   "sentence": "Über *Mauretanien weiß ich einiges : Die Hauptstadt ist Nouakchott , Zahlungsmittel ist Ouguiya und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Mauretanien ?",
+    "Erzähl mir etwas über Mauretanien .",
+    "Kannst du mir etwas über Mauretanien erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Bahrain",
+   "fame": 307,
+   "sentence": "Über *Bahrain weiß ich einiges : Die Hauptstadt ist Manama , man spricht Arabisch , Zahlungsmittel ist Bahrain-Dinar und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Bahrain ?",
+    "Erzähl mir etwas über Bahrain .",
+    "Kannst du mir etwas über Bahrain erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kuwait",
+   "fame": 306,
+   "sentence": "Über *Kuwait weiß ich einiges : Die Hauptstadt ist Kuweit-Stadt , man spricht Arabisch , Zahlungsmittel ist Kuwait-Dinar und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Kuwait ?",
+    "Erzähl mir etwas über Kuwait .",
+    "Kannst du mir etwas über Kuwait erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Bhutan",
+   "fame": 306,
+   "sentence": "Über *Bhutan weiß ich einiges : Die Hauptstadt ist Thimphu , man spricht Dzongkha , Zahlungsmittel ist Ngultrum und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Bhutan ?",
+    "Erzähl mir etwas über Bhutan .",
+    "Kannst du mir etwas über Bhutan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Mosambik",
+   "fame": 304,
+   "sentence": "Über *Mosambik weiß ich einiges : Die Hauptstadt ist Maputo , man spricht Portugiesisch , Zahlungsmittel ist Metical und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Mosambik ?",
+    "Erzähl mir etwas über Mosambik .",
+    "Kannst du mir etwas über Mosambik erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Ruanda",
+   "fame": 304,
+   "sentence": "Über *Ruanda weiß ich einiges : Die Hauptstadt ist Kigali , Zahlungsmittel ist Ruanda-Franc und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Ruanda ?",
+    "Erzähl mir etwas über Ruanda .",
+    "Kannst du mir etwas über Ruanda erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Burundi",
+   "fame": 304,
+   "sentence": "Über *Burundi weiß ich einiges : Die Hauptstadt ist Gitega , Zahlungsmittel ist Burundi-Franc und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Burundi ?",
+    "Erzähl mir etwas über Burundi .",
+    "Kannst du mir etwas über Burundi erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Guinea",
+   "fame": 302,
+   "sentence": "Über *Guinea weiß ich einiges : Die Hauptstadt ist Conakry , Zahlungsmittel ist Franc Guinéen und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Guinea ?",
+    "Erzähl mir etwas über Guinea .",
+    "Kannst du mir etwas über Guinea erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Guinea-Bissau",
+   "fame": 302,
+   "sentence": "Über *Guinea-Bissau weiß ich einiges : Die Hauptstadt ist Bissau , man spricht Portugiesisch , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Guinea-Bissau ?",
+    "Erzähl mir etwas über Guinea-Bissau .",
+    "Kannst du mir etwas über Guinea-Bissau erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Niger",
+   "fame": 302,
+   "sentence": "Über *Niger weiß ich einiges : Die Hauptstadt ist Niamey , man spricht Hausa , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Niger ?",
+    "Erzähl mir etwas über Niger .",
+    "Kannst du mir etwas über Niger erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Togo",
+   "fame": 302,
+   "sentence": "Über *Togo weiß ich einiges : Die Hauptstadt ist Lomé , man spricht Französisch , Zahlungsmittel ist CFA-Franc BCEAO und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Togo ?",
+    "Erzähl mir etwas über Togo .",
+    "Kannst du mir etwas über Togo erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Gambia",
+   "fame": 301,
+   "sentence": "Über *Gambia weiß ich einiges : Die Hauptstadt ist Banjul , man spricht Englisch , Zahlungsmittel ist Dalasi und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Gambia ?",
+    "Erzähl mir etwas über Gambia .",
+    "Kannst du mir etwas über Gambia erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Honduras",
+   "fame": 301,
+   "sentence": "Über *Honduras weiß ich einiges : Die Hauptstadt ist Tegucigalpa , man spricht Spanisch , Zahlungsmittel ist Lempira und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Honduras ?",
+    "Erzähl mir etwas über Honduras .",
+    "Kannst du mir etwas über Honduras erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Dschibuti",
+   "fame": 300,
+   "sentence": "Über *Dschibuti weiß ich einiges : Die Hauptstadt ist Dschibuti , Zahlungsmittel ist Dschibuti-Franc und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Dschibuti ?",
+    "Erzähl mir etwas über Dschibuti .",
+    "Kannst du mir etwas über Dschibuti erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Turkmenistan",
+   "fame": 299,
+   "sentence": "Über *Turkmenistan weiß ich einiges : Die Hauptstadt ist Aschgabat , man spricht Turkmenisch , Zahlungsmittel ist Turkmenistan-Manat und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Turkmenistan ?",
+    "Erzähl mir etwas über Turkmenistan .",
+    "Kannst du mir etwas über Turkmenistan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Malawi",
+   "fame": 298,
+   "sentence": "Über *Malawi weiß ich einiges : Die Hauptstadt ist Lilongwe , Zahlungsmittel ist Malawi-Kwacha und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Malawi ?",
+    "Erzähl mir etwas über Malawi .",
+    "Kannst du mir etwas über Malawi erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Oman",
+   "fame": 298,
+   "sentence": "Über *Oman weiß ich einiges : Die Hauptstadt ist Maskat , man spricht Arabisch , Zahlungsmittel ist Omanischer Rial und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Oman ?",
+    "Erzähl mir etwas über Oman .",
+    "Kannst du mir etwas über Oman erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Gabun",
+   "fame": 296,
+   "sentence": "Über *Gabun weiß ich einiges : Die Hauptstadt ist Libreville , man spricht Französisch , Zahlungsmittel ist CFA-Franc BEAC und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Gabun ?",
+    "Erzähl mir etwas über Gabun .",
+    "Kannst du mir etwas über Gabun erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Verde",
+   "fame": 294,
+   "sentence": "Über Kap *Verde weiß ich einiges : Die Hauptstadt ist Praia , Zahlungsmittel ist Kap-Verde-Escudo und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Kap Verde ?",
+    "Erzähl mir etwas über Kap Verde .",
+    "Kannst du mir etwas über Kap Verde erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Leone",
+   "fame": 294,
+   "sentence": "Über Sierra *Leone weiß ich einiges : Die Hauptstadt ist Freetown , Zahlungsmittel ist Sierra-leonischer Leone und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Sierra Leone ?",
+    "Erzähl mir etwas über Sierra Leone .",
+    "Kannst du mir etwas über Sierra Leone erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Haiti",
+   "fame": 294,
+   "sentence": "Über *Haiti weiß ich einiges : Die Hauptstadt ist Port-au-Prince , Zahlungsmittel ist Gourde und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Haiti ?",
+    "Erzähl mir etwas über Haiti .",
+    "Kannst du mir etwas über Haiti erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Liberia",
+   "fame": 293,
+   "sentence": "Über *Liberia weiß ich einiges : Die Hauptstadt ist Monrovia , man spricht Englisch , Zahlungsmittel ist Liberianischer Dollar und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über Liberia ?",
+    "Erzähl mir etwas über Liberia .",
+    "Kannst du mir etwas über Liberia erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Katar",
+   "fame": 291,
+   "sentence": "Über *Katar weiß ich einiges : Die Hauptstadt ist Doha , man spricht Arabisch , Zahlungsmittel ist Katar-Riyal und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über Katar ?",
+    "Erzähl mir etwas über Katar .",
+    "Kannst du mir etwas über Katar erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Malediven",
+   "fame": 290,
+   "sentence": "Über die *Malediven weiß ich einiges : Die Hauptstadt ist Malé , man spricht Dhivehi , Zahlungsmittel ist Rufiyaa und alles befindet sich in Asien .",
+   "questions": [
+    "Was weißt du über die Malediven ?",
+    "Erzähl mir etwas über die Malediven .",
+    "Kannst du mir etwas über die Malediven erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Suriname",
+   "fame": 289,
+   "sentence": "Über *Suriname weiß ich einiges : Die Hauptstadt ist Paramaribo , man spricht Niederländisch , Zahlungsmittel ist Suriname-Dollar und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Suriname ?",
+    "Erzähl mir etwas über Suriname .",
+    "Kannst du mir etwas über Suriname erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Guyana",
+   "fame": 287,
+   "sentence": "Über *Guyana weiß ich einiges : Die Hauptstadt ist Georgetown , man spricht Englisch , Zahlungsmittel ist Guyana-Dollar und alles befindet sich in Südamerika .",
+   "questions": [
+    "Was weißt du über Guyana ?",
+    "Erzähl mir etwas über Guyana .",
+    "Kannst du mir etwas über Guyana erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Kosovo",
+   "fame": 286,
+   "sentence": "Über *Kosovo weiß ich einiges : Die Hauptstadt ist Pristina , Zahlungsmittel ist Euro und alles befindet sich in Europa .",
+   "questions": [
+    "Was weißt du über Kosovo ?",
+    "Erzähl mir etwas über Kosovo .",
+    "Kannst du mir etwas über Kosovo erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Nicaragua",
+   "fame": 284,
+   "sentence": "Über *Nicaragua weiß ich einiges : Die Hauptstadt ist Managua , man spricht Spanisch , Zahlungsmittel ist Córdoba Oro und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Nicaragua ?",
+    "Erzähl mir etwas über Nicaragua .",
+    "Kannst du mir etwas über Nicaragua erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Südsudan",
+   "fame": 284,
+   "sentence": "Über den *Südsudan weiß ich einiges : Die Hauptstadt ist Juba , man spricht Englisch , Zahlungsmittel ist südsudanesisches Pfund und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über den Südsudan ?",
+    "Erzähl mir etwas über den Südsudan .",
+    "Kannst du mir etwas über den Südsudan erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Komoren",
+   "fame": 284,
+   "sentence": "Über die *Komoren weiß ich einiges : Die Hauptstadt ist Moroni , Zahlungsmittel ist Komoren-Franc und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über die Komoren ?",
+    "Erzähl mir etwas über die Komoren .",
+    "Kannst du mir etwas über die Komoren erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Jamaika",
+   "fame": 283,
+   "sentence": "Über *Jamaika weiß ich einiges : Die Hauptstadt ist Kingston , Zahlungsmittel ist Jamaika-Dollar und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Jamaika ?",
+    "Erzähl mir etwas über Jamaika .",
+    "Kannst du mir etwas über Jamaika erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Guatemala",
+   "fame": 283,
+   "sentence": "Über *Guatemala weiß ich einiges : Die Hauptstadt ist Guatemala-Stadt , man spricht Spanisch , Zahlungsmittel ist guatemaltekischer Quetzal und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Guatemala ?",
+    "Erzähl mir etwas über Guatemala .",
+    "Kannst du mir etwas über Guatemala erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Belize",
+   "fame": 282,
+   "sentence": "Über *Belize weiß ich einiges : Die Hauptstadt ist Belmopan , man spricht Englisch , Zahlungsmittel ist Belize-Dollar und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Belize ?",
+    "Erzähl mir etwas über Belize .",
+    "Kannst du mir etwas über Belize erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Fidschi",
+   "fame": 282,
+   "sentence": "Über *Fidschi weiß ich einiges : Die Hauptstadt ist Suva , Zahlungsmittel ist Fidschi-Dollar und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Fidschi ?",
+    "Erzähl mir etwas über Fidschi .",
+    "Kannst du mir etwas über Fidschi erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Bahamas",
+   "fame": 281,
+   "sentence": "Über die *Bahamas weiß ich einiges : Die Hauptstadt ist Nassau , man spricht Englisch , Zahlungsmittel ist Bahama-Dollar und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über die Bahamas ?",
+    "Erzähl mir etwas über die Bahamas .",
+    "Kannst du mir etwas über die Bahamas erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Barbados",
+   "fame": 279,
+   "sentence": "Über *Barbados weiß ich einiges : Die Hauptstadt ist Bridgetown , man spricht Englisch , Zahlungsmittel ist Barbados-Dollar und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Barbados ?",
+    "Erzähl mir etwas über Barbados .",
+    "Kannst du mir etwas über Barbados erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Seychellen",
+   "fame": 278,
+   "sentence": "Über die *Seychellen weiß ich einiges : Die Hauptstadt ist Victoria , Zahlungsmittel ist Seychellen-Rupie und alles befindet sich in Afrika .",
+   "questions": [
+    "Was weißt du über die Seychellen ?",
+    "Erzähl mir etwas über die Seychellen .",
+    "Kannst du mir etwas über die Seychellen erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Dominica",
+   "fame": 268,
+   "sentence": "Über *Dominica weiß ich einiges : Die Hauptstadt ist Roseau , man spricht Englisch , Zahlungsmittel ist Ostkaribischer Dollar und alles befindet sich in Nordamerika .",
+   "questions": [
+    "Was weißt du über Dominica ?",
+    "Erzähl mir etwas über Dominica .",
+    "Kannst du mir etwas über Dominica erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Naoero",
+   "fame": 266,
+   "sentence": "Über *Naoero weiß ich einiges : Die Hauptstadt ist Yaren , Zahlungsmittel ist Australischer Dollar und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Naoero ?",
+    "Erzähl mir etwas über Naoero .",
+    "Kannst du mir etwas über Naoero erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Tonga",
+   "fame": 264,
+   "sentence": "Über *Tonga weiß ich einiges : Die Hauptstadt ist Nukuʻalofa , Zahlungsmittel ist Paʻanga und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Tonga ?",
+    "Erzähl mir etwas über Tonga .",
+    "Kannst du mir etwas über Tonga erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Samoa",
+   "fame": 264,
+   "sentence": "Über *Samoa weiß ich einiges : Die Hauptstadt ist Apia , Zahlungsmittel ist samoanischer Tala und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Samoa ?",
+    "Erzähl mir etwas über Samoa .",
+    "Kannst du mir etwas über Samoa erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Palau",
+   "fame": 259,
+   "sentence": "Über *Palau weiß ich einiges : Die Hauptstadt ist Ngerulmud , Zahlungsmittel ist US-Dollar und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über Palau ?",
+    "Erzähl mir etwas über Palau .",
+    "Kannst du mir etwas über Palau erzählen ?"
+   ]
+  },
+  {
+   "topic": "portrait",
+   "answer": "Salomonen",
+   "fame": 245,
+   "sentence": "Über die *Salomonen weiß ich einiges : Die Hauptstadt ist Honiara , man spricht Englisch , Zahlungsmittel ist Salomonen-Dollar und alles befindet sich in Ozeanien .",
+   "questions": [
+    "Was weißt du über die Salomonen ?",
+    "Erzähl mir etwas über die Salomonen .",
+    "Kannst du mir etwas über die Salomonen erzählen ?"
+   ]
+  },
+  {
    "topic": "capital",
    "sentence": "Die Hauptstadt der Türkei ist *Ankara .",
    "questions": [

@@ -213,6 +213,12 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Eine Lea, die schnell besteht, übt seltene Frageformen nie. Dazu 19 Listen als "Ich kenne die Schriftsteller ...",
   sonst kommt auf "Welche Schriftsteller kennst du?" ein einzelner Berufssatz. An zwei Kopien der Lea des Nutzers (512):
   Listenfragen richtig 93-95 % nach bloßem Vorlesen, 96-100 % nach Training (240 und 480 Fragen); andere Fragen
-  95 -> 97 und 99 %. Acht Fragen nach nie Erzähltem: keine falsche Antwort ohne Nachfrage. "Welche Flüsse kennst du?"
-  geht noch nicht. Die erste Lea mit 512 Neuronen bestand nach 486 Fragen.
+  95 -> 97 und 99 %. Acht Fragen nach nie Erzähltem: keine falsche Antwort ohne Nachfrage. Die erste Lea mit 512 Neuronen bestand nach 486 Fragen.
+- Listen für Flüsse, Berge und Länder (`PLACES`) und je Land ein Satz mit allem ("Über Österreich weiß ich einiges:
+  ...", `portraits`, 145 Länder). Vorher fand "Was weißt du über Österreich?" die Stadt Linz und hörte auf. Zwei Kopien
+  der Lea des Nutzers nach 120 Fragen (4,5 Minuten): Länder 2 -> 95 % richtig (40 geprüft), Listen 100 %, übrige 98-99 %.
+  Ein Anfangssatz mit folgendem Ring ging nicht: Er enthält die Wörter der Frage und verdrängt die Folgesätze (0-52 %).
+- Umformen neben dem Antworten (`experiments/rephrasing_beside_answering.txt`, je 1 Seed, 3.000 Übungen): höchstens 8 %
+  neue Sätze ganz richtig; mit voller Rate und 24 Wiederholungsfragen je 8 Übungen bleiben die Antworten erhalten, mit
+  6 fallen sie zeitweise stark (eine 128er-Lea nach 9 Übungen: 98 -> 3 %). Nicht eingebaut.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

@@ -45,7 +45,7 @@ Astronauten | sind Menschen , die in den Weltraum fliegen
 Raketen | sind Flugkörper mit eigenem Antrieb durch Rückstoß
 """,
     "nature": """
-Vulkane | sind Berge , aus denen Lava austreten kann
+Vulkane | sind Öffnungen im Boden , aus denen Lava austreten kann
 Erdbeben | sind plötzliche Erschütterungen des Bodens
 Gletscher | sind große Eismassen , die langsam fließen
 Wüsten | sind sehr trockene Gebiete mit wenig Niederschlag
