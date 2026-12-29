@@ -314,7 +314,9 @@ let categories = {};
 const chosen = () => [...$('categories').querySelectorAll('input:checked')].map(box => box.value);
 function showCategories(found, running) {
   categories = found;
-  if (!$('categories').querySelector('input')) for (const [name, {title}] of Object.entries(found)) {
+  const shown = new Set([...$('categories').querySelectorAll('input')].map(box => box.value));
+  for (const [name, {title}] of Object.entries(found)) {
+    if (shown.has(name)) continue;  // a server started after this page may know more
     const label = el('label'), box = el('input');
     box.type = 'checkbox';
     box.value = name;
