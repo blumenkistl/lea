@@ -287,5 +287,16 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
 - Nachfragen: Der Satz davor entschuldigt ein fehlendes Fragewort nur, wenn der gefundene Satz ein "er/sie/ihm ..." enthält
   (`PRONOUNS`, Anzeige der Anwendung, nicht gelernt).
 - Offen: Antwort mit Namen statt "er"; zwei Personen gleichen Geschlechts; Tiere und Dinge; Geschichten von Menschen.
+- Umformen, zweiter Anlauf (29.12.2026, eingebaut): Option `longterm_unsaid` im Fork. Bei "Sag anders:" hört Lea alles mit,
+  was sie schon gesagt hat; das Gedächtnis bleibt im gehörten Satz und liefert das Wort nach dem zuletzt gesagten, sonst das
+  erste noch nicht gesagte. Die Synapsen lernen nur noch, wie der neue Satz beginnt und wo er wendet.
+  Kopie der trainierten Lea, je 30 nie geübte Sätze, je 60/120/180 Übungen neben ebenso vielen Fragen (1 Seed):
+  ohne Option 0/0/0 % und Antworten 87/52/85 %; mit "erstes nicht gesagtes" 17/33/33 %; dazu "nach dem letzten" 43/80/83 %
+  bei Antworten 93-98 %. Eingebaut, andere Auswahl der Übungen: 43/43/60/67 % nach 60/120/180/240, Antworten 93-98 %.
+  Fehler sind fast immer Gebrabbel gleich beim ersten Wort ("Im" oder "In"). Im Leben des Nutzers brachten 1.920 Übungen ohne Option 0 %, Antworten 100 -> 87 %.
+  Nur die vier gemessenen Satzarten sind im Training (`FORMS`); "Gold hat das Symbol Au" beginnt mitten im Satz und fehlt.
+- `physics.py`, Gebiet Physik: 130 Tatsachen, eigene Sätze. Schmelz- und Siedepunkte und Namensgeber gegen Wikidata (CC0)
+  geprüft (`--check`; Wolfram dort 3410, hier 3422). Jeder Begriff steht nur in einem Satz, sonst findet "Was ist die
+  Kraft?" den falschen. Kopie nach 54 Fragen: 120 von 120 Physikfragen, anderes Wissen 78 von 80.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

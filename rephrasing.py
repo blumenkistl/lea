@@ -13,17 +13,13 @@ from dataclasses import dataclass
 from curriculum import CATEGORIES, held_out
 from lea import ASK
 
+# Her memory hands her the names (longterm_unsaid), so she has to learn only how the new order begins and
+# turns. An order that begins with a name from the middle ("Gold hat ...") is not among them: not measured.
 FORMS = [  # topic, the heard order, the asked order
-    ("capital", r"Die Hauptstadt (.+) ist (.+) \.", r"\2 ist die Hauptstadt \1 ."),
-    ("language", r"Die Amtssprache (.+) ist (.+) \.", r"\2 ist die Amtssprache \1 ."),
-    ("currency", r"Die Währung (.+) ist (.+) \.", r"\2 ist die Währung \1 ."),
-    ("continent", r"(.+) (liegt|liegen) auf dem Kontinent (.+) \.", r"Auf dem Kontinent \3 \2 \1 ."),
     ("born_year", r"(.+) wurde im Jahr (.+) geboren \.", r"Im Jahr \2 wurde \1 geboren ."),
     ("died_year", r"(.+) starb im Jahr (.+) \.", r"Im Jahr \2 starb \1 ."),
     ("born_place", r"(.+) kam in (.+) zur Welt \.", r"In \2 kam \1 zur Welt ."),
     ("city_country", r"Die Stadt (.+) liegt (in .+) \.", r"\2 liegt die Stadt \1 ."),
-    ("atomic_number", r"Die Ordnungszahl von (.+) ist (.+) \.", r"\1 hat die Ordnungszahl \2 ."),
-    ("symbol", r"Das chemische Symbol für (.+) ist (.+) \.", r"\1 hat das chemische Symbol \2 ."),
 ]
 PER_TOPIC = 100  # the best known
 

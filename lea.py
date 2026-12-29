@@ -220,7 +220,7 @@ class Lea:
             backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
             longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
             longterm_motor=0.05, longterm_rest=True, longterm_own=OWN,
-            longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO)
+            longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True)
         self.brain.longterm.counting = False  # but in ``hear_question``
         self.state = {"format": FORMAT, "born": time.strftime("%Y-%m-%d %H:%M"), "seed": seed,
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
@@ -235,7 +235,7 @@ class Lea:
         a sentence, goes on with it. What she had heard from others is told from her own voice by the
         words she knows."""
         memory = brain.longterm
-        memory.match, memory.alike, memory.told = MATCH, ALIKE, ECHO
+        memory.match, memory.alike, memory.told, memory.unsaid = MATCH, ALIKE, ECHO, True
         memory.asked, memory.counting = True, False  # she counts from here on, in ``hear_question``
         if memory.own is not None:
             return
@@ -413,7 +413,9 @@ class Lea:
                 told: list[str] | None = None, before: Iterable[Iterable[str]] = ()) -> None:
         """Hear the words with their pieces, the sentence she has just told and her own last words in
         a fresh stream, then the turn: the next word is due. Where the reader says it (``then``), it
-        is written into the records. What was read ``before`` still rings in her, in her own voice.
+        is written into the records. Asked for another order she also hears all she has said, so that
+        her memory goes on with the words still to be said. What was read ``before`` still
+        rings in her, in her own voice.
 
         Up to her own last words the moments are the same for every word of a sentence, so her state
         there is kept and resumed; a lesson ends it."""
@@ -434,7 +436,9 @@ class Lea:
             self._still_hears = (heard, stream_state(self.brain))
         turn = np.zeros((1, INPUTS))
         turn[0, TURN] = 1.0
-        for moment in (self._own_voice([*(told or []), *said]), turn):
+        repeats = said if to_rephrase(words) is not None else []
+        for moment in (*(self._moment(w.lower(), own=True) for w in repeats),
+                       self._own_voice([*(told or []), *said]), turn):
             self.brain.act(moment, greedy=True)
         if then is not None:
             self.brain.act(self._heard(then), greedy=True)

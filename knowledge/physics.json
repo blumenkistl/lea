@@ -1,0 +1,1314 @@
+{
+ "title": "Physik",
+ "source": "written by hand; temperatures and namesakes checked with Wikidata (CC0)",
+ "facts": [
+  {
+   "topic": "physics terms",
+   "subject": "Mechanik",
+   "sentence": "Die *Mechanik ist die Lehre von Bewegungen und Kräften .",
+   "questions": [
+    "Was ist die Mechanik ?",
+    "Was weißt du über die Mechanik ?",
+    "Kannst du mir die Mechanik erklären ?"
+   ],
+   "answer": "Mechanik"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Optik",
+   "sentence": "Die *Optik ist die Lehre von den Lichtstrahlen .",
+   "questions": [
+    "Was ist die Optik ?",
+    "Was weißt du über die Optik ?",
+    "Kannst du mir die Optik erklären ?"
+   ],
+   "answer": "Optik"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Akustik",
+   "sentence": "Die *Akustik ist die Lehre von den Tönen und Geräuschen .",
+   "questions": [
+    "Was ist die Akustik ?",
+    "Was weißt du über die Akustik ?",
+    "Kannst du mir die Akustik erklären ?"
+   ],
+   "answer": "Akustik"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Thermodynamik",
+   "sentence": "Die *Thermodynamik ist die Lehre von heißen und kalten Körpern .",
+   "questions": [
+    "Was ist die Thermodynamik ?",
+    "Was weißt du über die Thermodynamik ?",
+    "Kannst du mir die Thermodynamik erklären ?"
+   ],
+   "answer": "Thermodynamik"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Elektrizitätslehre",
+   "sentence": "Die *Elektrizitätslehre ist die Lehre von Strömen und Ladungen .",
+   "questions": [
+    "Was ist die Elektrizitätslehre ?",
+    "Was weißt du über die Elektrizitätslehre ?",
+    "Kannst du mir die Elektrizitätslehre erklären ?"
+   ],
+   "answer": "Elektrizitätslehre"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Kernphysik",
+   "sentence": "Die *Kernphysik ist die Lehre von den Atomkernen .",
+   "questions": [
+    "Was ist die Kernphysik ?",
+    "Was weißt du über die Kernphysik ?",
+    "Kannst du mir die Kernphysik erklären ?"
+   ],
+   "answer": "Kernphysik"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Quantenphysik",
+   "sentence": "Die *Quantenphysik ist die Lehre vom Verhalten kleinster Teilchen .",
+   "questions": [
+    "Was ist die Quantenphysik ?",
+    "Was weißt du über die Quantenphysik ?",
+    "Kannst du mir die Quantenphysik erklären ?"
+   ],
+   "answer": "Quantenphysik"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Beschleunigung",
+   "sentence": "Die *Beschleunigung ist der Zuwachs an Tempo je Sekunde .",
+   "questions": [
+    "Was ist die Beschleunigung ?",
+    "Was weißt du über die Beschleunigung ?",
+    "Kannst du mir die Beschleunigung erklären ?"
+   ],
+   "answer": "Beschleunigung"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Trägheit",
+   "sentence": "Die *Trägheit ist das Bestreben eines Körpers , in seiner Bewegung zu verharren .",
+   "questions": [
+    "Was ist die Trägheit ?",
+    "Was weißt du über die Trägheit ?",
+    "Kannst du mir die Trägheit erklären ?"
+   ],
+   "answer": "Trägheit"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Reibung",
+   "sentence": "Die *Reibung ist das Hemmnis , das bewegte Körper bremst .",
+   "questions": [
+    "Was ist die Reibung ?",
+    "Was weißt du über die Reibung ?",
+    "Kannst du mir die Reibung erklären ?"
+   ],
+   "answer": "Reibung"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Auftrieb",
+   "sentence": "Der *Auftrieb ist der Schub , der Körper im Wasser nach oben drückt .",
+   "questions": [
+    "Was ist der Auftrieb ?",
+    "Was weißt du über den Auftrieb ?",
+    "Kannst du mir den Auftrieb erklären ?"
+   ],
+   "answer": "Auftrieb"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Impuls",
+   "sentence": "Der *Impuls ist der Schwung eines bewegten Körpers .",
+   "questions": [
+    "Was ist der Impuls ?",
+    "Was weißt du über den Impuls ?",
+    "Kannst du mir den Impuls erklären ?"
+   ],
+   "answer": "Impuls"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Drehmoment",
+   "sentence": "Das *Drehmoment ist die Drehwirkung an einem langen Arm .",
+   "questions": [
+    "Was ist das Drehmoment ?",
+    "Was weißt du über das Drehmoment ?",
+    "Kannst du mir das Drehmoment erklären ?"
+   ],
+   "answer": "Drehmoment"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Flaschenzug",
+   "sentence": "Ein *Flaschenzug ist eine Vorrichtung aus Rollen und Seilen zum leichteren Heben .",
+   "questions": [
+    "Was ist ein Flaschenzug ?",
+    "Was weißt du über einen Flaschenzug ?",
+    "Kannst du mir einen Flaschenzug erklären ?"
+   ],
+   "answer": "Flaschenzug"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Wärmeleitung",
+   "sentence": "Die *Wärmeleitung ist der Transport von Wärme durch einen festen Stoff .",
+   "questions": [
+    "Was ist die Wärmeleitung ?",
+    "Was weißt du über die Wärmeleitung ?",
+    "Kannst du mir die Wärmeleitung erklären ?"
+   ],
+   "answer": "Wärmeleitung"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Verdunstung",
+   "sentence": "Die *Verdunstung ist der langsame Übergang vom Wasser zum Gas .",
+   "questions": [
+    "Was ist die Verdunstung ?",
+    "Was weißt du über die Verdunstung ?",
+    "Kannst du mir die Verdunstung erklären ?"
+   ],
+   "answer": "Verdunstung"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Kondensation",
+   "sentence": "Die *Kondensation ist der Übergang vom Gas zur Flüssigkeit .",
+   "questions": [
+    "Was ist die Kondensation ?",
+    "Was weißt du über die Kondensation ?",
+    "Kannst du mir die Kondensation erklären ?"
+   ],
+   "answer": "Kondensation"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Stromkreis",
+   "sentence": "Ein *Stromkreis ist ein geschlossener Weg für elektrische Ladungen .",
+   "questions": [
+    "Was ist ein Stromkreis ?",
+    "Was weißt du über einen Stromkreis ?",
+    "Kannst du mir einen Stromkreis erklären ?"
+   ],
+   "answer": "Stromkreis"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Kurzschluss",
+   "sentence": "Ein *Kurzschluss ist eine Verbindung beider Pole ohne Verbraucher .",
+   "questions": [
+    "Was ist ein Kurzschluss ?",
+    "Was weißt du über einen Kurzschluss ?",
+    "Kannst du mir einen Kurzschluss erklären ?"
+   ],
+   "answer": "Kurzschluss"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Isolator",
+   "sentence": "Ein *Isolator ist ein Stoff , der Ladungsträger nicht durchlässt .",
+   "questions": [
+    "Was ist ein Isolator ?",
+    "Was weißt du über einen Isolator ?",
+    "Kannst du mir einen Isolator erklären ?"
+   ],
+   "answer": "Isolator"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Halbleiter",
+   "sentence": "Ein *Halbleiter ist ein Stoff wie Silicium , der nur unter Umständen leitet .",
+   "questions": [
+    "Was ist ein Halbleiter ?",
+    "Was weißt du über einen Halbleiter ?",
+    "Kannst du mir einen Halbleiter erklären ?"
+   ],
+   "answer": "Halbleiter"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Transistor",
+   "sentence": "Ein *Transistor ist ein elektronischer Schalter und Verstärker .",
+   "questions": [
+    "Was ist ein Transistor ?",
+    "Was weißt du über einen Transistor ?",
+    "Kannst du mir einen Transistor erklären ?"
+   ],
+   "answer": "Transistor"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Generator",
+   "sentence": "Ein *Generator ist eine Maschine , die aus Drehung eine Spannung erzeugt .",
+   "questions": [
+    "Was ist ein Generator ?",
+    "Was weißt du über einen Generator ?",
+    "Kannst du mir einen Generator erklären ?"
+   ],
+   "answer": "Generator"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Elektromotor",
+   "sentence": "Ein *Elektromotor ist eine Maschine , die Strom in Drehung umwandelt .",
+   "questions": [
+    "Was ist ein Elektromotor ?",
+    "Was weißt du über einen Elektromotor ?",
+    "Kannst du mir einen Elektromotor erklären ?"
+   ],
+   "answer": "Elektromotor"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Transformator",
+   "sentence": "Ein *Transformator ist ein Gerät , das eine Wechselspannung ändert .",
+   "questions": [
+    "Was ist ein Transformator ?",
+    "Was weißt du über einen Transformator ?",
+    "Kannst du mir einen Transformator erklären ?"
+   ],
+   "answer": "Transformator"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Magnetfeld",
+   "sentence": "Ein *Magnetfeld ist der Raum , in dem ein Magnetstein wirkt .",
+   "questions": [
+    "Was ist ein Magnetfeld ?",
+    "Was weißt du über ein Magnetfeld ?",
+    "Kannst du mir ein Magnetfeld erklären ?"
+   ],
+   "answer": "Magnetfeld"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Welle",
+   "sentence": "Eine *Welle ist eine Schwingung , die sich im Raum ausbreitet .",
+   "questions": [
+    "Was ist eine Welle ?",
+    "Was weißt du über eine Welle ?",
+    "Kannst du mir eine Welle erklären ?"
+   ],
+   "answer": "Welle"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Wellenlänge",
+   "sentence": "Die *Wellenlänge ist der Abstand zwischen zwei Wellenbergen .",
+   "questions": [
+    "Was ist die Wellenlänge ?",
+    "Was weißt du über die Wellenlänge ?",
+    "Kannst du mir die Wellenlänge erklären ?"
+   ],
+   "answer": "Wellenlänge"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Amplitude",
+   "sentence": "Die *Amplitude ist der größte Ausschlag einer Schwingung .",
+   "questions": [
+    "Was ist die Amplitude ?",
+    "Was weißt du über die Amplitude ?",
+    "Kannst du mir die Amplitude erklären ?"
+   ],
+   "answer": "Amplitude"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Echo",
+   "sentence": "Ein *Echo ist ein zurückgeworfenes Geräusch .",
+   "questions": [
+    "Was ist ein Echo ?",
+    "Was weißt du über ein Echo ?",
+    "Kannst du mir ein Echo erklären ?"
+   ],
+   "answer": "Echo"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Ultraschall",
+   "sentence": "Der *Ultraschall ist ein Ton , der für Menschen zu hoch ist .",
+   "questions": [
+    "Was ist der Ultraschall ?",
+    "Was weißt du über den Ultraschall ?",
+    "Kannst du mir den Ultraschall erklären ?"
+   ],
+   "answer": "Ultraschall"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Reflexion",
+   "sentence": "Die *Reflexion ist das Zurückwerfen von Strahlen an einer Oberfläche .",
+   "questions": [
+    "Was ist die Reflexion ?",
+    "Was weißt du über die Reflexion ?",
+    "Kannst du mir die Reflexion erklären ?"
+   ],
+   "answer": "Reflexion"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Lichtbrechung",
+   "sentence": "Die *Lichtbrechung ist das Abknicken von Strahlen beim Übergang in einen anderen Stoff .",
+   "questions": [
+    "Was ist die Lichtbrechung ?",
+    "Was weißt du über die Lichtbrechung ?",
+    "Kannst du mir die Lichtbrechung erklären ?"
+   ],
+   "answer": "Lichtbrechung"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Prisma",
+   "sentence": "Ein *Prisma ist ein Glaskörper , der weiße Strahlen in Farben zerlegt .",
+   "questions": [
+    "Was ist ein Prisma ?",
+    "Was weißt du über ein Prisma ?",
+    "Kannst du mir ein Prisma erklären ?"
+   ],
+   "answer": "Prisma"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Laser",
+   "sentence": "Ein *Laser ist eine Lichtquelle mit scharf gebündeltem Strahl .",
+   "questions": [
+    "Was ist ein Laser ?",
+    "Was weißt du über einen Laser ?",
+    "Kannst du mir einen Laser erklären ?"
+   ],
+   "answer": "Laser"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Elektron",
+   "sentence": "Ein *Elektron ist ein negativ geladenes Teilchen der Atomhülle .",
+   "questions": [
+    "Was ist ein Elektron ?",
+    "Was weißt du über ein Elektron ?",
+    "Kannst du mir ein Elektron erklären ?"
+   ],
+   "answer": "Elektron"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Proton",
+   "sentence": "Ein *Proton ist ein positiv geladenes Teilchen im Atomkern .",
+   "questions": [
+    "Was ist ein Proton ?",
+    "Was weißt du über ein Proton ?",
+    "Kannst du mir ein Proton erklären ?"
+   ],
+   "answer": "Proton"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Neutron",
+   "sentence": "Ein *Neutron ist ein ungeladenes Teilchen im Atomkern .",
+   "questions": [
+    "Was ist ein Neutron ?",
+    "Was weißt du über ein Neutron ?",
+    "Kannst du mir ein Neutron erklären ?"
+   ],
+   "answer": "Neutron"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Photon",
+   "sentence": "Ein *Photon ist ein Lichtteilchen .",
+   "questions": [
+    "Was ist ein Photon ?",
+    "Was weißt du über ein Photon ?",
+    "Kannst du mir ein Photon erklären ?"
+   ],
+   "answer": "Photon"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Halbwertszeit",
+   "sentence": "Die *Halbwertszeit ist die Dauer , in der die Hälfte der Atomkerne zerfällt .",
+   "questions": [
+    "Was ist die Halbwertszeit ?",
+    "Was weißt du über die Halbwertszeit ?",
+    "Kannst du mir die Halbwertszeit erklären ?"
+   ],
+   "answer": "Halbwertszeit"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Vakuum",
+   "sentence": "Das *Vakuum ist ein nahezu leerer Raum .",
+   "questions": [
+    "Was ist das Vakuum ?",
+    "Was weißt du über das Vakuum ?",
+    "Kannst du mir das Vakuum erklären ?"
+   ],
+   "answer": "Vakuum"
+  },
+  {
+   "topic": "physics terms",
+   "subject": "Supraleiter",
+   "sentence": "Ein *Supraleiter ist ein Stoff , der ohne jeden Verlust leitet .",
+   "questions": [
+    "Was ist ein Supraleiter ?",
+    "Was weißt du über einen Supraleiter ?",
+    "Kannst du mir einen Supraleiter erklären ?"
+   ],
+   "answer": "Supraleiter"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Schubkraft",
+   "sentence": "Die *Schubkraft ist die Ursache , die Flieger voranbringt , man misst sie mit dem Federkraftmesser in Newton .",
+   "questions": [
+    "Was ist die Schubkraft ?",
+    "In welcher Einheit misst man die Schubkraft ?",
+    "Womit misst man die Schubkraft ?"
+   ],
+   "answer": "Schubkraft"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Masse",
+   "sentence": "Die *Masse ist die Menge an Materie in einem Körper , man misst sie mit der Waage in Kilogramm .",
+   "questions": [
+    "Was ist die Masse ?",
+    "In welcher Einheit misst man die Masse ?",
+    "Womit misst man die Masse ?"
+   ],
+   "answer": "Masse"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Leistung",
+   "sentence": "Die *Leistung ist die verrichtete Arbeit je Sekunde , man misst sie mit dem Wattmeter in Watt .",
+   "questions": [
+    "Was ist die Leistung ?",
+    "In welcher Einheit misst man die Leistung ?",
+    "Womit misst man die Leistung ?"
+   ],
+   "answer": "Leistung"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Spannung",
+   "sentence": "Die elektrische *Spannung ist der Antrieb , der Ladungsträger fließen lässt , man misst sie mit dem Voltmeter in Volt .",
+   "questions": [
+    "Was ist die elektrische Spannung ?",
+    "In welcher Einheit misst man die elektrische Spannung ?",
+    "Womit misst man die elektrische Spannung ?"
+   ],
+   "answer": "Spannung"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Stromstärke",
+   "sentence": "Die *Stromstärke ist die Menge der Ladungsträger , die je Sekunde fließen , man misst sie mit dem Amperemeter in Ampere .",
+   "questions": [
+    "Was ist die Stromstärke ?",
+    "In welcher Einheit misst man die Stromstärke ?",
+    "Womit misst man die Stromstärke ?"
+   ],
+   "answer": "Stromstärke"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Widerstand",
+   "sentence": "Der elektrische *Widerstand ist die Hemmung der Ladungsträger in einem Draht , man misst ihn mit dem Ohmmeter in Ohm .",
+   "questions": [
+    "Was ist der elektrische Widerstand ?",
+    "In welcher Einheit misst man den elektrischen Widerstand ?",
+    "Womit misst man den elektrischen Widerstand ?"
+   ],
+   "answer": "Widerstand"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Frequenz",
+   "sentence": "Die *Frequenz ist die Anzahl der Schwingungen je Sekunde , man misst sie mit dem Frequenzzähler in Hertz .",
+   "questions": [
+    "Was ist die Frequenz ?",
+    "In welcher Einheit misst man die Frequenz ?",
+    "Womit misst man die Frequenz ?"
+   ],
+   "answer": "Frequenz"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Druck",
+   "sentence": "Der *Druck ist die Last auf jedem Quadratmeter einer Fläche , man misst ihn mit dem Manometer in Pascal .",
+   "questions": [
+    "Was ist der Druck ?",
+    "In welcher Einheit misst man den Druck ?",
+    "Womit misst man den Druck ?"
+   ],
+   "answer": "Druck"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Luftdruck",
+   "sentence": "Der *Luftdruck ist das Gewicht der Lufthülle über uns , man misst ihn mit dem Barometer in Hektopascal .",
+   "questions": [
+    "Was ist der Luftdruck ?",
+    "In welcher Einheit misst man den Luftdruck ?",
+    "Womit misst man den Luftdruck ?"
+   ],
+   "answer": "Luftdruck"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Lautstärke",
+   "sentence": "Die *Lautstärke ist die Stärke eines Geräuschs , man misst sie mit dem Schallpegelmesser in Dezibel .",
+   "questions": [
+    "Was ist die Lautstärke ?",
+    "In welcher Einheit misst man die Lautstärke ?",
+    "Womit misst man die Lautstärke ?"
+   ],
+   "answer": "Lautstärke"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Luftfeuchtigkeit",
+   "sentence": "Die *Luftfeuchtigkeit ist der Anteil an Wasserdampf , man misst sie mit dem Hygrometer in Hundertsteln .",
+   "questions": [
+    "Was ist die Luftfeuchtigkeit ?",
+    "In welcher Einheit misst man die Luftfeuchtigkeit ?",
+    "Womit misst man die Luftfeuchtigkeit ?"
+   ],
+   "answer": "Luftfeuchtigkeit"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Windgeschwindigkeit",
+   "sentence": "Die *Windgeschwindigkeit ist das Tempo der Luft , man misst sie mit dem Anemometer in Knoten .",
+   "questions": [
+    "Was ist die Windgeschwindigkeit ?",
+    "In welcher Einheit misst man die Windgeschwindigkeit ?",
+    "Womit misst man die Windgeschwindigkeit ?"
+   ],
+   "answer": "Windgeschwindigkeit"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Radioaktivität",
+   "sentence": "Die *Radioaktivität ist der Zerfall instabiler Atomkerne , man misst sie mit dem Geigerzähler in Becquerel .",
+   "questions": [
+    "Was ist die Radioaktivität ?",
+    "In welcher Einheit misst man die Radioaktivität ?",
+    "Womit misst man die Radioaktivität ?"
+   ],
+   "answer": "Radioaktivität"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Ladung",
+   "sentence": "Die elektrische *Ladung ist der Überschuss oder Mangel an geladenen Teilchen , man misst sie mit dem Elektrometer in Coulomb .",
+   "questions": [
+    "Was ist die elektrische Ladung ?",
+    "In welcher Einheit misst man die elektrische Ladung ?",
+    "Womit misst man die elektrische Ladung ?"
+   ],
+   "answer": "Ladung"
+  },
+  {
+   "topic": "physics quantities",
+   "subject": "Lichtstärke",
+   "sentence": "Die *Lichtstärke ist die Helligkeit einer Lampe in einer Richtung , man misst sie mit dem Fotometer in Candela .",
+   "questions": [
+    "Was ist die Lichtstärke ?",
+    "In welcher Einheit misst man die Lichtstärke ?",
+    "Womit misst man die Lichtstärke ?"
+   ],
+   "answer": "Lichtstärke"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Newton",
+   "sentence": "Das Newton ist nach Isaac *Newton benannt .",
+   "questions": [
+    "Nach wem ist das Newton benannt ?"
+   ],
+   "answer": "Newton"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Joule",
+   "sentence": "Das Joule ist nach James Prescott *Joule benannt .",
+   "questions": [
+    "Nach wem ist das Joule benannt ?"
+   ],
+   "answer": "Joule"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Watt",
+   "sentence": "Das Watt ist nach James *Watt benannt .",
+   "questions": [
+    "Nach wem ist das Watt benannt ?"
+   ],
+   "answer": "Watt"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Volt",
+   "sentence": "Das Volt ist nach Alessandro *Volta benannt .",
+   "questions": [
+    "Nach wem ist das Volt benannt ?"
+   ],
+   "answer": "Volta"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Ampere",
+   "sentence": "Das Ampere ist nach André-Marie *Ampère benannt .",
+   "questions": [
+    "Nach wem ist das Ampere benannt ?"
+   ],
+   "answer": "Ampère"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Ohm",
+   "sentence": "Das Ohm ist nach Georg Simon *Ohm benannt .",
+   "questions": [
+    "Nach wem ist das Ohm benannt ?"
+   ],
+   "answer": "Ohm"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Coulomb",
+   "sentence": "Das Coulomb ist nach Charles Augustin de *Coulomb benannt .",
+   "questions": [
+    "Nach wem ist das Coulomb benannt ?"
+   ],
+   "answer": "Coulomb"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Farad",
+   "sentence": "Das Farad ist nach Michael *Faraday benannt .",
+   "questions": [
+    "Nach wem ist das Farad benannt ?"
+   ],
+   "answer": "Faraday"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Henry",
+   "sentence": "Das Henry ist nach Joseph *Henry benannt .",
+   "questions": [
+    "Nach wem ist das Henry benannt ?"
+   ],
+   "answer": "Henry"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Hertz",
+   "sentence": "Das Hertz ist nach Heinrich *Hertz benannt .",
+   "questions": [
+    "Nach wem ist das Hertz benannt ?"
+   ],
+   "answer": "Hertz"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Pascal",
+   "sentence": "Das Pascal ist nach Blaise *Pascal benannt .",
+   "questions": [
+    "Nach wem ist das Pascal benannt ?"
+   ],
+   "answer": "Pascal"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Becquerel",
+   "sentence": "Das Becquerel ist nach Henri *Becquerel benannt .",
+   "questions": [
+    "Nach wem ist das Becquerel benannt ?"
+   ],
+   "answer": "Becquerel"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Celsius",
+   "sentence": "Das Celsius ist nach Anders *Celsius benannt .",
+   "questions": [
+    "Nach wem ist das Celsius benannt ?"
+   ],
+   "answer": "Celsius"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Fahrenheit",
+   "sentence": "Das Fahrenheit ist nach Daniel Gabriel *Fahrenheit benannt .",
+   "questions": [
+    "Nach wem ist das Fahrenheit benannt ?"
+   ],
+   "answer": "Fahrenheit"
+  },
+  {
+   "topic": "physics names",
+   "subject": "Das Ångström",
+   "sentence": "Das Ångström ist nach Anders Jonas *Ångström benannt .",
+   "questions": [
+    "Nach wem ist das Ångström benannt ?"
+   ],
+   "answer": "Ångström"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Gold",
+   "sentence": "Gold schmilzt bei *1064 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Gold ?",
+    "Bei welcher Temperatur schmilzt Gold ?"
+   ],
+   "answer": "1064"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Eisen",
+   "sentence": "Eisen schmilzt bei *1538 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Eisen ?",
+    "Bei welcher Temperatur schmilzt Eisen ?"
+   ],
+   "answer": "1538"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Silber",
+   "sentence": "Silber schmilzt bei *962 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Silber ?",
+    "Bei welcher Temperatur schmilzt Silber ?"
+   ],
+   "answer": "962"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Kupfer",
+   "sentence": "Kupfer schmilzt bei *1085 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Kupfer ?",
+    "Bei welcher Temperatur schmilzt Kupfer ?"
+   ],
+   "answer": "1085"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Aluminium",
+   "sentence": "Aluminium schmilzt bei *660 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Aluminium ?",
+    "Bei welcher Temperatur schmilzt Aluminium ?"
+   ],
+   "answer": "660"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Blei",
+   "sentence": "Blei schmilzt bei *327 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Blei ?",
+    "Bei welcher Temperatur schmilzt Blei ?"
+   ],
+   "answer": "327"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Zinn",
+   "sentence": "Zinn schmilzt bei *232 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Zinn ?",
+    "Bei welcher Temperatur schmilzt Zinn ?"
+   ],
+   "answer": "232"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Zink",
+   "sentence": "Zink schmilzt bei *420 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Zink ?",
+    "Bei welcher Temperatur schmilzt Zink ?"
+   ],
+   "answer": "420"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Nickel",
+   "sentence": "Nickel schmilzt bei *1455 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Nickel ?",
+    "Bei welcher Temperatur schmilzt Nickel ?"
+   ],
+   "answer": "1455"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Platin",
+   "sentence": "Platin schmilzt bei *1768 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Platin ?",
+    "Bei welcher Temperatur schmilzt Platin ?"
+   ],
+   "answer": "1768"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Wolfram",
+   "sentence": "Wolfram schmilzt bei *3422 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Wolfram ?",
+    "Bei welcher Temperatur schmilzt Wolfram ?"
+   ],
+   "answer": "3422"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Titan",
+   "sentence": "Titan schmilzt bei *1668 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Titan ?",
+    "Bei welcher Temperatur schmilzt Titan ?"
+   ],
+   "answer": "1668"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Magnesium",
+   "sentence": "Magnesium schmilzt bei *650 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Magnesium ?",
+    "Bei welcher Temperatur schmilzt Magnesium ?"
+   ],
+   "answer": "650"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Natrium",
+   "sentence": "Natrium schmilzt bei *98 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Natrium ?",
+    "Bei welcher Temperatur schmilzt Natrium ?"
+   ],
+   "answer": "98"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Cobalt",
+   "sentence": "Cobalt schmilzt bei *1495 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Cobalt ?",
+    "Bei welcher Temperatur schmilzt Cobalt ?"
+   ],
+   "answer": "1495"
+  },
+  {
+   "topic": "physics Schmelzpunkt",
+   "subject": "Chrom",
+   "sentence": "Chrom schmilzt bei *1907 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad schmilzt Chrom ?",
+    "Bei welcher Temperatur schmilzt Chrom ?"
+   ],
+   "answer": "1907"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Quecksilber",
+   "sentence": "Quecksilber siedet bei *357 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Quecksilber ?",
+    "Bei welcher Temperatur siedet Quecksilber ?"
+   ],
+   "answer": "357"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Brom",
+   "sentence": "Brom siedet bei *59 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Brom ?",
+    "Bei welcher Temperatur siedet Brom ?"
+   ],
+   "answer": "59"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Stickstoff",
+   "sentence": "Stickstoff siedet bei minus *196 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Stickstoff ?",
+    "Bei welcher Temperatur siedet Stickstoff ?"
+   ],
+   "answer": "196"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Sauerstoff",
+   "sentence": "Sauerstoff siedet bei minus *183 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Sauerstoff ?",
+    "Bei welcher Temperatur siedet Sauerstoff ?"
+   ],
+   "answer": "183"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Helium",
+   "sentence": "Helium siedet bei minus *269 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Helium ?",
+    "Bei welcher Temperatur siedet Helium ?"
+   ],
+   "answer": "269"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Wasserstoff",
+   "sentence": "Wasserstoff siedet bei minus *253 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Wasserstoff ?",
+    "Bei welcher Temperatur siedet Wasserstoff ?"
+   ],
+   "answer": "253"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Argon",
+   "sentence": "Argon siedet bei minus *186 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Argon ?",
+    "Bei welcher Temperatur siedet Argon ?"
+   ],
+   "answer": "186"
+  },
+  {
+   "topic": "physics Siedepunkt",
+   "subject": "Neon",
+   "sentence": "Neon siedet bei minus *246 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Neon ?",
+    "Bei welcher Temperatur siedet Neon ?"
+   ],
+   "answer": "246"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Röntgenstrahlen entdeckte Wilhelm Conrad Röntgen",
+   "sentence": "Die Röntgenstrahlen entdeckte Wilhelm Conrad *Röntgen .",
+   "questions": [
+    "Wer entdeckte die Röntgenstrahlen ?"
+   ],
+   "answer": "Röntgen"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Den Atomkern entdeckte Ernest Rutherford",
+   "sentence": "Den Atomkern entdeckte Ernest *Rutherford .",
+   "questions": [
+    "Wer entdeckte den Atomkern ?"
+   ],
+   "answer": "Rutherford"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Kernspaltung entdeckten Otto Hahn und Fritz Straßmann",
+   "sentence": "Die Kernspaltung entdeckten Otto Hahn und Fritz *Straßmann .",
+   "questions": [
+    "Wer entdeckte die Kernspaltung ?"
+   ],
+   "answer": "Straßmann"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Relativitätstheorie stammt von Albert Einstein",
+   "sentence": "Die Relativitätstheorie stammt von Albert *Einstein .",
+   "questions": [
+    "Von wem stammt die Relativitätstheorie ?"
+   ],
+   "answer": "Einstein"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Das Gesetz der Schwerkraft fand Isaac Newton",
+   "sentence": "Das Gesetz der Schwerkraft fand Isaac *Newton .",
+   "questions": [
+    "Wer fand das Gesetz der Schwerkraft ?"
+   ],
+   "answer": "Newton"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Quantentheorie begründete Max Planck",
+   "sentence": "Die Quantentheorie begründete Max *Planck .",
+   "questions": [
+    "Wer begründete die Quantentheorie ?"
+   ],
+   "answer": "Planck"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Unschärferelation formulierte Werner Heisenberg",
+   "sentence": "Die Unschärferelation formulierte Werner *Heisenberg .",
+   "questions": [
+    "Wer formulierte die Unschärferelation ?"
+   ],
+   "answer": "Heisenberg"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die elektromagnetischen Wellen wies zuerst Heinrich Hertz nach",
+   "sentence": "Die elektromagnetischen Wellen wies zuerst Heinrich *Hertz nach .",
+   "questions": [
+    "Wer wies die elektromagnetischen Wellen zuerst nach ?"
+   ],
+   "answer": "Hertz"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die erste Batterie baute Alessandro Volta",
+   "sentence": "Die erste Batterie baute Alessandro *Volta .",
+   "questions": [
+    "Wer baute die erste Batterie ?"
+   ],
+   "answer": "Volta"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Das Barometer erfand Evangelista Torricelli",
+   "sentence": "Das Barometer erfand Evangelista *Torricelli .",
+   "questions": [
+    "Wer erfand das Barometer ?"
+   ],
+   "answer": "Torricelli"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Das Auftriebsgesetz fand Archimedes",
+   "sentence": "Das Auftriebsgesetz fand *Archimedes .",
+   "questions": [
+    "Wer fand das Auftriebsgesetz ?"
+   ],
+   "answer": "Archimedes"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Wasser siedet auf Meereshöhe bei 100 Grad Celsius",
+   "sentence": "Wasser siedet auf Meereshöhe bei *100 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad siedet Wasser auf Meereshöhe ?"
+   ],
+   "answer": "100"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Wasser gefriert bei 0 Grad Celsius",
+   "sentence": "Wasser gefriert bei *0 Grad Celsius .",
+   "questions": [
+    "Bei wie viel Grad gefriert Wasser ?"
+   ],
+   "answer": "0"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Ein Lichtstrahl legt in einer Sekunde rund 300000 Kilometer zurück",
+   "sentence": "Ein Lichtstrahl legt in einer Sekunde rund 300000 *Kilometer zurück .",
+   "questions": [
+    "Wie weit kommt ein Lichtstrahl in einer Sekunde ?"
+   ],
+   "answer": "Kilometer"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Fallbeschleunigung beträgt bei uns rund zehn Meter je Quadratsekunde",
+   "sentence": "Die Fallbeschleunigung beträgt bei uns rund zehn Meter je *Quadratsekunde .",
+   "questions": [
+    "Wie groß ist die Fallbeschleunigung bei uns ?"
+   ],
+   "answer": "Quadratsekunde"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Sonnenlicht braucht bis zur Erde rund acht Minuten",
+   "sentence": "Sonnenlicht braucht bis zur Erde rund acht *Minuten .",
+   "questions": [
+    "Wie lange braucht Sonnenlicht bis zur Erde ?"
+   ],
+   "answer": "Minuten"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die Induktionsgesetze fand Michael Faraday",
+   "sentence": "Die Induktionsgesetze fand Michael *Faraday .",
+   "questions": [
+    "Wer fand die Induktionsgesetze ?"
+   ],
+   "answer": "Faraday"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die ersten Uranstrahlen bemerkte Henri Becquerel",
+   "sentence": "Die ersten Uranstrahlen bemerkte Henri *Becquerel .",
+   "questions": [
+    "Wer bemerkte die ersten Uranstrahlen ?"
+   ],
+   "answer": "Becquerel"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Das ohmsche Gesetz lautet U gleich R mal I",
+   "sentence": "Das ohmsche Gesetz lautet U gleich R mal *I .",
+   "questions": [
+    "Wie lautet das ohmsche Gesetz ?"
+   ],
+   "answer": "I"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Das zweite newtonsche Gesetz lautet F gleich m mal a",
+   "sentence": "Das zweite newtonsche Gesetz lautet F gleich m mal *a .",
+   "questions": [
+    "Wie lautet das zweite newtonsche Gesetz ?"
+   ],
+   "answer": "a"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Einsteins berühmteste Formel lautet E gleich m mal c hoch zwei",
+   "sentence": "Einsteins berühmteste Formel lautet E gleich m mal c hoch *zwei .",
+   "questions": [
+    "Wie lautet Einsteins berühmteste Formel ?"
+   ],
+   "answer": "zwei"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Der Energieerhaltungssatz besagt , dass nichts verloren geht",
+   "sentence": "Der Energieerhaltungssatz besagt , dass nichts verloren *geht .",
+   "questions": [
+    "Was besagt der Energieerhaltungssatz ?"
+   ],
+   "answer": "geht"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Kälter als minus 273 Grad Celsius wird es nirgends",
+   "sentence": "Kälter als minus *273 Grad Celsius wird es nirgends .",
+   "questions": [
+    "Wie kalt wird es höchstens ?"
+   ],
+   "answer": "273"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Im Weltall hört man nichts , weil dort die Luft fehlt",
+   "sentence": "Im Weltall hört man nichts , weil dort die *Luft fehlt .",
+   "questions": [
+    "Warum hört man im Weltall nichts ?"
+   ],
+   "answer": "Luft"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Gleiche Magnetpole stoßen einander ab",
+   "sentence": "Gleiche Magnetpole stoßen einander *ab .",
+   "questions": [
+    "Was machen gleiche Magnetpole ?"
+   ],
+   "answer": "ab"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Verschiedene Magnetpole ziehen einander an",
+   "sentence": "Verschiedene Magnetpole ziehen einander *an .",
+   "questions": [
+    "Was machen verschiedene Magnetpole ?"
+   ],
+   "answer": "an"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Eisberge schwimmen , weil gefrorenes Wasser leichter ist",
+   "sentence": "Eisberge schwimmen , weil gefrorenes Wasser *leichter ist .",
+   "questions": [
+    "Warum schwimmen Eisberge ?"
+   ],
+   "answer": "leichter"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Ein Geräusch legt je Sekunde rund 340 Meter zurück",
+   "sentence": "Ein Geräusch legt je Sekunde rund 340 *Meter zurück .",
+   "questions": [
+    "Wie weit kommt ein Geräusch je Sekunde ?"
+   ],
+   "answer": "Meter"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Man hört den Donner nach dem Blitz , weil Töne langsamer sind",
+   "sentence": "Man hört den Donner nach dem Blitz , weil Töne *langsamer sind .",
+   "questions": [
+    "Warum hört man den Donner nach dem Blitz ?"
+   ],
+   "answer": "langsamer"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Der Himmel leuchtet blau , weil Luft blaue Strahlen stärker streut",
+   "sentence": "Der Himmel leuchtet blau , weil Luft blaue Strahlen stärker *streut .",
+   "questions": [
+    "Warum leuchtet der Himmel blau ?"
+   ],
+   "answer": "streut"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Kupfer leitet gut , weil es viele freie Ladungsträger hat",
+   "sentence": "Kupfer leitet gut , weil es viele freie *Ladungsträger hat .",
+   "questions": [
+    "Warum leitet Kupfer gut ?"
+   ],
+   "answer": "Ladungsträger"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "In den Sternen verschmilzt Wasserstoff zu Helium",
+   "sentence": "In den Sternen verschmilzt Wasserstoff zu *Helium .",
+   "questions": [
+    "Wozu verschmilzt Wasserstoff in den Sternen ?"
+   ],
+   "answer": "Helium"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "In Joule misst man den Energiegehalt",
+   "sentence": "In Joule misst man den *Energiegehalt .",
+   "questions": [
+    "Was misst man in Joule ?"
+   ],
+   "answer": "Energiegehalt"
+  },
+  {
+   "topic": "physics facts",
+   "subject": "Die drei Aggregatzustände heißen fest , flüssig und gasförmig",
+   "sentence": "Die drei Aggregatzustände heißen fest , flüssig und *gasförmig .",
+   "questions": [
+    "Wie heißen die drei Aggregatzustände ?"
+   ],
+   "answer": "gasförmig"
+  }
+ ]
+}

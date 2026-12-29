@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
-from lea import CHOICES, ECHO, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
+from lea import ASK, CHOICES, ECHO, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
 from rephrasing import pairs
 from server import make_handler
 from trainer import Trainer
@@ -291,7 +291,7 @@ def test_two_facts_answer_one_question(tmp_path):
     # a life begun before she could link goes on with it
     memory = lea.brain.longterm
     own = memory.own_entries | set(memory.voiced.values())
-    memory.own, memory.rest, memory.told = None, False, 0.0
+    memory.own, memory.rest, memory.told, memory.unsaid = None, False, 0.0, False
     lea.save()
     assert Lea(lea.directory).brain.longterm.own_entries == own
 
@@ -381,7 +381,9 @@ def test_rephrasing_is_trained_beside_the_questions(lea, monkeypatch):
     for name in ("EXAM_FACTS", "REPHRASED_EXAM", "REPHRASED"):
         monkeypatch.setattr(f"trainer.{name}", 2)
     trainer = Trainer(lea)
-    trainer.start(5, "small", ["chemistry"], rephrase=True)
+    with pytest.raises(LeaError):
+        trainer.start(5, "small", ["chemistry"], rephrase=True)  # no sentence of theirs is practised
+    trainer.start(5, "small", ["geography"], rephrase=True)
     trainer.thread.join(300)
     run = trainer.status()["run"]
     assert trainer.problem is None and run["ended"] == "done" and run["rephrased"] == 2
@@ -436,3 +438,18 @@ def test_the_same_sentence_in_another_story_is_kept_again_and_no_text_twice(lea)
     assert lea.read(one)["read"] == 2 and lea.read(two)["read"] == 2
     assert lea.read(one) == {"read": 0, "known": 2} == lea.read(two)
     assert lea.twin().state == lea.state
+
+
+def test_for_another_order_her_memory_goes_on_with_the_words_not_said_yet(lea):
+    lea.read([tokenize("Karl Winter starb im Jahr 1950."), tokenize("Rita Sommer kam in Graz zur Welt.")])
+
+    def due(sentence, said):
+        lea._listen([*ASK, *tokenize(sentence)], tokenize(said))
+        lea.brain.act(SILENCE, greedy=True)
+        return [w for w in tokenize(sentence) if lea._remembers(w)]
+
+    for said, word in (("Im", "Jahr"), ("Im Jahr", "1950"), ("Im Jahr 1950 starb", "Karl"),
+                       ("Im Jahr 1950 starb Karl", "Winter"), ("Im Jahr 1950 starb Karl Winter", ".")):
+        assert due("Karl Winter starb im Jahr 1950 .", said) == [word]
+    assert due("Rita Sommer kam in Graz zur Welt .", "In") == ["Graz"]
+    assert due("Rita Sommer kam in Graz zur Welt .", "In Graz kam Rita Sommer") == ["zur"]

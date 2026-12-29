@@ -23,6 +23,7 @@ move that directory away to start with a newborn Lea.
 | `page.html` | the page, in the look of cadence.floatingpragma.ai; its texts are German |
 | `wikidata.py`, `knowledge.py` | general knowledge: the download, and its sentences and questions |
 | `mathematics.py` | the category mathematics, generated |
+| `physics.py` | the category physics: terms, quantities with units and instruments, discoveries, values, by hand |
 | `basics.py` | the category Grundwissen: what common words mean, written by hand, with open questions |
 | `stories.py` | the category Kurze Geschichten: 114 stories that say "er" and "sie" after the first sentence |
 | `rewordings.py` | the category Gleiches anders gesagt: sentences said with words of the same meaning |
@@ -70,4 +71,4 @@ format cannot go on; it is kept beside the new one as `life-old-N`.
 
 ## Licence
 
-GPL-3.0, as Cadence. The facts in `knowledge/` come from [Wikidata](https://www.wikidata.org) (CC0).
+GPL-3.0, as Cadence. The facts in `knowledge/` are written by hand or come from [Wikidata](https://www.wikidata.org) (CC0).

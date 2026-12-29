@@ -206,6 +206,8 @@ class Trainer:
             raise LeaError("Dieses Wissensgebiet gibt es nicht.")
         if rephrase and not self.lea.state.get("rephrases"):
             raise LeaError("Sätze umformen lernt nur eine neue Lea, von Anfang an.")
+        if rephrase and not {p.heard for p in pairs()} & {f.words for f in choose(categories, size)}:
+            raise LeaError("Zum Umformen bitte auch Berühmte Personen oder Städte und Natur wählen.")
         with self.lea.lock:
             self.lea._not_training()
             self.lea.back_up()

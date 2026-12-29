@@ -1,0 +1,130 @@
+Die Mechanik ist die Lehre von Bewegungen und Kräften.
+Die Optik ist die Lehre von den Lichtstrahlen.
+Die Akustik ist die Lehre von den Tönen und Geräuschen.
+Die Thermodynamik ist die Lehre von heißen und kalten Körpern.
+Die Elektrizitätslehre ist die Lehre von Strömen und Ladungen.
+Die Kernphysik ist die Lehre von den Atomkernen.
+Die Quantenphysik ist die Lehre vom Verhalten kleinster Teilchen.
+Die Beschleunigung ist der Zuwachs an Tempo je Sekunde.
+Die Trägheit ist das Bestreben eines Körpers, in seiner Bewegung zu verharren.
+Die Reibung ist das Hemmnis, das bewegte Körper bremst.
+Der Auftrieb ist der Schub, der Körper im Wasser nach oben drückt.
+Der Impuls ist der Schwung eines bewegten Körpers.
+Das Drehmoment ist die Drehwirkung an einem langen Arm.
+Ein Flaschenzug ist eine Vorrichtung aus Rollen und Seilen zum leichteren Heben.
+Die Wärmeleitung ist der Transport von Wärme durch einen festen Stoff.
+Die Verdunstung ist der langsame Übergang vom Wasser zum Gas.
+Die Kondensation ist der Übergang vom Gas zur Flüssigkeit.
+Ein Stromkreis ist ein geschlossener Weg für elektrische Ladungen.
+Ein Kurzschluss ist eine Verbindung beider Pole ohne Verbraucher.
+Ein Isolator ist ein Stoff, der Ladungsträger nicht durchlässt.
+Ein Halbleiter ist ein Stoff wie Silicium, der nur unter Umständen leitet.
+Ein Transistor ist ein elektronischer Schalter und Verstärker.
+Ein Generator ist eine Maschine, die aus Drehung eine Spannung erzeugt.
+Ein Elektromotor ist eine Maschine, die Strom in Drehung umwandelt.
+Ein Transformator ist ein Gerät, das eine Wechselspannung ändert.
+Ein Magnetfeld ist der Raum, in dem ein Magnetstein wirkt.
+Eine Welle ist eine Schwingung, die sich im Raum ausbreitet.
+Die Wellenlänge ist der Abstand zwischen zwei Wellenbergen.
+Die Amplitude ist der größte Ausschlag einer Schwingung.
+Ein Echo ist ein zurückgeworfenes Geräusch.
+Der Ultraschall ist ein Ton, der für Menschen zu hoch ist.
+Die Reflexion ist das Zurückwerfen von Strahlen an einer Oberfläche.
+Die Lichtbrechung ist das Abknicken von Strahlen beim Übergang in einen anderen Stoff.
+Ein Prisma ist ein Glaskörper, der weiße Strahlen in Farben zerlegt.
+Ein Laser ist eine Lichtquelle mit scharf gebündeltem Strahl.
+Ein Elektron ist ein negativ geladenes Teilchen der Atomhülle.
+Ein Proton ist ein positiv geladenes Teilchen im Atomkern.
+Ein Neutron ist ein ungeladenes Teilchen im Atomkern.
+Ein Photon ist ein Lichtteilchen.
+Die Halbwertszeit ist die Dauer, in der die Hälfte der Atomkerne zerfällt.
+Das Vakuum ist ein nahezu leerer Raum.
+Ein Supraleiter ist ein Stoff, der ohne jeden Verlust leitet.
+Die Schubkraft ist die Ursache, die Flieger voranbringt, man misst sie mit dem Federkraftmesser in Newton.
+Die Masse ist die Menge an Materie in einem Körper, man misst sie mit der Waage in Kilogramm.
+Die Leistung ist die verrichtete Arbeit je Sekunde, man misst sie mit dem Wattmeter in Watt.
+Die elektrische Spannung ist der Antrieb, der Ladungsträger fließen lässt, man misst sie mit dem Voltmeter in Volt.
+Die Stromstärke ist die Menge der Ladungsträger, die je Sekunde fließen, man misst sie mit dem Amperemeter in Ampere.
+Der elektrische Widerstand ist die Hemmung der Ladungsträger in einem Draht, man misst ihn mit dem Ohmmeter in Ohm.
+Die Frequenz ist die Anzahl der Schwingungen je Sekunde, man misst sie mit dem Frequenzzähler in Hertz.
+Der Druck ist die Last auf jedem Quadratmeter einer Fläche, man misst ihn mit dem Manometer in Pascal.
+Der Luftdruck ist das Gewicht der Lufthülle über uns, man misst ihn mit dem Barometer in Hektopascal.
+Die Lautstärke ist die Stärke eines Geräuschs, man misst sie mit dem Schallpegelmesser in Dezibel.
+Die Luftfeuchtigkeit ist der Anteil an Wasserdampf, man misst sie mit dem Hygrometer in Hundertsteln.
+Die Windgeschwindigkeit ist das Tempo der Luft, man misst sie mit dem Anemometer in Knoten.
+Die Radioaktivität ist der Zerfall instabiler Atomkerne, man misst sie mit dem Geigerzähler in Becquerel.
+Die elektrische Ladung ist der Überschuss oder Mangel an geladenen Teilchen, man misst sie mit dem Elektrometer in Coulomb.
+Die Lichtstärke ist die Helligkeit einer Lampe in einer Richtung, man misst sie mit dem Fotometer in Candela.
+Das Newton ist nach Isaac Newton benannt.
+Das Joule ist nach James Prescott Joule benannt.
+Das Watt ist nach James Watt benannt.
+Das Volt ist nach Alessandro Volta benannt.
+Das Ampere ist nach André-Marie Ampère benannt.
+Das Ohm ist nach Georg Simon Ohm benannt.
+Das Coulomb ist nach Charles Augustin de Coulomb benannt.
+Das Farad ist nach Michael Faraday benannt.
+Das Henry ist nach Joseph Henry benannt.
+Das Hertz ist nach Heinrich Hertz benannt.
+Das Pascal ist nach Blaise Pascal benannt.
+Das Becquerel ist nach Henri Becquerel benannt.
+Das Celsius ist nach Anders Celsius benannt.
+Das Fahrenheit ist nach Daniel Gabriel Fahrenheit benannt.
+Das Ångström ist nach Anders Jonas Ångström benannt.
+Gold schmilzt bei 1064 Grad Celsius.
+Eisen schmilzt bei 1538 Grad Celsius.
+Silber schmilzt bei 962 Grad Celsius.
+Kupfer schmilzt bei 1085 Grad Celsius.
+Aluminium schmilzt bei 660 Grad Celsius.
+Blei schmilzt bei 327 Grad Celsius.
+Zinn schmilzt bei 232 Grad Celsius.
+Zink schmilzt bei 420 Grad Celsius.
+Nickel schmilzt bei 1455 Grad Celsius.
+Platin schmilzt bei 1768 Grad Celsius.
+Wolfram schmilzt bei 3422 Grad Celsius.
+Titan schmilzt bei 1668 Grad Celsius.
+Magnesium schmilzt bei 650 Grad Celsius.
+Natrium schmilzt bei 98 Grad Celsius.
+Cobalt schmilzt bei 1495 Grad Celsius.
+Chrom schmilzt bei 1907 Grad Celsius.
+Quecksilber siedet bei 357 Grad Celsius.
+Brom siedet bei 59 Grad Celsius.
+Stickstoff siedet bei minus 196 Grad Celsius.
+Sauerstoff siedet bei minus 183 Grad Celsius.
+Helium siedet bei minus 269 Grad Celsius.
+Wasserstoff siedet bei minus 253 Grad Celsius.
+Argon siedet bei minus 186 Grad Celsius.
+Neon siedet bei minus 246 Grad Celsius.
+Die Röntgenstrahlen entdeckte Wilhelm Conrad Röntgen.
+Den Atomkern entdeckte Ernest Rutherford.
+Die Kernspaltung entdeckten Otto Hahn und Fritz Straßmann.
+Die Relativitätstheorie stammt von Albert Einstein.
+Das Gesetz der Schwerkraft fand Isaac Newton.
+Die Quantentheorie begründete Max Planck.
+Die Unschärferelation formulierte Werner Heisenberg.
+Die elektromagnetischen Wellen wies zuerst Heinrich Hertz nach.
+Die erste Batterie baute Alessandro Volta.
+Das Barometer erfand Evangelista Torricelli.
+Das Auftriebsgesetz fand Archimedes.
+Wasser siedet auf Meereshöhe bei 100 Grad Celsius.
+Wasser gefriert bei 0 Grad Celsius.
+Ein Lichtstrahl legt in einer Sekunde rund 300000 Kilometer zurück.
+Die Fallbeschleunigung beträgt bei uns rund zehn Meter je Quadratsekunde.
+Sonnenlicht braucht bis zur Erde rund acht Minuten.
+Die Induktionsgesetze fand Michael Faraday.
+Die ersten Uranstrahlen bemerkte Henri Becquerel.
+Das ohmsche Gesetz lautet U gleich R mal I.
+Das zweite newtonsche Gesetz lautet F gleich m mal a.
+Einsteins berühmteste Formel lautet E gleich m mal c hoch zwei.
+Der Energieerhaltungssatz besagt, dass nichts verloren geht.
+Kälter als minus 273 Grad Celsius wird es nirgends.
+Im Weltall hört man nichts, weil dort die Luft fehlt.
+Gleiche Magnetpole stoßen einander ab.
+Verschiedene Magnetpole ziehen einander an.
+Eisberge schwimmen, weil gefrorenes Wasser leichter ist.
+Ein Geräusch legt je Sekunde rund 340 Meter zurück.
+Man hört den Donner nach dem Blitz, weil Töne langsamer sind.
+Der Himmel leuchtet blau, weil Luft blaue Strahlen stärker streut.
+Kupfer leitet gut, weil es viele freie Ladungsträger hat.
+In den Sternen verschmilzt Wasserstoff zu Helium.
+In Joule misst man den Energiegehalt.
+Die drei Aggregatzustände heißen fest, flüssig und gasförmig.

@@ -80,7 +80,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
 </section>
 <section data-page="fragen"><h2>Fragen</h2>
-<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Nenne den vollen Namen, „er“ und „sie“ versteht sie noch nicht.</p>
+<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Nenne in der Frage den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
 <form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
 <p id="question-wait" class="asks" hidden>Lea trainiert gerade. Fragen und Vorlesen geht wieder, sobald sie fertig ist.</p>
 <div id="question-error" class="error" role="alert"></div>
@@ -364,7 +364,7 @@ function renderTraining(training) {
   $('rephrase-row').hidden = !training.can_rephrase;
   $('rephrase-hint').hidden = training.can_rephrase == null;
   $('rephrase-hint').textContent = training.can_rephrase
-    ? 'Mit Umformen dauert das Training deutlich länger, oft mehrere Stunden. Du kannst es jederzeit anhalten und später weitermachen.'
+    ? 'Mit Umformen dauert das Training ungefähr doppelt so lange. Geübt werden Sätze aus „Berühmte Personen“ und „Städte und Natur“.'
     : 'Sätze umformen lernt nur eine neue, größere Lea, von Anfang an. Dafür musst du Lea zurücksetzen.';
   $('training-status').className = training.problem ? 'error' : 'muted';
   $('results').hidden = !run;
