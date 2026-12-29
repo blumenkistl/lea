@@ -100,7 +100,7 @@ class Trainer:
                                 "slip": first["remembered"]}]
             return not slip
         # words the right sentence lacks do not matter to the question
-        self.lea.confirm(self.lea.missing(question, words))
+        self.lea.confirm(question, words)
         return True
 
     def _rephrase(self, pair: Pair, run: dict) -> None:

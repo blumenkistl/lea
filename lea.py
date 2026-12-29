@@ -67,6 +67,7 @@ STOP = "."
 TURN = fx.WIDTH + PARTS * CHOICES  # the channel of the turn, after form and spelling
 OWN = TURN + 1  # her own voice is heard on channels of its own
 INPUTS = OWN + fx.WIDTH
+ALIKE = 0.9  # what a word counts that she uses like the one a sentence lacks
 MATCH = 0.4  # the share of a question that a sentence must hold to be remembered
 # neurons between hearing and memory on one side and speaking on the other. A Lea born with 512 goes on
 MIDDLE = 1024
@@ -212,7 +213,7 @@ class Lea:
             backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
             longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
             longterm_motor=0.05, longterm_rest=True, longterm_own=OWN,
-            longterm_asked=True)
+            longterm_asked=True, longterm_alike=ALIKE)
         self.brain.longterm.counting = False  # but in ``hear_question``
         self.state = {"format": FORMAT, "born": time.strftime("%Y-%m-%d %H:%M"), "seed": seed,
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
@@ -226,7 +227,7 @@ class Lea:
         """A life begun before her memory could chain two facts goes on with it. What she had heard
         from others is told from her own voice by the words she knows."""
         memory = brain.longterm
-        memory.match = MATCH
+        memory.match, memory.alike = MATCH, ALIKE
         memory.asked, memory.counting = True, False  # she counts from here on, in ``hear_question``
         if memory.own is not None:
             return
@@ -420,11 +421,22 @@ class Lea:
         if then is not None:
             self.brain.act(self._heard(then), greedy=True)
 
+    @contextmanager
+    def _told(self):
+        """While she is told something she need not weigh which words are used alike."""
+        memory = self.brain.longterm
+        memory.alike = 0.0
+        try:
+            yield
+        finally:
+            memory.alike = ALIKE
+
     def hear_sentence(self, words: list[str], source: str) -> None:
         if self._records + len(words) > RECORDS:
             raise LeaError("Leas Gedächtnis ist voll.")
-        for i, word in enumerate(words):
-            self._listen(words, words[:i], word)
+        with self._told():
+            for i, word in enumerate(words):
+                self._listen(words, words[:i], word)
         self._take_readings(None)
         self.state["sentences"].append({"words": words, "source": source})
         number = len(self.state["sentences"]) - 1
@@ -440,8 +452,9 @@ class Lea:
         spoken = [STOP] if words is None else words
         if self._records + len(spoken) > RECORDS:
             raise LeaError("Leas Gedächtnis ist voll.")
-        for i, word in enumerate(spoken):
-            self._listen(before if words is None else words, spoken[:i], word, before)
+        with self._told():
+            for i, word in enumerate(spoken):
+                self._listen(before if words is None else words, spoken[:i], word, before)
         self._take_readings(None)
         self._note(number, len(spoken), after)
 
@@ -562,6 +575,10 @@ class Lea:
         sentence = self.state["sentences"][self.found]["words"]
         led = [] if self.through is None else self.state["sentences"][self.through]["words"]
         words = self.missing(question, [*led, *sentence])
+        meant = {w: self.meant(w, [*led, *sentence]) for w in words}
+        words = [w for w in words if [w.lower(), meant[w]] not in self.state.get("meant", [])]
+        if words and all(meant[w] for w in words) and said[-1] is not None:
+            return {"kind": "alike", "words": words, "meant": [self._written(meant[w]) for w in words]}
         if words:
             told = {w.lower() for s in self.state["sentences"] for w in s["words"]}
             strange = [w for w in words if w.lower() not in told]
@@ -571,10 +588,31 @@ class Lea:
         # she found a sentence with every word of the question, but said something else
         return None if same(said, sentence) else {"kind": "slip", "words": []}
 
-    def confirm(self, missing: list[str]) -> None:
-        """The answer was right without these words, so they are helper words."""
-        known = self.state["helper_words"]
-        known.extend(w.lower() for w in missing if w.lower() not in {*known, *ASKING})
+    def meant(self, word: str, words: list[str]) -> str | None:
+        """The one of these words that she uses like this word: she has heard both beside the same
+        words, and never in one sentence. That may be a word of the same meaning, or its opposite."""
+        memory = self.brain.longterm
+        near, likeness = memory.kin(0, self._entry(word)) if memory.stores else ([], [])
+        nearest = [e for e, x in zip(near, likeness, strict=True) if x >= memory.MEANT]
+        held = {self._entry(w): w.lower() for w in words if is_word(w)}
+        return next((held[e] for e in nearest if e in held), None)
+
+    def _entry(self, word: str) -> int:
+        """The place of a heard word in the memory's book of words."""
+        memory = self.brain.longterm
+        return memory.entry(np.asarray(memory.message.code(self._heard(word)))[0])
+
+    def confirm(self, question: list[str], sentence: list[str]) -> None:
+        """The sentence was right. A word of the question that it lacks means the same as the word it
+        holds instead, or is a helper word."""
+        known, same_meaning = self.state["helper_words"], self.state.setdefault("meant", [])
+        for word in map(str.lower, self.missing(question, sentence)):
+            pair = [word, self.meant(word, sentence)]
+            if pair[1] is None:
+                if word not in {*known, *ASKING}:
+                    known.append(word)
+            elif pair not in same_meaning:
+                same_meaning.append(pair)
 
     def set_lesson_rate(self, share: float) -> None:
         """How strongly a lesson changes the synapses, as a share of the library's own rate."""
@@ -717,7 +755,7 @@ class Lea:
                     self._still_hears = None
             entry["reward"] = 1
             if to_rephrase(question) is None:
-                self.confirm(self.missing(question, entry["recalled"] or []))
+                self.confirm(question, [*(entry.get("through") or []), *(entry["recalled"] or [])])
         return entry
 
     def correct(self, entry_id: int, text: str) -> dict:
@@ -744,7 +782,7 @@ class Lea:
                 self.teach(question, words, by_heart=not rephrased)
                 rounds += 1
             if found and not told and not rephrased:
-                self.confirm(self.missing(question, words))  # she had the right sentence
+                self.confirm(question, words)  # she had the right sentence
             entry["correction"] = {"sentence": written(words), "told": told, "found": found,
                                    "practice": rounds, "learned": learned}
         return entry

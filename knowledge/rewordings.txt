@@ -1,0 +1,318 @@
+Ein Auto steht nachts in der Garage.
+Ein Wagen steht nachts in der Garage.
+Ein Pkw steht nachts in der Garage.
+Ein Auto parkt am Straßenrand.
+Ein Wagen parkt am Straßenrand.
+Ein Pkw parkt am Straßenrand.
+Ein Auto braucht regelmäßig Benzin.
+Ein Wagen braucht regelmäßig Benzin.
+Ein Pkw braucht regelmäßig Benzin.
+Ein Auto muss zum Mechaniker.
+Ein Wagen muss zum Mechaniker.
+Ein Pkw muss zum Mechaniker.
+Ein Auto hat vorne eine Windschutzscheibe.
+Ein Wagen hat vorne eine Windschutzscheibe.
+Ein Pkw hat vorne eine Windschutzscheibe.
+Ein Auto fährt schnell auf der Autobahn.
+Ein Wagen fährt schnell auf der Autobahn.
+Ein Pkw fährt schnell auf der Autobahn.
+Ein Auto verliert im Winter die Haftung.
+Ein Wagen hat hinten einen Kofferraum.
+Kartoffeln wachsen unter dem Ackerboden.
+Erdäpfel wachsen unter dem Ackerboden.
+Kartoffeln kocht man in Salzwasser.
+Erdäpfel kocht man in Salzwasser.
+Kartoffeln enthalten viel Stärke.
+Erdäpfel enthalten viel Stärke.
+Kartoffeln schält man mit dem Schälmesser.
+Erdäpfel schält man mit dem Schälmesser.
+Kartoffeln lagert man im kühlen Vorratsraum.
+Erdäpfel lagert man im kühlen Vorratsraum.
+Kartoffeln kamen einst aus den Anden.
+Erdäpfel kamen einst aus den Anden.
+Kartoffeln werden im Herbst maschinell geerntet.
+Erdäpfel verarbeitet man gern zu Püree.
+Tomaten reifen am liebsten in der Sonne.
+Paradeiser reifen am liebsten in der Sonne.
+Tomaten passen gut zu Mozzarella.
+Paradeiser passen gut zu Mozzarella.
+Tomaten werden beim Reifen rot.
+Paradeiser werden beim Reifen rot.
+Tomaten schneidet man in dünne Scheiben.
+Paradeiser schneidet man in dünne Scheiben.
+Tomaten züchtet man oft im Gewächshaus.
+Paradeiser züchtet man oft im Gewächshaus.
+Tomaten würzt man gern mit Basilikum.
+Paradeiser würzt man gern mit Basilikum.
+Tomaten püriert man für Ketchup.
+Paradeiser stützt man mit einem Holzstab.
+Ein Brötchen kommt frisch vom Bäcker.
+Eine Semmel kommt frisch vom Bäcker.
+Ein Weckerl kommt frisch vom Bäcker.
+Ein Brötchen schmeckt gut mit Marmelade.
+Eine Semmel schmeckt gut mit Marmelade.
+Ein Weckerl schmeckt gut mit Marmelade.
+Ein Brötchen liegt morgens im Brotkorb.
+Eine Semmel liegt morgens im Brotkorb.
+Ein Weckerl liegt morgens im Brotkorb.
+Ein Brötchen hat außen eine knusprige Kruste.
+Eine Semmel hat außen eine knusprige Kruste.
+Ein Weckerl hat außen eine knusprige Kruste.
+Ein Brötchen bestreicht man mit Butter.
+Eine Semmel bestreicht man mit Butter.
+Ein Weckerl bestreicht man mit Butter.
+Ein Brötchen besteht meist aus Weizenmehl.
+Eine Semmel besteht meist aus Weizenmehl.
+Ein Weckerl besteht meist aus Weizenmehl.
+Ein Brötchen belegt man mit Schinken.
+Eine Semmel wird nach zwei Tagen trocken.
+Ein Arzt untersucht seine Patienten.
+Ein Doktor untersucht seine Patienten.
+Ein Mediziner untersucht seine Patienten.
+Ein Arzt arbeitet oft im Spital.
+Ein Doktor arbeitet oft im Spital.
+Ein Mediziner arbeitet oft im Spital.
+Ein Arzt verschreibt gegen Husten Hustensaft.
+Ein Doktor verschreibt gegen Husten Hustensaft.
+Ein Mediziner verschreibt gegen Husten Hustensaft.
+Ein Arzt trägt im Dienst einen Kittel.
+Ein Doktor trägt im Dienst einen Kittel.
+Ein Mediziner trägt im Dienst einen Kittel.
+Ein Arzt horcht am Brustkorb mit dem Stethoskop.
+Ein Doktor horcht am Brustkorb mit dem Stethoskop.
+Ein Mediziner horcht am Brustkorb mit dem Stethoskop.
+Ein Arzt lernt an der Universität.
+Ein Doktor lernt an der Universität.
+Ein Mediziner lernt an der Universität.
+Ein Arzt misst mit der Manschette den Blutdruck.
+Ein Doktor näht nach dem Unfall die Wunde.
+Ein Beruf bringt jeden Monat Lohn.
+Ein Job bringt jeden Monat Lohn.
+Ein Beruf beginnt oft mit einer Bewerbung.
+Ein Job beginnt oft mit einer Bewerbung.
+Ein Beruf verlangt eine gute Ausbildung.
+Ein Job verlangt eine gute Ausbildung.
+Ein Beruf kostet jeden Tag Kraft.
+Ein Job kostet jeden Tag Kraft.
+Ein Beruf endet meist mit der Pension.
+Ein Job endet meist mit der Pension.
+Ein Beruf macht mit netten Kollegen Spaß.
+Ein Job macht mit netten Kollegen Spaß.
+Ein Beruf steht in jedem Lebenslauf.
+Ein Job braucht manchmal eine Uniform.
+Ein Fernseher hängt im Wohnzimmer.
+Ein Fernsehgerät hängt im Wohnzimmer.
+Ein TV-Gerät hängt im Wohnzimmer.
+Ein Fernseher zeigt abends den Krimi.
+Ein Fernsehgerät zeigt abends den Krimi.
+Ein TV-Gerät zeigt abends den Krimi.
+Ein Fernseher hat einen flachen Bildschirm.
+Ein Fernsehgerät hat einen flachen Bildschirm.
+Ein TV-Gerät hat einen flachen Bildschirm.
+Ein Fernseher bedient man mit der Fernbedienung.
+Ein Fernsehgerät bedient man mit der Fernbedienung.
+Ein TV-Gerät bedient man mit der Fernbedienung.
+Ein Fernseher empfängt über die Antenne viele Sender.
+Ein Fernsehgerät empfängt über die Antenne viele Sender.
+Ein TV-Gerät empfängt über die Antenne viele Sender.
+Ein Fernseher verbraucht nachts wenig Strom.
+Ein Fernsehgerät verbraucht nachts wenig Strom.
+Ein TV-Gerät verbraucht nachts wenig Strom.
+Ein Fernseher steht auf einem niedrigen Schränkchen.
+Ein Fernsehgerät bringt um acht die Nachrichten.
+Ein Handy passt in jede Hosentasche.
+Ein Smartphone passt in jede Hosentasche.
+Ein Mobiltelefon passt in jede Hosentasche.
+Ein Handy lädt man über ein Kabel.
+Ein Smartphone lädt man über ein Kabel.
+Ein Mobiltelefon lädt man über ein Kabel.
+Ein Handy empfängt unterwegs Textnachrichten.
+Ein Smartphone empfängt unterwegs Textnachrichten.
+Ein Mobiltelefon empfängt unterwegs Textnachrichten.
+Ein Handy schützt man mit einer Hülle.
+Ein Smartphone schützt man mit einer Hülle.
+Ein Mobiltelefon schützt man mit einer Hülle.
+Ein Handy braucht eine kleine Chipkarte.
+Ein Smartphone braucht eine kleine Chipkarte.
+Ein Mobiltelefon braucht eine kleine Chipkarte.
+Ein Handy macht auf Reisen schöne Schnappschüsse.
+Ein Smartphone macht auf Reisen schöne Schnappschüsse.
+Ein Mobiltelefon macht auf Reisen schöne Schnappschüsse.
+Ein Handy klingelt laut im Unterricht.
+Ein Smartphone sperrt man mit dem Fingerabdruck.
+Am Samstag öffnet der Wochenmarkt.
+Am Sonnabend öffnet der Wochenmarkt.
+Am Samstag beginnt das Wochenende.
+Am Sonnabend beginnt das Wochenende.
+Am Samstag mäht der Nachbar den Rasen.
+Am Sonnabend mäht der Nachbar den Rasen.
+Am Samstag haben Schüler frei.
+Am Sonnabend haben Schüler frei.
+Am Samstag spielt der Fußballverein.
+Am Sonnabend spielt der Fußballverein.
+Am Samstag feiern viele eine Hochzeit.
+Am Sonnabend feiern viele eine Hochzeit.
+Am Samstag badet die Familie im Freibad.
+Am Sonnabend putzt der Vater die Fenster.
+Jungen raufen gern auf dem Schulhof.
+Buben raufen gern auf dem Schulhof.
+Burschen raufen gern auf dem Schulhof.
+Jungen tragen im Sommer kurze Hosen.
+Buben tragen im Sommer kurze Hosen.
+Burschen tragen im Sommer kurze Hosen.
+Jungen klettern gern auf Obstbäume.
+Buben klettern gern auf Obstbäume.
+Burschen klettern gern auf Obstbäume.
+Jungen sammeln oft Fußballbilder.
+Buben sammeln oft Fußballbilder.
+Burschen sammeln oft Fußballbilder.
+Jungen bekommen im Stimmbruch eine tiefe Stimme.
+Buben bekommen im Stimmbruch eine tiefe Stimme.
+Burschen bekommen im Stimmbruch eine tiefe Stimme.
+Jungen bauen am Bach einen Staudamm.
+Buben bauen am Bach einen Staudamm.
+Burschen bauen am Bach einen Staudamm.
+Jungen schnitzen im Lager Pfeile.
+Buben werden einmal erwachsene Männer.
+Hasen essen jeden Tag Karotten.
+Hasen futtern jeden Tag Karotten.
+Hasen verspeisen jeden Tag Karotten.
+Affen essen jeden Tag Bananen.
+Affen futtern jeden Tag Bananen.
+Affen verspeisen jeden Tag Bananen.
+Mäuse essen heimlich Speck.
+Mäuse futtern heimlich Speck.
+Mäuse verspeisen heimlich Speck.
+Kinder essen gern Pudding.
+Kinder futtern gern Pudding.
+Kinder verspeisen gern Pudding.
+Bären essen im Sommer Beeren.
+Bären futtern im Sommer Beeren.
+Bären verspeisen im Sommer Beeren.
+Gäste essen am Abend Schnitzel.
+Gäste futtern am Abend Schnitzel.
+Gäste verspeisen am Abend Schnitzel.
+Pandas essen fast nur Bambus.
+Eichhörnchen futtern im Winter Nüsse.
+Dachse wohnen in einem Bau.
+Dachse leben in einem Bau.
+Mönche wohnen im Kloster.
+Mönche leben im Kloster.
+Störche wohnen auf dem Schornstein.
+Störche leben auf dem Schornstein.
+Studenten wohnen im Studentenheim.
+Studenten leben im Studentenheim.
+Inuit wohnen in der Arktis.
+Inuit leben in der Arktis.
+Nomaden wohnen in einem Zelt.
+Nomaden leben in einem Zelt.
+Gorillas wohnen tief im Regenwald.
+Murmeltiere leben hoch in den Alpen.
+Freunde sprechen stundenlang über Urlaub.
+Freunde reden stundenlang über Urlaub.
+Freunde plaudern stundenlang über Urlaub.
+Politiker sprechen im Parlament.
+Politiker reden im Parlament.
+Politiker plaudern im Parlament.
+Nachbarn sprechen über den Gartenzaun.
+Nachbarn reden über den Gartenzaun.
+Nachbarn plaudern über den Gartenzaun.
+Reisende sprechen im Zugabteil.
+Reisende reden im Zugabteil.
+Reisende plaudern im Zugabteil.
+Omas sprechen beim Kaffeekränzchen.
+Omas reden beim Kaffeekränzchen.
+Omas plaudern beim Kaffeekränzchen.
+Fischer sprechen über den Fang.
+Fischer reden über den Fang.
+Fischer plaudern über den Fang.
+Kollegen sprechen in der Mittagspause.
+Papageien reden mit ihrem Besitzer.
+Rennen beginnen mit einem Startschuss.
+Rennen starten mit einem Startschuss.
+Konzerte beginnen pünktlich am Abend.
+Konzerte starten pünktlich am Abend.
+Briefe beginnen mit einer Anrede.
+Briefe starten mit einer Anrede.
+Märchen beginnen mit es war einmal.
+Märchen starten mit es war einmal.
+Schuljahre beginnen im September.
+Schuljahre starten im September.
+Mahlzeiten beginnen oft mit einer Vorspeise.
+Mahlzeiten starten oft mit einer Vorspeise.
+Baustellen beginnen mit dem Aushub.
+Wanderungen starten am Parkplatz.
+Sieger bekommen am Ende einen Pokal.
+Sieger kriegen am Ende einen Pokal.
+Sieger erhalten am Ende einen Pokal.
+Geburtstagskinder bekommen viele Geschenke.
+Geburtstagskinder kriegen viele Geschenke.
+Geburtstagskinder erhalten viele Geschenke.
+Schüler bekommen im Juli ein Zeugnis.
+Schüler kriegen im Juli ein Zeugnis.
+Schüler erhalten im Juli ein Zeugnis.
+Arbeiter bekommen am Monatsende Gehalt.
+Arbeiter kriegen am Monatsende Gehalt.
+Arbeiter erhalten am Monatsende Gehalt.
+Falschparker bekommen einen Strafzettel.
+Falschparker kriegen einen Strafzettel.
+Falschparker erhalten einen Strafzettel.
+Babys bekommen mit sechs Monaten Zähne.
+Babys kriegen mit sechs Monaten Zähne.
+Babys erhalten mit sechs Monaten Zähne.
+Kellner bekommen von Gästen Trinkgeld.
+Soldaten kriegen für Mut einen Orden.
+Kinder malen mit bunten Stiften.
+Kinder zeichnen mit bunten Stiften.
+Künstler malen oft Landschaften.
+Künstler zeichnen oft Landschaften.
+Architekten malen vor dem Bau Pläne.
+Architekten zeichnen vor dem Bau Pläne.
+Straßenkünstler malen mit Kreide.
+Straßenkünstler zeichnen mit Kreide.
+Schüler malen im Unterricht Porträts.
+Schüler zeichnen im Unterricht Porträts.
+Grafiker malen für Firmen Logos.
+Grafiker zeichnen für Firmen Logos.
+Tätowierer malen auf der Haut.
+Karikaturisten zeichnen lustige Gesichter.
+Gazellen laufen schnell vor dem Löwen davon.
+Gazellen laufen rasch vor dem Löwen davon.
+Gazellen laufen flink vor dem Löwen davon.
+Eidechsen huschen schnell über die Mauer.
+Eidechsen huschen rasch über die Mauer.
+Eidechsen huschen flink über die Mauer.
+Köche schneiden schnell die Zwiebeln.
+Köche schneiden rasch die Zwiebeln.
+Köche schneiden flink die Zwiebeln.
+Wiesel verschwinden schnell im Gebüsch.
+Wiesel verschwinden rasch im Gebüsch.
+Wiesel verschwinden flink im Gebüsch.
+Feuerwehrleute rutschen schnell an der Stange hinunter.
+Feuerwehrleute rutschen rasch an der Stange hinunter.
+Feuerwehrleute rutschen flink an der Stange hinunter.
+Kassierer tippen schnell den Betrag ein.
+Kassierer tippen rasch den Betrag ein.
+Kassierer tippen flink den Betrag ein.
+Schwalben fliegen schnell über die Felder.
+Boten bringen rasch die Pakete.
+Raben öffnen klug jede Nuss.
+Raben öffnen schlau jede Nuss.
+Raben öffnen gescheit jede Nuss.
+Füchse umgehen klug die Falle.
+Füchse umgehen schlau die Falle.
+Füchse umgehen gescheit die Falle.
+Detektive lösen klug jeden Fall.
+Detektive lösen schlau jeden Fall.
+Detektive lösen gescheit jeden Fall.
+Schachspieler planen klug den nächsten Zug.
+Schachspieler planen schlau den nächsten Zug.
+Schachspieler planen gescheit den nächsten Zug.
+Händler verhandeln klug über den Preis.
+Händler verhandeln schlau über den Preis.
+Händler verhandeln gescheit über den Preis.
+Kraken öffnen klug ein Schraubglas.
+Kraken öffnen schlau ein Schraubglas.
+Kraken öffnen gescheit ein Schraubglas.
+Diplomaten vermeiden klug einen Streit.
+Sparer planen schlau ihre Ausgaben.

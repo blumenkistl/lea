@@ -191,11 +191,13 @@ function renderEntry(entry, isLatest) {
   return box;
 }
 // The wording of these questions is fixed here; Lea's memory only decides whether one is asked.
-function followUp({kind, words}) {
+function followUp({kind, words, meant}) {
   const list = words.map(w => `„${w}“`).join(', ').replace(/, ([^,]*)$/, ' und $1');
   if (kind === 'nothing') return 'Dazu habe ich nichts gelesen. Erzählst du es mir?';
   if (kind === 'unknown') return `${list} ${words.length > 1 ? 'kommen' : 'kommt'} in keinem Satz vor, `
     + 'den ich mir gemerkt habe. Erzählst du es mir?';
+  if (kind === 'alike') return `Ich verstehe ${words.map((w, i) => `„${w}“ wie „${meant[i]}“`).join(' und ')}, weil ich beides `
+    + 'in ähnlichen Sätzen gehört habe. Stimmt das hier?';
   if (kind === 'apart') return `${list} ${words.length > 1 ? 'stehen' : 'steht'} nicht in dem Satz, `
     + 'der am besten passt. Erzählst du es mir?';
   if (kind === 'jumble') return 'Beim Umstellen bin ich durcheinandergekommen. Wie heißt der Satz richtig?';
@@ -224,7 +226,7 @@ function feedbackControls(entry, box, babble) {
     if (input.value.trim()) send('correct', {sentence: input.value});
   };
   if (babble || entry.correction) return [form, problem];
-  const row = el('div', null, 'row'), praise = el('button', entry.doubt ? 'Stimmt trotzdem' : 'Richtig, loben');
+  const row = el('div', null, 'row'), praise = el('button', entry.doubt?.kind === 'alike' ? 'Ja, das stimmt' : entry.doubt ? 'Stimmt trotzdem' : 'Richtig, loben');
   praise.type = 'button';
   praise.onclick = () => send('reward', {});
   row.append(praise);

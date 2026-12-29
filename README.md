@@ -24,6 +24,7 @@ move that directory away to start with a newborn Lea.
 | `wikidata.py`, `knowledge.py` | general knowledge: the download, and its sentences and questions |
 | `mathematics.py` | the category mathematics, generated |
 | `basics.py` | the category Grundwissen: what common words mean, written by hand, with open questions |
+| `rewordings.py` | the category Gleiches anders gesagt: sentences said with words of the same meaning |
 | `rephrasing.py` | the sentences a new Lea practises to say in another order, beside the questions |
 | `things.py` | the category Dinge des Alltags: what everyday things are, in the singular, written by hand |
 | `herself.py` | the category Über Lea: what she is told about herself, written by hand |

@@ -383,3 +383,23 @@ def test_rephrasing_is_trained_beside_the_questions(lea, monkeypatch):
     practised = {m["right"] for m in run["mistakes"] if m["question"].startswith("Sag anders")}
     assert practised <= {written(p.asked) for p in pairs() if not p.held_out}
     assert not any(lea.holds(p.asked) for p in pairs())
+
+
+def test_words_of_the_same_meaning_are_noticed_and_asked_about_once(lea):
+    subjects = ("Hasen", "Affen", "Igel", "Pferde", "Ziegen", "Enten")
+    foods = ("Gras", "Klee", "Obst", "Salat", "Heu", "Brot")
+    lea.read([tokenize(f"{who} {verb} {what}.") for i, who in enumerate(subjects)
+              for verb in ("essen", "futtern") for what in (foods[i], foods[(i + 1) % 6])])
+    lea.read([tokenize(f"{who} wohnen {where}.") for who, where in zip(
+        subjects, ("draussen", "drinnen", "oben", "unten", "nebenan", "dort"), strict=True)])
+    told = tokenize("Schafe futtern Moos.")
+    lea.read([told, tokenize("Schafe wohnen hier.")])
+    assert lea.meant("essen", told) == "futtern" and lea.meant("wohnen", told) is None
+    question = tokenize("Was essen Schafe?")
+    lea.answer(question)
+    assert lea.state["sentences"][lea.found]["words"] == told
+    assert lea.doubt(question, told) == {"kind": "alike", "words": ["essen"], "meant": ["futtern"]}
+    lea.confirm(question, told)
+    assert lea.doubt(question, told) is None and "essen" not in lea.state["helper_words"]
+    # another subject was never told of: that is still asked about
+    assert lea.doubt(tokenize("Was essen Esel?"), told)["kind"] == "unknown"

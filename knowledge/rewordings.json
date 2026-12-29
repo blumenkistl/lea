@@ -1,0 +1,2868 @@
+{
+ "title": "Gleiches anders gesagt",
+ "source": "written by hand",
+ "facts": [
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto steht nachts in der Garage",
+   "sentence": "Ein Auto steht nachts in der *Garage .",
+   "questions": [
+    "Wo steht ein Auto nachts ?"
+   ],
+   "answer": "Garage"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen steht nachts in der Garage",
+   "sentence": "Ein Wagen steht nachts in der *Garage .",
+   "questions": [
+    "Wo steht ein Wagen nachts ?"
+   ],
+   "answer": "Garage"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Pkw steht nachts in der Garage",
+   "sentence": "Ein Pkw steht nachts in der *Garage .",
+   "questions": [
+    "Wo steht ein Pkw nachts ?"
+   ],
+   "answer": "Garage"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto parkt am Straßenrand",
+   "sentence": "Ein Auto parkt am *Straßenrand .",
+   "questions": [
+    "Wo parkt ein Auto ?"
+   ],
+   "answer": "Straßenrand"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen parkt am Straßenrand",
+   "sentence": "Ein Wagen parkt am *Straßenrand .",
+   "questions": [
+    "Wo parkt ein Wagen ?"
+   ],
+   "answer": "Straßenrand"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Pkw parkt am Straßenrand",
+   "sentence": "Ein Pkw parkt am *Straßenrand .",
+   "questions": [
+    "Wo parkt ein Pkw ?"
+   ],
+   "answer": "Straßenrand"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto braucht regelmäßig Benzin",
+   "sentence": "Ein Auto braucht regelmäßig *Benzin .",
+   "questions": [
+    "Was braucht ein Auto regelmäßig ?"
+   ],
+   "answer": "Benzin"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen braucht regelmäßig Benzin",
+   "sentence": "Ein Wagen braucht regelmäßig *Benzin .",
+   "questions": [
+    "Was braucht ein Wagen regelmäßig ?"
+   ],
+   "answer": "Benzin"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Pkw braucht regelmäßig Benzin",
+   "sentence": "Ein Pkw braucht regelmäßig *Benzin .",
+   "questions": [
+    "Was braucht ein Pkw regelmäßig ?"
+   ],
+   "answer": "Benzin"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto muss zum Mechaniker",
+   "sentence": "Ein Auto muss zum *Mechaniker .",
+   "questions": [
+    "Zu wem muss ein Auto ?"
+   ],
+   "answer": "Mechaniker"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen muss zum Mechaniker",
+   "sentence": "Ein Wagen muss zum *Mechaniker .",
+   "questions": [
+    "Zu wem muss ein Wagen ?"
+   ],
+   "answer": "Mechaniker"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Pkw muss zum Mechaniker",
+   "sentence": "Ein Pkw muss zum *Mechaniker .",
+   "questions": [
+    "Zu wem muss ein Pkw ?"
+   ],
+   "answer": "Mechaniker"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto hat vorne eine Windschutzscheibe",
+   "sentence": "Ein Auto hat vorne eine *Windschutzscheibe .",
+   "questions": [
+    "Was hat ein Auto vorne ?"
+   ],
+   "answer": "Windschutzscheibe"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen hat vorne eine Windschutzscheibe",
+   "sentence": "Ein Wagen hat vorne eine *Windschutzscheibe .",
+   "questions": [
+    "Was hat ein Wagen vorne ?"
+   ],
+   "answer": "Windschutzscheibe"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Pkw hat vorne eine Windschutzscheibe",
+   "sentence": "Ein Pkw hat vorne eine *Windschutzscheibe .",
+   "questions": [
+    "Was hat ein Pkw vorne ?"
+   ],
+   "answer": "Windschutzscheibe"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto fährt schnell auf der Autobahn",
+   "sentence": "Ein Auto fährt schnell auf der *Autobahn .",
+   "questions": [
+    "Wo fährt ein Auto schnell ?"
+   ],
+   "answer": "Autobahn"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen fährt schnell auf der Autobahn",
+   "sentence": "Ein Wagen fährt schnell auf der *Autobahn .",
+   "questions": [
+    "Wo fährt ein Wagen schnell ?"
+   ],
+   "answer": "Autobahn"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Pkw fährt schnell auf der Autobahn",
+   "sentence": "Ein Pkw fährt schnell auf der *Autobahn .",
+   "questions": [
+    "Wo fährt ein Pkw schnell ?"
+   ],
+   "answer": "Autobahn"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Auto verliert im Winter die Haftung",
+   "sentence": "Ein Auto verliert im Winter die *Haftung .",
+   "questions": [
+    "Was verliert ein Auto im Winter ?"
+   ],
+   "answer": "Haftung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Wagen hat hinten einen Kofferraum",
+   "sentence": "Ein Wagen hat hinten einen *Kofferraum .",
+   "questions": [
+    "Was hat ein Wagen hinten ?"
+   ],
+   "answer": "Kofferraum"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln wachsen unter dem Ackerboden",
+   "sentence": "Kartoffeln wachsen unter dem *Ackerboden .",
+   "questions": [
+    "Wo wachsen Kartoffeln ?"
+   ],
+   "answer": "Ackerboden"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel wachsen unter dem Ackerboden",
+   "sentence": "Erdäpfel wachsen unter dem *Ackerboden .",
+   "questions": [
+    "Wo wachsen Erdäpfel ?"
+   ],
+   "answer": "Ackerboden"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln kocht man in Salzwasser",
+   "sentence": "Kartoffeln kocht man in *Salzwasser .",
+   "questions": [
+    "Worin kocht man Kartoffeln ?"
+   ],
+   "answer": "Salzwasser"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel kocht man in Salzwasser",
+   "sentence": "Erdäpfel kocht man in *Salzwasser .",
+   "questions": [
+    "Worin kocht man Erdäpfel ?"
+   ],
+   "answer": "Salzwasser"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln enthalten viel Stärke",
+   "sentence": "Kartoffeln enthalten viel *Stärke .",
+   "questions": [
+    "Was enthalten Kartoffeln ?"
+   ],
+   "answer": "Stärke"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel enthalten viel Stärke",
+   "sentence": "Erdäpfel enthalten viel *Stärke .",
+   "questions": [
+    "Was enthalten Erdäpfel ?"
+   ],
+   "answer": "Stärke"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln schält man mit dem Schälmesser",
+   "sentence": "Kartoffeln schält man mit dem *Schälmesser .",
+   "questions": [
+    "Womit schält man Kartoffeln ?"
+   ],
+   "answer": "Schälmesser"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel schält man mit dem Schälmesser",
+   "sentence": "Erdäpfel schält man mit dem *Schälmesser .",
+   "questions": [
+    "Womit schält man Erdäpfel ?"
+   ],
+   "answer": "Schälmesser"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln lagert man im kühlen Vorratsraum",
+   "sentence": "Kartoffeln lagert man im kühlen *Vorratsraum .",
+   "questions": [
+    "Wo lagert man Kartoffeln ?"
+   ],
+   "answer": "Vorratsraum"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel lagert man im kühlen Vorratsraum",
+   "sentence": "Erdäpfel lagert man im kühlen *Vorratsraum .",
+   "questions": [
+    "Wo lagert man Erdäpfel ?"
+   ],
+   "answer": "Vorratsraum"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln kamen einst aus den Anden",
+   "sentence": "Kartoffeln kamen einst aus den *Anden .",
+   "questions": [
+    "Woher kamen Kartoffeln einst ?"
+   ],
+   "answer": "Anden"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel kamen einst aus den Anden",
+   "sentence": "Erdäpfel kamen einst aus den *Anden .",
+   "questions": [
+    "Woher kamen Erdäpfel einst ?"
+   ],
+   "answer": "Anden"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kartoffeln werden im Herbst maschinell geerntet",
+   "sentence": "Kartoffeln werden im Herbst maschinell *geerntet .",
+   "questions": [
+    "Was passiert mit Kartoffeln im Herbst ?"
+   ],
+   "answer": "geerntet"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Erdäpfel verarbeitet man gern zu Püree",
+   "sentence": "Erdäpfel verarbeitet man gern zu *Püree .",
+   "questions": [
+    "Wozu verarbeitet man Erdäpfel gern ?"
+   ],
+   "answer": "Püree"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten reifen am liebsten in der Sonne",
+   "sentence": "Tomaten reifen am liebsten in der *Sonne .",
+   "questions": [
+    "Wo reifen Tomaten am liebsten ?"
+   ],
+   "answer": "Sonne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser reifen am liebsten in der Sonne",
+   "sentence": "Paradeiser reifen am liebsten in der *Sonne .",
+   "questions": [
+    "Wo reifen Paradeiser am liebsten ?"
+   ],
+   "answer": "Sonne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten passen gut zu Mozzarella",
+   "sentence": "Tomaten passen gut zu *Mozzarella .",
+   "questions": [
+    "Wozu passen Tomaten gut ?"
+   ],
+   "answer": "Mozzarella"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser passen gut zu Mozzarella",
+   "sentence": "Paradeiser passen gut zu *Mozzarella .",
+   "questions": [
+    "Wozu passen Paradeiser gut ?"
+   ],
+   "answer": "Mozzarella"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten werden beim Reifen rot",
+   "sentence": "Tomaten werden beim Reifen *rot .",
+   "questions": [
+    "Wie werden Tomaten beim Reifen ?"
+   ],
+   "answer": "rot"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser werden beim Reifen rot",
+   "sentence": "Paradeiser werden beim Reifen *rot .",
+   "questions": [
+    "Wie werden Paradeiser beim Reifen ?"
+   ],
+   "answer": "rot"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten schneidet man in dünne Scheiben",
+   "sentence": "Tomaten schneidet man in dünne *Scheiben .",
+   "questions": [
+    "Worin schneidet man Tomaten ?"
+   ],
+   "answer": "Scheiben"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser schneidet man in dünne Scheiben",
+   "sentence": "Paradeiser schneidet man in dünne *Scheiben .",
+   "questions": [
+    "Worin schneidet man Paradeiser ?"
+   ],
+   "answer": "Scheiben"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten züchtet man oft im Gewächshaus",
+   "sentence": "Tomaten züchtet man oft im *Gewächshaus .",
+   "questions": [
+    "Wo züchtet man Tomaten oft ?"
+   ],
+   "answer": "Gewächshaus"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser züchtet man oft im Gewächshaus",
+   "sentence": "Paradeiser züchtet man oft im *Gewächshaus .",
+   "questions": [
+    "Wo züchtet man Paradeiser oft ?"
+   ],
+   "answer": "Gewächshaus"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten würzt man gern mit Basilikum",
+   "sentence": "Tomaten würzt man gern mit *Basilikum .",
+   "questions": [
+    "Womit würzt man Tomaten gern ?"
+   ],
+   "answer": "Basilikum"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser würzt man gern mit Basilikum",
+   "sentence": "Paradeiser würzt man gern mit *Basilikum .",
+   "questions": [
+    "Womit würzt man Paradeiser gern ?"
+   ],
+   "answer": "Basilikum"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tomaten püriert man für Ketchup",
+   "sentence": "Tomaten püriert man für *Ketchup .",
+   "questions": [
+    "Wofür püriert man Tomaten ?"
+   ],
+   "answer": "Ketchup"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Paradeiser stützt man mit einem Holzstab",
+   "sentence": "Paradeiser stützt man mit einem *Holzstab .",
+   "questions": [
+    "Womit stützt man Paradeiser ?"
+   ],
+   "answer": "Holzstab"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen kommt frisch vom Bäcker",
+   "sentence": "Ein Brötchen kommt frisch vom *Bäcker .",
+   "questions": [
+    "Woher kommt ein Brötchen frisch ?"
+   ],
+   "answer": "Bäcker"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel kommt frisch vom Bäcker",
+   "sentence": "Eine Semmel kommt frisch vom *Bäcker .",
+   "questions": [
+    "Woher kommt eine Semmel frisch ?"
+   ],
+   "answer": "Bäcker"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Weckerl kommt frisch vom Bäcker",
+   "sentence": "Ein Weckerl kommt frisch vom *Bäcker .",
+   "questions": [
+    "Woher kommt ein Weckerl frisch ?"
+   ],
+   "answer": "Bäcker"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen schmeckt gut mit Marmelade",
+   "sentence": "Ein Brötchen schmeckt gut mit *Marmelade .",
+   "questions": [
+    "Womit schmeckt ein Brötchen gut ?"
+   ],
+   "answer": "Marmelade"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel schmeckt gut mit Marmelade",
+   "sentence": "Eine Semmel schmeckt gut mit *Marmelade .",
+   "questions": [
+    "Womit schmeckt eine Semmel gut ?"
+   ],
+   "answer": "Marmelade"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Weckerl schmeckt gut mit Marmelade",
+   "sentence": "Ein Weckerl schmeckt gut mit *Marmelade .",
+   "questions": [
+    "Womit schmeckt ein Weckerl gut ?"
+   ],
+   "answer": "Marmelade"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen liegt morgens im Brotkorb",
+   "sentence": "Ein Brötchen liegt morgens im *Brotkorb .",
+   "questions": [
+    "Wo liegt ein Brötchen morgens ?"
+   ],
+   "answer": "Brotkorb"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel liegt morgens im Brotkorb",
+   "sentence": "Eine Semmel liegt morgens im *Brotkorb .",
+   "questions": [
+    "Wo liegt eine Semmel morgens ?"
+   ],
+   "answer": "Brotkorb"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Weckerl liegt morgens im Brotkorb",
+   "sentence": "Ein Weckerl liegt morgens im *Brotkorb .",
+   "questions": [
+    "Wo liegt ein Weckerl morgens ?"
+   ],
+   "answer": "Brotkorb"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen hat außen eine knusprige Kruste",
+   "sentence": "Ein Brötchen hat außen eine knusprige *Kruste .",
+   "questions": [
+    "Was hat ein Brötchen außen ?"
+   ],
+   "answer": "Kruste"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel hat außen eine knusprige Kruste",
+   "sentence": "Eine Semmel hat außen eine knusprige *Kruste .",
+   "questions": [
+    "Was hat eine Semmel außen ?"
+   ],
+   "answer": "Kruste"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Weckerl hat außen eine knusprige Kruste",
+   "sentence": "Ein Weckerl hat außen eine knusprige *Kruste .",
+   "questions": [
+    "Was hat ein Weckerl außen ?"
+   ],
+   "answer": "Kruste"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen bestreicht man mit Butter",
+   "sentence": "Ein Brötchen bestreicht man mit *Butter .",
+   "questions": [
+    "Womit bestreicht man ein Brötchen ?"
+   ],
+   "answer": "Butter"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel bestreicht man mit Butter",
+   "sentence": "Eine Semmel bestreicht man mit *Butter .",
+   "questions": [
+    "Womit bestreicht man eine Semmel ?"
+   ],
+   "answer": "Butter"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Weckerl bestreicht man mit Butter",
+   "sentence": "Ein Weckerl bestreicht man mit *Butter .",
+   "questions": [
+    "Womit bestreicht man ein Weckerl ?"
+   ],
+   "answer": "Butter"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen besteht meist aus Weizenmehl",
+   "sentence": "Ein Brötchen besteht meist aus *Weizenmehl .",
+   "questions": [
+    "Woraus besteht ein Brötchen meist ?"
+   ],
+   "answer": "Weizenmehl"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel besteht meist aus Weizenmehl",
+   "sentence": "Eine Semmel besteht meist aus *Weizenmehl .",
+   "questions": [
+    "Woraus besteht eine Semmel meist ?"
+   ],
+   "answer": "Weizenmehl"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Weckerl besteht meist aus Weizenmehl",
+   "sentence": "Ein Weckerl besteht meist aus *Weizenmehl .",
+   "questions": [
+    "Woraus besteht ein Weckerl meist ?"
+   ],
+   "answer": "Weizenmehl"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Brötchen belegt man mit Schinken",
+   "sentence": "Ein Brötchen belegt man mit *Schinken .",
+   "questions": [
+    "Womit belegt man ein Brötchen ?"
+   ],
+   "answer": "Schinken"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eine Semmel wird nach zwei Tagen trocken",
+   "sentence": "Eine Semmel wird nach zwei Tagen *trocken .",
+   "questions": [
+    "Wie wird eine Semmel nach zwei Tagen ?"
+   ],
+   "answer": "trocken"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt untersucht seine Patienten",
+   "sentence": "Ein Arzt untersucht seine *Patienten .",
+   "questions": [
+    "Wen untersucht ein Arzt ?"
+   ],
+   "answer": "Patienten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor untersucht seine Patienten",
+   "sentence": "Ein Doktor untersucht seine *Patienten .",
+   "questions": [
+    "Wen untersucht ein Doktor ?"
+   ],
+   "answer": "Patienten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mediziner untersucht seine Patienten",
+   "sentence": "Ein Mediziner untersucht seine *Patienten .",
+   "questions": [
+    "Wen untersucht ein Mediziner ?"
+   ],
+   "answer": "Patienten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt arbeitet oft im Spital",
+   "sentence": "Ein Arzt arbeitet oft im *Spital .",
+   "questions": [
+    "Wo arbeitet ein Arzt oft ?"
+   ],
+   "answer": "Spital"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor arbeitet oft im Spital",
+   "sentence": "Ein Doktor arbeitet oft im *Spital .",
+   "questions": [
+    "Wo arbeitet ein Doktor oft ?"
+   ],
+   "answer": "Spital"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mediziner arbeitet oft im Spital",
+   "sentence": "Ein Mediziner arbeitet oft im *Spital .",
+   "questions": [
+    "Wo arbeitet ein Mediziner oft ?"
+   ],
+   "answer": "Spital"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt verschreibt gegen Husten Hustensaft",
+   "sentence": "Ein Arzt verschreibt gegen Husten *Hustensaft .",
+   "questions": [
+    "Was verschreibt ein Arzt gegen Husten ?"
+   ],
+   "answer": "Hustensaft"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor verschreibt gegen Husten Hustensaft",
+   "sentence": "Ein Doktor verschreibt gegen Husten *Hustensaft .",
+   "questions": [
+    "Was verschreibt ein Doktor gegen Husten ?"
+   ],
+   "answer": "Hustensaft"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mediziner verschreibt gegen Husten Hustensaft",
+   "sentence": "Ein Mediziner verschreibt gegen Husten *Hustensaft .",
+   "questions": [
+    "Was verschreibt ein Mediziner gegen Husten ?"
+   ],
+   "answer": "Hustensaft"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt trägt im Dienst einen Kittel",
+   "sentence": "Ein Arzt trägt im Dienst einen *Kittel .",
+   "questions": [
+    "Was trägt ein Arzt im Dienst ?"
+   ],
+   "answer": "Kittel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor trägt im Dienst einen Kittel",
+   "sentence": "Ein Doktor trägt im Dienst einen *Kittel .",
+   "questions": [
+    "Was trägt ein Doktor im Dienst ?"
+   ],
+   "answer": "Kittel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mediziner trägt im Dienst einen Kittel",
+   "sentence": "Ein Mediziner trägt im Dienst einen *Kittel .",
+   "questions": [
+    "Was trägt ein Mediziner im Dienst ?"
+   ],
+   "answer": "Kittel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt horcht am Brustkorb mit dem Stethoskop",
+   "sentence": "Ein Arzt horcht am Brustkorb mit dem *Stethoskop .",
+   "questions": [
+    "Womit horcht ein Arzt am Brustkorb ?"
+   ],
+   "answer": "Stethoskop"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor horcht am Brustkorb mit dem Stethoskop",
+   "sentence": "Ein Doktor horcht am Brustkorb mit dem *Stethoskop .",
+   "questions": [
+    "Womit horcht ein Doktor am Brustkorb ?"
+   ],
+   "answer": "Stethoskop"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mediziner horcht am Brustkorb mit dem Stethoskop",
+   "sentence": "Ein Mediziner horcht am Brustkorb mit dem *Stethoskop .",
+   "questions": [
+    "Womit horcht ein Mediziner am Brustkorb ?"
+   ],
+   "answer": "Stethoskop"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt lernt an der Universität",
+   "sentence": "Ein Arzt lernt an der *Universität .",
+   "questions": [
+    "Wo lernt ein Arzt ?"
+   ],
+   "answer": "Universität"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor lernt an der Universität",
+   "sentence": "Ein Doktor lernt an der *Universität .",
+   "questions": [
+    "Wo lernt ein Doktor ?"
+   ],
+   "answer": "Universität"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mediziner lernt an der Universität",
+   "sentence": "Ein Mediziner lernt an der *Universität .",
+   "questions": [
+    "Wo lernt ein Mediziner ?"
+   ],
+   "answer": "Universität"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Arzt misst mit der Manschette den Blutdruck",
+   "sentence": "Ein Arzt misst mit der Manschette den *Blutdruck .",
+   "questions": [
+    "Was misst ein Arzt mit der Manschette ?"
+   ],
+   "answer": "Blutdruck"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Doktor näht nach dem Unfall die Wunde",
+   "sentence": "Ein Doktor näht nach dem Unfall die *Wunde .",
+   "questions": [
+    "Was näht ein Doktor nach dem Unfall ?"
+   ],
+   "answer": "Wunde"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf bringt jeden Monat Lohn",
+   "sentence": "Ein Beruf bringt jeden Monat *Lohn .",
+   "questions": [
+    "Was bringt ein Beruf jeden Monat ?"
+   ],
+   "answer": "Lohn"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job bringt jeden Monat Lohn",
+   "sentence": "Ein Job bringt jeden Monat *Lohn .",
+   "questions": [
+    "Was bringt ein Job jeden Monat ?"
+   ],
+   "answer": "Lohn"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf beginnt oft mit einer Bewerbung",
+   "sentence": "Ein Beruf beginnt oft mit einer *Bewerbung .",
+   "questions": [
+    "Womit beginnt ein Beruf oft ?"
+   ],
+   "answer": "Bewerbung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job beginnt oft mit einer Bewerbung",
+   "sentence": "Ein Job beginnt oft mit einer *Bewerbung .",
+   "questions": [
+    "Womit beginnt ein Job oft ?"
+   ],
+   "answer": "Bewerbung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf verlangt eine gute Ausbildung",
+   "sentence": "Ein Beruf verlangt eine gute *Ausbildung .",
+   "questions": [
+    "Was verlangt ein Beruf ?"
+   ],
+   "answer": "Ausbildung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job verlangt eine gute Ausbildung",
+   "sentence": "Ein Job verlangt eine gute *Ausbildung .",
+   "questions": [
+    "Was verlangt ein Job ?"
+   ],
+   "answer": "Ausbildung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf kostet jeden Tag Kraft",
+   "sentence": "Ein Beruf kostet jeden Tag *Kraft .",
+   "questions": [
+    "Was kostet ein Beruf jeden Tag ?"
+   ],
+   "answer": "Kraft"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job kostet jeden Tag Kraft",
+   "sentence": "Ein Job kostet jeden Tag *Kraft .",
+   "questions": [
+    "Was kostet ein Job jeden Tag ?"
+   ],
+   "answer": "Kraft"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf endet meist mit der Pension",
+   "sentence": "Ein Beruf endet meist mit der *Pension .",
+   "questions": [
+    "Womit endet ein Beruf meist ?"
+   ],
+   "answer": "Pension"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job endet meist mit der Pension",
+   "sentence": "Ein Job endet meist mit der *Pension .",
+   "questions": [
+    "Womit endet ein Job meist ?"
+   ],
+   "answer": "Pension"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf macht mit netten Kollegen Spaß",
+   "sentence": "Ein Beruf macht mit netten Kollegen *Spaß .",
+   "questions": [
+    "Was macht ein Beruf mit netten Kollegen ?"
+   ],
+   "answer": "Spaß"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job macht mit netten Kollegen Spaß",
+   "sentence": "Ein Job macht mit netten Kollegen *Spaß .",
+   "questions": [
+    "Was macht ein Job mit netten Kollegen ?"
+   ],
+   "answer": "Spaß"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Beruf steht in jedem Lebenslauf",
+   "sentence": "Ein Beruf steht in jedem *Lebenslauf .",
+   "questions": [
+    "Wo steht ein Beruf ?"
+   ],
+   "answer": "Lebenslauf"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Job braucht manchmal eine Uniform",
+   "sentence": "Ein Job braucht manchmal eine *Uniform .",
+   "questions": [
+    "Was braucht ein Job manchmal ?"
+   ],
+   "answer": "Uniform"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher hängt im Wohnzimmer",
+   "sentence": "Ein Fernseher hängt im *Wohnzimmer .",
+   "questions": [
+    "Wo hängt ein Fernseher ?"
+   ],
+   "answer": "Wohnzimmer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät hängt im Wohnzimmer",
+   "sentence": "Ein Fernsehgerät hängt im *Wohnzimmer .",
+   "questions": [
+    "Wo hängt ein Fernsehgerät ?"
+   ],
+   "answer": "Wohnzimmer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein TV-Gerät hängt im Wohnzimmer",
+   "sentence": "Ein TV-Gerät hängt im *Wohnzimmer .",
+   "questions": [
+    "Wo hängt ein TV-Gerät ?"
+   ],
+   "answer": "Wohnzimmer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher zeigt abends den Krimi",
+   "sentence": "Ein Fernseher zeigt abends den *Krimi .",
+   "questions": [
+    "Was zeigt ein Fernseher abends ?"
+   ],
+   "answer": "Krimi"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät zeigt abends den Krimi",
+   "sentence": "Ein Fernsehgerät zeigt abends den *Krimi .",
+   "questions": [
+    "Was zeigt ein Fernsehgerät abends ?"
+   ],
+   "answer": "Krimi"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein TV-Gerät zeigt abends den Krimi",
+   "sentence": "Ein TV-Gerät zeigt abends den *Krimi .",
+   "questions": [
+    "Was zeigt ein TV-Gerät abends ?"
+   ],
+   "answer": "Krimi"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher hat einen flachen Bildschirm",
+   "sentence": "Ein Fernseher hat einen flachen *Bildschirm .",
+   "questions": [
+    "Was hat ein Fernseher ?"
+   ],
+   "answer": "Bildschirm"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät hat einen flachen Bildschirm",
+   "sentence": "Ein Fernsehgerät hat einen flachen *Bildschirm .",
+   "questions": [
+    "Was hat ein Fernsehgerät ?"
+   ],
+   "answer": "Bildschirm"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein TV-Gerät hat einen flachen Bildschirm",
+   "sentence": "Ein TV-Gerät hat einen flachen *Bildschirm .",
+   "questions": [
+    "Was hat ein TV-Gerät ?"
+   ],
+   "answer": "Bildschirm"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher bedient man mit der Fernbedienung",
+   "sentence": "Ein Fernseher bedient man mit der *Fernbedienung .",
+   "questions": [
+    "Womit bedient man ein Fernseher ?"
+   ],
+   "answer": "Fernbedienung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät bedient man mit der Fernbedienung",
+   "sentence": "Ein Fernsehgerät bedient man mit der *Fernbedienung .",
+   "questions": [
+    "Womit bedient man ein Fernsehgerät ?"
+   ],
+   "answer": "Fernbedienung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein TV-Gerät bedient man mit der Fernbedienung",
+   "sentence": "Ein TV-Gerät bedient man mit der *Fernbedienung .",
+   "questions": [
+    "Womit bedient man ein TV-Gerät ?"
+   ],
+   "answer": "Fernbedienung"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher empfängt über die Antenne viele Sender",
+   "sentence": "Ein Fernseher empfängt über die Antenne viele *Sender .",
+   "questions": [
+    "Was empfängt ein Fernseher über die Antenne ?"
+   ],
+   "answer": "Sender"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät empfängt über die Antenne viele Sender",
+   "sentence": "Ein Fernsehgerät empfängt über die Antenne viele *Sender .",
+   "questions": [
+    "Was empfängt ein Fernsehgerät über die Antenne ?"
+   ],
+   "answer": "Sender"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein TV-Gerät empfängt über die Antenne viele Sender",
+   "sentence": "Ein TV-Gerät empfängt über die Antenne viele *Sender .",
+   "questions": [
+    "Was empfängt ein TV-Gerät über die Antenne ?"
+   ],
+   "answer": "Sender"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher verbraucht nachts wenig Strom",
+   "sentence": "Ein Fernseher verbraucht nachts wenig *Strom .",
+   "questions": [
+    "Was verbraucht ein Fernseher nachts ?"
+   ],
+   "answer": "Strom"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät verbraucht nachts wenig Strom",
+   "sentence": "Ein Fernsehgerät verbraucht nachts wenig *Strom .",
+   "questions": [
+    "Was verbraucht ein Fernsehgerät nachts ?"
+   ],
+   "answer": "Strom"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein TV-Gerät verbraucht nachts wenig Strom",
+   "sentence": "Ein TV-Gerät verbraucht nachts wenig *Strom .",
+   "questions": [
+    "Was verbraucht ein TV-Gerät nachts ?"
+   ],
+   "answer": "Strom"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernseher steht auf einem niedrigen Schränkchen",
+   "sentence": "Ein Fernseher steht auf einem niedrigen *Schränkchen .",
+   "questions": [
+    "Worauf steht ein Fernseher ?"
+   ],
+   "answer": "Schränkchen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Fernsehgerät bringt um acht die Nachrichten",
+   "sentence": "Ein Fernsehgerät bringt um acht die *Nachrichten .",
+   "questions": [
+    "Was bringt ein Fernsehgerät um acht ?"
+   ],
+   "answer": "Nachrichten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy passt in jede Hosentasche",
+   "sentence": "Ein Handy passt in jede *Hosentasche .",
+   "questions": [
+    "Wohin passt ein Handy ?"
+   ],
+   "answer": "Hosentasche"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone passt in jede Hosentasche",
+   "sentence": "Ein Smartphone passt in jede *Hosentasche .",
+   "questions": [
+    "Wohin passt ein Smartphone ?"
+   ],
+   "answer": "Hosentasche"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mobiltelefon passt in jede Hosentasche",
+   "sentence": "Ein Mobiltelefon passt in jede *Hosentasche .",
+   "questions": [
+    "Wohin passt ein Mobiltelefon ?"
+   ],
+   "answer": "Hosentasche"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy lädt man über ein Kabel",
+   "sentence": "Ein Handy lädt man über ein *Kabel .",
+   "questions": [
+    "Worüber lädt man ein Handy ?"
+   ],
+   "answer": "Kabel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone lädt man über ein Kabel",
+   "sentence": "Ein Smartphone lädt man über ein *Kabel .",
+   "questions": [
+    "Worüber lädt man ein Smartphone ?"
+   ],
+   "answer": "Kabel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mobiltelefon lädt man über ein Kabel",
+   "sentence": "Ein Mobiltelefon lädt man über ein *Kabel .",
+   "questions": [
+    "Worüber lädt man ein Mobiltelefon ?"
+   ],
+   "answer": "Kabel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy empfängt unterwegs Textnachrichten",
+   "sentence": "Ein Handy empfängt unterwegs *Textnachrichten .",
+   "questions": [
+    "Was empfängt ein Handy unterwegs ?"
+   ],
+   "answer": "Textnachrichten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone empfängt unterwegs Textnachrichten",
+   "sentence": "Ein Smartphone empfängt unterwegs *Textnachrichten .",
+   "questions": [
+    "Was empfängt ein Smartphone unterwegs ?"
+   ],
+   "answer": "Textnachrichten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mobiltelefon empfängt unterwegs Textnachrichten",
+   "sentence": "Ein Mobiltelefon empfängt unterwegs *Textnachrichten .",
+   "questions": [
+    "Was empfängt ein Mobiltelefon unterwegs ?"
+   ],
+   "answer": "Textnachrichten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy schützt man mit einer Hülle",
+   "sentence": "Ein Handy schützt man mit einer *Hülle .",
+   "questions": [
+    "Womit schützt man ein Handy ?"
+   ],
+   "answer": "Hülle"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone schützt man mit einer Hülle",
+   "sentence": "Ein Smartphone schützt man mit einer *Hülle .",
+   "questions": [
+    "Womit schützt man ein Smartphone ?"
+   ],
+   "answer": "Hülle"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mobiltelefon schützt man mit einer Hülle",
+   "sentence": "Ein Mobiltelefon schützt man mit einer *Hülle .",
+   "questions": [
+    "Womit schützt man ein Mobiltelefon ?"
+   ],
+   "answer": "Hülle"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy braucht eine kleine Chipkarte",
+   "sentence": "Ein Handy braucht eine kleine *Chipkarte .",
+   "questions": [
+    "Was braucht ein Handy ?"
+   ],
+   "answer": "Chipkarte"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone braucht eine kleine Chipkarte",
+   "sentence": "Ein Smartphone braucht eine kleine *Chipkarte .",
+   "questions": [
+    "Was braucht ein Smartphone ?"
+   ],
+   "answer": "Chipkarte"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mobiltelefon braucht eine kleine Chipkarte",
+   "sentence": "Ein Mobiltelefon braucht eine kleine *Chipkarte .",
+   "questions": [
+    "Was braucht ein Mobiltelefon ?"
+   ],
+   "answer": "Chipkarte"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy macht auf Reisen schöne Schnappschüsse",
+   "sentence": "Ein Handy macht auf Reisen schöne *Schnappschüsse .",
+   "questions": [
+    "Was macht ein Handy auf Reisen ?"
+   ],
+   "answer": "Schnappschüsse"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone macht auf Reisen schöne Schnappschüsse",
+   "sentence": "Ein Smartphone macht auf Reisen schöne *Schnappschüsse .",
+   "questions": [
+    "Was macht ein Smartphone auf Reisen ?"
+   ],
+   "answer": "Schnappschüsse"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Mobiltelefon macht auf Reisen schöne Schnappschüsse",
+   "sentence": "Ein Mobiltelefon macht auf Reisen schöne *Schnappschüsse .",
+   "questions": [
+    "Was macht ein Mobiltelefon auf Reisen ?"
+   ],
+   "answer": "Schnappschüsse"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Handy klingelt laut im Unterricht",
+   "sentence": "Ein Handy klingelt laut im *Unterricht .",
+   "questions": [
+    "Wo klingelt ein Handy laut ?"
+   ],
+   "answer": "Unterricht"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Ein Smartphone sperrt man mit dem Fingerabdruck",
+   "sentence": "Ein Smartphone sperrt man mit dem *Fingerabdruck .",
+   "questions": [
+    "Womit sperrt man ein Smartphone ?"
+   ],
+   "answer": "Fingerabdruck"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag öffnet der Wochenmarkt",
+   "sentence": "Am Samstag öffnet der *Wochenmarkt .",
+   "questions": [
+    "Was öffnet am Samstag ?"
+   ],
+   "answer": "Wochenmarkt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend öffnet der Wochenmarkt",
+   "sentence": "Am Sonnabend öffnet der *Wochenmarkt .",
+   "questions": [
+    "Was öffnet am Sonnabend ?"
+   ],
+   "answer": "Wochenmarkt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag beginnt das Wochenende",
+   "sentence": "Am Samstag beginnt das *Wochenende .",
+   "questions": [
+    "Was beginnt am Samstag ?"
+   ],
+   "answer": "Wochenende"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend beginnt das Wochenende",
+   "sentence": "Am Sonnabend beginnt das *Wochenende .",
+   "questions": [
+    "Was beginnt am Sonnabend ?"
+   ],
+   "answer": "Wochenende"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag mäht der Nachbar den Rasen",
+   "sentence": "Am Samstag mäht der Nachbar den *Rasen .",
+   "questions": [
+    "Was mäht der Nachbar am Samstag ?"
+   ],
+   "answer": "Rasen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend mäht der Nachbar den Rasen",
+   "sentence": "Am Sonnabend mäht der Nachbar den *Rasen .",
+   "questions": [
+    "Was mäht der Nachbar am Sonnabend ?"
+   ],
+   "answer": "Rasen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag haben Schüler frei",
+   "sentence": "Am Samstag haben Schüler *frei .",
+   "questions": [
+    "Was haben Schüler am Samstag ?"
+   ],
+   "answer": "frei"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend haben Schüler frei",
+   "sentence": "Am Sonnabend haben Schüler *frei .",
+   "questions": [
+    "Was haben Schüler am Sonnabend ?"
+   ],
+   "answer": "frei"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag spielt der Fußballverein",
+   "sentence": "Am Samstag spielt der *Fußballverein .",
+   "questions": [
+    "Wer spielt am Samstag ?"
+   ],
+   "answer": "Fußballverein"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend spielt der Fußballverein",
+   "sentence": "Am Sonnabend spielt der *Fußballverein .",
+   "questions": [
+    "Wer spielt am Sonnabend ?"
+   ],
+   "answer": "Fußballverein"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag feiern viele eine Hochzeit",
+   "sentence": "Am Samstag feiern viele eine *Hochzeit .",
+   "questions": [
+    "Was feiern viele am Samstag ?"
+   ],
+   "answer": "Hochzeit"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend feiern viele eine Hochzeit",
+   "sentence": "Am Sonnabend feiern viele eine *Hochzeit .",
+   "questions": [
+    "Was feiern viele am Sonnabend ?"
+   ],
+   "answer": "Hochzeit"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Samstag badet die Familie im Freibad",
+   "sentence": "Am Samstag badet die Familie im *Freibad .",
+   "questions": [
+    "Wo badet die Familie am Samstag ?"
+   ],
+   "answer": "Freibad"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Am Sonnabend putzt der Vater die Fenster",
+   "sentence": "Am Sonnabend putzt der Vater die *Fenster .",
+   "questions": [
+    "Was putzt der Vater am Sonnabend ?"
+   ],
+   "answer": "Fenster"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen raufen gern auf dem Schulhof",
+   "sentence": "Jungen raufen gern auf dem *Schulhof .",
+   "questions": [
+    "Wo raufen Jungen gern ?"
+   ],
+   "answer": "Schulhof"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben raufen gern auf dem Schulhof",
+   "sentence": "Buben raufen gern auf dem *Schulhof .",
+   "questions": [
+    "Wo raufen Buben gern ?"
+   ],
+   "answer": "Schulhof"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Burschen raufen gern auf dem Schulhof",
+   "sentence": "Burschen raufen gern auf dem *Schulhof .",
+   "questions": [
+    "Wo raufen Burschen gern ?"
+   ],
+   "answer": "Schulhof"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen tragen im Sommer kurze Hosen",
+   "sentence": "Jungen tragen im Sommer kurze *Hosen .",
+   "questions": [
+    "Was tragen Jungen im Sommer ?"
+   ],
+   "answer": "Hosen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben tragen im Sommer kurze Hosen",
+   "sentence": "Buben tragen im Sommer kurze *Hosen .",
+   "questions": [
+    "Was tragen Buben im Sommer ?"
+   ],
+   "answer": "Hosen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Burschen tragen im Sommer kurze Hosen",
+   "sentence": "Burschen tragen im Sommer kurze *Hosen .",
+   "questions": [
+    "Was tragen Burschen im Sommer ?"
+   ],
+   "answer": "Hosen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen klettern gern auf Obstbäume",
+   "sentence": "Jungen klettern gern auf *Obstbäume .",
+   "questions": [
+    "Worauf klettern Jungen gern ?"
+   ],
+   "answer": "Obstbäume"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben klettern gern auf Obstbäume",
+   "sentence": "Buben klettern gern auf *Obstbäume .",
+   "questions": [
+    "Worauf klettern Buben gern ?"
+   ],
+   "answer": "Obstbäume"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Burschen klettern gern auf Obstbäume",
+   "sentence": "Burschen klettern gern auf *Obstbäume .",
+   "questions": [
+    "Worauf klettern Burschen gern ?"
+   ],
+   "answer": "Obstbäume"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen sammeln oft Fußballbilder",
+   "sentence": "Jungen sammeln oft *Fußballbilder .",
+   "questions": [
+    "Was sammeln Jungen oft ?"
+   ],
+   "answer": "Fußballbilder"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben sammeln oft Fußballbilder",
+   "sentence": "Buben sammeln oft *Fußballbilder .",
+   "questions": [
+    "Was sammeln Buben oft ?"
+   ],
+   "answer": "Fußballbilder"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Burschen sammeln oft Fußballbilder",
+   "sentence": "Burschen sammeln oft *Fußballbilder .",
+   "questions": [
+    "Was sammeln Burschen oft ?"
+   ],
+   "answer": "Fußballbilder"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen bekommen im Stimmbruch eine tiefe Stimme",
+   "sentence": "Jungen bekommen im Stimmbruch eine tiefe *Stimme .",
+   "questions": [
+    "Was bekommen Jungen im Stimmbruch ?"
+   ],
+   "answer": "Stimme"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben bekommen im Stimmbruch eine tiefe Stimme",
+   "sentence": "Buben bekommen im Stimmbruch eine tiefe *Stimme .",
+   "questions": [
+    "Was bekommen Buben im Stimmbruch ?"
+   ],
+   "answer": "Stimme"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Burschen bekommen im Stimmbruch eine tiefe Stimme",
+   "sentence": "Burschen bekommen im Stimmbruch eine tiefe *Stimme .",
+   "questions": [
+    "Was bekommen Burschen im Stimmbruch ?"
+   ],
+   "answer": "Stimme"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen bauen am Bach einen Staudamm",
+   "sentence": "Jungen bauen am Bach einen *Staudamm .",
+   "questions": [
+    "Was bauen Jungen am Bach ?"
+   ],
+   "answer": "Staudamm"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben bauen am Bach einen Staudamm",
+   "sentence": "Buben bauen am Bach einen *Staudamm .",
+   "questions": [
+    "Was bauen Buben am Bach ?"
+   ],
+   "answer": "Staudamm"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Burschen bauen am Bach einen Staudamm",
+   "sentence": "Burschen bauen am Bach einen *Staudamm .",
+   "questions": [
+    "Was bauen Burschen am Bach ?"
+   ],
+   "answer": "Staudamm"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Jungen schnitzen im Lager Pfeile",
+   "sentence": "Jungen schnitzen im Lager *Pfeile .",
+   "questions": [
+    "Was schnitzen Jungen im Lager ?"
+   ],
+   "answer": "Pfeile"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Buben werden einmal erwachsene Männer",
+   "sentence": "Buben werden einmal erwachsene *Männer .",
+   "questions": [
+    "Was werden Buben einmal ?"
+   ],
+   "answer": "Männer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Hasen essen jeden Tag Karotten",
+   "sentence": "Hasen essen jeden Tag *Karotten .",
+   "questions": [
+    "Was essen Hasen jeden Tag ?"
+   ],
+   "answer": "Karotten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Hasen futtern jeden Tag Karotten",
+   "sentence": "Hasen futtern jeden Tag *Karotten .",
+   "questions": [
+    "Was futtern Hasen jeden Tag ?"
+   ],
+   "answer": "Karotten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Hasen verspeisen jeden Tag Karotten",
+   "sentence": "Hasen verspeisen jeden Tag *Karotten .",
+   "questions": [
+    "Was verspeisen Hasen jeden Tag ?"
+   ],
+   "answer": "Karotten"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Affen essen jeden Tag Bananen",
+   "sentence": "Affen essen jeden Tag *Bananen .",
+   "questions": [
+    "Was essen Affen jeden Tag ?"
+   ],
+   "answer": "Bananen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Affen futtern jeden Tag Bananen",
+   "sentence": "Affen futtern jeden Tag *Bananen .",
+   "questions": [
+    "Was futtern Affen jeden Tag ?"
+   ],
+   "answer": "Bananen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Affen verspeisen jeden Tag Bananen",
+   "sentence": "Affen verspeisen jeden Tag *Bananen .",
+   "questions": [
+    "Was verspeisen Affen jeden Tag ?"
+   ],
+   "answer": "Bananen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mäuse essen heimlich Speck",
+   "sentence": "Mäuse essen heimlich *Speck .",
+   "questions": [
+    "Was essen Mäuse heimlich ?"
+   ],
+   "answer": "Speck"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mäuse futtern heimlich Speck",
+   "sentence": "Mäuse futtern heimlich *Speck .",
+   "questions": [
+    "Was futtern Mäuse heimlich ?"
+   ],
+   "answer": "Speck"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mäuse verspeisen heimlich Speck",
+   "sentence": "Mäuse verspeisen heimlich *Speck .",
+   "questions": [
+    "Was verspeisen Mäuse heimlich ?"
+   ],
+   "answer": "Speck"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kinder essen gern Pudding",
+   "sentence": "Kinder essen gern *Pudding .",
+   "questions": [
+    "Was essen Kinder gern ?"
+   ],
+   "answer": "Pudding"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kinder futtern gern Pudding",
+   "sentence": "Kinder futtern gern *Pudding .",
+   "questions": [
+    "Was futtern Kinder gern ?"
+   ],
+   "answer": "Pudding"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kinder verspeisen gern Pudding",
+   "sentence": "Kinder verspeisen gern *Pudding .",
+   "questions": [
+    "Was verspeisen Kinder gern ?"
+   ],
+   "answer": "Pudding"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Bären essen im Sommer Beeren",
+   "sentence": "Bären essen im Sommer *Beeren .",
+   "questions": [
+    "Was essen Bären im Sommer ?"
+   ],
+   "answer": "Beeren"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Bären futtern im Sommer Beeren",
+   "sentence": "Bären futtern im Sommer *Beeren .",
+   "questions": [
+    "Was futtern Bären im Sommer ?"
+   ],
+   "answer": "Beeren"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Bären verspeisen im Sommer Beeren",
+   "sentence": "Bären verspeisen im Sommer *Beeren .",
+   "questions": [
+    "Was verspeisen Bären im Sommer ?"
+   ],
+   "answer": "Beeren"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gäste essen am Abend Schnitzel",
+   "sentence": "Gäste essen am Abend *Schnitzel .",
+   "questions": [
+    "Was essen Gäste am Abend ?"
+   ],
+   "answer": "Schnitzel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gäste futtern am Abend Schnitzel",
+   "sentence": "Gäste futtern am Abend *Schnitzel .",
+   "questions": [
+    "Was futtern Gäste am Abend ?"
+   ],
+   "answer": "Schnitzel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gäste verspeisen am Abend Schnitzel",
+   "sentence": "Gäste verspeisen am Abend *Schnitzel .",
+   "questions": [
+    "Was verspeisen Gäste am Abend ?"
+   ],
+   "answer": "Schnitzel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Pandas essen fast nur Bambus",
+   "sentence": "Pandas essen fast nur *Bambus .",
+   "questions": [
+    "Was essen Pandas fast nur ?"
+   ],
+   "answer": "Bambus"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eichhörnchen futtern im Winter Nüsse",
+   "sentence": "Eichhörnchen futtern im Winter *Nüsse .",
+   "questions": [
+    "Was futtern Eichhörnchen im Winter ?"
+   ],
+   "answer": "Nüsse"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Dachse wohnen in einem Bau",
+   "sentence": "Dachse wohnen in einem *Bau .",
+   "questions": [
+    "Wo wohnen Dachse ?"
+   ],
+   "answer": "Bau"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Dachse leben in einem Bau",
+   "sentence": "Dachse leben in einem *Bau .",
+   "questions": [
+    "Wo leben Dachse ?"
+   ],
+   "answer": "Bau"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mönche wohnen im Kloster",
+   "sentence": "Mönche wohnen im *Kloster .",
+   "questions": [
+    "Wo wohnen Mönche ?"
+   ],
+   "answer": "Kloster"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mönche leben im Kloster",
+   "sentence": "Mönche leben im *Kloster .",
+   "questions": [
+    "Wo leben Mönche ?"
+   ],
+   "answer": "Kloster"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Störche wohnen auf dem Schornstein",
+   "sentence": "Störche wohnen auf dem *Schornstein .",
+   "questions": [
+    "Wo wohnen Störche ?"
+   ],
+   "answer": "Schornstein"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Störche leben auf dem Schornstein",
+   "sentence": "Störche leben auf dem *Schornstein .",
+   "questions": [
+    "Wo leben Störche ?"
+   ],
+   "answer": "Schornstein"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Studenten wohnen im Studentenheim",
+   "sentence": "Studenten wohnen im *Studentenheim .",
+   "questions": [
+    "Wo wohnen Studenten ?"
+   ],
+   "answer": "Studentenheim"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Studenten leben im Studentenheim",
+   "sentence": "Studenten leben im *Studentenheim .",
+   "questions": [
+    "Wo leben Studenten ?"
+   ],
+   "answer": "Studentenheim"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Inuit wohnen in der Arktis",
+   "sentence": "Inuit wohnen in der *Arktis .",
+   "questions": [
+    "Wo wohnen Inuit ?"
+   ],
+   "answer": "Arktis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Inuit leben in der Arktis",
+   "sentence": "Inuit leben in der *Arktis .",
+   "questions": [
+    "Wo leben Inuit ?"
+   ],
+   "answer": "Arktis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Nomaden wohnen in einem Zelt",
+   "sentence": "Nomaden wohnen in einem *Zelt .",
+   "questions": [
+    "Wo wohnen Nomaden ?"
+   ],
+   "answer": "Zelt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Nomaden leben in einem Zelt",
+   "sentence": "Nomaden leben in einem *Zelt .",
+   "questions": [
+    "Wo leben Nomaden ?"
+   ],
+   "answer": "Zelt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gorillas wohnen tief im Regenwald",
+   "sentence": "Gorillas wohnen tief im *Regenwald .",
+   "questions": [
+    "Wo wohnen Gorillas ?"
+   ],
+   "answer": "Regenwald"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Murmeltiere leben hoch in den Alpen",
+   "sentence": "Murmeltiere leben hoch in den *Alpen .",
+   "questions": [
+    "Wo leben Murmeltiere ?"
+   ],
+   "answer": "Alpen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Freunde sprechen stundenlang über Urlaub",
+   "sentence": "Freunde sprechen stundenlang über *Urlaub .",
+   "questions": [
+    "Worüber sprechen Freunde stundenlang ?"
+   ],
+   "answer": "Urlaub"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Freunde reden stundenlang über Urlaub",
+   "sentence": "Freunde reden stundenlang über *Urlaub .",
+   "questions": [
+    "Worüber reden Freunde stundenlang ?"
+   ],
+   "answer": "Urlaub"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Freunde plaudern stundenlang über Urlaub",
+   "sentence": "Freunde plaudern stundenlang über *Urlaub .",
+   "questions": [
+    "Worüber plaudern Freunde stundenlang ?"
+   ],
+   "answer": "Urlaub"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Politiker sprechen im Parlament",
+   "sentence": "Politiker sprechen im *Parlament .",
+   "questions": [
+    "Wo sprechen Politiker ?"
+   ],
+   "answer": "Parlament"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Politiker reden im Parlament",
+   "sentence": "Politiker reden im *Parlament .",
+   "questions": [
+    "Wo reden Politiker ?"
+   ],
+   "answer": "Parlament"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Politiker plaudern im Parlament",
+   "sentence": "Politiker plaudern im *Parlament .",
+   "questions": [
+    "Wo plaudern Politiker ?"
+   ],
+   "answer": "Parlament"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Nachbarn sprechen über den Gartenzaun",
+   "sentence": "Nachbarn sprechen über den *Gartenzaun .",
+   "questions": [
+    "Worüber sprechen Nachbarn ?"
+   ],
+   "answer": "Gartenzaun"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Nachbarn reden über den Gartenzaun",
+   "sentence": "Nachbarn reden über den *Gartenzaun .",
+   "questions": [
+    "Worüber reden Nachbarn ?"
+   ],
+   "answer": "Gartenzaun"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Nachbarn plaudern über den Gartenzaun",
+   "sentence": "Nachbarn plaudern über den *Gartenzaun .",
+   "questions": [
+    "Worüber plaudern Nachbarn ?"
+   ],
+   "answer": "Gartenzaun"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Reisende sprechen im Zugabteil",
+   "sentence": "Reisende sprechen im *Zugabteil .",
+   "questions": [
+    "Wo sprechen Reisende ?"
+   ],
+   "answer": "Zugabteil"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Reisende reden im Zugabteil",
+   "sentence": "Reisende reden im *Zugabteil .",
+   "questions": [
+    "Wo reden Reisende ?"
+   ],
+   "answer": "Zugabteil"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Reisende plaudern im Zugabteil",
+   "sentence": "Reisende plaudern im *Zugabteil .",
+   "questions": [
+    "Wo plaudern Reisende ?"
+   ],
+   "answer": "Zugabteil"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Omas sprechen beim Kaffeekränzchen",
+   "sentence": "Omas sprechen beim *Kaffeekränzchen .",
+   "questions": [
+    "Wobei sprechen Omas ?"
+   ],
+   "answer": "Kaffeekränzchen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Omas reden beim Kaffeekränzchen",
+   "sentence": "Omas reden beim *Kaffeekränzchen .",
+   "questions": [
+    "Wobei reden Omas ?"
+   ],
+   "answer": "Kaffeekränzchen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Omas plaudern beim Kaffeekränzchen",
+   "sentence": "Omas plaudern beim *Kaffeekränzchen .",
+   "questions": [
+    "Wobei plaudern Omas ?"
+   ],
+   "answer": "Kaffeekränzchen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Fischer sprechen über den Fang",
+   "sentence": "Fischer sprechen über den *Fang .",
+   "questions": [
+    "Worüber sprechen Fischer ?"
+   ],
+   "answer": "Fang"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Fischer reden über den Fang",
+   "sentence": "Fischer reden über den *Fang .",
+   "questions": [
+    "Worüber reden Fischer ?"
+   ],
+   "answer": "Fang"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Fischer plaudern über den Fang",
+   "sentence": "Fischer plaudern über den *Fang .",
+   "questions": [
+    "Worüber plaudern Fischer ?"
+   ],
+   "answer": "Fang"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kollegen sprechen in der Mittagspause",
+   "sentence": "Kollegen sprechen in der *Mittagspause .",
+   "questions": [
+    "Wann sprechen Kollegen ?"
+   ],
+   "answer": "Mittagspause"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Papageien reden mit ihrem Besitzer",
+   "sentence": "Papageien reden mit ihrem *Besitzer .",
+   "questions": [
+    "Mit wem reden Papageien ?"
+   ],
+   "answer": "Besitzer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Rennen beginnen mit einem Startschuss",
+   "sentence": "Rennen beginnen mit einem *Startschuss .",
+   "questions": [
+    "Womit beginnen Rennen ?"
+   ],
+   "answer": "Startschuss"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Rennen starten mit einem Startschuss",
+   "sentence": "Rennen starten mit einem *Startschuss .",
+   "questions": [
+    "Womit starten Rennen ?"
+   ],
+   "answer": "Startschuss"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Konzerte beginnen pünktlich am Abend",
+   "sentence": "Konzerte beginnen pünktlich am *Abend .",
+   "questions": [
+    "Wann beginnen Konzerte pünktlich ?"
+   ],
+   "answer": "Abend"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Konzerte starten pünktlich am Abend",
+   "sentence": "Konzerte starten pünktlich am *Abend .",
+   "questions": [
+    "Wann starten Konzerte pünktlich ?"
+   ],
+   "answer": "Abend"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Briefe beginnen mit einer Anrede",
+   "sentence": "Briefe beginnen mit einer *Anrede .",
+   "questions": [
+    "Womit beginnen Briefe ?"
+   ],
+   "answer": "Anrede"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Briefe starten mit einer Anrede",
+   "sentence": "Briefe starten mit einer *Anrede .",
+   "questions": [
+    "Womit starten Briefe ?"
+   ],
+   "answer": "Anrede"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Märchen beginnen mit es war einmal",
+   "sentence": "Märchen beginnen mit es war *einmal .",
+   "questions": [
+    "Womit beginnen Märchen ?"
+   ],
+   "answer": "einmal"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Märchen starten mit es war einmal",
+   "sentence": "Märchen starten mit es war *einmal .",
+   "questions": [
+    "Womit starten Märchen ?"
+   ],
+   "answer": "einmal"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schuljahre beginnen im September",
+   "sentence": "Schuljahre beginnen im *September .",
+   "questions": [
+    "Wann beginnen Schuljahre ?"
+   ],
+   "answer": "September"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schuljahre starten im September",
+   "sentence": "Schuljahre starten im *September .",
+   "questions": [
+    "Wann starten Schuljahre ?"
+   ],
+   "answer": "September"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mahlzeiten beginnen oft mit einer Vorspeise",
+   "sentence": "Mahlzeiten beginnen oft mit einer *Vorspeise .",
+   "questions": [
+    "Womit beginnen Mahlzeiten oft ?"
+   ],
+   "answer": "Vorspeise"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Mahlzeiten starten oft mit einer Vorspeise",
+   "sentence": "Mahlzeiten starten oft mit einer *Vorspeise .",
+   "questions": [
+    "Womit starten Mahlzeiten oft ?"
+   ],
+   "answer": "Vorspeise"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Baustellen beginnen mit dem Aushub",
+   "sentence": "Baustellen beginnen mit dem *Aushub .",
+   "questions": [
+    "Womit beginnen Baustellen ?"
+   ],
+   "answer": "Aushub"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Wanderungen starten am Parkplatz",
+   "sentence": "Wanderungen starten am *Parkplatz .",
+   "questions": [
+    "Wo starten Wanderungen ?"
+   ],
+   "answer": "Parkplatz"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Sieger bekommen am Ende einen Pokal",
+   "sentence": "Sieger bekommen am Ende einen *Pokal .",
+   "questions": [
+    "Was bekommen Sieger am Ende ?"
+   ],
+   "answer": "Pokal"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Sieger kriegen am Ende einen Pokal",
+   "sentence": "Sieger kriegen am Ende einen *Pokal .",
+   "questions": [
+    "Was kriegen Sieger am Ende ?"
+   ],
+   "answer": "Pokal"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Sieger erhalten am Ende einen Pokal",
+   "sentence": "Sieger erhalten am Ende einen *Pokal .",
+   "questions": [
+    "Was erhalten Sieger am Ende ?"
+   ],
+   "answer": "Pokal"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Geburtstagskinder bekommen viele Geschenke",
+   "sentence": "Geburtstagskinder bekommen viele *Geschenke .",
+   "questions": [
+    "Was bekommen Geburtstagskinder ?"
+   ],
+   "answer": "Geschenke"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Geburtstagskinder kriegen viele Geschenke",
+   "sentence": "Geburtstagskinder kriegen viele *Geschenke .",
+   "questions": [
+    "Was kriegen Geburtstagskinder ?"
+   ],
+   "answer": "Geschenke"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Geburtstagskinder erhalten viele Geschenke",
+   "sentence": "Geburtstagskinder erhalten viele *Geschenke .",
+   "questions": [
+    "Was erhalten Geburtstagskinder ?"
+   ],
+   "answer": "Geschenke"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schüler bekommen im Juli ein Zeugnis",
+   "sentence": "Schüler bekommen im Juli ein *Zeugnis .",
+   "questions": [
+    "Was bekommen Schüler im Juli ?"
+   ],
+   "answer": "Zeugnis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schüler kriegen im Juli ein Zeugnis",
+   "sentence": "Schüler kriegen im Juli ein *Zeugnis .",
+   "questions": [
+    "Was kriegen Schüler im Juli ?"
+   ],
+   "answer": "Zeugnis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schüler erhalten im Juli ein Zeugnis",
+   "sentence": "Schüler erhalten im Juli ein *Zeugnis .",
+   "questions": [
+    "Was erhalten Schüler im Juli ?"
+   ],
+   "answer": "Zeugnis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Arbeiter bekommen am Monatsende Gehalt",
+   "sentence": "Arbeiter bekommen am Monatsende *Gehalt .",
+   "questions": [
+    "Was bekommen Arbeiter am Monatsende ?"
+   ],
+   "answer": "Gehalt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Arbeiter kriegen am Monatsende Gehalt",
+   "sentence": "Arbeiter kriegen am Monatsende *Gehalt .",
+   "questions": [
+    "Was kriegen Arbeiter am Monatsende ?"
+   ],
+   "answer": "Gehalt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Arbeiter erhalten am Monatsende Gehalt",
+   "sentence": "Arbeiter erhalten am Monatsende *Gehalt .",
+   "questions": [
+    "Was erhalten Arbeiter am Monatsende ?"
+   ],
+   "answer": "Gehalt"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Falschparker bekommen einen Strafzettel",
+   "sentence": "Falschparker bekommen einen *Strafzettel .",
+   "questions": [
+    "Was bekommen Falschparker ?"
+   ],
+   "answer": "Strafzettel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Falschparker kriegen einen Strafzettel",
+   "sentence": "Falschparker kriegen einen *Strafzettel .",
+   "questions": [
+    "Was kriegen Falschparker ?"
+   ],
+   "answer": "Strafzettel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Falschparker erhalten einen Strafzettel",
+   "sentence": "Falschparker erhalten einen *Strafzettel .",
+   "questions": [
+    "Was erhalten Falschparker ?"
+   ],
+   "answer": "Strafzettel"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Babys bekommen mit sechs Monaten Zähne",
+   "sentence": "Babys bekommen mit sechs Monaten *Zähne .",
+   "questions": [
+    "Was bekommen Babys mit sechs Monaten ?"
+   ],
+   "answer": "Zähne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Babys kriegen mit sechs Monaten Zähne",
+   "sentence": "Babys kriegen mit sechs Monaten *Zähne .",
+   "questions": [
+    "Was kriegen Babys mit sechs Monaten ?"
+   ],
+   "answer": "Zähne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Babys erhalten mit sechs Monaten Zähne",
+   "sentence": "Babys erhalten mit sechs Monaten *Zähne .",
+   "questions": [
+    "Was erhalten Babys mit sechs Monaten ?"
+   ],
+   "answer": "Zähne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kellner bekommen von Gästen Trinkgeld",
+   "sentence": "Kellner bekommen von Gästen *Trinkgeld .",
+   "questions": [
+    "Was bekommen Kellner von Gästen ?"
+   ],
+   "answer": "Trinkgeld"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Soldaten kriegen für Mut einen Orden",
+   "sentence": "Soldaten kriegen für Mut einen *Orden .",
+   "questions": [
+    "Was kriegen Soldaten für Mut ?"
+   ],
+   "answer": "Orden"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kinder malen mit bunten Stiften",
+   "sentence": "Kinder malen mit bunten *Stiften .",
+   "questions": [
+    "Womit malen Kinder ?"
+   ],
+   "answer": "Stiften"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kinder zeichnen mit bunten Stiften",
+   "sentence": "Kinder zeichnen mit bunten *Stiften .",
+   "questions": [
+    "Womit zeichnen Kinder ?"
+   ],
+   "answer": "Stiften"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Künstler malen oft Landschaften",
+   "sentence": "Künstler malen oft *Landschaften .",
+   "questions": [
+    "Was malen Künstler oft ?"
+   ],
+   "answer": "Landschaften"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Künstler zeichnen oft Landschaften",
+   "sentence": "Künstler zeichnen oft *Landschaften .",
+   "questions": [
+    "Was zeichnen Künstler oft ?"
+   ],
+   "answer": "Landschaften"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Architekten malen vor dem Bau Pläne",
+   "sentence": "Architekten malen vor dem Bau *Pläne .",
+   "questions": [
+    "Was malen Architekten vor dem Bau ?"
+   ],
+   "answer": "Pläne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Architekten zeichnen vor dem Bau Pläne",
+   "sentence": "Architekten zeichnen vor dem Bau *Pläne .",
+   "questions": [
+    "Was zeichnen Architekten vor dem Bau ?"
+   ],
+   "answer": "Pläne"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Straßenkünstler malen mit Kreide",
+   "sentence": "Straßenkünstler malen mit *Kreide .",
+   "questions": [
+    "Womit malen Straßenkünstler ?"
+   ],
+   "answer": "Kreide"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Straßenkünstler zeichnen mit Kreide",
+   "sentence": "Straßenkünstler zeichnen mit *Kreide .",
+   "questions": [
+    "Womit zeichnen Straßenkünstler ?"
+   ],
+   "answer": "Kreide"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schüler malen im Unterricht Porträts",
+   "sentence": "Schüler malen im Unterricht *Porträts .",
+   "questions": [
+    "Was malen Schüler im Unterricht ?"
+   ],
+   "answer": "Porträts"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schüler zeichnen im Unterricht Porträts",
+   "sentence": "Schüler zeichnen im Unterricht *Porträts .",
+   "questions": [
+    "Was zeichnen Schüler im Unterricht ?"
+   ],
+   "answer": "Porträts"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Grafiker malen für Firmen Logos",
+   "sentence": "Grafiker malen für Firmen *Logos .",
+   "questions": [
+    "Was malen Grafiker für Firmen ?"
+   ],
+   "answer": "Logos"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Grafiker zeichnen für Firmen Logos",
+   "sentence": "Grafiker zeichnen für Firmen *Logos .",
+   "questions": [
+    "Was zeichnen Grafiker für Firmen ?"
+   ],
+   "answer": "Logos"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Tätowierer malen auf der Haut",
+   "sentence": "Tätowierer malen auf der *Haut .",
+   "questions": [
+    "Worauf malen Tätowierer ?"
+   ],
+   "answer": "Haut"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Karikaturisten zeichnen lustige Gesichter",
+   "sentence": "Karikaturisten zeichnen lustige *Gesichter .",
+   "questions": [
+    "Was zeichnen Karikaturisten ?"
+   ],
+   "answer": "Gesichter"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gazellen laufen schnell vor dem Löwen davon",
+   "sentence": "Gazellen laufen schnell vor dem *Löwen davon .",
+   "questions": [
+    "Vor wem laufen Gazellen schnell davon ?"
+   ],
+   "answer": "Löwen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gazellen laufen rasch vor dem Löwen davon",
+   "sentence": "Gazellen laufen rasch vor dem *Löwen davon .",
+   "questions": [
+    "Vor wem laufen Gazellen rasch davon ?"
+   ],
+   "answer": "Löwen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Gazellen laufen flink vor dem Löwen davon",
+   "sentence": "Gazellen laufen flink vor dem *Löwen davon .",
+   "questions": [
+    "Vor wem laufen Gazellen flink davon ?"
+   ],
+   "answer": "Löwen"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eidechsen huschen schnell über die Mauer",
+   "sentence": "Eidechsen huschen schnell über die *Mauer .",
+   "questions": [
+    "Worüber huschen Eidechsen schnell ?"
+   ],
+   "answer": "Mauer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eidechsen huschen rasch über die Mauer",
+   "sentence": "Eidechsen huschen rasch über die *Mauer .",
+   "questions": [
+    "Worüber huschen Eidechsen rasch ?"
+   ],
+   "answer": "Mauer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Eidechsen huschen flink über die Mauer",
+   "sentence": "Eidechsen huschen flink über die *Mauer .",
+   "questions": [
+    "Worüber huschen Eidechsen flink ?"
+   ],
+   "answer": "Mauer"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Köche schneiden schnell die Zwiebeln",
+   "sentence": "Köche schneiden schnell die *Zwiebeln .",
+   "questions": [
+    "Was schneiden Köche schnell ?"
+   ],
+   "answer": "Zwiebeln"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Köche schneiden rasch die Zwiebeln",
+   "sentence": "Köche schneiden rasch die *Zwiebeln .",
+   "questions": [
+    "Was schneiden Köche rasch ?"
+   ],
+   "answer": "Zwiebeln"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Köche schneiden flink die Zwiebeln",
+   "sentence": "Köche schneiden flink die *Zwiebeln .",
+   "questions": [
+    "Was schneiden Köche flink ?"
+   ],
+   "answer": "Zwiebeln"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Wiesel verschwinden schnell im Gebüsch",
+   "sentence": "Wiesel verschwinden schnell im *Gebüsch .",
+   "questions": [
+    "Wo verschwinden Wiesel schnell ?"
+   ],
+   "answer": "Gebüsch"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Wiesel verschwinden rasch im Gebüsch",
+   "sentence": "Wiesel verschwinden rasch im *Gebüsch .",
+   "questions": [
+    "Wo verschwinden Wiesel rasch ?"
+   ],
+   "answer": "Gebüsch"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Wiesel verschwinden flink im Gebüsch",
+   "sentence": "Wiesel verschwinden flink im *Gebüsch .",
+   "questions": [
+    "Wo verschwinden Wiesel flink ?"
+   ],
+   "answer": "Gebüsch"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Feuerwehrleute rutschen schnell an der Stange hinunter",
+   "sentence": "Feuerwehrleute rutschen schnell an der *Stange hinunter .",
+   "questions": [
+    "Woran rutschen Feuerwehrleute schnell hinunter ?"
+   ],
+   "answer": "Stange"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Feuerwehrleute rutschen rasch an der Stange hinunter",
+   "sentence": "Feuerwehrleute rutschen rasch an der *Stange hinunter .",
+   "questions": [
+    "Woran rutschen Feuerwehrleute rasch hinunter ?"
+   ],
+   "answer": "Stange"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Feuerwehrleute rutschen flink an der Stange hinunter",
+   "sentence": "Feuerwehrleute rutschen flink an der *Stange hinunter .",
+   "questions": [
+    "Woran rutschen Feuerwehrleute flink hinunter ?"
+   ],
+   "answer": "Stange"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kassierer tippen schnell den Betrag ein",
+   "sentence": "Kassierer tippen schnell den *Betrag ein .",
+   "questions": [
+    "Was tippen Kassierer schnell ein ?"
+   ],
+   "answer": "Betrag"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kassierer tippen rasch den Betrag ein",
+   "sentence": "Kassierer tippen rasch den *Betrag ein .",
+   "questions": [
+    "Was tippen Kassierer rasch ein ?"
+   ],
+   "answer": "Betrag"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kassierer tippen flink den Betrag ein",
+   "sentence": "Kassierer tippen flink den *Betrag ein .",
+   "questions": [
+    "Was tippen Kassierer flink ein ?"
+   ],
+   "answer": "Betrag"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schwalben fliegen schnell über die Felder",
+   "sentence": "Schwalben fliegen schnell über die *Felder .",
+   "questions": [
+    "Worüber fliegen Schwalben schnell ?"
+   ],
+   "answer": "Felder"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Boten bringen rasch die Pakete",
+   "sentence": "Boten bringen rasch die *Pakete .",
+   "questions": [
+    "Was bringen Boten rasch ?"
+   ],
+   "answer": "Pakete"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Raben öffnen klug jede Nuss",
+   "sentence": "Raben öffnen klug jede *Nuss .",
+   "questions": [
+    "Was öffnen Raben klug ?"
+   ],
+   "answer": "Nuss"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Raben öffnen schlau jede Nuss",
+   "sentence": "Raben öffnen schlau jede *Nuss .",
+   "questions": [
+    "Was öffnen Raben schlau ?"
+   ],
+   "answer": "Nuss"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Raben öffnen gescheit jede Nuss",
+   "sentence": "Raben öffnen gescheit jede *Nuss .",
+   "questions": [
+    "Was öffnen Raben gescheit ?"
+   ],
+   "answer": "Nuss"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Füchse umgehen klug die Falle",
+   "sentence": "Füchse umgehen klug die *Falle .",
+   "questions": [
+    "Was umgehen Füchse klug ?"
+   ],
+   "answer": "Falle"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Füchse umgehen schlau die Falle",
+   "sentence": "Füchse umgehen schlau die *Falle .",
+   "questions": [
+    "Was umgehen Füchse schlau ?"
+   ],
+   "answer": "Falle"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Füchse umgehen gescheit die Falle",
+   "sentence": "Füchse umgehen gescheit die *Falle .",
+   "questions": [
+    "Was umgehen Füchse gescheit ?"
+   ],
+   "answer": "Falle"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Detektive lösen klug jeden Fall",
+   "sentence": "Detektive lösen klug jeden *Fall .",
+   "questions": [
+    "Was lösen Detektive klug ?"
+   ],
+   "answer": "Fall"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Detektive lösen schlau jeden Fall",
+   "sentence": "Detektive lösen schlau jeden *Fall .",
+   "questions": [
+    "Was lösen Detektive schlau ?"
+   ],
+   "answer": "Fall"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Detektive lösen gescheit jeden Fall",
+   "sentence": "Detektive lösen gescheit jeden *Fall .",
+   "questions": [
+    "Was lösen Detektive gescheit ?"
+   ],
+   "answer": "Fall"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schachspieler planen klug den nächsten Zug",
+   "sentence": "Schachspieler planen klug den nächsten *Zug .",
+   "questions": [
+    "Was planen Schachspieler klug ?"
+   ],
+   "answer": "Zug"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schachspieler planen schlau den nächsten Zug",
+   "sentence": "Schachspieler planen schlau den nächsten *Zug .",
+   "questions": [
+    "Was planen Schachspieler schlau ?"
+   ],
+   "answer": "Zug"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Schachspieler planen gescheit den nächsten Zug",
+   "sentence": "Schachspieler planen gescheit den nächsten *Zug .",
+   "questions": [
+    "Was planen Schachspieler gescheit ?"
+   ],
+   "answer": "Zug"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Händler verhandeln klug über den Preis",
+   "sentence": "Händler verhandeln klug über den *Preis .",
+   "questions": [
+    "Worüber verhandeln Händler klug ?"
+   ],
+   "answer": "Preis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Händler verhandeln schlau über den Preis",
+   "sentence": "Händler verhandeln schlau über den *Preis .",
+   "questions": [
+    "Worüber verhandeln Händler schlau ?"
+   ],
+   "answer": "Preis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Händler verhandeln gescheit über den Preis",
+   "sentence": "Händler verhandeln gescheit über den *Preis .",
+   "questions": [
+    "Worüber verhandeln Händler gescheit ?"
+   ],
+   "answer": "Preis"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kraken öffnen klug ein Schraubglas",
+   "sentence": "Kraken öffnen klug ein *Schraubglas .",
+   "questions": [
+    "Was öffnen Kraken klug ?"
+   ],
+   "answer": "Schraubglas"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kraken öffnen schlau ein Schraubglas",
+   "sentence": "Kraken öffnen schlau ein *Schraubglas .",
+   "questions": [
+    "Was öffnen Kraken schlau ?"
+   ],
+   "answer": "Schraubglas"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Kraken öffnen gescheit ein Schraubglas",
+   "sentence": "Kraken öffnen gescheit ein *Schraubglas .",
+   "questions": [
+    "Was öffnen Kraken gescheit ?"
+   ],
+   "answer": "Schraubglas"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Diplomaten vermeiden klug einen Streit",
+   "sentence": "Diplomaten vermeiden klug einen *Streit .",
+   "questions": [
+    "Was vermeiden Diplomaten klug ?"
+   ],
+   "answer": "Streit"
+  },
+  {
+   "topic": "rewordings",
+   "subject": "Sparer planen schlau ihre Ausgaben",
+   "sentence": "Sparer planen schlau ihre *Ausgaben .",
+   "questions": [
+    "Was planen Sparer schlau ?"
+   ],
+   "answer": "Ausgaben"
+  }
+ ]
+}

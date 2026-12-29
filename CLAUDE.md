@@ -257,5 +257,19 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   (`state["rephrases"]` fehlt), sonst verlernen sie ihre Antworten. `teach(..., by_heart=False)`, weil kein Eintrag die
   Lösung enthält. Erste Runde bei 1.024: 168 s, bei 512: 84 s; 6.000 Übungen geschätzt 7 bis 10 Stunden.
   `experiments/joint.py` ist der vorbereitete Größenvergleich, nur auf Funktion geprüft.
+- Schritt 3, eigene Wortbedeutungen (29.12.2026, `experiments/meanings`): Option `longterm_alike` im Fork (Zweig
+  `longterm-own`). Fehlt einem Satz ein Fragewort, zählt dafür zu 0,9 (`ALIKE`) mal Ähnlichkeit ein Wort, das neben
+  denselben Wörtern steht, aber nie im selben Satz. Was in jedem Satz eines Wortes steht (seine Stücke), zählt nicht als
+  Umgebung. Verwandtes gilt auch im offenen Fragerest als beantwortet. Gerechnet aus den Einträgen, nichts zusätzlich
+  gespeichert; erste Frage nach neuen Sätzen 1-2 s langsamer, beim Vorlesen aus (`Lea._told`).
+  Kleine Welt, 3 Seeds: Synonymfragen 2 -> 108 von 108, vertauschte Zusammenhänge 0. Cadences `learned_code` erkennt die
+  Synonyme kaum (2-9 von 18) und geht nicht zusammen mit `message`/`longterm`.
+- `rewordings.py`, Gebiet "Gleiches anders gesagt": 318 Sätze, 18 Wortgruppen. Kopie mit allem Wissen, nur nachgeschlagen:
+  erfundene Familien mit anderem Verb gefragt 3 -> 27 von 32, letzte Sätze jeder Gruppe 49 -> 57 von 58, andere Fragen
+  150/150, Verknüpfen 47/50 unverändert. Schwelle 0,45 an diesen Fragen eingestellt (bei 0,2 gingen 4 Verknüpfungen
+  verloren), eine frische Prüfung fehlt.
+- Verwandt heißt ähnlich verwendet, nicht gleichbedeutend: "geboren" ~ "starb" 0,54. Darum fragt Lea bei jedem solchen Paar
+  einmal nach (`doubt` "alike"); erst die Bestätigung merkt sich das Paar (`state["meant"]`).
+  "Was ist ein Doktor?" findet weiter einen Satz mit "Doktor", nicht die Erklärung zu "Arzt": Das genaue Wort gewinnt.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.
