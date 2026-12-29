@@ -19,14 +19,15 @@ MAX_BODY = 2_000_000
 def make_handler(lea: Lea, trainer: Trainer, port: int) -> type[BaseHTTPRequestHandler]:
     allowed_hosts = {f"localhost:{port}", f"127.0.0.1:{port}"}
     routes = {
-        "/api/read": lambda d: lea.read(d["sentences"]),
+        "/api/read": lambda d: lea.read(d["sentences"], bool(d.get("more"))),
         "/api/ask": lambda d: lea.ask(d["text"]),
         "/api/reward": lambda d: lea.reward(d["id"]),
         "/api/correct": lambda d: lea.correct(d["id"], d["sentence"]),
         "/api/train": lambda d: trainer.start(d["questions"], d.get("size", "large"),
-                                              d.get("categories")),
+                                              d.get("categories"), bool(d.get("rephrase"))),
         "/api/stop-training": lambda d: trainer.stop(),
         "/api/undo-training": lambda d: (lea.undo_training(), trainer.status())[1],
+        "/api/reset": lambda d: trainer.reset(),
     }
 
     class Handler(BaseHTTPRequestHandler):

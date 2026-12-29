@@ -3204,26 +3204,6 @@
   },
   {
    "topic": "book_author",
-   "sentence": "Das Buch Der Name der Rose schrieb Umberto *Eco .",
-   "questions": [
-    "Wer schrieb das Buch Der Name der Rose ?"
-   ],
-   "answer": "Eco",
-   "wikidata": "Q172850",
-   "fame": 66
-  },
-  {
-   "topic": "book_author",
-   "sentence": "Das Buch Der Name der Rose ist von Umberto *Eco .",
-   "questions": [
-    "Von wem ist das Buch Der Name der Rose ?"
-   ],
-   "answer": "Eco",
-   "wikidata": "Q172850",
-   "fame": 66
-  },
-  {
-   "topic": "book_author",
    "sentence": "Das Buch Gespräche des Konfuzius schrieb *Anonymus .",
    "questions": [
     "Wer schrieb das Buch Gespräche des Konfuzius ?"

@@ -39,8 +39,9 @@ WATERS = {"die": """Nordsee Ostsee Donau Elbe Oder Weichsel Wolga Rhone Saône S
 # moulin" or "Tirich Mir" an everyday word would draw every question that says "weißt du".
 EVERYDAY = set("""ich du er es wir ihr mich mir dich dir uns euch wer wem wen was wo wann wie sag weißt
 kannst sagen bitte zu über etwas erzähl""".split())
-# titles that would answer "Was ist die Erde ?" and the like instead of the category basics
-UNWANTED = {"geschichte", "erde", "gewitter", "tiere"}
+# titles that would answer "Was ist die Erde ?" and the like instead of the category basics,
+# or "Wie ist dein Name ?" with "Der Name der Rose"
+UNWANTED = {"geschichte", "erde", "gewitter", "tiere", "name"}
 PLAIN_WORDS = {"in", "er", "es", "am", "im"}  # chemical symbols that are also everyday words
 
 

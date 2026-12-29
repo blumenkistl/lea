@@ -1,0 +1,289 @@
+Ein Ball ist ein rundes Spielzeug zum Werfen und Rollen.
+Eine Puppe ist ein Spielzeug, das wie ein kleiner Mensch aussieht.
+Ein Teddybär ist ein weiches Stofftier zum Kuscheln.
+Ein Würfel ist ein eckiger Spielstein mit Augen.
+Ein Drachen ist ein leichtes Fluggerät an einer langen Schnur.
+Eine Schaukel ist ein Sitz, auf dem man hin und her schwingt.
+Eine Rutsche ist eine schräge Bahn, auf der Kinder hinuntergleiten.
+Ein Puzzle ist ein Bild aus vielen Teilen zum Zusammensetzen.
+Ein Luftballon ist eine dünne Hülle aus Gummi voller Luft.
+Ein Kreisel ist ein Spielzeug, das sich schnell auf seiner Spitze dreht.
+Eine Spielkarte ist ein bedruckter Karton zum Spielen von Skat.
+Ein Schlitten ist ein Gefährt mit Kufen für den Winter.
+Ein Hund ist ein treues Haustier, das bellt.
+Eine Katze ist ein Haustier, das miaut und schnurrt.
+Ein Hamster ist ein kleines Nagetier mit dicken Backentaschen.
+Ein Kaninchen ist ein kleines Säugetier mit langen Ohren.
+Ein Pferd ist ein großes Huftier, auf dem man reiten kann.
+Ein Esel ist ein graues Lasttier mit langen Ohren.
+Eine Kuh ist ein großes Nutztier, das uns Milch liefert.
+Ein Schwein ist ein rosa Nutztier mit einem Rüssel.
+Ein Schaf ist ein Nutztier, das Wolle liefert.
+Eine Ziege ist ein kletterndes Nutztier mit Hörnern und Bart.
+Ein Huhn ist ein Geflügel, das Eier legt.
+Ein Hahn ist ein Geflügel, das am frühen Morgen kräht.
+Eine Ente ist ein schwimmendes Geflügel, das quakt.
+Eine Gans ist ein großes Geflügel mit langem Hals, das schnattert.
+Ein Papagei ist ein bunter Tropenbewohner mit Federn, der Wörter nachahmt.
+Ein Wolf ist ein wildes Raubtier, das im Rudel jagt.
+Ein Fuchs ist ein schlaues Raubtier mit rotem Fell.
+Ein Bär ist ein großes Raubtier, das Winterruhe hält.
+Ein Löwe ist ein afrikanisches Raubtier mit einer Mähne.
+Ein Tiger ist ein asiatisches Raubtier mit schwarzen Streifen.
+Ein Elefant ist ein riesiges Säugetier mit einem langen Rüssel.
+Eine Giraffe ist ein Säugetier mit einem sehr langen Hals.
+Ein Zebra ist ein Huftier mit schwarzen und weißen Streifen.
+Ein Kamel ist ein Wüstentier mit Höckern.
+Ein Affe ist ein geschicktes Säugetier, das gut klettert.
+Ein Känguru ist ein australisches Säugetier, das weit springt.
+Ein Reh ist ein scheues Säugetier mit braunem Fell.
+Ein Igel ist ein kleines Säugetier mit Stacheln.
+Eine Maus ist ein winziges Nagetier mit einem langen Schwanz.
+Ein Eichhörnchen ist ein Nagetier, das Nüsse versteckt.
+Eine Fledermaus ist ein fliegendes Säugetier, das nachts jagt.
+Eine Eule ist ein Jäger der Nacht mit Federn und großen Augen.
+Ein Adler ist ein großer Greif mit scharfen Krallen.
+Ein Storch ist ein Zugtier mit Federn und langen roten Beinen.
+Ein Pinguin ist ein Schwimmer mit Federn, der nicht fliegen kann.
+Ein Frosch ist ein hüpfendes Tier mit langen Hinterbeinen, das quakt.
+Eine Schlange ist ein langes Kriechtier ohne Beine.
+Eine Schildkröte ist ein langsames Kriechtier mit einem Panzer.
+Ein Krokodil ist ein großes Kriechtier mit vielen scharfen Zähnen.
+Ein Hai ist ein schneller Räuber der Meere mit scharfen Zähnen.
+Ein Delfin ist ein kluges Säugetier der Meere.
+Ein Wal ist ein riesiges Säugetier der Meere.
+Eine Biene ist ein Insekt, das Honig macht.
+Eine Ameise ist ein winziges Insekt, das in großen Staaten lebt.
+Ein Schmetterling ist ein Insekt mit bunten Flügeln.
+Eine Spinne ist ein Tier mit acht Beinen, das Netze webt.
+Eine Schnecke ist ein sehr langsames Weichtier.
+Ein Wurm ist ein langes weiches Tier, das unter dem Rasen lebt.
+Ein Auto ist ein Fahrzeug mit Lenkrad und vier Rädern.
+Ein Bus ist ein großes Fahrzeug für viele Fahrgäste.
+Ein Lastwagen ist ein großes Fahrzeug für schwere Waren.
+Ein Fahrrad ist ein Fahrzeug mit zwei Rädern und Pedalen.
+Ein Motorrad ist ein schnelles Fahrzeug mit zwei Rädern und Tank.
+Ein Traktor ist ein starkes Fahrzeug für die Landwirtschaft.
+Ein Zug ist eine Reihe von Waggons auf Schienen.
+Eine Straßenbahn ist ein Fahrzeug auf Schienen in der Stadt.
+Eine Lokomotive ist eine Zugmaschine auf Schienen.
+Ein Flugzeug ist ein Luftfahrzeug mit zwei Tragflächen.
+Ein Hubschrauber ist ein Luftfahrzeug, das senkrecht startet.
+Eine Rakete ist ein Flugkörper für den Weltraum.
+Ein Boot ist ein kleines Wasserfahrzeug.
+Ein Schiff ist ein großes Wasserfahrzeug.
+Ein Rad ist eine runde Scheibe, die sich um eine Achse dreht.
+Ein Motor ist ein Antrieb für Maschinen und Fahrzeuge.
+Ein Roller ist ein Fahrzeug mit Trittbrett und Lenker.
+Ein Haus ist ein Gebäude, in dem Menschen wohnen.
+Eine Wohnung ist mehrere Räume, in denen man zusammen lebt.
+Ein Zimmer ist ein Raum in einem Gebäude.
+Eine Küche ist ein Raum zum Kochen.
+Ein Bad ist ein Raum zum Waschen und Duschen.
+Ein Keller ist ein Raum unter einem Gebäude.
+Ein Dach ist der obere Abschluss eines Gebäudes.
+Eine Wand ist die seitliche Begrenzung eines Raumes.
+Ein Boden ist die untere Fläche eines Raumes.
+Eine Tür ist eine Öffnung zum Hineingehen und Hinausgehen.
+Ein Fenster ist eine Öffnung mit Glasscheibe, durch die man hinaussieht.
+Eine Treppe ist eine Folge von Stufen nach oben.
+Ein Aufzug ist eine Kabine, die Personen nach oben bringt.
+Ein Balkon ist eine Plattform an der Außenseite eines Gebäudes.
+Eine Garage ist ein Raum zum Abstellen von Fahrzeugen.
+Ein Garten ist ein Stück Land zum Anbauen und Ernten.
+Ein Zaun ist eine Begrenzung um ein Grundstück.
+Ein Schornstein ist ein hoher Abzug für Rauch.
+Eine Heizung ist eine Anlage, die Räume erwärmt.
+Ein Schloss ist ein prächtiges Gebäude für Könige.
+Ein Stuhl ist ein Möbelstück zum Sitzen für eine Person.
+Ein Tisch ist ein Möbelstück mit einer Platte und Beinen.
+Ein Bett ist ein Möbelstück zum Schlafen.
+Ein Schrank ist ein Möbelstück zum Aufbewahren von Kleidung.
+Ein Sofa ist ein weiches Möbelstück zum Sitzen für mehrere Personen.
+Ein Regal ist ein offenes Möbelstück für Bücher.
+Eine Schublade ist ein Kasten zum Herausziehen.
+Eine Lampe ist ein Gerät, das im Dunkeln leuchtet.
+Ein Teppich ist ein dicker Belag aus Stoff.
+Ein Spiegel ist eine glatte Fläche, in der man sich selbst sieht.
+Ein Vorhang ist ein Stück Stoff zum Verdunkeln.
+Ein Kissen ist eine weiche Unterlage für den Kopf.
+Eine Decke ist ein großes warmes Tuch zum Zudecken.
+Eine Kerze ist ein Stab aus Wachs mit einem Docht.
+Eine Vase ist ein Gefäß für Sträuße.
+Ein Messer ist ein Werkzeug mit einer Klinge zum Schneiden.
+Eine Gabel ist ein Besteck mit Zinken zum Aufspießen.
+Ein Löffel ist ein Besteck für flüssige Speisen.
+Ein Teller ist ein flaches Geschirr für Speisen.
+Eine Tasse ist ein Trinkgefäß mit einem Henkel.
+Ein Trinkglas ist ein durchsichtiges Gefäß für Getränke.
+Eine Schüssel ist ein tiefes rundes Geschirr.
+Ein Topf ist ein hohes Gefäß zum Kochen.
+Eine Pfanne ist ein flaches Gefäß zum Braten.
+Ein Herd ist ein Küchengerät zum Kochen.
+Ein Backofen ist ein Küchengerät zum Backen.
+Ein Kühlschrank ist ein Küchengerät, das Speisen kalt hält.
+Eine Flasche ist ein Behälter mit engem Hals für Getränke.
+Eine Kanne ist ein Gefäß zum Ausgießen von Getränken.
+Ein Korb ist ein geflochtener Behälter zum Tragen.
+Ein Eimer ist ein Behälter für Wasser mit einem Bügel.
+Eine Dose ist ein Behälter aus Blech mit Deckel.
+Eine Serviette ist ein Tuch zum Abwischen des Mundes.
+Ein Apfel ist eine runde Frucht mit Kernen.
+Eine Birne ist eine süße Frucht mit schmalem oberem Ende.
+Eine Banane ist eine gelbe krumme Frucht.
+Eine Orange ist eine süße Zitrusfrucht.
+Eine Zitrone ist eine sehr saure gelbe Zitrusfrucht.
+Eine Kirsche ist eine kleine rote Frucht mit einem harten Kern.
+Eine Erdbeere ist eine weiche rote Frucht aus dem Beet.
+Eine Traube ist eine kleine Frucht, aus der man Wein macht.
+Eine Tomate ist ein rotes saftiges Fruchtgemüse.
+Eine Gurke ist ein langes grünes Fruchtgemüse.
+Eine Karotte ist ein oranges Wurzelgemüse.
+Eine Kartoffel ist eine essbare Knolle vom Acker.
+Eine Zwiebel ist ein scharfes Gewächs, das zum Weinen bringt.
+Eine Nuss ist ein essbarer Kern in einer harten Schale.
+Ein Ei ist ein Lebensmittel mit Dotter und Schale.
+Eine Suppe ist eine flüssige warme Speise.
+Ein Salat ist eine kalte Speise aus rohen Blättern.
+Eine Nudel ist ein Lebensmittel aus gekochtem Teig.
+Eine Pizza ist eine flache italienische Speise mit Belag.
+Eine Wurst ist ein Lebensmittel aus gewürztem Fleisch.
+Ein Kuchen ist ein süßes Gebäck mit Zucker.
+Ein Keks ist ein kleines hartes Gebäck.
+Ein Brötchen ist ein kleines rundes Gebäck zum Frühstück.
+Eine Hose ist ein Kleidungsstück für beide Beine.
+Ein Hemd ist ein Kleidungsstück mit Kragen und Knöpfen.
+Ein Pullover ist ein warmes gestricktes Kleidungsstück.
+Ein Kleid ist ein langes einteiliges Kleidungsstück.
+Ein Rock ist ein Kleidungsstück, das von der Hüfte herabfällt.
+Eine Jacke ist ein kurzes Kleidungsstück für draußen.
+Ein Mantel ist ein langes warmes Kleidungsstück für draußen.
+Ein Hut ist eine Kopfbedeckung mit Krempe.
+Eine Mütze ist eine weiche Kopfbedeckung.
+Ein Schal ist ein langes Tuch für den Hals.
+Ein Handschuh ist ein Kleidungsstück für die Finger.
+Ein Schuh ist eine feste Fußbekleidung.
+Ein Stiefel ist eine hohe Fußbekleidung.
+Eine Socke ist eine weiche gestrickte Fußbekleidung.
+Ein Gürtel ist ein Band aus Leder um die Hüfte.
+Ein Knopf ist ein kleiner Verschluss an Kleidung.
+Eine Brille ist eine Sehhilfe aus zwei Gläsern.
+Ein Ring ist ein Schmuckstück für den Finger.
+Eine Kette ist ein Schmuckstück für den Hals.
+Ein Hammer ist ein Werkzeug zum Einschlagen von Nägeln.
+Eine Säge ist ein Werkzeug mit Zähnen zum Zerteilen von Holz.
+Eine Zange ist ein Werkzeug zum Greifen und Festhalten.
+Eine Schere ist ein Werkzeug mit zwei Klingen zum Schneiden.
+Ein Bohrer ist ein Werkzeug, das Löcher macht.
+Eine Axt ist ein Werkzeug zum Fällen und Spalten.
+Eine Schaufel ist ein Werkzeug zum Graben.
+Ein Nagel ist ein spitzer Metallstift, der Bretter verbindet.
+Eine Schraube ist ein Metallstift mit Gewinde.
+Eine Leiter ist ein Gerät mit Sprossen zum Hinaufsteigen.
+Ein Seil ist eine dicke feste Schnur.
+Ein Besen ist ein Gerät zum Kehren.
+Eine Bürste ist ein Gerät mit Borsten zum Reinigen.
+Eine Nadel ist ein dünner spitzer Stift zum Nähen.
+Ein Schlüssel ist ein Gegenstand zum Aufsperren.
+Ein Magnet ist ein Körper, der Eisen anzieht.
+Eine Waage ist ein Gerät, das Gewicht misst.
+Ein Pinsel ist ein Stiel mit Haaren zum Malen.
+Eine Uhr ist ein Gerät, das die Zeit anzeigt.
+Ein Telefon ist ein Gerät für Gespräche über weite Entfernungen.
+Ein Handy ist ein tragbares Gerät zum Anrufen und Schreiben.
+Ein Fernseher ist ein Gerät, das Filme und Sendungen zeigt.
+Ein Radio ist ein Gerät, das Sendungen hörbar macht.
+Eine Kamera ist ein Gerät, das Fotos aufnimmt.
+Eine Waschmaschine ist ein Gerät, das Wäsche reinigt.
+Ein Staubsauger ist ein Gerät, das Schmutz einsaugt.
+Eine Batterie ist ein Speicher für Strom.
+Ein Mikroskop ist ein Gerät, das winzige Dinge vergrößert.
+Ein Fernrohr ist ein Gerät, das ferne Dinge näher zeigt.
+Ein Kompass ist ein Gerät, das nach Norden zeigt.
+Ein Drucker ist ein Gerät, das Texte und Bilder druckt.
+Ein Buch ist eine Sammlung bedruckter Seiten mit Einband.
+Ein Heft ist ein dünner Block zum Schreiben.
+Ein Bleistift ist ein Schreibgerät mit einer Mine aus Graphit.
+Ein Kugelschreiber ist ein Schreibgerät mit Tinte.
+Ein Lineal ist ein gerader Stab zum Messen und Zeichnen.
+Ein Radiergummi ist ein Gegenstand zum Entfernen von Strichen.
+Eine Tafel ist eine große Fläche zum Schreiben mit Kreide.
+Ein Rucksack ist eine Tragetasche für den Rücken.
+Ein Koffer ist ein Behälter für Kleidung auf Reisen.
+Eine Landkarte ist eine verkleinerte Darstellung einer Gegend.
+Ein Globus ist eine Kugel, die alle Kontinente zeigt.
+Eine Zeitung ist ein täglich gedrucktes Nachrichtenblatt.
+Ein Brief ist eine geschriebene Mitteilung in einem Umschlag.
+Eine Briefmarke ist ein kleines Klebebild als Porto.
+Ein Kalender ist eine Übersicht aller Tage und Monate.
+Ein Wörterbuch ist ein Nachschlagewerk für Wörter.
+Eine Schule ist ein Ort, an dem Kinder lernen.
+Ein Kindergarten ist ein Ort, an dem kleine Kinder betreut werden.
+Ein Krankenhaus ist ein Gebäude, in dem Kranke behandelt werden.
+Eine Apotheke ist ein Geschäft für Arzneien.
+Ein Supermarkt ist ein großes Geschäft für Lebensmittel.
+Eine Bäckerei ist ein Geschäft für frisches Gebäck.
+Ein Restaurant ist ein Lokal, in dem man essen kann.
+Ein Hotel ist ein Gebäude, in dem Reisende übernachten.
+Ein Bahnhof ist ein Ort, an dem Reisende auf Schienen ankommen.
+Ein Flughafen ist ein Ort zum Starten und Landen.
+Ein Hafen ist ein Anlegeplatz am Wasser.
+Eine Fabrik ist ein Gebäude, in dem Waren hergestellt werden.
+Ein Bauernhof ist ein landwirtschaftlicher Betrieb mit Tieren.
+Ein Museum ist ein Gebäude, das Ausstellungen zeigt.
+Ein Theater ist ein Gebäude, in dem Schauspieler auftreten.
+Ein Kino ist ein Saal, in dem man Filme sieht.
+Eine Bibliothek ist ein Ort zum Ausleihen von Lesestoff.
+Eine Kirche ist ein Gebäude, in dem Christen beten.
+Ein Turm ist ein hohes schmales Bauwerk.
+Eine Brücke ist ein Bauwerk, das über ein Hindernis führt.
+Eine Straße ist ein befestigter Weg für Fahrzeuge.
+Eine Ampel ist ein Lichtzeichen, das den Verkehr regelt.
+Ein Park ist eine große Grünanlage in der Stadt.
+Ein Spielplatz ist ein Ort mit Geräten, an dem Kinder spielen.
+Ein Zoo ist ein Ort, an dem man Löwen und Affen sieht.
+Ein Baum ist ein großes Gewächs mit einem Stamm aus Holz.
+Ein Strauch ist ein Gewächs mit vielen Zweigen ohne Stamm.
+Eine Blume ist ein Gewächs mit bunten Blüten.
+Eine Rose ist ein duftendes Gewächs mit Dornen.
+Ein Blatt ist ein grüner flacher Teil einer Pflanze.
+Eine Wurzel ist der unterirdische Teil einer Pflanze.
+Ein Pilz ist ein Waldgewächs mit Kappe und Stiel.
+Ein Wald ist ein Gebiet mit vielen Bäumen.
+Eine Wiese ist ein Gebiet mit Gras und Kräutern.
+Ein Berg ist eine hohe Erhebung im Gelände.
+Ein Hügel ist eine kleine Erhebung im Gelände.
+Ein Tal ist eine Senke zwischen hohen Erhebungen.
+Ein Fluss ist ein großes fließendes Gewässer.
+Ein Bach ist ein kleines fließendes Gewässer.
+Ein See ist ein stehendes Gewässer im Binnenland.
+Eine Insel ist ein Stück Land mitten im Wasser.
+Ein Strand ist ein sandiges Ufer.
+Eine Höhle ist ein natürlicher Hohlraum im Gestein.
+Ein Stein ist ein hartes Stück Fels.
+Eine Wolke ist eine Ansammlung winziger Tropfen am Himmel.
+Ein Blitz ist eine helle elektrische Entladung am Himmel.
+Ein Arzt ist ein Mensch, der Kranke heilt.
+Ein Bäcker ist ein Handwerker, der Teigwaren backt.
+Ein Tischler ist ein Handwerker, der Möbel baut.
+Ein Schneider ist ein Handwerker, der Kleidung näht.
+Ein Friseur ist ein Handwerker, der Haare schneidet.
+Ein Koch ist ein Mensch, der Speisen zubereitet.
+Ein Bauer ist ein Mensch, der Felder bestellt und Vieh hält.
+Ein Polizist ist ein Beamter, der für Sicherheit sorgt.
+Ein Pilot ist ein Mensch, der Luftfahrzeuge steuert.
+Ein Freund ist ein Mensch, den man gern hat.
+Ein Nachbar ist ein Mensch, der nebenan wohnt.
+Eine Mutter ist eine Frau, die ein Kind hat.
+Ein Vater ist ein Mann, der ein Kind hat.
+Ein Bruder ist ein Junge mit denselben Eltern.
+Eine Schwester ist ein Mädchen mit denselben Eltern.
+Eine Familie ist eine Gruppe aus Eltern und Kindern.
+Ein Klavier ist ein Tasteninstrument mit weißen und schwarzen Tasten.
+Eine Gitarre ist ein Saiteninstrument zum Zupfen.
+Eine Geige ist ein Saiteninstrument, das man mit einem Bogen streicht.
+Eine Trommel ist ein Schlaginstrument mit gespanntem Fell.
+Eine Flöte ist ein schmales Blasinstrument mit Löchern.
+Eine Trompete ist ein lautes Blasinstrument aus Messing.
+Eine Glocke ist ein hohler Klangkörper aus Metall, der läutet.
+Ein Lied ist ein kurzes Musikstück zum Singen.

@@ -221,4 +221,41 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
 - Umformen neben dem Antworten (`experiments/rephrasing_beside_answering.txt`, je 1 Seed, 3.000 Übungen): höchstens 8 %
   neue Sätze ganz richtig; mit voller Rate und 24 Wiederholungsfragen je 8 Übungen bleiben die Antworten erhalten, mit
   6 fallen sie zeitweise stark (eine 128er-Lea nach 9 Übungen: 98 -> 3 %). Nicht eingebaut.
+- Über sich selbst (`herself.py`, elf Sätze von Hand, Gebiet "Über Lea"). Sie wird mit "du" gefragt und antwortet mit
+  "ich", gefunden wird also über Wortstücke ("wohnst"/"wohne") oder die wiederholte Frage im Satz. Der Test
+  `test_every_question_leads_to_a_sentence_with_its_answer` prüft, dass die Sätze keine anderen Fragen stehlen.
+- Zwei Fakten verknüpfen (29.12.2026): "Welche Währung hat das Land, in dem die Stadt Rom liegt?" Cadence kann mit
+  `longterm_rest` ein zweites Mal nachschlagen. Beim wortweisen Sprechen verlor sie den Faden, und einfache Fragen
+  wurden gestört. Neu im Fork (Zweig `longterm-own`): `longterm_own=Kanal` hält ihre eigenen Worte aus dem ersten
+  Nachschlagen heraus, und ein zweites gibt es nur, wenn der Satz einen Teil des offenen Fragerests und des ersten
+  Satzes enthält. Ältere Leben machen damit weiter (`Lea._link_facts`). Ohne Training, Kopie der Lea des Nutzers:
+  52 von 60 in der Form "das Land, in dem", 38 von 60 und 30 von 53 in anderen Formen; einfache Fragen 98 von 100.
+  Schwach: Autor/Maler/Regisseur, "in dem Wien liegt" ohne "die Stadt".
+- Geschichten erzählt sie jetzt Satz für Satz bis zu 100 Sätze weit (`go_on` hört die Frage nicht mehr); die Seite
+  liest lange Texte mit einem Satz Überlappung vor, damit sie zusammenhängen.
+- Suche und Geschichten (29.12.2026): "Eule und Fuchs" zog Fragen auf sich, weil "was", "du", "dem" sonst in keinem
+  Satz standen und darum am meisten zählten. Neu im Fork: `longterm_asked`, ein Wort wiegt höchstens so viel, wie es
+  in den gehörten Fragen selten ist (`Lea.hear_question` zählt jede Frage einmal, im Training und auf der Seite).
+  Ein erster Versuch, das Gewicht damit zu multiplizieren, schwächte auch "Hauptstadt"; das Kleinere von beiden nicht.
+- Geübt wird ein Wort nur, wenn sie sich richtig erinnert und sich verspricht (`Lea.teach`). Vorher verdarben
+  Korrekturen bei falsch gefundenem Satz das Sprechen, und die Prüfungen fielen von 90 auf 43 %.
+- Kopie der Lea des Nutzers mit der Geschichte, vor und nach 600 Fragen: "du"-Fragen 9 -> 33 von 40, zwei Fakten
+  14 -> 37 von 40, einfache 57 -> 59 von 60. Danach Findeschwelle 0,5 -> 0,4 (`MATCH`), nur am Nachschlagen
+  gemessen: "du"-Fragen 45 -> 56 von 60, über sie selbst 18 von 19.
+- Zweites Nachschlagen nur, wenn der erste Satz mindestens ein Viertel des Fragegewichts offen lässt (`OPEN`): "In welchem
+  Land liegt die Stadt Dallas?" landete sonst bei "Long Is-land". Kopie, nur nachgeschlagen, genau der richtige Satz:
+  130 von 130 Orts- und Berufsfragen (vorher 122). Verknüpfen je nach Form 44/45, 42/45, 39/42.
+  Eine sehr junge Lea mit wenigen Sätzen verknüpft deshalb bei langen Namen noch nicht. Vorsicht beim Messen: "liegt
+  in den USA" enthält auch bei der falschen Stadt die Antwort.
+- `things.py`, Gebiet "Dinge des Alltags": 289 Sätze in der Einzahl. An einer Kopie ohne Geschichte nur nachgeschlagen:
+  mit 295 Sätzen "Was ist ein ..." 295/295, "Erklär mir" 294, "Kannst du mir erklären" 291; andere Fragen 120/120, Verknüpfen 50/50.
+  Mehrzahl ("Was weißt du über Bälle?") findet den Satz zur Einzahl meist nicht (91 von 255) und wird nicht geübt.
+- Wiederholt werden nur Versprecher; falsch Erinnertes ändert Üben nicht (`Trainer._ask`).
+- Umformen eingebaut (29.12.2026, Wunsch des Nutzers, ohne langen Versuch; Lernerfolg NICHT gemessen): Eine neue Lea hat
+  1.024 mittlere Neuronen (`MIDDLE`) und übt je Runde 12 Umformungen neben 12 Fragen (`rephrasing.py`, `Trainer._rephrase`,
+  Häkchen auf der Seite). Bestanden: zusätzlich 80 % neue Sätze umgeformt. Leben mit 512 gehen ohne Umformen weiter
+  (`state["rephrases"]` fehlt), sonst verlernen sie ihre Antworten. `teach(..., by_heart=False)`, weil kein Eintrag die
+  Lösung enthält. Erste Runde bei 1.024: 168 s, bei 512: 84 s; 6.000 Übungen geschätzt 7 bis 10 Stunden.
+  `experiments/joint.py` ist der vorbereitete Größenvergleich, nur auf Funktion geprüft.
+- "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

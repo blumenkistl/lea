@@ -1,0 +1,3185 @@
+{
+ "title": "Dinge des Alltags",
+ "source": "written by hand",
+ "facts": [
+  {
+   "topic": "toys",
+   "subject": "ein Ball",
+   "answer": "Ball",
+   "questions": [
+    "Was ist ein Ball ?",
+    "Erklär mir , was ein Ball ist .",
+    "Kannst du mir erklären , was ein Ball ist ?"
+   ],
+   "sentence": "Ein *Ball ist ein rundes Spielzeug zum Werfen und Rollen ."
+  },
+  {
+   "topic": "toys",
+   "subject": "eine Puppe",
+   "answer": "Puppe",
+   "questions": [
+    "Was ist eine Puppe ?",
+    "Erklär mir , was eine Puppe ist .",
+    "Kannst du mir erklären , was eine Puppe ist ?"
+   ],
+   "sentence": "Eine *Puppe ist ein Spielzeug , das wie ein kleiner Mensch aussieht ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Teddybär",
+   "answer": "Teddybär",
+   "questions": [
+    "Was ist ein Teddybär ?",
+    "Erklär mir , was ein Teddybär ist .",
+    "Kannst du mir erklären , was ein Teddybär ist ?"
+   ],
+   "sentence": "Ein *Teddybär ist ein weiches Stofftier zum Kuscheln ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Würfel",
+   "answer": "Würfel",
+   "questions": [
+    "Was ist ein Würfel ?",
+    "Erklär mir , was ein Würfel ist .",
+    "Kannst du mir erklären , was ein Würfel ist ?"
+   ],
+   "sentence": "Ein *Würfel ist ein eckiger Spielstein mit Augen ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Drachen",
+   "answer": "Drachen",
+   "questions": [
+    "Was ist ein Drachen ?",
+    "Erklär mir , was ein Drachen ist .",
+    "Kannst du mir erklären , was ein Drachen ist ?"
+   ],
+   "sentence": "Ein *Drachen ist ein leichtes Fluggerät an einer langen Schnur ."
+  },
+  {
+   "topic": "toys",
+   "subject": "eine Schaukel",
+   "answer": "Schaukel",
+   "questions": [
+    "Was ist eine Schaukel ?",
+    "Erklär mir , was eine Schaukel ist .",
+    "Kannst du mir erklären , was eine Schaukel ist ?"
+   ],
+   "sentence": "Eine *Schaukel ist ein Sitz , auf dem man hin und her schwingt ."
+  },
+  {
+   "topic": "toys",
+   "subject": "eine Rutsche",
+   "answer": "Rutsche",
+   "questions": [
+    "Was ist eine Rutsche ?",
+    "Erklär mir , was eine Rutsche ist .",
+    "Kannst du mir erklären , was eine Rutsche ist ?"
+   ],
+   "sentence": "Eine *Rutsche ist eine schräge Bahn , auf der Kinder hinuntergleiten ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Puzzle",
+   "answer": "Puzzle",
+   "questions": [
+    "Was ist ein Puzzle ?",
+    "Erklär mir , was ein Puzzle ist .",
+    "Kannst du mir erklären , was ein Puzzle ist ?"
+   ],
+   "sentence": "Ein *Puzzle ist ein Bild aus vielen Teilen zum Zusammensetzen ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Luftballon",
+   "answer": "Luftballon",
+   "questions": [
+    "Was ist ein Luftballon ?",
+    "Erklär mir , was ein Luftballon ist .",
+    "Kannst du mir erklären , was ein Luftballon ist ?"
+   ],
+   "sentence": "Ein *Luftballon ist eine dünne Hülle aus Gummi voller Luft ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Kreisel",
+   "answer": "Kreisel",
+   "questions": [
+    "Was ist ein Kreisel ?",
+    "Erklär mir , was ein Kreisel ist .",
+    "Kannst du mir erklären , was ein Kreisel ist ?"
+   ],
+   "sentence": "Ein *Kreisel ist ein Spielzeug , das sich schnell auf seiner Spitze dreht ."
+  },
+  {
+   "topic": "toys",
+   "subject": "eine Spielkarte",
+   "answer": "Spielkarte",
+   "questions": [
+    "Was ist eine Spielkarte ?",
+    "Erklär mir , was eine Spielkarte ist .",
+    "Kannst du mir erklären , was eine Spielkarte ist ?"
+   ],
+   "sentence": "Eine *Spielkarte ist ein bedruckter Karton zum Spielen von Skat ."
+  },
+  {
+   "topic": "toys",
+   "subject": "ein Schlitten",
+   "answer": "Schlitten",
+   "questions": [
+    "Was ist ein Schlitten ?",
+    "Erklär mir , was ein Schlitten ist .",
+    "Kannst du mir erklären , was ein Schlitten ist ?"
+   ],
+   "sentence": "Ein *Schlitten ist ein Gefährt mit Kufen für den Winter ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Hund",
+   "answer": "Hund",
+   "questions": [
+    "Was ist ein Hund ?",
+    "Erklär mir , was ein Hund ist .",
+    "Kannst du mir erklären , was ein Hund ist ?"
+   ],
+   "sentence": "Ein *Hund ist ein treues Haustier , das bellt ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "eine Katze",
+   "answer": "Katze",
+   "questions": [
+    "Was ist eine Katze ?",
+    "Erklär mir , was eine Katze ist .",
+    "Kannst du mir erklären , was eine Katze ist ?"
+   ],
+   "sentence": "Eine *Katze ist ein Haustier , das miaut und schnurrt ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Hamster",
+   "answer": "Hamster",
+   "questions": [
+    "Was ist ein Hamster ?",
+    "Erklär mir , was ein Hamster ist .",
+    "Kannst du mir erklären , was ein Hamster ist ?"
+   ],
+   "sentence": "Ein *Hamster ist ein kleines Nagetier mit dicken Backentaschen ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Kaninchen",
+   "answer": "Kaninchen",
+   "questions": [
+    "Was ist ein Kaninchen ?",
+    "Erklär mir , was ein Kaninchen ist .",
+    "Kannst du mir erklären , was ein Kaninchen ist ?"
+   ],
+   "sentence": "Ein *Kaninchen ist ein kleines Säugetier mit langen Ohren ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Pferd",
+   "answer": "Pferd",
+   "questions": [
+    "Was ist ein Pferd ?",
+    "Erklär mir , was ein Pferd ist .",
+    "Kannst du mir erklären , was ein Pferd ist ?"
+   ],
+   "sentence": "Ein *Pferd ist ein großes Huftier , auf dem man reiten kann ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Esel",
+   "answer": "Esel",
+   "questions": [
+    "Was ist ein Esel ?",
+    "Erklär mir , was ein Esel ist .",
+    "Kannst du mir erklären , was ein Esel ist ?"
+   ],
+   "sentence": "Ein *Esel ist ein graues Lasttier mit langen Ohren ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "eine Kuh",
+   "answer": "Kuh",
+   "questions": [
+    "Was ist eine Kuh ?",
+    "Erklär mir , was eine Kuh ist .",
+    "Kannst du mir erklären , was eine Kuh ist ?"
+   ],
+   "sentence": "Eine *Kuh ist ein großes Nutztier , das uns Milch liefert ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Schwein",
+   "answer": "Schwein",
+   "questions": [
+    "Was ist ein Schwein ?",
+    "Erklär mir , was ein Schwein ist .",
+    "Kannst du mir erklären , was ein Schwein ist ?"
+   ],
+   "sentence": "Ein *Schwein ist ein rosa Nutztier mit einem Rüssel ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Schaf",
+   "answer": "Schaf",
+   "questions": [
+    "Was ist ein Schaf ?",
+    "Erklär mir , was ein Schaf ist .",
+    "Kannst du mir erklären , was ein Schaf ist ?"
+   ],
+   "sentence": "Ein *Schaf ist ein Nutztier , das Wolle liefert ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "eine Ziege",
+   "answer": "Ziege",
+   "questions": [
+    "Was ist eine Ziege ?",
+    "Erklär mir , was eine Ziege ist .",
+    "Kannst du mir erklären , was eine Ziege ist ?"
+   ],
+   "sentence": "Eine *Ziege ist ein kletterndes Nutztier mit Hörnern und Bart ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Huhn",
+   "answer": "Huhn",
+   "questions": [
+    "Was ist ein Huhn ?",
+    "Erklär mir , was ein Huhn ist .",
+    "Kannst du mir erklären , was ein Huhn ist ?"
+   ],
+   "sentence": "Ein *Huhn ist ein Geflügel , das Eier legt ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Hahn",
+   "answer": "Hahn",
+   "questions": [
+    "Was ist ein Hahn ?",
+    "Erklär mir , was ein Hahn ist .",
+    "Kannst du mir erklären , was ein Hahn ist ?"
+   ],
+   "sentence": "Ein *Hahn ist ein Geflügel , das am frühen Morgen kräht ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "eine Ente",
+   "answer": "Ente",
+   "questions": [
+    "Was ist eine Ente ?",
+    "Erklär mir , was eine Ente ist .",
+    "Kannst du mir erklären , was eine Ente ist ?"
+   ],
+   "sentence": "Eine *Ente ist ein schwimmendes Geflügel , das quakt ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "eine Gans",
+   "answer": "Gans",
+   "questions": [
+    "Was ist eine Gans ?",
+    "Erklär mir , was eine Gans ist .",
+    "Kannst du mir erklären , was eine Gans ist ?"
+   ],
+   "sentence": "Eine *Gans ist ein großes Geflügel mit langem Hals , das schnattert ."
+  },
+  {
+   "topic": "pets_and_farm",
+   "subject": "ein Papagei",
+   "answer": "Papagei",
+   "questions": [
+    "Was ist ein Papagei ?",
+    "Erklär mir , was ein Papagei ist .",
+    "Kannst du mir erklären , was ein Papagei ist ?"
+   ],
+   "sentence": "Ein *Papagei ist ein bunter Tropenbewohner mit Federn , der Wörter nachahmt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Wolf",
+   "answer": "Wolf",
+   "questions": [
+    "Was ist ein Wolf ?",
+    "Erklär mir , was ein Wolf ist .",
+    "Kannst du mir erklären , was ein Wolf ist ?"
+   ],
+   "sentence": "Ein *Wolf ist ein wildes Raubtier , das im Rudel jagt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Fuchs",
+   "answer": "Fuchs",
+   "questions": [
+    "Was ist ein Fuchs ?",
+    "Erklär mir , was ein Fuchs ist .",
+    "Kannst du mir erklären , was ein Fuchs ist ?"
+   ],
+   "sentence": "Ein *Fuchs ist ein schlaues Raubtier mit rotem Fell ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Bär",
+   "answer": "Bär",
+   "questions": [
+    "Was ist ein Bär ?",
+    "Erklär mir , was ein Bär ist .",
+    "Kannst du mir erklären , was ein Bär ist ?"
+   ],
+   "sentence": "Ein *Bär ist ein großes Raubtier , das Winterruhe hält ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Löwe",
+   "answer": "Löwe",
+   "questions": [
+    "Was ist ein Löwe ?",
+    "Erklär mir , was ein Löwe ist .",
+    "Kannst du mir erklären , was ein Löwe ist ?"
+   ],
+   "sentence": "Ein *Löwe ist ein afrikanisches Raubtier mit einer Mähne ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Tiger",
+   "answer": "Tiger",
+   "questions": [
+    "Was ist ein Tiger ?",
+    "Erklär mir , was ein Tiger ist .",
+    "Kannst du mir erklären , was ein Tiger ist ?"
+   ],
+   "sentence": "Ein *Tiger ist ein asiatisches Raubtier mit schwarzen Streifen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Elefant",
+   "answer": "Elefant",
+   "questions": [
+    "Was ist ein Elefant ?",
+    "Erklär mir , was ein Elefant ist .",
+    "Kannst du mir erklären , was ein Elefant ist ?"
+   ],
+   "sentence": "Ein *Elefant ist ein riesiges Säugetier mit einem langen Rüssel ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Giraffe",
+   "answer": "Giraffe",
+   "questions": [
+    "Was ist eine Giraffe ?",
+    "Erklär mir , was eine Giraffe ist .",
+    "Kannst du mir erklären , was eine Giraffe ist ?"
+   ],
+   "sentence": "Eine *Giraffe ist ein Säugetier mit einem sehr langen Hals ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Zebra",
+   "answer": "Zebra",
+   "questions": [
+    "Was ist ein Zebra ?",
+    "Erklär mir , was ein Zebra ist .",
+    "Kannst du mir erklären , was ein Zebra ist ?"
+   ],
+   "sentence": "Ein *Zebra ist ein Huftier mit schwarzen und weißen Streifen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Kamel",
+   "answer": "Kamel",
+   "questions": [
+    "Was ist ein Kamel ?",
+    "Erklär mir , was ein Kamel ist .",
+    "Kannst du mir erklären , was ein Kamel ist ?"
+   ],
+   "sentence": "Ein *Kamel ist ein Wüstentier mit Höckern ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Affe",
+   "answer": "Affe",
+   "questions": [
+    "Was ist ein Affe ?",
+    "Erklär mir , was ein Affe ist .",
+    "Kannst du mir erklären , was ein Affe ist ?"
+   ],
+   "sentence": "Ein *Affe ist ein geschicktes Säugetier , das gut klettert ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Känguru",
+   "answer": "Känguru",
+   "questions": [
+    "Was ist ein Känguru ?",
+    "Erklär mir , was ein Känguru ist .",
+    "Kannst du mir erklären , was ein Känguru ist ?"
+   ],
+   "sentence": "Ein *Känguru ist ein australisches Säugetier , das weit springt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Reh",
+   "answer": "Reh",
+   "questions": [
+    "Was ist ein Reh ?",
+    "Erklär mir , was ein Reh ist .",
+    "Kannst du mir erklären , was ein Reh ist ?"
+   ],
+   "sentence": "Ein *Reh ist ein scheues Säugetier mit braunem Fell ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Igel",
+   "answer": "Igel",
+   "questions": [
+    "Was ist ein Igel ?",
+    "Erklär mir , was ein Igel ist .",
+    "Kannst du mir erklären , was ein Igel ist ?"
+   ],
+   "sentence": "Ein *Igel ist ein kleines Säugetier mit Stacheln ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Maus",
+   "answer": "Maus",
+   "questions": [
+    "Was ist eine Maus ?",
+    "Erklär mir , was eine Maus ist .",
+    "Kannst du mir erklären , was eine Maus ist ?"
+   ],
+   "sentence": "Eine *Maus ist ein winziges Nagetier mit einem langen Schwanz ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Eichhörnchen",
+   "answer": "Eichhörnchen",
+   "questions": [
+    "Was ist ein Eichhörnchen ?",
+    "Erklär mir , was ein Eichhörnchen ist .",
+    "Kannst du mir erklären , was ein Eichhörnchen ist ?"
+   ],
+   "sentence": "Ein *Eichhörnchen ist ein Nagetier , das Nüsse versteckt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Fledermaus",
+   "answer": "Fledermaus",
+   "questions": [
+    "Was ist eine Fledermaus ?",
+    "Erklär mir , was eine Fledermaus ist .",
+    "Kannst du mir erklären , was eine Fledermaus ist ?"
+   ],
+   "sentence": "Eine *Fledermaus ist ein fliegendes Säugetier , das nachts jagt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Eule",
+   "answer": "Eule",
+   "questions": [
+    "Was ist eine Eule ?",
+    "Erklär mir , was eine Eule ist .",
+    "Kannst du mir erklären , was eine Eule ist ?"
+   ],
+   "sentence": "Eine *Eule ist ein Jäger der Nacht mit Federn und großen Augen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Adler",
+   "answer": "Adler",
+   "questions": [
+    "Was ist ein Adler ?",
+    "Erklär mir , was ein Adler ist .",
+    "Kannst du mir erklären , was ein Adler ist ?"
+   ],
+   "sentence": "Ein *Adler ist ein großer Greif mit scharfen Krallen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Storch",
+   "answer": "Storch",
+   "questions": [
+    "Was ist ein Storch ?",
+    "Erklär mir , was ein Storch ist .",
+    "Kannst du mir erklären , was ein Storch ist ?"
+   ],
+   "sentence": "Ein *Storch ist ein Zugtier mit Federn und langen roten Beinen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Pinguin",
+   "answer": "Pinguin",
+   "questions": [
+    "Was ist ein Pinguin ?",
+    "Erklär mir , was ein Pinguin ist .",
+    "Kannst du mir erklären , was ein Pinguin ist ?"
+   ],
+   "sentence": "Ein *Pinguin ist ein Schwimmer mit Federn , der nicht fliegen kann ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Frosch",
+   "answer": "Frosch",
+   "questions": [
+    "Was ist ein Frosch ?",
+    "Erklär mir , was ein Frosch ist .",
+    "Kannst du mir erklären , was ein Frosch ist ?"
+   ],
+   "sentence": "Ein *Frosch ist ein hüpfendes Tier mit langen Hinterbeinen , das quakt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Schlange",
+   "answer": "Schlange",
+   "questions": [
+    "Was ist eine Schlange ?",
+    "Erklär mir , was eine Schlange ist .",
+    "Kannst du mir erklären , was eine Schlange ist ?"
+   ],
+   "sentence": "Eine *Schlange ist ein langes Kriechtier ohne Beine ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Schildkröte",
+   "answer": "Schildkröte",
+   "questions": [
+    "Was ist eine Schildkröte ?",
+    "Erklär mir , was eine Schildkröte ist .",
+    "Kannst du mir erklären , was eine Schildkröte ist ?"
+   ],
+   "sentence": "Eine *Schildkröte ist ein langsames Kriechtier mit einem Panzer ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Krokodil",
+   "answer": "Krokodil",
+   "questions": [
+    "Was ist ein Krokodil ?",
+    "Erklär mir , was ein Krokodil ist .",
+    "Kannst du mir erklären , was ein Krokodil ist ?"
+   ],
+   "sentence": "Ein *Krokodil ist ein großes Kriechtier mit vielen scharfen Zähnen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Hai",
+   "answer": "Hai",
+   "questions": [
+    "Was ist ein Hai ?",
+    "Erklär mir , was ein Hai ist .",
+    "Kannst du mir erklären , was ein Hai ist ?"
+   ],
+   "sentence": "Ein *Hai ist ein schneller Räuber der Meere mit scharfen Zähnen ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Delfin",
+   "answer": "Delfin",
+   "questions": [
+    "Was ist ein Delfin ?",
+    "Erklär mir , was ein Delfin ist .",
+    "Kannst du mir erklären , was ein Delfin ist ?"
+   ],
+   "sentence": "Ein *Delfin ist ein kluges Säugetier der Meere ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Wal",
+   "answer": "Wal",
+   "questions": [
+    "Was ist ein Wal ?",
+    "Erklär mir , was ein Wal ist .",
+    "Kannst du mir erklären , was ein Wal ist ?"
+   ],
+   "sentence": "Ein *Wal ist ein riesiges Säugetier der Meere ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Biene",
+   "answer": "Biene",
+   "questions": [
+    "Was ist eine Biene ?",
+    "Erklär mir , was eine Biene ist .",
+    "Kannst du mir erklären , was eine Biene ist ?"
+   ],
+   "sentence": "Eine *Biene ist ein Insekt , das Honig macht ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Ameise",
+   "answer": "Ameise",
+   "questions": [
+    "Was ist eine Ameise ?",
+    "Erklär mir , was eine Ameise ist .",
+    "Kannst du mir erklären , was eine Ameise ist ?"
+   ],
+   "sentence": "Eine *Ameise ist ein winziges Insekt , das in großen Staaten lebt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Schmetterling",
+   "answer": "Schmetterling",
+   "questions": [
+    "Was ist ein Schmetterling ?",
+    "Erklär mir , was ein Schmetterling ist .",
+    "Kannst du mir erklären , was ein Schmetterling ist ?"
+   ],
+   "sentence": "Ein *Schmetterling ist ein Insekt mit bunten Flügeln ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Spinne",
+   "answer": "Spinne",
+   "questions": [
+    "Was ist eine Spinne ?",
+    "Erklär mir , was eine Spinne ist .",
+    "Kannst du mir erklären , was eine Spinne ist ?"
+   ],
+   "sentence": "Eine *Spinne ist ein Tier mit acht Beinen , das Netze webt ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "eine Schnecke",
+   "answer": "Schnecke",
+   "questions": [
+    "Was ist eine Schnecke ?",
+    "Erklär mir , was eine Schnecke ist .",
+    "Kannst du mir erklären , was eine Schnecke ist ?"
+   ],
+   "sentence": "Eine *Schnecke ist ein sehr langsames Weichtier ."
+  },
+  {
+   "topic": "wild_animals",
+   "subject": "ein Wurm",
+   "answer": "Wurm",
+   "questions": [
+    "Was ist ein Wurm ?",
+    "Erklär mir , was ein Wurm ist .",
+    "Kannst du mir erklären , was ein Wurm ist ?"
+   ],
+   "sentence": "Ein *Wurm ist ein langes weiches Tier , das unter dem Rasen lebt ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Auto",
+   "answer": "Auto",
+   "questions": [
+    "Was ist ein Auto ?",
+    "Erklär mir , was ein Auto ist .",
+    "Kannst du mir erklären , was ein Auto ist ?"
+   ],
+   "sentence": "Ein *Auto ist ein Fahrzeug mit Lenkrad und vier Rädern ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Bus",
+   "answer": "Bus",
+   "questions": [
+    "Was ist ein Bus ?",
+    "Erklär mir , was ein Bus ist .",
+    "Kannst du mir erklären , was ein Bus ist ?"
+   ],
+   "sentence": "Ein *Bus ist ein großes Fahrzeug für viele Fahrgäste ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Lastwagen",
+   "answer": "Lastwagen",
+   "questions": [
+    "Was ist ein Lastwagen ?",
+    "Erklär mir , was ein Lastwagen ist .",
+    "Kannst du mir erklären , was ein Lastwagen ist ?"
+   ],
+   "sentence": "Ein *Lastwagen ist ein großes Fahrzeug für schwere Waren ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Fahrrad",
+   "answer": "Fahrrad",
+   "questions": [
+    "Was ist ein Fahrrad ?",
+    "Erklär mir , was ein Fahrrad ist .",
+    "Kannst du mir erklären , was ein Fahrrad ist ?"
+   ],
+   "sentence": "Ein *Fahrrad ist ein Fahrzeug mit zwei Rädern und Pedalen ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Motorrad",
+   "answer": "Motorrad",
+   "questions": [
+    "Was ist ein Motorrad ?",
+    "Erklär mir , was ein Motorrad ist .",
+    "Kannst du mir erklären , was ein Motorrad ist ?"
+   ],
+   "sentence": "Ein *Motorrad ist ein schnelles Fahrzeug mit zwei Rädern und Tank ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Traktor",
+   "answer": "Traktor",
+   "questions": [
+    "Was ist ein Traktor ?",
+    "Erklär mir , was ein Traktor ist .",
+    "Kannst du mir erklären , was ein Traktor ist ?"
+   ],
+   "sentence": "Ein *Traktor ist ein starkes Fahrzeug für die Landwirtschaft ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Zug",
+   "answer": "Zug",
+   "questions": [
+    "Was ist ein Zug ?",
+    "Erklär mir , was ein Zug ist .",
+    "Kannst du mir erklären , was ein Zug ist ?"
+   ],
+   "sentence": "Ein *Zug ist eine Reihe von Waggons auf Schienen ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "eine Straßenbahn",
+   "answer": "Straßenbahn",
+   "questions": [
+    "Was ist eine Straßenbahn ?",
+    "Erklär mir , was eine Straßenbahn ist .",
+    "Kannst du mir erklären , was eine Straßenbahn ist ?"
+   ],
+   "sentence": "Eine *Straßenbahn ist ein Fahrzeug auf Schienen in der Stadt ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "eine Lokomotive",
+   "answer": "Lokomotive",
+   "questions": [
+    "Was ist eine Lokomotive ?",
+    "Erklär mir , was eine Lokomotive ist .",
+    "Kannst du mir erklären , was eine Lokomotive ist ?"
+   ],
+   "sentence": "Eine *Lokomotive ist eine Zugmaschine auf Schienen ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Flugzeug",
+   "answer": "Flugzeug",
+   "questions": [
+    "Was ist ein Flugzeug ?",
+    "Erklär mir , was ein Flugzeug ist .",
+    "Kannst du mir erklären , was ein Flugzeug ist ?"
+   ],
+   "sentence": "Ein *Flugzeug ist ein Luftfahrzeug mit zwei Tragflächen ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Hubschrauber",
+   "answer": "Hubschrauber",
+   "questions": [
+    "Was ist ein Hubschrauber ?",
+    "Erklär mir , was ein Hubschrauber ist .",
+    "Kannst du mir erklären , was ein Hubschrauber ist ?"
+   ],
+   "sentence": "Ein *Hubschrauber ist ein Luftfahrzeug , das senkrecht startet ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "eine Rakete",
+   "answer": "Rakete",
+   "questions": [
+    "Was ist eine Rakete ?",
+    "Erklär mir , was eine Rakete ist .",
+    "Kannst du mir erklären , was eine Rakete ist ?"
+   ],
+   "sentence": "Eine *Rakete ist ein Flugkörper für den Weltraum ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Boot",
+   "answer": "Boot",
+   "questions": [
+    "Was ist ein Boot ?",
+    "Erklär mir , was ein Boot ist .",
+    "Kannst du mir erklären , was ein Boot ist ?"
+   ],
+   "sentence": "Ein *Boot ist ein kleines Wasserfahrzeug ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Schiff",
+   "answer": "Schiff",
+   "questions": [
+    "Was ist ein Schiff ?",
+    "Erklär mir , was ein Schiff ist .",
+    "Kannst du mir erklären , was ein Schiff ist ?"
+   ],
+   "sentence": "Ein *Schiff ist ein großes Wasserfahrzeug ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Rad",
+   "answer": "Rad",
+   "questions": [
+    "Was ist ein Rad ?",
+    "Erklär mir , was ein Rad ist .",
+    "Kannst du mir erklären , was ein Rad ist ?"
+   ],
+   "sentence": "Ein *Rad ist eine runde Scheibe , die sich um eine Achse dreht ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Motor",
+   "answer": "Motor",
+   "questions": [
+    "Was ist ein Motor ?",
+    "Erklär mir , was ein Motor ist .",
+    "Kannst du mir erklären , was ein Motor ist ?"
+   ],
+   "sentence": "Ein *Motor ist ein Antrieb für Maschinen und Fahrzeuge ."
+  },
+  {
+   "topic": "vehicles",
+   "subject": "ein Roller",
+   "answer": "Roller",
+   "questions": [
+    "Was ist ein Roller ?",
+    "Erklär mir , was ein Roller ist .",
+    "Kannst du mir erklären , was ein Roller ist ?"
+   ],
+   "sentence": "Ein *Roller ist ein Fahrzeug mit Trittbrett und Lenker ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Haus",
+   "answer": "Haus",
+   "questions": [
+    "Was ist ein Haus ?",
+    "Erklär mir , was ein Haus ist .",
+    "Kannst du mir erklären , was ein Haus ist ?"
+   ],
+   "sentence": "Ein *Haus ist ein Gebäude , in dem Menschen wohnen ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Wohnung",
+   "answer": "Wohnung",
+   "questions": [
+    "Was ist eine Wohnung ?",
+    "Erklär mir , was eine Wohnung ist .",
+    "Kannst du mir erklären , was eine Wohnung ist ?"
+   ],
+   "sentence": "Eine *Wohnung ist mehrere Räume , in denen man zusammen lebt ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Zimmer",
+   "answer": "Zimmer",
+   "questions": [
+    "Was ist ein Zimmer ?",
+    "Erklär mir , was ein Zimmer ist .",
+    "Kannst du mir erklären , was ein Zimmer ist ?"
+   ],
+   "sentence": "Ein *Zimmer ist ein Raum in einem Gebäude ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Küche",
+   "answer": "Küche",
+   "questions": [
+    "Was ist eine Küche ?",
+    "Erklär mir , was eine Küche ist .",
+    "Kannst du mir erklären , was eine Küche ist ?"
+   ],
+   "sentence": "Eine *Küche ist ein Raum zum Kochen ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Bad",
+   "answer": "Bad",
+   "questions": [
+    "Was ist ein Bad ?",
+    "Erklär mir , was ein Bad ist .",
+    "Kannst du mir erklären , was ein Bad ist ?"
+   ],
+   "sentence": "Ein *Bad ist ein Raum zum Waschen und Duschen ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Keller",
+   "answer": "Keller",
+   "questions": [
+    "Was ist ein Keller ?",
+    "Erklär mir , was ein Keller ist .",
+    "Kannst du mir erklären , was ein Keller ist ?"
+   ],
+   "sentence": "Ein *Keller ist ein Raum unter einem Gebäude ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Dach",
+   "answer": "Dach",
+   "questions": [
+    "Was ist ein Dach ?",
+    "Erklär mir , was ein Dach ist .",
+    "Kannst du mir erklären , was ein Dach ist ?"
+   ],
+   "sentence": "Ein *Dach ist der obere Abschluss eines Gebäudes ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Wand",
+   "answer": "Wand",
+   "questions": [
+    "Was ist eine Wand ?",
+    "Erklär mir , was eine Wand ist .",
+    "Kannst du mir erklären , was eine Wand ist ?"
+   ],
+   "sentence": "Eine *Wand ist die seitliche Begrenzung eines Raumes ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Boden",
+   "answer": "Boden",
+   "questions": [
+    "Was ist ein Boden ?",
+    "Erklär mir , was ein Boden ist .",
+    "Kannst du mir erklären , was ein Boden ist ?"
+   ],
+   "sentence": "Ein *Boden ist die untere Fläche eines Raumes ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Tür",
+   "answer": "Tür",
+   "questions": [
+    "Was ist eine Tür ?",
+    "Erklär mir , was eine Tür ist .",
+    "Kannst du mir erklären , was eine Tür ist ?"
+   ],
+   "sentence": "Eine *Tür ist eine Öffnung zum Hineingehen und Hinausgehen ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Fenster",
+   "answer": "Fenster",
+   "questions": [
+    "Was ist ein Fenster ?",
+    "Erklär mir , was ein Fenster ist .",
+    "Kannst du mir erklären , was ein Fenster ist ?"
+   ],
+   "sentence": "Ein *Fenster ist eine Öffnung mit Glasscheibe , durch die man hinaussieht ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Treppe",
+   "answer": "Treppe",
+   "questions": [
+    "Was ist eine Treppe ?",
+    "Erklär mir , was eine Treppe ist .",
+    "Kannst du mir erklären , was eine Treppe ist ?"
+   ],
+   "sentence": "Eine *Treppe ist eine Folge von Stufen nach oben ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Aufzug",
+   "answer": "Aufzug",
+   "questions": [
+    "Was ist ein Aufzug ?",
+    "Erklär mir , was ein Aufzug ist .",
+    "Kannst du mir erklären , was ein Aufzug ist ?"
+   ],
+   "sentence": "Ein *Aufzug ist eine Kabine , die Personen nach oben bringt ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Balkon",
+   "answer": "Balkon",
+   "questions": [
+    "Was ist ein Balkon ?",
+    "Erklär mir , was ein Balkon ist .",
+    "Kannst du mir erklären , was ein Balkon ist ?"
+   ],
+   "sentence": "Ein *Balkon ist eine Plattform an der Außenseite eines Gebäudes ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Garage",
+   "answer": "Garage",
+   "questions": [
+    "Was ist eine Garage ?",
+    "Erklär mir , was eine Garage ist .",
+    "Kannst du mir erklären , was eine Garage ist ?"
+   ],
+   "sentence": "Eine *Garage ist ein Raum zum Abstellen von Fahrzeugen ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Garten",
+   "answer": "Garten",
+   "questions": [
+    "Was ist ein Garten ?",
+    "Erklär mir , was ein Garten ist .",
+    "Kannst du mir erklären , was ein Garten ist ?"
+   ],
+   "sentence": "Ein *Garten ist ein Stück Land zum Anbauen und Ernten ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Zaun",
+   "answer": "Zaun",
+   "questions": [
+    "Was ist ein Zaun ?",
+    "Erklär mir , was ein Zaun ist .",
+    "Kannst du mir erklären , was ein Zaun ist ?"
+   ],
+   "sentence": "Ein *Zaun ist eine Begrenzung um ein Grundstück ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Schornstein",
+   "answer": "Schornstein",
+   "questions": [
+    "Was ist ein Schornstein ?",
+    "Erklär mir , was ein Schornstein ist .",
+    "Kannst du mir erklären , was ein Schornstein ist ?"
+   ],
+   "sentence": "Ein *Schornstein ist ein hoher Abzug für Rauch ."
+  },
+  {
+   "topic": "house",
+   "subject": "eine Heizung",
+   "answer": "Heizung",
+   "questions": [
+    "Was ist eine Heizung ?",
+    "Erklär mir , was eine Heizung ist .",
+    "Kannst du mir erklären , was eine Heizung ist ?"
+   ],
+   "sentence": "Eine *Heizung ist eine Anlage , die Räume erwärmt ."
+  },
+  {
+   "topic": "house",
+   "subject": "ein Schloss",
+   "answer": "Schloss",
+   "questions": [
+    "Was ist ein Schloss ?",
+    "Erklär mir , was ein Schloss ist .",
+    "Kannst du mir erklären , was ein Schloss ist ?"
+   ],
+   "sentence": "Ein *Schloss ist ein prächtiges Gebäude für Könige ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Stuhl",
+   "answer": "Stuhl",
+   "questions": [
+    "Was ist ein Stuhl ?",
+    "Erklär mir , was ein Stuhl ist .",
+    "Kannst du mir erklären , was ein Stuhl ist ?"
+   ],
+   "sentence": "Ein *Stuhl ist ein Möbelstück zum Sitzen für eine Person ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Tisch",
+   "answer": "Tisch",
+   "questions": [
+    "Was ist ein Tisch ?",
+    "Erklär mir , was ein Tisch ist .",
+    "Kannst du mir erklären , was ein Tisch ist ?"
+   ],
+   "sentence": "Ein *Tisch ist ein Möbelstück mit einer Platte und Beinen ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Bett",
+   "answer": "Bett",
+   "questions": [
+    "Was ist ein Bett ?",
+    "Erklär mir , was ein Bett ist .",
+    "Kannst du mir erklären , was ein Bett ist ?"
+   ],
+   "sentence": "Ein *Bett ist ein Möbelstück zum Schlafen ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Schrank",
+   "answer": "Schrank",
+   "questions": [
+    "Was ist ein Schrank ?",
+    "Erklär mir , was ein Schrank ist .",
+    "Kannst du mir erklären , was ein Schrank ist ?"
+   ],
+   "sentence": "Ein *Schrank ist ein Möbelstück zum Aufbewahren von Kleidung ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Sofa",
+   "answer": "Sofa",
+   "questions": [
+    "Was ist ein Sofa ?",
+    "Erklär mir , was ein Sofa ist .",
+    "Kannst du mir erklären , was ein Sofa ist ?"
+   ],
+   "sentence": "Ein *Sofa ist ein weiches Möbelstück zum Sitzen für mehrere Personen ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Regal",
+   "answer": "Regal",
+   "questions": [
+    "Was ist ein Regal ?",
+    "Erklär mir , was ein Regal ist .",
+    "Kannst du mir erklären , was ein Regal ist ?"
+   ],
+   "sentence": "Ein *Regal ist ein offenes Möbelstück für Bücher ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "eine Schublade",
+   "answer": "Schublade",
+   "questions": [
+    "Was ist eine Schublade ?",
+    "Erklär mir , was eine Schublade ist .",
+    "Kannst du mir erklären , was eine Schublade ist ?"
+   ],
+   "sentence": "Eine *Schublade ist ein Kasten zum Herausziehen ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "eine Lampe",
+   "answer": "Lampe",
+   "questions": [
+    "Was ist eine Lampe ?",
+    "Erklär mir , was eine Lampe ist .",
+    "Kannst du mir erklären , was eine Lampe ist ?"
+   ],
+   "sentence": "Eine *Lampe ist ein Gerät , das im Dunkeln leuchtet ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Teppich",
+   "answer": "Teppich",
+   "questions": [
+    "Was ist ein Teppich ?",
+    "Erklär mir , was ein Teppich ist .",
+    "Kannst du mir erklären , was ein Teppich ist ?"
+   ],
+   "sentence": "Ein *Teppich ist ein dicker Belag aus Stoff ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Spiegel",
+   "answer": "Spiegel",
+   "questions": [
+    "Was ist ein Spiegel ?",
+    "Erklär mir , was ein Spiegel ist .",
+    "Kannst du mir erklären , was ein Spiegel ist ?"
+   ],
+   "sentence": "Ein *Spiegel ist eine glatte Fläche , in der man sich selbst sieht ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Vorhang",
+   "answer": "Vorhang",
+   "questions": [
+    "Was ist ein Vorhang ?",
+    "Erklär mir , was ein Vorhang ist .",
+    "Kannst du mir erklären , was ein Vorhang ist ?"
+   ],
+   "sentence": "Ein *Vorhang ist ein Stück Stoff zum Verdunkeln ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "ein Kissen",
+   "answer": "Kissen",
+   "questions": [
+    "Was ist ein Kissen ?",
+    "Erklär mir , was ein Kissen ist .",
+    "Kannst du mir erklären , was ein Kissen ist ?"
+   ],
+   "sentence": "Ein *Kissen ist eine weiche Unterlage für den Kopf ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "eine Decke",
+   "answer": "Decke",
+   "questions": [
+    "Was ist eine Decke ?",
+    "Erklär mir , was eine Decke ist .",
+    "Kannst du mir erklären , was eine Decke ist ?"
+   ],
+   "sentence": "Eine *Decke ist ein großes warmes Tuch zum Zudecken ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "eine Kerze",
+   "answer": "Kerze",
+   "questions": [
+    "Was ist eine Kerze ?",
+    "Erklär mir , was eine Kerze ist .",
+    "Kannst du mir erklären , was eine Kerze ist ?"
+   ],
+   "sentence": "Eine *Kerze ist ein Stab aus Wachs mit einem Docht ."
+  },
+  {
+   "topic": "furniture",
+   "subject": "eine Vase",
+   "answer": "Vase",
+   "questions": [
+    "Was ist eine Vase ?",
+    "Erklär mir , was eine Vase ist .",
+    "Kannst du mir erklären , was eine Vase ist ?"
+   ],
+   "sentence": "Eine *Vase ist ein Gefäß für Sträuße ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Messer",
+   "answer": "Messer",
+   "questions": [
+    "Was ist ein Messer ?",
+    "Erklär mir , was ein Messer ist .",
+    "Kannst du mir erklären , was ein Messer ist ?"
+   ],
+   "sentence": "Ein *Messer ist ein Werkzeug mit einer Klinge zum Schneiden ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Gabel",
+   "answer": "Gabel",
+   "questions": [
+    "Was ist eine Gabel ?",
+    "Erklär mir , was eine Gabel ist .",
+    "Kannst du mir erklären , was eine Gabel ist ?"
+   ],
+   "sentence": "Eine *Gabel ist ein Besteck mit Zinken zum Aufspießen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Löffel",
+   "answer": "Löffel",
+   "questions": [
+    "Was ist ein Löffel ?",
+    "Erklär mir , was ein Löffel ist .",
+    "Kannst du mir erklären , was ein Löffel ist ?"
+   ],
+   "sentence": "Ein *Löffel ist ein Besteck für flüssige Speisen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Teller",
+   "answer": "Teller",
+   "questions": [
+    "Was ist ein Teller ?",
+    "Erklär mir , was ein Teller ist .",
+    "Kannst du mir erklären , was ein Teller ist ?"
+   ],
+   "sentence": "Ein *Teller ist ein flaches Geschirr für Speisen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Tasse",
+   "answer": "Tasse",
+   "questions": [
+    "Was ist eine Tasse ?",
+    "Erklär mir , was eine Tasse ist .",
+    "Kannst du mir erklären , was eine Tasse ist ?"
+   ],
+   "sentence": "Eine *Tasse ist ein Trinkgefäß mit einem Henkel ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Trinkglas",
+   "answer": "Trinkglas",
+   "questions": [
+    "Was ist ein Trinkglas ?",
+    "Erklär mir , was ein Trinkglas ist .",
+    "Kannst du mir erklären , was ein Trinkglas ist ?"
+   ],
+   "sentence": "Ein *Trinkglas ist ein durchsichtiges Gefäß für Getränke ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Schüssel",
+   "answer": "Schüssel",
+   "questions": [
+    "Was ist eine Schüssel ?",
+    "Erklär mir , was eine Schüssel ist .",
+    "Kannst du mir erklären , was eine Schüssel ist ?"
+   ],
+   "sentence": "Eine *Schüssel ist ein tiefes rundes Geschirr ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Topf",
+   "answer": "Topf",
+   "questions": [
+    "Was ist ein Topf ?",
+    "Erklär mir , was ein Topf ist .",
+    "Kannst du mir erklären , was ein Topf ist ?"
+   ],
+   "sentence": "Ein *Topf ist ein hohes Gefäß zum Kochen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Pfanne",
+   "answer": "Pfanne",
+   "questions": [
+    "Was ist eine Pfanne ?",
+    "Erklär mir , was eine Pfanne ist .",
+    "Kannst du mir erklären , was eine Pfanne ist ?"
+   ],
+   "sentence": "Eine *Pfanne ist ein flaches Gefäß zum Braten ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Herd",
+   "answer": "Herd",
+   "questions": [
+    "Was ist ein Herd ?",
+    "Erklär mir , was ein Herd ist .",
+    "Kannst du mir erklären , was ein Herd ist ?"
+   ],
+   "sentence": "Ein *Herd ist ein Küchengerät zum Kochen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Backofen",
+   "answer": "Backofen",
+   "questions": [
+    "Was ist ein Backofen ?",
+    "Erklär mir , was ein Backofen ist .",
+    "Kannst du mir erklären , was ein Backofen ist ?"
+   ],
+   "sentence": "Ein *Backofen ist ein Küchengerät zum Backen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Kühlschrank",
+   "answer": "Kühlschrank",
+   "questions": [
+    "Was ist ein Kühlschrank ?",
+    "Erklär mir , was ein Kühlschrank ist .",
+    "Kannst du mir erklären , was ein Kühlschrank ist ?"
+   ],
+   "sentence": "Ein *Kühlschrank ist ein Küchengerät , das Speisen kalt hält ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Flasche",
+   "answer": "Flasche",
+   "questions": [
+    "Was ist eine Flasche ?",
+    "Erklär mir , was eine Flasche ist .",
+    "Kannst du mir erklären , was eine Flasche ist ?"
+   ],
+   "sentence": "Eine *Flasche ist ein Behälter mit engem Hals für Getränke ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Kanne",
+   "answer": "Kanne",
+   "questions": [
+    "Was ist eine Kanne ?",
+    "Erklär mir , was eine Kanne ist .",
+    "Kannst du mir erklären , was eine Kanne ist ?"
+   ],
+   "sentence": "Eine *Kanne ist ein Gefäß zum Ausgießen von Getränken ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Korb",
+   "answer": "Korb",
+   "questions": [
+    "Was ist ein Korb ?",
+    "Erklär mir , was ein Korb ist .",
+    "Kannst du mir erklären , was ein Korb ist ?"
+   ],
+   "sentence": "Ein *Korb ist ein geflochtener Behälter zum Tragen ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "ein Eimer",
+   "answer": "Eimer",
+   "questions": [
+    "Was ist ein Eimer ?",
+    "Erklär mir , was ein Eimer ist .",
+    "Kannst du mir erklären , was ein Eimer ist ?"
+   ],
+   "sentence": "Ein *Eimer ist ein Behälter für Wasser mit einem Bügel ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Dose",
+   "answer": "Dose",
+   "questions": [
+    "Was ist eine Dose ?",
+    "Erklär mir , was eine Dose ist .",
+    "Kannst du mir erklären , was eine Dose ist ?"
+   ],
+   "sentence": "Eine *Dose ist ein Behälter aus Blech mit Deckel ."
+  },
+  {
+   "topic": "kitchen",
+   "subject": "eine Serviette",
+   "answer": "Serviette",
+   "questions": [
+    "Was ist eine Serviette ?",
+    "Erklär mir , was eine Serviette ist .",
+    "Kannst du mir erklären , was eine Serviette ist ?"
+   ],
+   "sentence": "Eine *Serviette ist ein Tuch zum Abwischen des Mundes ."
+  },
+  {
+   "topic": "food",
+   "subject": "ein Apfel",
+   "answer": "Apfel",
+   "questions": [
+    "Was ist ein Apfel ?",
+    "Erklär mir , was ein Apfel ist .",
+    "Kannst du mir erklären , was ein Apfel ist ?"
+   ],
+   "sentence": "Ein *Apfel ist eine runde Frucht mit Kernen ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Birne",
+   "answer": "Birne",
+   "questions": [
+    "Was ist eine Birne ?",
+    "Erklär mir , was eine Birne ist .",
+    "Kannst du mir erklären , was eine Birne ist ?"
+   ],
+   "sentence": "Eine *Birne ist eine süße Frucht mit schmalem oberem Ende ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Banane",
+   "answer": "Banane",
+   "questions": [
+    "Was ist eine Banane ?",
+    "Erklär mir , was eine Banane ist .",
+    "Kannst du mir erklären , was eine Banane ist ?"
+   ],
+   "sentence": "Eine *Banane ist eine gelbe krumme Frucht ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Orange",
+   "answer": "Orange",
+   "questions": [
+    "Was ist eine Orange ?",
+    "Erklär mir , was eine Orange ist .",
+    "Kannst du mir erklären , was eine Orange ist ?"
+   ],
+   "sentence": "Eine *Orange ist eine süße Zitrusfrucht ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Zitrone",
+   "answer": "Zitrone",
+   "questions": [
+    "Was ist eine Zitrone ?",
+    "Erklär mir , was eine Zitrone ist .",
+    "Kannst du mir erklären , was eine Zitrone ist ?"
+   ],
+   "sentence": "Eine *Zitrone ist eine sehr saure gelbe Zitrusfrucht ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Kirsche",
+   "answer": "Kirsche",
+   "questions": [
+    "Was ist eine Kirsche ?",
+    "Erklär mir , was eine Kirsche ist .",
+    "Kannst du mir erklären , was eine Kirsche ist ?"
+   ],
+   "sentence": "Eine *Kirsche ist eine kleine rote Frucht mit einem harten Kern ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Erdbeere",
+   "answer": "Erdbeere",
+   "questions": [
+    "Was ist eine Erdbeere ?",
+    "Erklär mir , was eine Erdbeere ist .",
+    "Kannst du mir erklären , was eine Erdbeere ist ?"
+   ],
+   "sentence": "Eine *Erdbeere ist eine weiche rote Frucht aus dem Beet ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Traube",
+   "answer": "Traube",
+   "questions": [
+    "Was ist eine Traube ?",
+    "Erklär mir , was eine Traube ist .",
+    "Kannst du mir erklären , was eine Traube ist ?"
+   ],
+   "sentence": "Eine *Traube ist eine kleine Frucht , aus der man Wein macht ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Tomate",
+   "answer": "Tomate",
+   "questions": [
+    "Was ist eine Tomate ?",
+    "Erklär mir , was eine Tomate ist .",
+    "Kannst du mir erklären , was eine Tomate ist ?"
+   ],
+   "sentence": "Eine *Tomate ist ein rotes saftiges Fruchtgemüse ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Gurke",
+   "answer": "Gurke",
+   "questions": [
+    "Was ist eine Gurke ?",
+    "Erklär mir , was eine Gurke ist .",
+    "Kannst du mir erklären , was eine Gurke ist ?"
+   ],
+   "sentence": "Eine *Gurke ist ein langes grünes Fruchtgemüse ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Karotte",
+   "answer": "Karotte",
+   "questions": [
+    "Was ist eine Karotte ?",
+    "Erklär mir , was eine Karotte ist .",
+    "Kannst du mir erklären , was eine Karotte ist ?"
+   ],
+   "sentence": "Eine *Karotte ist ein oranges Wurzelgemüse ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Kartoffel",
+   "answer": "Kartoffel",
+   "questions": [
+    "Was ist eine Kartoffel ?",
+    "Erklär mir , was eine Kartoffel ist .",
+    "Kannst du mir erklären , was eine Kartoffel ist ?"
+   ],
+   "sentence": "Eine *Kartoffel ist eine essbare Knolle vom Acker ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Zwiebel",
+   "answer": "Zwiebel",
+   "questions": [
+    "Was ist eine Zwiebel ?",
+    "Erklär mir , was eine Zwiebel ist .",
+    "Kannst du mir erklären , was eine Zwiebel ist ?"
+   ],
+   "sentence": "Eine *Zwiebel ist ein scharfes Gewächs , das zum Weinen bringt ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Nuss",
+   "answer": "Nuss",
+   "questions": [
+    "Was ist eine Nuss ?",
+    "Erklär mir , was eine Nuss ist .",
+    "Kannst du mir erklären , was eine Nuss ist ?"
+   ],
+   "sentence": "Eine *Nuss ist ein essbarer Kern in einer harten Schale ."
+  },
+  {
+   "topic": "food",
+   "subject": "ein Ei",
+   "answer": "Ei",
+   "questions": [
+    "Was ist ein Ei ?",
+    "Erklär mir , was ein Ei ist .",
+    "Kannst du mir erklären , was ein Ei ist ?"
+   ],
+   "sentence": "Ein *Ei ist ein Lebensmittel mit Dotter und Schale ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Suppe",
+   "answer": "Suppe",
+   "questions": [
+    "Was ist eine Suppe ?",
+    "Erklär mir , was eine Suppe ist .",
+    "Kannst du mir erklären , was eine Suppe ist ?"
+   ],
+   "sentence": "Eine *Suppe ist eine flüssige warme Speise ."
+  },
+  {
+   "topic": "food",
+   "subject": "ein Salat",
+   "answer": "Salat",
+   "questions": [
+    "Was ist ein Salat ?",
+    "Erklär mir , was ein Salat ist .",
+    "Kannst du mir erklären , was ein Salat ist ?"
+   ],
+   "sentence": "Ein *Salat ist eine kalte Speise aus rohen Blättern ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Nudel",
+   "answer": "Nudel",
+   "questions": [
+    "Was ist eine Nudel ?",
+    "Erklär mir , was eine Nudel ist .",
+    "Kannst du mir erklären , was eine Nudel ist ?"
+   ],
+   "sentence": "Eine *Nudel ist ein Lebensmittel aus gekochtem Teig ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Pizza",
+   "answer": "Pizza",
+   "questions": [
+    "Was ist eine Pizza ?",
+    "Erklär mir , was eine Pizza ist .",
+    "Kannst du mir erklären , was eine Pizza ist ?"
+   ],
+   "sentence": "Eine *Pizza ist eine flache italienische Speise mit Belag ."
+  },
+  {
+   "topic": "food",
+   "subject": "eine Wurst",
+   "answer": "Wurst",
+   "questions": [
+    "Was ist eine Wurst ?",
+    "Erklär mir , was eine Wurst ist .",
+    "Kannst du mir erklären , was eine Wurst ist ?"
+   ],
+   "sentence": "Eine *Wurst ist ein Lebensmittel aus gewürztem Fleisch ."
+  },
+  {
+   "topic": "food",
+   "subject": "ein Kuchen",
+   "answer": "Kuchen",
+   "questions": [
+    "Was ist ein Kuchen ?",
+    "Erklär mir , was ein Kuchen ist .",
+    "Kannst du mir erklären , was ein Kuchen ist ?"
+   ],
+   "sentence": "Ein *Kuchen ist ein süßes Gebäck mit Zucker ."
+  },
+  {
+   "topic": "food",
+   "subject": "ein Keks",
+   "answer": "Keks",
+   "questions": [
+    "Was ist ein Keks ?",
+    "Erklär mir , was ein Keks ist .",
+    "Kannst du mir erklären , was ein Keks ist ?"
+   ],
+   "sentence": "Ein *Keks ist ein kleines hartes Gebäck ."
+  },
+  {
+   "topic": "food",
+   "subject": "ein Brötchen",
+   "answer": "Brötchen",
+   "questions": [
+    "Was ist ein Brötchen ?",
+    "Erklär mir , was ein Brötchen ist .",
+    "Kannst du mir erklären , was ein Brötchen ist ?"
+   ],
+   "sentence": "Ein *Brötchen ist ein kleines rundes Gebäck zum Frühstück ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "eine Hose",
+   "answer": "Hose",
+   "questions": [
+    "Was ist eine Hose ?",
+    "Erklär mir , was eine Hose ist .",
+    "Kannst du mir erklären , was eine Hose ist ?"
+   ],
+   "sentence": "Eine *Hose ist ein Kleidungsstück für beide Beine ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Hemd",
+   "answer": "Hemd",
+   "questions": [
+    "Was ist ein Hemd ?",
+    "Erklär mir , was ein Hemd ist .",
+    "Kannst du mir erklären , was ein Hemd ist ?"
+   ],
+   "sentence": "Ein *Hemd ist ein Kleidungsstück mit Kragen und Knöpfen ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Pullover",
+   "answer": "Pullover",
+   "questions": [
+    "Was ist ein Pullover ?",
+    "Erklär mir , was ein Pullover ist .",
+    "Kannst du mir erklären , was ein Pullover ist ?"
+   ],
+   "sentence": "Ein *Pullover ist ein warmes gestricktes Kleidungsstück ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Kleid",
+   "answer": "Kleid",
+   "questions": [
+    "Was ist ein Kleid ?",
+    "Erklär mir , was ein Kleid ist .",
+    "Kannst du mir erklären , was ein Kleid ist ?"
+   ],
+   "sentence": "Ein *Kleid ist ein langes einteiliges Kleidungsstück ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Rock",
+   "answer": "Rock",
+   "questions": [
+    "Was ist ein Rock ?",
+    "Erklär mir , was ein Rock ist .",
+    "Kannst du mir erklären , was ein Rock ist ?"
+   ],
+   "sentence": "Ein *Rock ist ein Kleidungsstück , das von der Hüfte herabfällt ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "eine Jacke",
+   "answer": "Jacke",
+   "questions": [
+    "Was ist eine Jacke ?",
+    "Erklär mir , was eine Jacke ist .",
+    "Kannst du mir erklären , was eine Jacke ist ?"
+   ],
+   "sentence": "Eine *Jacke ist ein kurzes Kleidungsstück für draußen ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Mantel",
+   "answer": "Mantel",
+   "questions": [
+    "Was ist ein Mantel ?",
+    "Erklär mir , was ein Mantel ist .",
+    "Kannst du mir erklären , was ein Mantel ist ?"
+   ],
+   "sentence": "Ein *Mantel ist ein langes warmes Kleidungsstück für draußen ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Hut",
+   "answer": "Hut",
+   "questions": [
+    "Was ist ein Hut ?",
+    "Erklär mir , was ein Hut ist .",
+    "Kannst du mir erklären , was ein Hut ist ?"
+   ],
+   "sentence": "Ein *Hut ist eine Kopfbedeckung mit Krempe ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "eine Mütze",
+   "answer": "Mütze",
+   "questions": [
+    "Was ist eine Mütze ?",
+    "Erklär mir , was eine Mütze ist .",
+    "Kannst du mir erklären , was eine Mütze ist ?"
+   ],
+   "sentence": "Eine *Mütze ist eine weiche Kopfbedeckung ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Schal",
+   "answer": "Schal",
+   "questions": [
+    "Was ist ein Schal ?",
+    "Erklär mir , was ein Schal ist .",
+    "Kannst du mir erklären , was ein Schal ist ?"
+   ],
+   "sentence": "Ein *Schal ist ein langes Tuch für den Hals ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Handschuh",
+   "answer": "Handschuh",
+   "questions": [
+    "Was ist ein Handschuh ?",
+    "Erklär mir , was ein Handschuh ist .",
+    "Kannst du mir erklären , was ein Handschuh ist ?"
+   ],
+   "sentence": "Ein *Handschuh ist ein Kleidungsstück für die Finger ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Schuh",
+   "answer": "Schuh",
+   "questions": [
+    "Was ist ein Schuh ?",
+    "Erklär mir , was ein Schuh ist .",
+    "Kannst du mir erklären , was ein Schuh ist ?"
+   ],
+   "sentence": "Ein *Schuh ist eine feste Fußbekleidung ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Stiefel",
+   "answer": "Stiefel",
+   "questions": [
+    "Was ist ein Stiefel ?",
+    "Erklär mir , was ein Stiefel ist .",
+    "Kannst du mir erklären , was ein Stiefel ist ?"
+   ],
+   "sentence": "Ein *Stiefel ist eine hohe Fußbekleidung ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "eine Socke",
+   "answer": "Socke",
+   "questions": [
+    "Was ist eine Socke ?",
+    "Erklär mir , was eine Socke ist .",
+    "Kannst du mir erklären , was eine Socke ist ?"
+   ],
+   "sentence": "Eine *Socke ist eine weiche gestrickte Fußbekleidung ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Gürtel",
+   "answer": "Gürtel",
+   "questions": [
+    "Was ist ein Gürtel ?",
+    "Erklär mir , was ein Gürtel ist .",
+    "Kannst du mir erklären , was ein Gürtel ist ?"
+   ],
+   "sentence": "Ein *Gürtel ist ein Band aus Leder um die Hüfte ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Knopf",
+   "answer": "Knopf",
+   "questions": [
+    "Was ist ein Knopf ?",
+    "Erklär mir , was ein Knopf ist .",
+    "Kannst du mir erklären , was ein Knopf ist ?"
+   ],
+   "sentence": "Ein *Knopf ist ein kleiner Verschluss an Kleidung ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "eine Brille",
+   "answer": "Brille",
+   "questions": [
+    "Was ist eine Brille ?",
+    "Erklär mir , was eine Brille ist .",
+    "Kannst du mir erklären , was eine Brille ist ?"
+   ],
+   "sentence": "Eine *Brille ist eine Sehhilfe aus zwei Gläsern ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "ein Ring",
+   "answer": "Ring",
+   "questions": [
+    "Was ist ein Ring ?",
+    "Erklär mir , was ein Ring ist .",
+    "Kannst du mir erklären , was ein Ring ist ?"
+   ],
+   "sentence": "Ein *Ring ist ein Schmuckstück für den Finger ."
+  },
+  {
+   "topic": "clothes",
+   "subject": "eine Kette",
+   "answer": "Kette",
+   "questions": [
+    "Was ist eine Kette ?",
+    "Erklär mir , was eine Kette ist .",
+    "Kannst du mir erklären , was eine Kette ist ?"
+   ],
+   "sentence": "Eine *Kette ist ein Schmuckstück für den Hals ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Hammer",
+   "answer": "Hammer",
+   "questions": [
+    "Was ist ein Hammer ?",
+    "Erklär mir , was ein Hammer ist .",
+    "Kannst du mir erklären , was ein Hammer ist ?"
+   ],
+   "sentence": "Ein *Hammer ist ein Werkzeug zum Einschlagen von Nägeln ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Säge",
+   "answer": "Säge",
+   "questions": [
+    "Was ist eine Säge ?",
+    "Erklär mir , was eine Säge ist .",
+    "Kannst du mir erklären , was eine Säge ist ?"
+   ],
+   "sentence": "Eine *Säge ist ein Werkzeug mit Zähnen zum Zerteilen von Holz ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Zange",
+   "answer": "Zange",
+   "questions": [
+    "Was ist eine Zange ?",
+    "Erklär mir , was eine Zange ist .",
+    "Kannst du mir erklären , was eine Zange ist ?"
+   ],
+   "sentence": "Eine *Zange ist ein Werkzeug zum Greifen und Festhalten ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Schere",
+   "answer": "Schere",
+   "questions": [
+    "Was ist eine Schere ?",
+    "Erklär mir , was eine Schere ist .",
+    "Kannst du mir erklären , was eine Schere ist ?"
+   ],
+   "sentence": "Eine *Schere ist ein Werkzeug mit zwei Klingen zum Schneiden ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Bohrer",
+   "answer": "Bohrer",
+   "questions": [
+    "Was ist ein Bohrer ?",
+    "Erklär mir , was ein Bohrer ist .",
+    "Kannst du mir erklären , was ein Bohrer ist ?"
+   ],
+   "sentence": "Ein *Bohrer ist ein Werkzeug , das Löcher macht ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Axt",
+   "answer": "Axt",
+   "questions": [
+    "Was ist eine Axt ?",
+    "Erklär mir , was eine Axt ist .",
+    "Kannst du mir erklären , was eine Axt ist ?"
+   ],
+   "sentence": "Eine *Axt ist ein Werkzeug zum Fällen und Spalten ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Schaufel",
+   "answer": "Schaufel",
+   "questions": [
+    "Was ist eine Schaufel ?",
+    "Erklär mir , was eine Schaufel ist .",
+    "Kannst du mir erklären , was eine Schaufel ist ?"
+   ],
+   "sentence": "Eine *Schaufel ist ein Werkzeug zum Graben ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Nagel",
+   "answer": "Nagel",
+   "questions": [
+    "Was ist ein Nagel ?",
+    "Erklär mir , was ein Nagel ist .",
+    "Kannst du mir erklären , was ein Nagel ist ?"
+   ],
+   "sentence": "Ein *Nagel ist ein spitzer Metallstift , der Bretter verbindet ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Schraube",
+   "answer": "Schraube",
+   "questions": [
+    "Was ist eine Schraube ?",
+    "Erklär mir , was eine Schraube ist .",
+    "Kannst du mir erklären , was eine Schraube ist ?"
+   ],
+   "sentence": "Eine *Schraube ist ein Metallstift mit Gewinde ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Leiter",
+   "answer": "Leiter",
+   "questions": [
+    "Was ist eine Leiter ?",
+    "Erklär mir , was eine Leiter ist .",
+    "Kannst du mir erklären , was eine Leiter ist ?"
+   ],
+   "sentence": "Eine *Leiter ist ein Gerät mit Sprossen zum Hinaufsteigen ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Seil",
+   "answer": "Seil",
+   "questions": [
+    "Was ist ein Seil ?",
+    "Erklär mir , was ein Seil ist .",
+    "Kannst du mir erklären , was ein Seil ist ?"
+   ],
+   "sentence": "Ein *Seil ist eine dicke feste Schnur ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Besen",
+   "answer": "Besen",
+   "questions": [
+    "Was ist ein Besen ?",
+    "Erklär mir , was ein Besen ist .",
+    "Kannst du mir erklären , was ein Besen ist ?"
+   ],
+   "sentence": "Ein *Besen ist ein Gerät zum Kehren ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Bürste",
+   "answer": "Bürste",
+   "questions": [
+    "Was ist eine Bürste ?",
+    "Erklär mir , was eine Bürste ist .",
+    "Kannst du mir erklären , was eine Bürste ist ?"
+   ],
+   "sentence": "Eine *Bürste ist ein Gerät mit Borsten zum Reinigen ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Nadel",
+   "answer": "Nadel",
+   "questions": [
+    "Was ist eine Nadel ?",
+    "Erklär mir , was eine Nadel ist .",
+    "Kannst du mir erklären , was eine Nadel ist ?"
+   ],
+   "sentence": "Eine *Nadel ist ein dünner spitzer Stift zum Nähen ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Schlüssel",
+   "answer": "Schlüssel",
+   "questions": [
+    "Was ist ein Schlüssel ?",
+    "Erklär mir , was ein Schlüssel ist .",
+    "Kannst du mir erklären , was ein Schlüssel ist ?"
+   ],
+   "sentence": "Ein *Schlüssel ist ein Gegenstand zum Aufsperren ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Magnet",
+   "answer": "Magnet",
+   "questions": [
+    "Was ist ein Magnet ?",
+    "Erklär mir , was ein Magnet ist .",
+    "Kannst du mir erklären , was ein Magnet ist ?"
+   ],
+   "sentence": "Ein *Magnet ist ein Körper , der Eisen anzieht ."
+  },
+  {
+   "topic": "tools",
+   "subject": "eine Waage",
+   "answer": "Waage",
+   "questions": [
+    "Was ist eine Waage ?",
+    "Erklär mir , was eine Waage ist .",
+    "Kannst du mir erklären , was eine Waage ist ?"
+   ],
+   "sentence": "Eine *Waage ist ein Gerät , das Gewicht misst ."
+  },
+  {
+   "topic": "tools",
+   "subject": "ein Pinsel",
+   "answer": "Pinsel",
+   "questions": [
+    "Was ist ein Pinsel ?",
+    "Erklär mir , was ein Pinsel ist .",
+    "Kannst du mir erklären , was ein Pinsel ist ?"
+   ],
+   "sentence": "Ein *Pinsel ist ein Stiel mit Haaren zum Malen ."
+  },
+  {
+   "topic": "devices",
+   "subject": "eine Uhr",
+   "answer": "Uhr",
+   "questions": [
+    "Was ist eine Uhr ?",
+    "Erklär mir , was eine Uhr ist .",
+    "Kannst du mir erklären , was eine Uhr ist ?"
+   ],
+   "sentence": "Eine *Uhr ist ein Gerät , das die Zeit anzeigt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Telefon",
+   "answer": "Telefon",
+   "questions": [
+    "Was ist ein Telefon ?",
+    "Erklär mir , was ein Telefon ist .",
+    "Kannst du mir erklären , was ein Telefon ist ?"
+   ],
+   "sentence": "Ein *Telefon ist ein Gerät für Gespräche über weite Entfernungen ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Handy",
+   "answer": "Handy",
+   "questions": [
+    "Was ist ein Handy ?",
+    "Erklär mir , was ein Handy ist .",
+    "Kannst du mir erklären , was ein Handy ist ?"
+   ],
+   "sentence": "Ein *Handy ist ein tragbares Gerät zum Anrufen und Schreiben ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Fernseher",
+   "answer": "Fernseher",
+   "questions": [
+    "Was ist ein Fernseher ?",
+    "Erklär mir , was ein Fernseher ist .",
+    "Kannst du mir erklären , was ein Fernseher ist ?"
+   ],
+   "sentence": "Ein *Fernseher ist ein Gerät , das Filme und Sendungen zeigt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Radio",
+   "answer": "Radio",
+   "questions": [
+    "Was ist ein Radio ?",
+    "Erklär mir , was ein Radio ist .",
+    "Kannst du mir erklären , was ein Radio ist ?"
+   ],
+   "sentence": "Ein *Radio ist ein Gerät , das Sendungen hörbar macht ."
+  },
+  {
+   "topic": "devices",
+   "subject": "eine Kamera",
+   "answer": "Kamera",
+   "questions": [
+    "Was ist eine Kamera ?",
+    "Erklär mir , was eine Kamera ist .",
+    "Kannst du mir erklären , was eine Kamera ist ?"
+   ],
+   "sentence": "Eine *Kamera ist ein Gerät , das Fotos aufnimmt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "eine Waschmaschine",
+   "answer": "Waschmaschine",
+   "questions": [
+    "Was ist eine Waschmaschine ?",
+    "Erklär mir , was eine Waschmaschine ist .",
+    "Kannst du mir erklären , was eine Waschmaschine ist ?"
+   ],
+   "sentence": "Eine *Waschmaschine ist ein Gerät , das Wäsche reinigt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Staubsauger",
+   "answer": "Staubsauger",
+   "questions": [
+    "Was ist ein Staubsauger ?",
+    "Erklär mir , was ein Staubsauger ist .",
+    "Kannst du mir erklären , was ein Staubsauger ist ?"
+   ],
+   "sentence": "Ein *Staubsauger ist ein Gerät , das Schmutz einsaugt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "eine Batterie",
+   "answer": "Batterie",
+   "questions": [
+    "Was ist eine Batterie ?",
+    "Erklär mir , was eine Batterie ist .",
+    "Kannst du mir erklären , was eine Batterie ist ?"
+   ],
+   "sentence": "Eine *Batterie ist ein Speicher für Strom ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Mikroskop",
+   "answer": "Mikroskop",
+   "questions": [
+    "Was ist ein Mikroskop ?",
+    "Erklär mir , was ein Mikroskop ist .",
+    "Kannst du mir erklären , was ein Mikroskop ist ?"
+   ],
+   "sentence": "Ein *Mikroskop ist ein Gerät , das winzige Dinge vergrößert ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Fernrohr",
+   "answer": "Fernrohr",
+   "questions": [
+    "Was ist ein Fernrohr ?",
+    "Erklär mir , was ein Fernrohr ist .",
+    "Kannst du mir erklären , was ein Fernrohr ist ?"
+   ],
+   "sentence": "Ein *Fernrohr ist ein Gerät , das ferne Dinge näher zeigt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Kompass",
+   "answer": "Kompass",
+   "questions": [
+    "Was ist ein Kompass ?",
+    "Erklär mir , was ein Kompass ist .",
+    "Kannst du mir erklären , was ein Kompass ist ?"
+   ],
+   "sentence": "Ein *Kompass ist ein Gerät , das nach Norden zeigt ."
+  },
+  {
+   "topic": "devices",
+   "subject": "ein Drucker",
+   "answer": "Drucker",
+   "questions": [
+    "Was ist ein Drucker ?",
+    "Erklär mir , was ein Drucker ist .",
+    "Kannst du mir erklären , was ein Drucker ist ?"
+   ],
+   "sentence": "Ein *Drucker ist ein Gerät , das Texte und Bilder druckt ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Buch",
+   "answer": "Buch",
+   "questions": [
+    "Was ist ein Buch ?",
+    "Erklär mir , was ein Buch ist .",
+    "Kannst du mir erklären , was ein Buch ist ?"
+   ],
+   "sentence": "Ein *Buch ist eine Sammlung bedruckter Seiten mit Einband ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Heft",
+   "answer": "Heft",
+   "questions": [
+    "Was ist ein Heft ?",
+    "Erklär mir , was ein Heft ist .",
+    "Kannst du mir erklären , was ein Heft ist ?"
+   ],
+   "sentence": "Ein *Heft ist ein dünner Block zum Schreiben ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Bleistift",
+   "answer": "Bleistift",
+   "questions": [
+    "Was ist ein Bleistift ?",
+    "Erklär mir , was ein Bleistift ist .",
+    "Kannst du mir erklären , was ein Bleistift ist ?"
+   ],
+   "sentence": "Ein *Bleistift ist ein Schreibgerät mit einer Mine aus Graphit ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Kugelschreiber",
+   "answer": "Kugelschreiber",
+   "questions": [
+    "Was ist ein Kugelschreiber ?",
+    "Erklär mir , was ein Kugelschreiber ist .",
+    "Kannst du mir erklären , was ein Kugelschreiber ist ?"
+   ],
+   "sentence": "Ein *Kugelschreiber ist ein Schreibgerät mit Tinte ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Lineal",
+   "answer": "Lineal",
+   "questions": [
+    "Was ist ein Lineal ?",
+    "Erklär mir , was ein Lineal ist .",
+    "Kannst du mir erklären , was ein Lineal ist ?"
+   ],
+   "sentence": "Ein *Lineal ist ein gerader Stab zum Messen und Zeichnen ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Radiergummi",
+   "answer": "Radiergummi",
+   "questions": [
+    "Was ist ein Radiergummi ?",
+    "Erklär mir , was ein Radiergummi ist .",
+    "Kannst du mir erklären , was ein Radiergummi ist ?"
+   ],
+   "sentence": "Ein *Radiergummi ist ein Gegenstand zum Entfernen von Strichen ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "eine Tafel",
+   "answer": "Tafel",
+   "questions": [
+    "Was ist eine Tafel ?",
+    "Erklär mir , was eine Tafel ist .",
+    "Kannst du mir erklären , was eine Tafel ist ?"
+   ],
+   "sentence": "Eine *Tafel ist eine große Fläche zum Schreiben mit Kreide ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Rucksack",
+   "answer": "Rucksack",
+   "questions": [
+    "Was ist ein Rucksack ?",
+    "Erklär mir , was ein Rucksack ist .",
+    "Kannst du mir erklären , was ein Rucksack ist ?"
+   ],
+   "sentence": "Ein *Rucksack ist eine Tragetasche für den Rücken ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Koffer",
+   "answer": "Koffer",
+   "questions": [
+    "Was ist ein Koffer ?",
+    "Erklär mir , was ein Koffer ist .",
+    "Kannst du mir erklären , was ein Koffer ist ?"
+   ],
+   "sentence": "Ein *Koffer ist ein Behälter für Kleidung auf Reisen ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "eine Landkarte",
+   "answer": "Landkarte",
+   "questions": [
+    "Was ist eine Landkarte ?",
+    "Erklär mir , was eine Landkarte ist .",
+    "Kannst du mir erklären , was eine Landkarte ist ?"
+   ],
+   "sentence": "Eine *Landkarte ist eine verkleinerte Darstellung einer Gegend ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Globus",
+   "answer": "Globus",
+   "questions": [
+    "Was ist ein Globus ?",
+    "Erklär mir , was ein Globus ist .",
+    "Kannst du mir erklären , was ein Globus ist ?"
+   ],
+   "sentence": "Ein *Globus ist eine Kugel , die alle Kontinente zeigt ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "eine Zeitung",
+   "answer": "Zeitung",
+   "questions": [
+    "Was ist eine Zeitung ?",
+    "Erklär mir , was eine Zeitung ist .",
+    "Kannst du mir erklären , was eine Zeitung ist ?"
+   ],
+   "sentence": "Eine *Zeitung ist ein täglich gedrucktes Nachrichtenblatt ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Brief",
+   "answer": "Brief",
+   "questions": [
+    "Was ist ein Brief ?",
+    "Erklär mir , was ein Brief ist .",
+    "Kannst du mir erklären , was ein Brief ist ?"
+   ],
+   "sentence": "Ein *Brief ist eine geschriebene Mitteilung in einem Umschlag ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "eine Briefmarke",
+   "answer": "Briefmarke",
+   "questions": [
+    "Was ist eine Briefmarke ?",
+    "Erklär mir , was eine Briefmarke ist .",
+    "Kannst du mir erklären , was eine Briefmarke ist ?"
+   ],
+   "sentence": "Eine *Briefmarke ist ein kleines Klebebild als Porto ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Kalender",
+   "answer": "Kalender",
+   "questions": [
+    "Was ist ein Kalender ?",
+    "Erklär mir , was ein Kalender ist .",
+    "Kannst du mir erklären , was ein Kalender ist ?"
+   ],
+   "sentence": "Ein *Kalender ist eine Übersicht aller Tage und Monate ."
+  },
+  {
+   "topic": "school_things",
+   "subject": "ein Wörterbuch",
+   "answer": "Wörterbuch",
+   "questions": [
+    "Was ist ein Wörterbuch ?",
+    "Erklär mir , was ein Wörterbuch ist .",
+    "Kannst du mir erklären , was ein Wörterbuch ist ?"
+   ],
+   "sentence": "Ein *Wörterbuch ist ein Nachschlagewerk für Wörter ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Schule",
+   "answer": "Schule",
+   "questions": [
+    "Was ist eine Schule ?",
+    "Erklär mir , was eine Schule ist .",
+    "Kannst du mir erklären , was eine Schule ist ?"
+   ],
+   "sentence": "Eine *Schule ist ein Ort , an dem Kinder lernen ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Kindergarten",
+   "answer": "Kindergarten",
+   "questions": [
+    "Was ist ein Kindergarten ?",
+    "Erklär mir , was ein Kindergarten ist .",
+    "Kannst du mir erklären , was ein Kindergarten ist ?"
+   ],
+   "sentence": "Ein *Kindergarten ist ein Ort , an dem kleine Kinder betreut werden ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Krankenhaus",
+   "answer": "Krankenhaus",
+   "questions": [
+    "Was ist ein Krankenhaus ?",
+    "Erklär mir , was ein Krankenhaus ist .",
+    "Kannst du mir erklären , was ein Krankenhaus ist ?"
+   ],
+   "sentence": "Ein *Krankenhaus ist ein Gebäude , in dem Kranke behandelt werden ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Apotheke",
+   "answer": "Apotheke",
+   "questions": [
+    "Was ist eine Apotheke ?",
+    "Erklär mir , was eine Apotheke ist .",
+    "Kannst du mir erklären , was eine Apotheke ist ?"
+   ],
+   "sentence": "Eine *Apotheke ist ein Geschäft für Arzneien ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Supermarkt",
+   "answer": "Supermarkt",
+   "questions": [
+    "Was ist ein Supermarkt ?",
+    "Erklär mir , was ein Supermarkt ist .",
+    "Kannst du mir erklären , was ein Supermarkt ist ?"
+   ],
+   "sentence": "Ein *Supermarkt ist ein großes Geschäft für Lebensmittel ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Bäckerei",
+   "answer": "Bäckerei",
+   "questions": [
+    "Was ist eine Bäckerei ?",
+    "Erklär mir , was eine Bäckerei ist .",
+    "Kannst du mir erklären , was eine Bäckerei ist ?"
+   ],
+   "sentence": "Eine *Bäckerei ist ein Geschäft für frisches Gebäck ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Restaurant",
+   "answer": "Restaurant",
+   "questions": [
+    "Was ist ein Restaurant ?",
+    "Erklär mir , was ein Restaurant ist .",
+    "Kannst du mir erklären , was ein Restaurant ist ?"
+   ],
+   "sentence": "Ein *Restaurant ist ein Lokal , in dem man essen kann ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Hotel",
+   "answer": "Hotel",
+   "questions": [
+    "Was ist ein Hotel ?",
+    "Erklär mir , was ein Hotel ist .",
+    "Kannst du mir erklären , was ein Hotel ist ?"
+   ],
+   "sentence": "Ein *Hotel ist ein Gebäude , in dem Reisende übernachten ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Bahnhof",
+   "answer": "Bahnhof",
+   "questions": [
+    "Was ist ein Bahnhof ?",
+    "Erklär mir , was ein Bahnhof ist .",
+    "Kannst du mir erklären , was ein Bahnhof ist ?"
+   ],
+   "sentence": "Ein *Bahnhof ist ein Ort , an dem Reisende auf Schienen ankommen ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Flughafen",
+   "answer": "Flughafen",
+   "questions": [
+    "Was ist ein Flughafen ?",
+    "Erklär mir , was ein Flughafen ist .",
+    "Kannst du mir erklären , was ein Flughafen ist ?"
+   ],
+   "sentence": "Ein *Flughafen ist ein Ort zum Starten und Landen ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Hafen",
+   "answer": "Hafen",
+   "questions": [
+    "Was ist ein Hafen ?",
+    "Erklär mir , was ein Hafen ist .",
+    "Kannst du mir erklären , was ein Hafen ist ?"
+   ],
+   "sentence": "Ein *Hafen ist ein Anlegeplatz am Wasser ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Fabrik",
+   "answer": "Fabrik",
+   "questions": [
+    "Was ist eine Fabrik ?",
+    "Erklär mir , was eine Fabrik ist .",
+    "Kannst du mir erklären , was eine Fabrik ist ?"
+   ],
+   "sentence": "Eine *Fabrik ist ein Gebäude , in dem Waren hergestellt werden ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Bauernhof",
+   "answer": "Bauernhof",
+   "questions": [
+    "Was ist ein Bauernhof ?",
+    "Erklär mir , was ein Bauernhof ist .",
+    "Kannst du mir erklären , was ein Bauernhof ist ?"
+   ],
+   "sentence": "Ein *Bauernhof ist ein landwirtschaftlicher Betrieb mit Tieren ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Museum",
+   "answer": "Museum",
+   "questions": [
+    "Was ist ein Museum ?",
+    "Erklär mir , was ein Museum ist .",
+    "Kannst du mir erklären , was ein Museum ist ?"
+   ],
+   "sentence": "Ein *Museum ist ein Gebäude , das Ausstellungen zeigt ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Theater",
+   "answer": "Theater",
+   "questions": [
+    "Was ist ein Theater ?",
+    "Erklär mir , was ein Theater ist .",
+    "Kannst du mir erklären , was ein Theater ist ?"
+   ],
+   "sentence": "Ein *Theater ist ein Gebäude , in dem Schauspieler auftreten ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Kino",
+   "answer": "Kino",
+   "questions": [
+    "Was ist ein Kino ?",
+    "Erklär mir , was ein Kino ist .",
+    "Kannst du mir erklären , was ein Kino ist ?"
+   ],
+   "sentence": "Ein *Kino ist ein Saal , in dem man Filme sieht ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Bibliothek",
+   "answer": "Bibliothek",
+   "questions": [
+    "Was ist eine Bibliothek ?",
+    "Erklär mir , was eine Bibliothek ist .",
+    "Kannst du mir erklären , was eine Bibliothek ist ?"
+   ],
+   "sentence": "Eine *Bibliothek ist ein Ort zum Ausleihen von Lesestoff ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Kirche",
+   "answer": "Kirche",
+   "questions": [
+    "Was ist eine Kirche ?",
+    "Erklär mir , was eine Kirche ist .",
+    "Kannst du mir erklären , was eine Kirche ist ?"
+   ],
+   "sentence": "Eine *Kirche ist ein Gebäude , in dem Christen beten ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Turm",
+   "answer": "Turm",
+   "questions": [
+    "Was ist ein Turm ?",
+    "Erklär mir , was ein Turm ist .",
+    "Kannst du mir erklären , was ein Turm ist ?"
+   ],
+   "sentence": "Ein *Turm ist ein hohes schmales Bauwerk ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Brücke",
+   "answer": "Brücke",
+   "questions": [
+    "Was ist eine Brücke ?",
+    "Erklär mir , was eine Brücke ist .",
+    "Kannst du mir erklären , was eine Brücke ist ?"
+   ],
+   "sentence": "Eine *Brücke ist ein Bauwerk , das über ein Hindernis führt ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Straße",
+   "answer": "Straße",
+   "questions": [
+    "Was ist eine Straße ?",
+    "Erklär mir , was eine Straße ist .",
+    "Kannst du mir erklären , was eine Straße ist ?"
+   ],
+   "sentence": "Eine *Straße ist ein befestigter Weg für Fahrzeuge ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "eine Ampel",
+   "answer": "Ampel",
+   "questions": [
+    "Was ist eine Ampel ?",
+    "Erklär mir , was eine Ampel ist .",
+    "Kannst du mir erklären , was eine Ampel ist ?"
+   ],
+   "sentence": "Eine *Ampel ist ein Lichtzeichen , das den Verkehr regelt ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Park",
+   "answer": "Park",
+   "questions": [
+    "Was ist ein Park ?",
+    "Erklär mir , was ein Park ist .",
+    "Kannst du mir erklären , was ein Park ist ?"
+   ],
+   "sentence": "Ein *Park ist eine große Grünanlage in der Stadt ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Spielplatz",
+   "answer": "Spielplatz",
+   "questions": [
+    "Was ist ein Spielplatz ?",
+    "Erklär mir , was ein Spielplatz ist .",
+    "Kannst du mir erklären , was ein Spielplatz ist ?"
+   ],
+   "sentence": "Ein *Spielplatz ist ein Ort mit Geräten , an dem Kinder spielen ."
+  },
+  {
+   "topic": "places_around",
+   "subject": "ein Zoo",
+   "answer": "Zoo",
+   "questions": [
+    "Was ist ein Zoo ?",
+    "Erklär mir , was ein Zoo ist .",
+    "Kannst du mir erklären , was ein Zoo ist ?"
+   ],
+   "sentence": "Ein *Zoo ist ein Ort , an dem man Löwen und Affen sieht ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Baum",
+   "answer": "Baum",
+   "questions": [
+    "Was ist ein Baum ?",
+    "Erklär mir , was ein Baum ist .",
+    "Kannst du mir erklären , was ein Baum ist ?"
+   ],
+   "sentence": "Ein *Baum ist ein großes Gewächs mit einem Stamm aus Holz ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Strauch",
+   "answer": "Strauch",
+   "questions": [
+    "Was ist ein Strauch ?",
+    "Erklär mir , was ein Strauch ist .",
+    "Kannst du mir erklären , was ein Strauch ist ?"
+   ],
+   "sentence": "Ein *Strauch ist ein Gewächs mit vielen Zweigen ohne Stamm ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Blume",
+   "answer": "Blume",
+   "questions": [
+    "Was ist eine Blume ?",
+    "Erklär mir , was eine Blume ist .",
+    "Kannst du mir erklären , was eine Blume ist ?"
+   ],
+   "sentence": "Eine *Blume ist ein Gewächs mit bunten Blüten ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Rose",
+   "answer": "Rose",
+   "questions": [
+    "Was ist eine Rose ?",
+    "Erklär mir , was eine Rose ist .",
+    "Kannst du mir erklären , was eine Rose ist ?"
+   ],
+   "sentence": "Eine *Rose ist ein duftendes Gewächs mit Dornen ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Blatt",
+   "answer": "Blatt",
+   "questions": [
+    "Was ist ein Blatt ?",
+    "Erklär mir , was ein Blatt ist .",
+    "Kannst du mir erklären , was ein Blatt ist ?"
+   ],
+   "sentence": "Ein *Blatt ist ein grüner flacher Teil einer Pflanze ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Wurzel",
+   "answer": "Wurzel",
+   "questions": [
+    "Was ist eine Wurzel ?",
+    "Erklär mir , was eine Wurzel ist .",
+    "Kannst du mir erklären , was eine Wurzel ist ?"
+   ],
+   "sentence": "Eine *Wurzel ist der unterirdische Teil einer Pflanze ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Pilz",
+   "answer": "Pilz",
+   "questions": [
+    "Was ist ein Pilz ?",
+    "Erklär mir , was ein Pilz ist .",
+    "Kannst du mir erklären , was ein Pilz ist ?"
+   ],
+   "sentence": "Ein *Pilz ist ein Waldgewächs mit Kappe und Stiel ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Wald",
+   "answer": "Wald",
+   "questions": [
+    "Was ist ein Wald ?",
+    "Erklär mir , was ein Wald ist .",
+    "Kannst du mir erklären , was ein Wald ist ?"
+   ],
+   "sentence": "Ein *Wald ist ein Gebiet mit vielen Bäumen ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Wiese",
+   "answer": "Wiese",
+   "questions": [
+    "Was ist eine Wiese ?",
+    "Erklär mir , was eine Wiese ist .",
+    "Kannst du mir erklären , was eine Wiese ist ?"
+   ],
+   "sentence": "Eine *Wiese ist ein Gebiet mit Gras und Kräutern ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Berg",
+   "answer": "Berg",
+   "questions": [
+    "Was ist ein Berg ?",
+    "Erklär mir , was ein Berg ist .",
+    "Kannst du mir erklären , was ein Berg ist ?"
+   ],
+   "sentence": "Ein *Berg ist eine hohe Erhebung im Gelände ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Hügel",
+   "answer": "Hügel",
+   "questions": [
+    "Was ist ein Hügel ?",
+    "Erklär mir , was ein Hügel ist .",
+    "Kannst du mir erklären , was ein Hügel ist ?"
+   ],
+   "sentence": "Ein *Hügel ist eine kleine Erhebung im Gelände ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Tal",
+   "answer": "Tal",
+   "questions": [
+    "Was ist ein Tal ?",
+    "Erklär mir , was ein Tal ist .",
+    "Kannst du mir erklären , was ein Tal ist ?"
+   ],
+   "sentence": "Ein *Tal ist eine Senke zwischen hohen Erhebungen ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Fluss",
+   "answer": "Fluss",
+   "questions": [
+    "Was ist ein Fluss ?",
+    "Erklär mir , was ein Fluss ist .",
+    "Kannst du mir erklären , was ein Fluss ist ?"
+   ],
+   "sentence": "Ein *Fluss ist ein großes fließendes Gewässer ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Bach",
+   "answer": "Bach",
+   "questions": [
+    "Was ist ein Bach ?",
+    "Erklär mir , was ein Bach ist .",
+    "Kannst du mir erklären , was ein Bach ist ?"
+   ],
+   "sentence": "Ein *Bach ist ein kleines fließendes Gewässer ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein See",
+   "answer": "See",
+   "questions": [
+    "Was ist ein See ?",
+    "Erklär mir , was ein See ist .",
+    "Kannst du mir erklären , was ein See ist ?"
+   ],
+   "sentence": "Ein *See ist ein stehendes Gewässer im Binnenland ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Insel",
+   "answer": "Insel",
+   "questions": [
+    "Was ist eine Insel ?",
+    "Erklär mir , was eine Insel ist .",
+    "Kannst du mir erklären , was eine Insel ist ?"
+   ],
+   "sentence": "Eine *Insel ist ein Stück Land mitten im Wasser ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Strand",
+   "answer": "Strand",
+   "questions": [
+    "Was ist ein Strand ?",
+    "Erklär mir , was ein Strand ist .",
+    "Kannst du mir erklären , was ein Strand ist ?"
+   ],
+   "sentence": "Ein *Strand ist ein sandiges Ufer ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Höhle",
+   "answer": "Höhle",
+   "questions": [
+    "Was ist eine Höhle ?",
+    "Erklär mir , was eine Höhle ist .",
+    "Kannst du mir erklären , was eine Höhle ist ?"
+   ],
+   "sentence": "Eine *Höhle ist ein natürlicher Hohlraum im Gestein ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Stein",
+   "answer": "Stein",
+   "questions": [
+    "Was ist ein Stein ?",
+    "Erklär mir , was ein Stein ist .",
+    "Kannst du mir erklären , was ein Stein ist ?"
+   ],
+   "sentence": "Ein *Stein ist ein hartes Stück Fels ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "eine Wolke",
+   "answer": "Wolke",
+   "questions": [
+    "Was ist eine Wolke ?",
+    "Erklär mir , was eine Wolke ist .",
+    "Kannst du mir erklären , was eine Wolke ist ?"
+   ],
+   "sentence": "Eine *Wolke ist eine Ansammlung winziger Tropfen am Himmel ."
+  },
+  {
+   "topic": "nature_things",
+   "subject": "ein Blitz",
+   "answer": "Blitz",
+   "questions": [
+    "Was ist ein Blitz ?",
+    "Erklär mir , was ein Blitz ist .",
+    "Kannst du mir erklären , was ein Blitz ist ?"
+   ],
+   "sentence": "Ein *Blitz ist eine helle elektrische Entladung am Himmel ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Arzt",
+   "answer": "Arzt",
+   "questions": [
+    "Was ist ein Arzt ?",
+    "Erklär mir , was ein Arzt ist .",
+    "Kannst du mir erklären , was ein Arzt ist ?"
+   ],
+   "sentence": "Ein *Arzt ist ein Mensch , der Kranke heilt ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Bäcker",
+   "answer": "Bäcker",
+   "questions": [
+    "Was ist ein Bäcker ?",
+    "Erklär mir , was ein Bäcker ist .",
+    "Kannst du mir erklären , was ein Bäcker ist ?"
+   ],
+   "sentence": "Ein *Bäcker ist ein Handwerker , der Teigwaren backt ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Tischler",
+   "answer": "Tischler",
+   "questions": [
+    "Was ist ein Tischler ?",
+    "Erklär mir , was ein Tischler ist .",
+    "Kannst du mir erklären , was ein Tischler ist ?"
+   ],
+   "sentence": "Ein *Tischler ist ein Handwerker , der Möbel baut ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Schneider",
+   "answer": "Schneider",
+   "questions": [
+    "Was ist ein Schneider ?",
+    "Erklär mir , was ein Schneider ist .",
+    "Kannst du mir erklären , was ein Schneider ist ?"
+   ],
+   "sentence": "Ein *Schneider ist ein Handwerker , der Kleidung näht ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Friseur",
+   "answer": "Friseur",
+   "questions": [
+    "Was ist ein Friseur ?",
+    "Erklär mir , was ein Friseur ist .",
+    "Kannst du mir erklären , was ein Friseur ist ?"
+   ],
+   "sentence": "Ein *Friseur ist ein Handwerker , der Haare schneidet ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Koch",
+   "answer": "Koch",
+   "questions": [
+    "Was ist ein Koch ?",
+    "Erklär mir , was ein Koch ist .",
+    "Kannst du mir erklären , was ein Koch ist ?"
+   ],
+   "sentence": "Ein *Koch ist ein Mensch , der Speisen zubereitet ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Bauer",
+   "answer": "Bauer",
+   "questions": [
+    "Was ist ein Bauer ?",
+    "Erklär mir , was ein Bauer ist .",
+    "Kannst du mir erklären , was ein Bauer ist ?"
+   ],
+   "sentence": "Ein *Bauer ist ein Mensch , der Felder bestellt und Vieh hält ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Polizist",
+   "answer": "Polizist",
+   "questions": [
+    "Was ist ein Polizist ?",
+    "Erklär mir , was ein Polizist ist .",
+    "Kannst du mir erklären , was ein Polizist ist ?"
+   ],
+   "sentence": "Ein *Polizist ist ein Beamter , der für Sicherheit sorgt ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Pilot",
+   "answer": "Pilot",
+   "questions": [
+    "Was ist ein Pilot ?",
+    "Erklär mir , was ein Pilot ist .",
+    "Kannst du mir erklären , was ein Pilot ist ?"
+   ],
+   "sentence": "Ein *Pilot ist ein Mensch , der Luftfahrzeuge steuert ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Freund",
+   "answer": "Freund",
+   "questions": [
+    "Was ist ein Freund ?",
+    "Erklär mir , was ein Freund ist .",
+    "Kannst du mir erklären , was ein Freund ist ?"
+   ],
+   "sentence": "Ein *Freund ist ein Mensch , den man gern hat ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Nachbar",
+   "answer": "Nachbar",
+   "questions": [
+    "Was ist ein Nachbar ?",
+    "Erklär mir , was ein Nachbar ist .",
+    "Kannst du mir erklären , was ein Nachbar ist ?"
+   ],
+   "sentence": "Ein *Nachbar ist ein Mensch , der nebenan wohnt ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "eine Mutter",
+   "answer": "Mutter",
+   "questions": [
+    "Was ist eine Mutter ?",
+    "Erklär mir , was eine Mutter ist .",
+    "Kannst du mir erklären , was eine Mutter ist ?"
+   ],
+   "sentence": "Eine *Mutter ist eine Frau , die ein Kind hat ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Vater",
+   "answer": "Vater",
+   "questions": [
+    "Was ist ein Vater ?",
+    "Erklär mir , was ein Vater ist .",
+    "Kannst du mir erklären , was ein Vater ist ?"
+   ],
+   "sentence": "Ein *Vater ist ein Mann , der ein Kind hat ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "ein Bruder",
+   "answer": "Bruder",
+   "questions": [
+    "Was ist ein Bruder ?",
+    "Erklär mir , was ein Bruder ist .",
+    "Kannst du mir erklären , was ein Bruder ist ?"
+   ],
+   "sentence": "Ein *Bruder ist ein Junge mit denselben Eltern ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "eine Schwester",
+   "answer": "Schwester",
+   "questions": [
+    "Was ist eine Schwester ?",
+    "Erklär mir , was eine Schwester ist .",
+    "Kannst du mir erklären , was eine Schwester ist ?"
+   ],
+   "sentence": "Eine *Schwester ist ein Mädchen mit denselben Eltern ."
+  },
+  {
+   "topic": "people_around",
+   "subject": "eine Familie",
+   "answer": "Familie",
+   "questions": [
+    "Was ist eine Familie ?",
+    "Erklär mir , was eine Familie ist .",
+    "Kannst du mir erklären , was eine Familie ist ?"
+   ],
+   "sentence": "Eine *Familie ist eine Gruppe aus Eltern und Kindern ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "ein Klavier",
+   "answer": "Klavier",
+   "questions": [
+    "Was ist ein Klavier ?",
+    "Erklär mir , was ein Klavier ist .",
+    "Kannst du mir erklären , was ein Klavier ist ?"
+   ],
+   "sentence": "Ein *Klavier ist ein Tasteninstrument mit weißen und schwarzen Tasten ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "eine Gitarre",
+   "answer": "Gitarre",
+   "questions": [
+    "Was ist eine Gitarre ?",
+    "Erklär mir , was eine Gitarre ist .",
+    "Kannst du mir erklären , was eine Gitarre ist ?"
+   ],
+   "sentence": "Eine *Gitarre ist ein Saiteninstrument zum Zupfen ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "eine Geige",
+   "answer": "Geige",
+   "questions": [
+    "Was ist eine Geige ?",
+    "Erklär mir , was eine Geige ist .",
+    "Kannst du mir erklären , was eine Geige ist ?"
+   ],
+   "sentence": "Eine *Geige ist ein Saiteninstrument , das man mit einem Bogen streicht ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "eine Trommel",
+   "answer": "Trommel",
+   "questions": [
+    "Was ist eine Trommel ?",
+    "Erklär mir , was eine Trommel ist .",
+    "Kannst du mir erklären , was eine Trommel ist ?"
+   ],
+   "sentence": "Eine *Trommel ist ein Schlaginstrument mit gespanntem Fell ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "eine Flöte",
+   "answer": "Flöte",
+   "questions": [
+    "Was ist eine Flöte ?",
+    "Erklär mir , was eine Flöte ist .",
+    "Kannst du mir erklären , was eine Flöte ist ?"
+   ],
+   "sentence": "Eine *Flöte ist ein schmales Blasinstrument mit Löchern ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "eine Trompete",
+   "answer": "Trompete",
+   "questions": [
+    "Was ist eine Trompete ?",
+    "Erklär mir , was eine Trompete ist .",
+    "Kannst du mir erklären , was eine Trompete ist ?"
+   ],
+   "sentence": "Eine *Trompete ist ein lautes Blasinstrument aus Messing ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "eine Glocke",
+   "answer": "Glocke",
+   "questions": [
+    "Was ist eine Glocke ?",
+    "Erklär mir , was eine Glocke ist .",
+    "Kannst du mir erklären , was eine Glocke ist ?"
+   ],
+   "sentence": "Eine *Glocke ist ein hohler Klangkörper aus Metall , der läutet ."
+  },
+  {
+   "topic": "music_things",
+   "subject": "ein Lied",
+   "answer": "Lied",
+   "questions": [
+    "Was ist ein Lied ?",
+    "Erklär mir , was ein Lied ist .",
+    "Kannst du mir erklären , was ein Lied ist ?"
+   ],
+   "sentence": "Ein *Lied ist ein kurzes Musikstück zum Singen ."
+  }
+ ]
+}

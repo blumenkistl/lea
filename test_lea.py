@@ -12,13 +12,15 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
-from lea import CHOICES, MIDDLE, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
+from lea import CHOICES, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
+from rephrasing import pairs
 from server import make_handler
 from trainer import Trainer
 
 
 @pytest.fixture
-def lea(tmp_path):
+def lea(tmp_path, monkeypatch):
+    monkeypatch.setattr("lea.MIDDLE", 512)  # half of what she is born with: the tests take half as long
     lea = Lea(tmp_path / "life")
     lea.read([tokenize("Anna Gruber wohnt in Seeburg."), tokenize("Paul Huber trinkt gern Tee")])
     return lea
@@ -59,8 +61,8 @@ def test_a_life_goes_on_after_a_restart(lea, tmp_path):
         one.correct(entry["id"], "Paul Huber trinkt gern Tee.")
     first, second = (np.load(x.directory / x.state["brain_file"]) for x in (lea, twin))
     assert first.files == second.files
-    # a question is not saved with the brain: the counts of heard moments may differ, no more
-    counts = {"brain", "memories/longterm/heard", "memories/longterm/moments"}
+    # a question is not saved with the brain: the counts of what was heard may differ, no more
+    counts = {"brain", *("memories/longterm/" + x for x in ("heard", "moments", "asked_counts", "questions"))}
     assert all(np.array_equal(first[k], second[k]) for k in first.files if k not in counts)
 
 
@@ -103,16 +105,16 @@ def test_she_tells_one_sentence_after_another(tmp_path):
         wrong = 0
         for before, words in zip([None, first, rest[0]], [first, *rest], strict=True):
             for i, word in enumerate(words):
-                said = lea._next_word(question, words[:i], before)
+                said = lea._next_word(question if before is None else [], words[:i], before)
                 if said is None or said.lower() != word.lower():
                     wrong += 1
                     target = np.eye(CHOICES)[spelling(lea._spell(word))].reshape(1, -1)
-                    lea._listen(question, words[:i], told=before)
+                    lea._listen(question if before is None else [], words[:i], told=before)
                     lea.brain.lesson(SILENCE, targets=target)
         if not wrong:
             break
-    assert [written(x) for x in lea.go_on(question, first)] == text[1:]
-    assert lea.go_on(question, tokenize("Eva Lang isst Brot.")) == []  # nothing was told after it
+    assert [written(x) for x in lea.go_on(first)] == text[1:]
+    assert lea.go_on(tokenize("Eva Lang isst Brot.")) == []  # nothing was told after it
     assert Lea(lea.directory)._links == lea._links
 
 
@@ -212,7 +214,7 @@ def test_the_page_gets_the_readings_of_the_latest_answer(lea):
     vitals = json.loads(json.dumps(lea.vitals()))
     assert vitals["neurons"] > 3000 and vitals["records"] == 19 and vitals["sentences"] == 2
     assert vitals["latest"]["settled"] and 0 <= vitals["latest"]["certainty"] <= 1
-    assert len(vitals["latest"]["cells"]["association"]) == MIDDLE
+    assert len(vitals["latest"]["cells"]["association"]) == 512
     assert lea.twin().latest is None
 
 
@@ -228,6 +230,10 @@ def test_every_question_leads_to_a_sentence_with_its_answer():
         for word in heard(fact.words):
             holding[word].add(i)
     weight = {w: math.log((len(facts) + 1) / (len(at) + 1)) for w, at in holding.items()}
+    # and at most their rarity among the questions she has heard
+    asked = Counter(w for f in facts for q in f.questions for w in heard(tokenize(q)))
+    questions = sum(len(f.questions) for f in facts)
+    weight = {w: min(x, math.log((questions + 100) / max(asked[w], 1))) for w, x in weight.items()}
     lost = []
     for fact in facts:
         for question in fact.questions:
@@ -241,3 +247,139 @@ def test_every_question_leads_to_a_sentence_with_its_answer():
             if any(facts[i].words != fact.words for i, s in shares.items() if s > best - 1e-9):
                 lost.append(question)
     assert not lost
+
+
+def test_a_long_text_hangs_together_across_calls(tmp_path):
+    lea = Lea(tmp_path / "life")
+    text = [tokenize(x) for x in ("Der Fuchs friert.", "Die Eule ruft laut.", "Beide schlafen bald ein.")]
+    lea.read(text[:2])  # the end was told too early
+    assert lea._follows == {0: 1, 1: 1}
+    lea.read(text[:2], more=True)
+    lea.read(text[1:])
+    assert lea._follows == {0: 1, 1: 2, 2: 2}
+    writes = lea.brain.longterm.counts["writes"]
+    assert lea.read(text) == {"read": 0, "known": 3} and lea.brain.longterm.counts["writes"] == writes
+
+
+def test_two_facts_answer_one_question(tmp_path):
+    lea = Lea(tmp_path / "life")
+    for fact in ("Die Stadt Ulm liegt in Norland.", "Die Stadt Rom liegt in Sudland.",
+                 "Die Währung von Norland ist Taler.", "Die Währung von Sudland ist Gulden.",
+                 "Die Hauptstadt von Norland ist Altenfels.", "Anna Gruber spielt Geige.",
+                 "Paul Huber trinkt gern Tee.", "Hunde sind Haustiere.", "Eva Lang malt Bilder.",
+                 "Gold ist ein Metall.", "Brot besteht aus Mehl.", "Otto Maier kocht Suppe."):
+        lea.read([tokenize(fact)])
+
+    def read(question):
+        """The sentence she finds, untrained, for each word she has to say."""
+        lea._listen(tokenize(question), [])
+        lea.brain.act(SILENCE, greedy=True)
+        return written(lea.state["sentences"][lea.recalled()]["words"])
+
+    question = "Welche Währung hat das Land , in dem die Stadt {} liegt ?"
+    assert read(question.format("Ulm")) == "Die Währung von Norland ist Taler."
+    assert read(question.format("Rom")) == "Die Währung von Sudland ist Gulden."
+    assert read("In welchem Land liegt die Stadt Ulm ?") == "Die Stadt Ulm liegt in Norland."
+    lea.read([tokenize("Ich kenne die Land-Namen Norland und Sudland .")])  # a piece of the rest
+    assert read("In welchem Land liegt die Stadt Ulm ?") == "Die Stadt Ulm liegt in Norland."
+    assert read("Welches Instrument spielt Anna Gruber ?") == "Anna Gruber spielt Geige."
+    # a life begun before she could link goes on with it
+    own = lea.brain.longterm.own_entries
+    lea.brain.longterm.own, lea.brain.longterm.rest = None, False
+    lea.save()
+    assert Lea(lea.directory).brain.longterm.own_entries == own
+
+
+def test_a_question_is_counted_once_and_its_common_words_lose_weight(tmp_path):
+    lea = Lea(tmp_path / "life")
+    lea.read([tokenize("Anna Gruber spielt Geige."), tokenize("Was machst du hier , rief der Riese.")])
+    memory = lea.brain.longterm
+
+    def weights():
+        entries = [memory.entry(np.asarray(memory.message.code(lea._heard(w)))[0]) for w in ("was", "geige")]
+        return memory.weights(0, np.array(entries))
+
+    before = weights()
+    for _ in range(3):
+        lea.ask("Was machst du?")
+    assert memory.questions == 3
+    memory.asked_in = {e: 900 * n for e, n in memory.asked_in.items()}  # as after many questions
+    was, geige = weights()
+    assert was < before[0] and geige == before[1]
+
+
+def test_only_a_remembered_word_is_practised(tmp_path):
+    lea = Lea(tmp_path / "life")
+    lea.read([tokenize("Anna Gruber spielt Geige.")])
+    synapses = lea.brain.brain.efficacy.copy()
+    assert lea.teach(tokenize("Was spielt Anna Gruber?"), tokenize("Der Riese schläft."))
+    assert np.array_equal(synapses, lea.brain.brain.efficacy)  # she remembers another sentence
+    lea.teach(tokenize("Was spielt Anna Gruber?"), tokenize("Anna Gruber spielt Geige."))
+    assert not np.array_equal(synapses, lea.brain.brain.efficacy)
+
+
+def test_a_reset_lea_knows_nothing_and_the_old_life_is_kept(lea):
+    lea.ask("Wo wohnt Anna Gruber?")
+    old = json.dumps(lea.state)
+    lea.training = True
+    with pytest.raises(LeaError):
+        lea.reset()
+    lea.training = False
+    status = Trainer(lea).reset()
+    assert status["run"] is None and not status["can_undo"]
+    assert lea.state["sentences"] == lea.state["conversation"] == []
+    assert lea.brain.longterm.counts["writes"] == 0
+    assert not lea.holds(tokenize("Anna Gruber wohnt in Seeburg."))
+    lea.read([tokenize("Paul Huber trinkt gern Tee.")])
+    assert Lea(lea.directory).state == lea.state
+    assert json.loads((lea.directory.with_name("life-old-1") / "life.json").read_text()) == json.loads(old)
+
+
+def test_only_a_slip_of_the_tongue_is_asked_about_again(lea):
+    trainer, rng = Trainer(lea), np.random.default_rng(0)
+    run = {"asked": 0, "corrected": 0, "mistakes": []}
+    fact = next(f for f in choose(["chemistry"]))
+    assert trainer._ask(fact, rng, run)  # never told: she remembers another sentence, or none
+    lea.read([list(fact.words)])
+    assert not trainer._ask(fact, rng, run)  # she remembers it and cannot say it yet
+    assert [m["slip"] for m in run["mistakes"]] == [False, True]
+
+
+def test_a_sentence_in_another_order_is_practised_but_never_kept(lea):
+    question, right = "Sag anders: Paul Huber trinkt gern Tee", "Gern trinkt Paul Huber Tee."
+    records, helpers = lea.brain.longterm.counts["writes"], list(lea.state["helper_words"])
+    for _ in range(6):
+        entry = lea.correct(lea.ask(question)["id"], right)
+        if entry["correction"]["learned"]:
+            break
+    entry = lea.ask(question)
+    assert entry["answer"].lower() == right.lower() and entry["doubt"] is None
+    lea.reward(entry["id"])
+    assert not lea.holds(tokenize(right)) and lea.state["helper_words"] == helpers
+    assert lea.brain.longterm.counts["writes"] == records
+    # the heard order, a lost word or babble is no rephrasing
+    heard = tokenize("Paul Huber trinkt gern Tee.")
+    for said in (heard, ["Gern", "trinkt", "Paul", "Tee", "."], ["Gern", None]):
+        assert lea.doubt(tokenize(question + "."), said)
+
+
+def test_a_lea_who_never_practised_it_is_not_asked_for_another_order(lea):
+    del lea.state["rephrases"]  # as in the lives with 512 neurons
+    with pytest.raises(LeaError):
+        lea.ask("Sag anders: Paul Huber trinkt gern Tee.")
+    with pytest.raises(LeaError):
+        Trainer(lea).start(5, "small", ["chemistry"], rephrase=True)
+
+
+def test_rephrasing_is_trained_beside_the_questions(lea, monkeypatch):
+    for name in ("EXAM_FACTS", "REPHRASED_EXAM", "REPHRASED"):
+        monkeypatch.setattr(f"trainer.{name}", 2)
+    trainer = Trainer(lea)
+    trainer.start(5, "small", ["chemistry"], rephrase=True)
+    trainer.thread.join(300)
+    run = trainer.status()["run"]
+    assert trainer.problem is None and run["ended"] == "done" and run["rephrased"] == 2
+    assert all(set(x) == {"asked", "known_wording", "new_wording", "rephrased"} for x in run["exams"])
+    practised = {m["right"] for m in run["mistakes"] if m["question"].startswith("Sag anders")}
+    assert practised <= {written(p.asked) for p in pairs() if not p.held_out}
+    assert not any(lea.holds(p.asked) for p in pairs())

@@ -57,7 +57,7 @@ MAX_VOCABULARY = 50_000  # different words heard, below the 65,536 spellings
 RECORDS = 100_000  # one record per word of every sentence, and of every sentence told after another
 MAX_WORDS = 60  # words per sentence or question
 LONGEST = MAX_WORDS + 1  # she is stopped after this many words
-TOLD = 5  # and after this many sentences
+TOLD = 100  # and after this many sentences; a ring ends earlier, where she would repeat herself
 PIECE = 5  # letters in a piece of a word
 ROUNDS = 5  # how often one correction is repeated at most
 LESSONS = 2  # lessons on a word she says wrong
@@ -67,17 +67,23 @@ STOP = "."
 TURN = fx.WIDTH + PARTS * CHOICES  # the channel of the turn, after form and spelling
 OWN = TURN + 1  # her own voice is heard on channels of its own
 INPUTS = OWN + fx.WIDTH
-MIDDLE = 512  # neurons between hearing and memory on one side and speaking on the other
+MATCH = 0.4  # the share of a question that a sentence must hold to be remembered
+# neurons between hearing and memory on one side and speaking on the other. A Lea born with 512 goes on
+MIDDLE = 1024
 FORMAT = 5  # of ``life.json``; a brain cannot grow, and lives of format 4 have 128 in the middle
 # German question words and articles say nothing about which sentence is meant, nor do the common
 # ways to ask. Every further helper word is learned from confirmed answers (``Lea.confirm``).
 GRAMMAR = """wer wen wem wessen was wann wo woher wohin wie warum welche welcher welches welchen
 welchem der die das den dem des ein eine einen einem einer ist""".split()
 ASKING = """du mir uns bitte denn mal ein paar gibt es kennst kennt weißt kannst könntest nenne nenn
-nennen sag sage sagen erzähl erzähle erzählen erklär erkläre erklären etwas über""".split()
+nennen sag sage sagen erzähl erzähle erzählen erklär erkläre erklären etwas über
+bist hast hat wohnst lernst dich dir dein deine viele denn man womit von vom
+landes autor autors maler malers regisseur regisseurs""".split()
 # never nouns: a capital in the middle of a sentence was a title's
 LITTLE = {*GRAMMAR, *"im vom zum am und oder von drei zwei sieben man zurück the".split()}
 # asked with one of these words she is listened to beyond the first full stop
+ASK = ["Sag", "anders", ":"]  # and then a sentence: she is to say it in another order
+LOOSE = {"ist", "hat", "von", "für"}  # words that may change with the order
 TELL = {"erzähl", "erzähle", "erzählst", "erzählen", "weißt"}
 FOLD = str.maketrans({"ä": "a", "ö": "o", "ü": "u", "ß": "s"})
 SILENCE = np.zeros((1, INPUTS))
@@ -129,6 +135,18 @@ def pieces(word: str) -> list[str]:
     return sorted({word[i:i + PIECE] for i in {*range(0, last // 2 + 1, 2), *range(last, last // 2, -2)}})
 
 
+def to_rephrase(question: list[str]) -> list[str] | None:
+    """The sentence she is asked to say in another order, or None for any other question."""
+    lead = len(ASK)
+    return question[lead:] if [w.lower() for w in question[:lead]] == [w.lower() for w in ASK] else None
+
+
+def reordered(said: list[str | None], heard: list[str]) -> bool:
+    """Whether the same words were said in another order."""
+    a, b = ([(w or "").lower() for w in words] for words in (said, heard))
+    return a != b and Counter(w for w in a if w not in LOOSE) == Counter(w for w in b if w not in LOOSE)
+
+
 def related(asked: str, held: str, known: bool) -> bool:
     """Whether a word of a question is another form of a held word or, unless she knows it as a word
     of its own ("Estland" is not a misspelt "Lettland"), a slip of the pen."""
@@ -161,6 +179,7 @@ class Lea:
         self.lock = threading.RLock()
         self.put_away: Path | None = None  # where an older life was moved to
         self.found: int | None = None  # the sentence read for the latest answer
+        self.through: int | None = None  # the one that led to it, where the question asked two facts
         self._still_hears: tuple | None = None  # the words heard last, and the brain's state then
         self._certainty = 1.0  # the lowest of the sentence she is saying
         self.latest: dict | None = None  # readings of the latest answer, for the page
@@ -176,6 +195,10 @@ class Lea:
         file = self.directory / "life.json"
         if not file.exists() or json.loads(file.read_text(encoding="utf-8"))["format"] >= FORMAT:
             return
+        self._put_away()
+
+    def _put_away(self) -> None:
+        """Keep the life under another name and leave its directory empty."""
         number = 1
         while (place := self.directory.with_name(f"{self.directory.name}-old-{number}")).exists():
             number += 1
@@ -187,19 +210,39 @@ class Lea:
         self.brain = Brain.compose(
             INPUTS, PARTS * CHOICES, slots=(CHOICES,) * PARTS, modules=(MIDDLE,), seed=seed,
             backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
-            longterm_fade=False, longterm_distinct=0.1, longterm_match=0.5, longterm_best=True,
-            longterm_motor=0.05)
+            longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
+            longterm_motor=0.05, longterm_rest=True, longterm_own=OWN,
+            longterm_asked=True)
+        self.brain.longterm.counting = False  # but in ``hear_question``
         self.state = {"format": FORMAT, "born": time.strftime("%Y-%m-%d %H:%M"), "seed": seed,
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
-                      "spans": [], "conversation": [], "training": [], "helper_words": list(GRAMMAR)}
+                      "spans": [], "conversation": [], "training": [], "helper_words": list(GRAMMAR),
+                      # practised from birth on; later it would cost her the answers
+                      "rephrases": True}
         self._index()
         self.save()
+
+    def _link_facts(self, brain: Brain) -> None:
+        """A life begun before her memory could chain two facts goes on with it. What she had heard
+        from others is told from her own voice by the words she knows."""
+        memory = brain.longterm
+        memory.match = MATCH
+        memory.asked, memory.counting = True, False  # she counts from here on, in ``hear_question``
+        if memory.own is not None:
+            return
+        memory.rest, memory.own = True, OWN
+        heard = set()
+        for key in self.state["spellings"]:
+            for x in (self._heard(key), *(self._moment("piece " + p) for p in pieces(key))):
+                heard.add(memory.entry(np.asarray(memory.message.code(x))[0]))
+        memory.own_entries = set(range(memory.entries)) - heard
 
     def _index(self) -> None:
         self._by_spelling = {n: word for word, (n, _) in self.state["spellings"].items()}
         self._starts, self._places, self._records = [], {}, 0
         self._cases: dict[str, Counter] = {}  # how a word was written, a sentence's first word aside
         self._links: set[tuple[int, int]] = set()
+        self._follows: dict[int, int] = {}  # what she heard last after a sentence; itself: the end
         for i, sentence in enumerate(self.state["sentences"]):
             self._place(i, sentence["words"])
         for span in self.state["spans"]:
@@ -211,6 +254,7 @@ class Lea:
         self._records += records
         if after >= 0:
             self._links.add((after, sentence))
+            self._follows[after] = sentence
 
     def _note(self, *span: int) -> None:
         self.state["spans"].append(list(span))
@@ -224,6 +268,7 @@ class Lea:
     def _load(self) -> None:
         self.state = json.loads((self.directory / "life.json").read_text(encoding="utf-8"))
         self.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
+        self._link_facts(self.brain)
         self._index()
         self.set_lesson_rate(1.0)  # a training that broke off may have left it lower
 
@@ -231,9 +276,10 @@ class Lea:
         """A private copy of the saved life for exams; nothing it hears reaches Lea."""
         other = object.__new__(Lea)
         other.directory, other.lock, other.training = None, threading.RLock(), False
-        other.latest = other.found = other._still_hears = None
+        other.latest = other.found = other.through = other._still_hears = None
         other.state = copy.deepcopy(self.state)
         other.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
+        other._link_facts(other.brain)
         other._index()
         return other
 
@@ -248,6 +294,14 @@ class Lea:
             shutil.copy2(self.directory / name, fresh / name)
         shutil.rmtree(folder, ignore_errors=True)
         fresh.rename(folder)
+
+    def reset(self) -> None:
+        """Lea is born again and knows nothing. Her life so far stays on the disk beside the new one."""
+        with self.lock:
+            self._not_training()
+            self._put_away()
+            self._still_hears = self.found = self.through = self.latest = None
+            self._be_born(0)
 
     def undo_training(self) -> None:
         with self.lock:
@@ -381,7 +435,7 @@ class Lea:
         """Hear a sentence she keeps told after another one, or, with None, that nothing follows."""
         after = self._places[tuple(w.lower() for w in before)]
         number = after if words is None else self._places[tuple(w.lower() for w in words)]
-        if (after, number) in self._links:
+        if self._follows.get(after) == number:
             return
         spoken = [STOP] if words is None else words
         if self._records + len(spoken) > RECORDS:
@@ -415,22 +469,25 @@ class Lea:
     def answer(self, question: list[str]) -> list[str | None]:
         """What she says to the question, up to the full stop or the first babbled word."""
         said: list[str | None] = []
-        self.found = None
+        self.found = self.through = None
         while len(said) < LONGEST and (not said or said[-1] not in (STOP, None)):
             said.append(self._next_word(question, said))
             if len(said) == 1:
                 self.found = self.recalled()
+                self.through = self._sentence_of(self.brain.longterm.linked.get(0, -1))
         return said
 
-    def go_on(self, question: list[str], first: list[str]) -> list[list[str | None]]:
-        """What she tells after the first sentence. She is stopped where she repeats herself, babbles,
-        or says a sentence nobody told her after the last one: then her memory holds no more."""
+    def go_on(self, first: list[str]) -> list[list[str | None]]:
+        """What she tells after the first sentence. She no longer hears the question, only what she has
+        just told: with it, the sentence that answers best would come again and again. She is stopped
+        where she repeats herself, babbles, or says a sentence nobody told her after the last one: then
+        her memory holds no more."""
         out, told = [], first
         while len(out) + 1 < TOLD:
             said: list[str | None] = []
             after = self._places.get(tuple(w.lower() for w in told))
             while len(said) < LONGEST and (not said or said[-1] not in (STOP, None)):
-                said.append(self._next_word(question, said, told))
+                said.append(self._next_word([], said, told))
                 if len(said) == 1 and (after, self.recalled()) not in self._links:
                     return out
             if said == [STOP] or any(same(said, x) for x in [first, *out]):
@@ -475,7 +532,9 @@ class Lea:
 
     def recalled(self) -> int | None:
         """The sentence whose record the brain itself read for its latest word."""
-        record = int(np.asarray(self.brain.longterm.read_slots).reshape(-1)[0])
+        return self._sentence_of(int(np.asarray(self.brain.longterm.read_slots).reshape(-1)[0]))
+
+    def _sentence_of(self, record: int) -> int | None:
         return (self.state["spans"][bisect_right(self._starts, record) - 1][0] if record >= 0
                 else None)
 
@@ -492,12 +551,17 @@ class Lea:
         Her certainty does not tell: she answers about strangers as surely as about people she
         knows. This check runs beside the brain and changes neither its read nor its answer.
         """
+        heard = to_rephrase(question)
+        if heard is not None:
+            return (None if reordered(said, heard) else
+                    {"kind": "babble" if said[-1] is None else "jumble", "words": []})
         if self.found is None:
             return {"kind": "nothing", "words": []}
         if None not in said and self.holds(said) and not self.missing(question, said):
             return None  # several sentences can answer an open question: any of them will do
         sentence = self.state["sentences"][self.found]["words"]
-        words = self.missing(question, sentence)
+        led = [] if self.through is None else self.state["sentences"][self.through]["words"]
+        words = self.missing(question, [*led, *sentence])
         if words:
             told = {w.lower() for s in self.state["sentences"] for w in s["words"]}
             strange = [w for w in words if w.lower() not in told]
@@ -519,14 +583,45 @@ class Lea:
             self.brain.retune(learning=replace(self.brain.learner.config, eta=rate,
                                                eta_bias=rate / 10))
 
-    def teach(self, question: list[str], sentence: list[str]) -> list[dict]:
-        """She speaks; where her next word is wrong the teacher says the right one and goes on."""
+    def _remembers(self, word: str) -> bool:
+        """Whether the record her brain has just read for the next word holds this one."""
+        memory = self.brain.longterm
+        record = int(np.asarray(memory.read_slots).reshape(-1)[0])
+        return record >= 0 and bool(((np.asarray(memory.stores[0].values[record]) > 0)
+                                     == (self._heard(word)[0] > 0)).all())
+
+    def hear_question(self, words: list[str]) -> None:
+        """Hear a question to its end, before she speaks. Her brain counts the words of the questions
+        it has heard: those of many questions ("was", "du", "mir") say little about the sentence that
+        is meant. Her own voice is left out, for its silence before a first word is in every one."""
+        self._still_hears = None
+        self.brain.reset()
+        for word in words:
+            for moment in (self._heard(word), *(self._moment("piece " + p) for p in pieces(word))):
+                self.brain.act(moment, greedy=True)
+        turn = np.zeros((1, INPUTS))
+        turn[0, TURN] = 1.0
+        self.brain.act(turn, greedy=True)
+        self.brain.longterm.counting = True
+        self.brain.act(SILENCE, greedy=True)
+        self.brain.longterm.counting = False
+
+    def teach(self, question: list[str], sentence: list[str], by_heart: bool = True) -> list[dict]:
+        """She speaks; where her next word is wrong the teacher says the right one and goes on.
+
+        A word is practised only where she remembered it and said another. Where she remembered
+        another sentence, a lesson would teach her to say what she does not remember, and that
+        spoils how she says what she does. What is not to be known ``by_heart``, a sentence in
+        another order, no record holds: there every wrong word is practised."""
         wrong = []
+        self.hear_question(question)
         for i, word in enumerate(sentence):
             said = self._next_word(question, sentence[:i])
             if said is not None and said.lower() == word.lower():
                 continue
-            wrong.append({"at": i, "said": said})
+            wrong.append({"at": i, "said": said, "remembered": self._remembers(word)})
+            if by_heart and not wrong[-1]["remembered"]:
+                continue
             target = np.eye(CHOICES)[spelling(self._spell(word))].reshape(1, -1)
             for _ in range(LESSONS):
                 self._listen(question, sentence[:i])
@@ -554,8 +649,9 @@ class Lea:
     def holds(self, words: list[str]) -> bool:
         return tuple(w.lower() for w in words) in self._places
 
-    def read(self, sentences: list[list[str]]) -> dict:
-        """Read a text to Lea, each sentence after the one before; none is kept twice."""
+    def read(self, sentences: list[list[str]], more: bool = False) -> dict:
+        """Read a text to Lea, each sentence after the one before; none is kept twice. With ``more``
+        the text goes on in the next call, which begins with this one's last sentence."""
         checked = [self.sentence(words) for words in sentences]
         new = 0
         with self._transaction():
@@ -563,7 +659,7 @@ class Lea:
                 if not self.holds(words):
                     self.hear_sentence(words, "user")
                     new += 1
-            for before, words in zip(checked, [*checked[1:], None], strict=True):
+            for before, words in zip(checked, checked[1:] if more else [*checked[1:], None], strict=False):
                 self.hear_next(before, words)
         return {"read": new, "known": len(checked) - new}
 
@@ -572,16 +668,22 @@ class Lea:
         if not any(map(is_word, words)) or len(words) > MAX_WORDS:
             raise LeaError(f"Bitte eine Frage mit 1 bis {MAX_WORDS} Wörtern stellen.")
         if is_word(words[-1]):
-            words.append("?")
+            words.append(STOP if to_rephrase(words) else "?")
+        if to_rephrase(words) is not None and not self.state.get("rephrases"):
+            raise LeaError("Sätze umformen lernt nur eine neue Lea, von Anfang an. "
+                           "Diese hier würde dabei ihre Antworten verlernen.")
         with self._transaction(learns=False):
+            self.hear_question(words)
             said = self.answer(words)
             doubt = self.doubt(words, said)
-            more = (self.go_on(words, said) if doubt is None and TELL & {w.lower() for w in words}
+            more = (self.go_on(said) if doubt is None and TELL & {w.lower() for w in words}
                     else [])
             entry = {"id": len(self.state["conversation"]) + 1, "question": words, "said": said,
                      "answer": written(said), "more": [written(x) for x in more],
                      "recalled": None if self.found is None else
                      self.state["sentences"][self.found]["words"],
+                     "through": None if self.through is None else
+                     self.state["sentences"][self.through]["words"],
                      "doubt": doubt,
                      # the order of reading and asking, so that a larger brain can relive this life
                      "sentences_before": len(self.state["sentences"]),
@@ -614,7 +716,8 @@ class Lea:
                     self.brain.learn([1.0], [True], SILENCE)
                     self._still_hears = None
             entry["reward"] = 1
-            self.confirm(self.missing(question, entry["recalled"] or []))
+            if to_rephrase(question) is None:
+                self.confirm(self.missing(question, entry["recalled"] or []))
         return entry
 
     def correct(self, entry_id: int, text: str) -> dict:
@@ -624,7 +727,8 @@ class Lea:
         with self._transaction():
             entry = self._latest(entry_id)
             question = entry["question"]
-            told = entry["recalled"] is None or not same(entry["recalled"], words)
+            rephrased = to_rephrase(question) is not None  # practised only: no record is to hold it
+            told = not rephrased and (entry["recalled"] is None or not same(entry["recalled"], words))
             if told:
                 if not self.holds(words):
                     self.hear_sentence(words, "user")
@@ -632,14 +736,14 @@ class Lea:
             rounds = 0
             while True:
                 said = self.answer(question)
-                found = self.found is not None and same(self.state["sentences"][self.found]["words"],
-                                                        words)
+                found = rephrased or (self.found is not None and same(
+                    self.state["sentences"][self.found]["words"], words))
                 learned = same(said, words)
                 if learned or not found or rounds == ROUNDS:
                     break
-                self.teach(question, words)
+                self.teach(question, words, by_heart=not rephrased)
                 rounds += 1
-            if found and not told:
+            if found and not told and not rephrased:
                 self.confirm(self.missing(question, words))  # she had the right sentence
             entry["correction"] = {"sentence": written(words), "told": told, "found": found,
                                    "practice": rounds, "learned": learned}
@@ -653,5 +757,7 @@ class Lea:
                     "corrections": sum(e["correction"] is not None for e in conversation),
                     "words": len(self.state["spellings"]), "sentence_count": len(own),
                     "trained_count": len(self.state["sentences"]) - len(own),
+                    "trained_questions": sum(r["asked"] for r in self.state["training"]),
+                    "trained_corrections": sum(r["corrected"] for r in self.state["training"]),
                     "sentences": [written(words) for words in own[-200:]],
                     "conversation": conversation[-100:]}

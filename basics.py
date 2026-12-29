@@ -45,7 +45,7 @@ Astronauten | sind Menschen , die in den Weltraum fliegen
 Raketen | sind Flugkörper mit eigenem Antrieb durch Rückstoß
 """,
     "nature": """
-Vulkane | sind Öffnungen im Boden , aus denen Lava austreten kann
+Vulkane | sind Öffnungen im Boden , aus denen Lava austritt
 Erdbeben | sind plötzliche Erschütterungen des Bodens
 Gletscher | sind große Eismassen , die langsam fließen
 Wüsten | sind sehr trockene Gebiete mit wenig Niederschlag
@@ -167,7 +167,7 @@ Der Handel | ist der Austausch von Gütern | den Handel
 Religionen | sind Glaubensgemeinschaften mit heiligen Schriften
 Schulen | sind Einrichtungen , in denen Kinder lernen
 Universitäten | sind Hochschulen für Forschung und Lehre
-Bibliotheken | sind Orte , an denen man Bücher ausleihen kann
+Bibliotheken | sind Orte zum Ausleihen von Büchern
 Museen | sind Einrichtungen , die Ausstellungen zeigen
 Sprachen | sind Systeme aus Wörtern und Regeln
 """,
@@ -206,7 +206,7 @@ Ostern | ist das Fest der Auferstehung Jesu
 Fußball | ist ein Ballspiel mit elf Spielern je Mannschaft
 Schach | ist ein Brettspiel für zwei Personen
 Die Olympischen Spiele | sind ein sportlicher Wettkampf der ganzen Welt
-Häuser | sind Gebäude , in denen Menschen wohnen
+Häuser | sind Gebäude , in denen Menschen leben
 Zeitungen | sind gedruckte Nachrichten
 Wörterbücher | sind Nachschlagewerke für Wörter
 Ärzte | sind Menschen , die Kranke behandeln

@@ -24,6 +24,9 @@ move that directory away to start with a newborn Lea.
 | `wikidata.py`, `knowledge.py` | general knowledge: the download, and its sentences and questions |
 | `mathematics.py` | the category mathematics, generated |
 | `basics.py` | the category Grundwissen: what common words mean, written by hand, with open questions |
+| `rephrasing.py` | the sentences a new Lea practises to say in another order, beside the questions |
+| `things.py` | the category Dinge des Alltags: what everyday things are, in the singular, written by hand |
+| `herself.py` | the category Über Lea: what she is told about herself, written by hand |
 | `experiments/` | separate trials and the results of measurements |
 | `knowledge/*.json` | the facts by category; the trainer offers every file it finds here |
 | `knowledge/*.txt` | the same sentences to read, or to upload on the page |
@@ -53,7 +56,8 @@ about a subject with several sentences, 87 % of the tellings were free of errors
 512 neurons in the middle region 96.0, 96.4 and 96.8 % of the answers were the right sentence word
 for word. The differences lie within the spread of the seeds. Saying a sentence in another order is
 different (`experiments/rephrasing.txt`, 3 seeds each): sentences never practised, of words she had
-said, came out right in 27, 47 and 60 %. Lea therefore has 512; the results for pieces and telling
+said, came out right in 27, 47 and 60 %. A new Lea has 1,024, so that she can learn both,
+which is not measured yet; the results for pieces and telling
 above were measured with 128 and have not been repeated.
 
 Limits: 50,000 words, 100,000 records (one per word read, roughly 13,000 sentences, fewer with telling), the full name in

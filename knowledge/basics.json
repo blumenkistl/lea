@@ -341,7 +341,7 @@
   {
    "topic": "nature",
    "subject": "Vulkane",
-   "sentence": "*Vulkane sind Öffnungen im Boden , aus denen Lava austreten kann .",
+   "sentence": "*Vulkane sind Öffnungen im Boden , aus denen Lava austritt .",
    "questions": [
     "Was sind Vulkane ?",
     "Was weißt du über Vulkane ?",
@@ -1685,7 +1685,7 @@
   {
    "topic": "society",
    "subject": "Bibliotheken",
-   "sentence": "*Bibliotheken sind Orte , an denen man Bücher ausleihen kann .",
+   "sentence": "*Bibliotheken sind Orte zum Ausleihen von Büchern .",
    "questions": [
     "Was sind Bibliotheken ?",
     "Was weißt du über Bibliotheken ?",
@@ -2105,7 +2105,7 @@
   {
    "topic": "daily_life",
    "subject": "Häuser",
-   "sentence": "*Häuser sind Gebäude , in denen Menschen wohnen .",
+   "sentence": "*Häuser sind Gebäude , in denen Menschen leben .",
    "questions": [
     "Was sind Häuser ?",
     "Was weißt du über Häuser ?",

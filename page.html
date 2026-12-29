@@ -8,7 +8,8 @@
 [hidden]{display:none!important}
 body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.65 "IBM Plex Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
   background:repeating-linear-gradient(0deg,#ffffff05 0 1px,transparent 1px 4px),radial-gradient(900px 420px at 50% 0,#0d2422,transparent) var(--bg)}
-.bar{border-bottom:1px solid var(--line);padding:16px 24px;color:var(--cyan);font-size:13px;letter-spacing:.3em}
+.bar{display:flex;flex-wrap:wrap;gap:0 32px;align-items:center;border-bottom:1px solid var(--line);padding:0 24px;color:var(--cyan);font-size:13px;letter-spacing:.3em}.bar span{padding:16px 0}
+nav{display:flex;letter-spacing:.14em;text-transform:uppercase}nav a{padding:16px 18px 13px;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent}nav a:hover{color:var(--cyan)}nav a[aria-current]{color:var(--cyan);border-color:var(--cyan)}nav i{color:var(--amber);font-style:normal}
 header,main{max-width:1240px;margin:auto;padding:0 24px}
 header{padding-top:36px;padding-bottom:28px;text-align:center}
 h1{margin:0 0 6px;font-size:clamp(2.6rem,7vw,3.8rem);font-weight:400;line-height:1.1;letter-spacing:.35em;text-indent:.35em;color:var(--cyan);text-shadow:0 0 18px #3ef5ee80}
@@ -36,6 +37,7 @@ textarea{min-height:130px;resize:vertical}::placeholder{color:var(--muted);opaci
 button,.upload{display:inline-block;font:inherit;font-size:.87rem;border:1px solid var(--cyan);border-radius:0;background:transparent;color:var(--cyan);padding:8px 14px;cursor:pointer}
 button:hover:not(:disabled),.upload:hover{background:#3ef5ee1f}
 button.primary{background:var(--cyan);color:#041110;font-weight:600}button.primary:hover:not(:disabled){background:#8bfbf6}
+button.danger{border-color:var(--error);color:var(--error)}button.danger:hover:not(:disabled){background:#ff8f7d1f}
 button:disabled{opacity:.4;cursor:default}
 :focus-visible,.upload:focus-within{outline:2px solid var(--amber);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:stretch}.row input[type=text]{flex:1;width:auto;min-width:150px}
@@ -61,38 +63,42 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0;font-size:.87rem;color:var
 table{border-collapse:collapse;font-size:.87rem;margin-top:10px}th,td{text-align:left;font-weight:400;padding:4px 20px 4px 0;border-bottom:1px solid #14302f}
 details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87rem}
 </style></head><body>
-<div class="bar">Λ CADENCE</div>
+<div class="bar"><span>Λ CADENCE</span><nav aria-label="Seiten"><a href="#fragen">Fragen</a><a href="#training">Training <i id="nav-live" hidden>●</i></a></nav></div>
 <header><h1>LEA</h1><div id="stats">wacht auf …</div></header>
 <div class="stage"><main>
-<section class="wide"><h2>Training</h2>
+<section class="wide" data-page="training"><h2>Training</h2>
 <p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang bis zu 20 Minuten.</p>
 <fieldset class="row" id="categories"><legend>Wissensgebiete</legend></fieldset>
-<div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button></div>
+<div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button><button id="reset-button" class="danger" hidden>Lea zurücksetzen</button></div>
+<div class="row"><label id="rephrase-row" hidden><input type="checkbox" id="rephrase" checked> Auch Sätze umformen üben („Mark Twain starb im Jahr 1910.“ → „Im Jahr 1910 starb Mark Twain.“)</label></div>
+<p class="muted" id="rephrase-hint" hidden></p>
 <div id="progress" hidden><div class="row"><span id="progress-name"></span><span id="progress-count"></span></div>
 <div class="track" id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-name"><i></i></div></div>
 <div id="training-status" role="status"></div>
-<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span></div><div id="curve"></div>
+<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span></div><div id="curve"></div>
 <details><summary>Prüfungen als Tabelle</summary><table id="exam-table"></table></details>
 <details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
 </section>
-<section><h2>Vorlesen</h2>
+<section data-page="fragen"><h2>Fragen</h2>
+<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Nenne den vollen Namen, „er“ und „sie“ versteht sie noch nicht.</p>
+<form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
+<p id="question-wait" class="asks" hidden>Lea trainiert gerade. Fragen und Vorlesen geht wieder, sobald sie fertig ist.</p>
+<div id="question-error" class="error" role="alert"></div>
+<div id="conversation" aria-live="polite"></div>
+</section>
+<section data-page="fragen"><h2>Vorlesen</h2>
 <p class="muted">Text schreiben oder als Textdatei (.txt) hochladen. Lea spricht jeden Satz nach und merkt ihn sich. Am besten sind kurze Sätze, in denen alles Wichtige steht. Je Satz braucht sie etwa eine Fünftelsekunde.</p>
 <label for="text" class="muted">Text</label>
 <textarea id="text" placeholder="Anna Gruber wohnt in Seeburg."></textarea>
 <div class="row"><label class="upload">Datei hochladen<input type="file" id="file" accept=".txt,.md,text/plain"></label><button class="primary" id="read-button">Lea vorlesen</button></div>
 <div id="message" role="status"></div>
 <details><summary>Was Lea sich gemerkt hat</summary><ul class="sentences" id="remembered"></ul></details>
-</section>
-<section><h2>Fragen</h2>
-<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Nenne den vollen Namen, „er“ und „sie“ versteht sie noch nicht.</p>
-<form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
-<div id="question-error" class="error" role="alert"></div>
-<div id="conversation" aria-live="polite"></div>
 </section></main>
 <section id="hud" aria-label="Messwerte des Brains"><h2>Brain <span class="live" id="hud-live" hidden>● trainiert</span></h2><div id="hud-body"></div></section></div>
 <script>
 // Identifiers are English; every string shown to the user is German.
 const $ = id => document.getElementById(id);
+const number = x => x.toLocaleString('de');
 const PUNCTUATION = /^[.,!?;:]$/;
 function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -147,9 +153,9 @@ $('read-button').onclick = async () => {
   try {
     while (done < sentences.length) {
       showMessage(`Lea liest … ${done} von ${sentences.length}`);
-      const batch = sentences.slice(done, done + 50);
-      known += (await api('read', {sentences: batch})).known;
-      done += batch.length;
+      const overlap = done ? 1 : 0, end = Math.min(done + 50, sentences.length);  // so that the text hangs together
+      known += (await api('read', {sentences: sentences.slice(done - overlap, end), more: end < sentences.length})).known - overlap;
+      done = end;
     }
     $('text').value = '';
     showMessage(`Lea hat ${done} ${done === 1 ? 'Satz' : 'Sätze'} gelesen.`
@@ -169,6 +175,7 @@ function renderEntry(entry, isLatest) {
   if (entry.doubt) box.append(el('div', followUp(entry.doubt), 'asks'),
     el('div', `Gesagt hätte sie: ${entry.answer}`, 'muted'));
   else box.append(el('div', [entry.answer, ...(entry.more || [])].join(' '), 'answer'));
+  if (entry.through && !entry.doubt) box.append(el('div', `Zwei Sätze verknüpft, zuerst: ${written(entry.through)}`, 'muted'));
   if (entry.doubt) box.append(el('div', entry.recalled
     ? `${['babble', 'slip'].includes(entry.doubt.kind) ? 'Erinnert sich an' : 'Am ehesten passt'}: ${written(entry.recalled)}`
     : 'Erinnert sich an keinen passenden Satz.', 'muted'));
@@ -191,6 +198,7 @@ function followUp({kind, words}) {
     + 'den ich mir gemerkt habe. Erzählst du es mir?';
   if (kind === 'apart') return `${list} ${words.length > 1 ? 'stehen' : 'steht'} nicht in dem Satz, `
     + 'der am besten passt. Erzählst du es mir?';
+  if (kind === 'jumble') return 'Beim Umstellen bin ich durcheinandergekommen. Wie heißt der Satz richtig?';
   if (kind === 'slip') return 'Da habe ich mich versprochen. Wie heißt der Satz richtig?';
   return 'Mir fehlt mitten im Satz ein Wort. Wie heißt der Satz richtig?';
 }
@@ -227,13 +235,16 @@ async function refresh() {
   try { status = await api('status'); }
   catch (error) { $('stats').textContent = error.message; return; }
   renderHud(status.brain, wasRunning);
-  $('stats').textContent = `geboren ${status.born} · ${status.sentence_count} Sätze gemerkt · `
-    + `kennt ${status.words} Wörter · `
-    + `${status.questions} Fragen, ${status.corrections} Korrekturen`;
+  $('stats').textContent = `geboren ${status.born} · `
+    + `${number(status.sentence_count + status.trained_count)} Sätze gemerkt (${number(status.sentence_count)} von dir) · `
+    + `kennt ${number(status.words)} Wörter · `
+    + `von dir ${number(status.questions)} Fragen, ${number(status.corrections)} Korrekturen`
+    + (status.trained_questions == null ? ''  // a server started before this page
+      : ` · im Training ${number(status.trained_questions)} Fragen, ${number(status.trained_corrections)} Korrekturen`);
   $('remembered').replaceChildren(...status.sentences.reverse().map(s => el('li', s)));
   $('conversation').replaceChildren(...status.conversation.reverse().map((e, i) => renderEntry(e, i === 0)));
   if (!status.questions) $('conversation').append(el('p', status.trained_count ? 'Noch keine Frage.' : 'Noch keine Frage. Lea ist neugeboren: '
-    + 'Anfangs brabbelt sie nur. Am schnellsten lernt sie mit dem Training oben.', 'muted'));
+    + 'Anfangs brabbelt sie nur. Am schnellsten lernt sie mit dem Training (Menü oben).', 'muted'));
 }
 $('question-form').onsubmit = async event => {
   event.preventDefault();
@@ -248,6 +259,8 @@ $('question-form').onsubmit = async event => {
 };
 
 // --- training ------------------------------------------------------------------------------
+const REPHRASED = ['rephrased', 'neue Sätze umgeformt', '#8f7ff0'];
+const seriesOf = exams => exams[0].rephrased == null ? SERIES : [...SERIES, REPHRASED];
 const SERIES = [['known_wording', 'vertraute Frageform', '#1fa39e'], ['new_wording', 'neue Frageform', '#c9791f']];
 const percent = share => Math.round(share * 100) + ' %';
 function svg(tag, attributes, text) {
@@ -271,7 +284,7 @@ function renderCurve(exams) {
     svg('text', {x: (left + width - right) / 2, y: height - 4, 'text-anchor': 'middle'}, 'Fragen im Training'));
   const cross = svg('line', {y1: top, y2: height - bottom, stroke: '#7fb5ae', visibility: 'hidden'});
   chart.append(cross);
-  for (const [key, , color] of SERIES) {
+  for (const [key, , color] of seriesOf(exams)) {
     chart.append(svg('polyline', {points: exams.map(e => `${x(e.asked)},${y(e[key])}`).join(' '),
       fill: 'none', stroke: color, 'stroke-width': 2, 'stroke-linejoin': 'round'}));
     for (const e of exams) chart.append(svg('circle',
@@ -284,7 +297,7 @@ function renderCurve(exams) {
     cross.setAttribute('x1', x(e.asked)); cross.setAttribute('x2', x(e.asked));
     cross.setAttribute('visibility', 'visible');
     tip.replaceChildren(el('div', `nach ${e.asked} Fragen`),
-      ...SERIES.map(([key, name]) => el('div', `${name}: ${percent(e[key])}`)));
+      ...seriesOf(exams).map(([key, name]) => el('div', `${name}: ${percent(e[key])}`)));
     tip.hidden = false;
     const px = x(e.asked) * box.width / width;
     tip.style.left = Math.max(0, px > box.width / 2 ? px - tip.offsetWidth - 10 : px + 10) + 'px';
@@ -341,18 +354,27 @@ function renderTraining(training) {
   $('stop-button').hidden = !running;
   $('stop-button').disabled = training.stopping;
   $('undo-button').hidden = running || !training.can_undo;
+  $('reset-button').hidden = !training.can_reset;  // a server started before this page cannot
+  $('reset-button').disabled = $('rephrase').disabled = running;
+  $('rephrase-row').hidden = !training.can_rephrase;
+  $('rephrase-hint').hidden = training.can_rephrase == null;
+  $('rephrase-hint').textContent = training.can_rephrase
+    ? 'Mit Umformen dauert das Training deutlich länger, oft mehrere Stunden. Du kannst es jederzeit anhalten und später weitermachen.'
+    : 'Sätze umformen lernt nur eine neue, größere Lea, von Anfang an. Dafür musst du Lea zurücksetzen.';
   $('training-status').className = training.problem ? 'error' : 'muted';
   $('results').hidden = !run;
   if (training.problem) $('training-status').textContent = training.problem;
   else if (!run) $('training-status').textContent = running ? 'Erste Prüfung läuft …' : 'Lea hat noch nie trainiert.';
   else {
-    const exam = run.exams.at(-1);
+    const exam = run.exams.at(-1), series = seriesOf(run.exams);
+    $('rephrased-legend').hidden = series === SERIES;
     $('training-status').textContent = `${running ? (training.stopping ? 'Wird angehalten …' : 'Lea trainiert …')
-      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen. `
-      + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform.`;
+      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}. `
+      + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform${series === SERIES ? '' : `, ${percent(exam.rephrased)} neue Sätze umgeformt`}.`;
     $('mistakes').replaceChildren(...run.mistakes.toReversed().map(m => {
+      const kind = m.slip == null ? '' : m.slip ? 'versprochen' : 'falsch erinnert';
       const item = el('li', `${m.question} ${m.said} → richtig: `);
-      item.append(el('mark', m.right));
+      item.append(el('mark', m.right), el('span', kind && ` ${kind}`, 'muted'));
       return item;
     }));
     const key = run.started + run.exams.length;
@@ -360,12 +382,13 @@ function renderTraining(training) {
       shownExams = key;
       renderCurve(run.exams);
       const row = (tag, cells) => { const r = el('tr'); r.append(...cells.map(c => el(tag, c))); return r; };
-      $('exam-table').replaceChildren(row('th', ['Fragen', ...SERIES.map(s => s[1])]),
-        ...run.exams.map(e => row('td', [e.asked, ...SERIES.map(s => percent(e[s[0]]))])));
+      $('exam-table').replaceChildren(row('th', ['Fragen', ...series.map(s => s[1])]),
+        ...run.exams.map(e => row('td', [e.asked, ...series.map(s => percent(e[s[0]]))])));
     }
   }
   $('read-button').disabled = running || busy;
   $('question-form').querySelector('button').disabled = running;
+  $('question-wait').hidden = $('nav-live').hidden = !running;
   if (wasRunning && !running) refresh();
   wasRunning = running;
   clearTimeout(pollTimer);
@@ -379,7 +402,6 @@ async function trainingCall(route, data) {
 const REGIONS = {sensory: 'Hören', message: 'Satz im Kopf', longterm: 'Erinnerung', association: 'Denken', motor: 'Sprechen'};
 function renderHud(brain, running) {
   if (!brain) return;
-  const number = x => x.toLocaleString('de');
   const list = (title, rows) => {
     const part = el('div'), dl = el('dl');
     part.append(el('h3', title), dl);
@@ -428,13 +450,33 @@ function renderHud(brain, running) {
   $('hud-live').hidden = !running;
 }
 const pollTraining = () => trainingCall('training');
-$('train-button').onclick = () => { shownExams = ''; trainingCall('train', {questions: $('goal').valueAsNumber || 0, size: $('size').value, categories: chosen()}); };
+$('train-button').onclick = () => { shownExams = ''; trainingCall('train', {questions: $('goal').valueAsNumber || 0, size: $('size').value, categories: chosen(), rephrase: !$('rephrase-row').hidden && $('rephrase').checked}); };
 $('stop-button').onclick = () => trainingCall('stop-training', {});
 $('undo-button').onclick = async () => {
   if (!confirm('Lea auf den Stand vor dem letzten Training zurücksetzen? Alles, was sie seitdem gelesen oder gelernt hat, geht verloren.')) return;
   shownExams = ''; await trainingCall('undo-training', {}); refresh();
 };
+// --- pages ---------------------------------------------------------------------------------
+function showPage() {
+  const page = location.hash === '#training' ? 'training' : 'fragen';
+  for (const part of document.querySelectorAll('[data-page]')) part.hidden = part.dataset.page !== page;
+  for (const link of document.querySelectorAll('nav a'))
+    link.toggleAttribute('aria-current', link.hash === '#' + page);
+  document.title = `Lea: ${page === 'training' ? 'Training' : 'Fragen'}`;
+  shownExams = '';  // a curve drawn while hidden has no width
+  pollTraining();
+}
+$('reset-button').onclick = async () => {
+  if (!confirm('ACHTUNG: Lea wirklich zurücksetzen?\n\nAlles Wissen geht verloren: alle gemerkten Sätze, alle Gespräche und alles, was sie im Training gelernt hat. '
+    + 'Danach ist sie neugeboren, kann nicht sprechen und du musst das Training neu starten.')) return;
+  shownExams = '';
+  $('reset-button').disabled = true;
+  await trainingCall('reset', {});
+  $('reset-button').disabled = wasRunning;
+  refresh();
+};
+addEventListener('hashchange', showPage);
 addEventListener('resize', () => { shownExams = ''; if (!wasRunning) pollTraining(); });
 refresh();
-pollTraining();
+showPage();
 </script></body></html>

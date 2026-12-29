@@ -318,8 +318,6 @@ Das Buch Im Westen nichts Neues schrieb Erich Maria Remarque.
 Das Buch Im Westen nichts Neues ist von Erich Maria Remarque.
 Das Buch Panchatantra schrieb Vishnu Sharma.
 Das Buch Panchatantra ist von Vishnu Sharma.
-Das Buch Der Name der Rose schrieb Umberto Eco.
-Das Buch Der Name der Rose ist von Umberto Eco.
 Das Buch Gespräche des Konfuzius schrieb Anonymus.
 Das Buch Gespräche des Konfuzius ist von Anonymus.
 Das Buch Früchte des Zorns schrieb John Steinbeck.
