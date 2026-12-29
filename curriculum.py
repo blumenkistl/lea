@@ -25,6 +25,7 @@ class Fact:
     questions: tuple[str, ...]
     topic: str
     about: str = ""  # what the sentence is about; sentences about one thing are told together
+    before: tuple[tuple[str, ...], ...] = ()  # the sentences of a story that she heard just before
 
     @property
     def value(self) -> str:
@@ -44,7 +45,8 @@ def load(path: Path) -> list[Fact]:
     rows = json.loads(path.read_text(encoding="utf-8"))["facts"]
     return [Fact(tuple(tokenize(r["sentence"].replace("*", ""))),
                  len(tokenize(r["sentence"].split("*")[0])), tuple(r["questions"]), r["topic"],
-                 r.get("wikidata") or r.get("subject", ""))
+                 r.get("wikidata") or r.get("subject", ""),
+                 tuple(tuple(tokenize(s)) for s in r.get("before", ())))
             for r in rows]
 
 

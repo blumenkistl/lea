@@ -176,6 +176,7 @@ function renderEntry(entry, isLatest) {
     el('div', `Gesagt hätte sie: ${entry.answer}`, 'muted'));
   else box.append(el('div', [entry.answer, ...(entry.more || [])].join(' '), 'answer'));
   if (entry.through && !entry.doubt) box.append(el('div', `Zwei Sätze verknüpft, zuerst: ${written(entry.through)}`, 'muted'));
+  if (entry.named && !entry.doubt) box.append(el('div', `Aus dem Zusammenhang: ${written(entry.named)}`, 'muted'));
   if (entry.doubt) box.append(el('div', entry.recalled
     ? `${['babble', 'slip'].includes(entry.doubt.kind) ? 'Erinnert sich an' : 'Am ehesten passt'}: ${written(entry.recalled)}`
     : 'Erinnert sich an keinen passenden Satz.', 'muted'));

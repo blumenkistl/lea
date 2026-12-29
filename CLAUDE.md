@@ -271,5 +271,21 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
 - Verwandt heißt ähnlich verwendet, nicht gleichbedeutend: "geboren" ~ "starb" 0,54. Darum fragt Lea bei jedem solchen Paar
   einmal nach (`doubt` "alike"); erst die Bestätigung merkt sich das Paar (`state["meant"]`).
   "Was ist ein Doktor?" findet weiter einen Satz mit "Doktor", nicht die Erklärung zu "Arzt": Das genaue Wort gewinnt.
+- Schritt 4, er/sie (29.12.2026, eingebaut; Probe in `experiments/stories`): Option `longterm_told` im Fork. Beim Lesen
+  eines Textes klingen die Wörter der bis zu 5 Sätze davor (`BEFORE`) samt Stücken im eigenen Kanal mit und kommen so in
+  die Einträge (`state["sentences"][i]["before"]`); beim Suchen zählt ein solches Wort 0,9 (`ECHO`). Wer "er" und wer "sie"
+  ist, liest das Gedächtnis aus den Einträgen: Kommt ein häufiges Wort nach einem Namen seltener als erwartet, zählt der
+  Name in Sätzen mit diesem Wort nur halb. Beim Vorlesen ist das Abwägen aus (`Lea._told`, `weighing`).
+- `stories.py`, Gebiet "Kurze Geschichten": 114 Geschichten, 495 Sätze. Kopie mit allem Wissen, nur nachgeschlagen:
+  eine Person 45 -> 209 von 216, zwei Personen 163 von 165 (ohne gelernte Namen 105). Neue Geschichten: eine Person 0 -> 16
+  von 16, zwei Personen 31 von 32 (18 ohne gelernte Namen). Andere Fragen 149/150, Verknüpfen 47/50 wie vorher.
+  Entscheidend ist, wie oft ein Name vorkam: 12 Namen zu je rund 13 Geschichten; mit 16 Namen nur 24, mit 20 nur 18 von 32.
+  Die Zahl der Namen ist an diesen Fragen gewählt.
+- Derselbe Satz nach anderen Sätzen wird noch einmal gemerkt, außer es ist eine Tatsache aus dem Training. Sätze ohne
+  Zusammenhang aus alten Leben muss man noch einmal vorlesen. In einem Text mehrere Geschichten: Die Sätze der vorigen
+  klingen noch mit, also einzeln vorlesen.
+- Nachfragen: Der Satz davor entschuldigt ein fehlendes Fragewort nur, wenn der gefundene Satz ein "er/sie/ihm ..." enthält
+  (`PRONOUNS`, Anzeige der Anwendung, nicht gelernt).
+- Offen: Antwort mit Namen statt "er"; zwei Personen gleichen Geschlechts; Tiere und Dinge; Geschichten von Menschen.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

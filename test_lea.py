@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
-from lea import CHOICES, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
+from lea import CHOICES, ECHO, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
 from rephrasing import pairs
 from server import make_handler
 from trainer import Trainer
@@ -82,7 +82,7 @@ def test_a_failed_change_returns_to_the_saved_life(lea, monkeypatch):
     before = json.dumps(lea.state)
     calls = iter([None] * 7)
     listen = lea._listen
-    monkeypatch.setattr(lea, "_listen", lambda *a: (next(calls), listen(*a)))
+    monkeypatch.setattr(lea, "_listen", lambda *a, **k: (next(calls), listen(*a, **k)))
     with pytest.raises(StopIteration):
         lea.read([tokenize("Eva Lang isst Brot."), tokenize("Eva Lang spielt Geige.")])
     assert json.dumps(lea.state) == before and lea.brain.longterm.counts["writes"] == 19
@@ -225,10 +225,12 @@ def test_every_question_leads_to_a_sentence_with_its_answer():
         return {w.lower() for w in tokens} | {"piece " + p for w in tokens for p in pieces(w)}
 
     facts = choose(list(CATEGORIES))
-    holding = defaultdict(set)
+    holding, told_before = defaultdict(set), defaultdict(set)
     for i, fact in enumerate(facts):
         for word in heard(fact.words):
             holding[word].add(i)
+        for word in heard([w for s in fact.before for w in s]) - heard(fact.words):
+            told_before[word].add(i)
     weight = {w: math.log((len(facts) + 1) / (len(at) + 1)) for w, at in holding.items()}
     # and at most their rarity among the questions she has heard
     asked = Counter(w for f in facts for q in f.questions for w in heard(tokenize(q)))
@@ -243,8 +245,11 @@ def test_every_question_leads_to_a_sentence_with_its_answer():
             for word in words:
                 if weight[word] >= least:
                     shares.update(dict.fromkeys(holding[word], weight[word]))
+                    shares.update(dict.fromkeys(told_before[word], ECHO * weight[word]))
             best = max(shares.values())
-            if any(facts[i].words != fact.words for i, s in shares.items() if s > best - 1e-9):
+            # which of two people is meant in one story is learned, and not read off here
+            found = [facts[i] for i, s in shares.items() if s > best - 1e-9]
+            if any(f.words != fact.words and not (fact.before and f.about == fact.about) for f in found):
                 lost.append(question)
     assert not lost
 
@@ -284,8 +289,9 @@ def test_two_facts_answer_one_question(tmp_path):
     assert read("In welchem Land liegt die Stadt Ulm ?") == "Die Stadt Ulm liegt in Norland."
     assert read("Welches Instrument spielt Anna Gruber ?") == "Anna Gruber spielt Geige."
     # a life begun before she could link goes on with it
-    own = lea.brain.longterm.own_entries
-    lea.brain.longterm.own, lea.brain.longterm.rest = None, False
+    memory = lea.brain.longterm
+    own = memory.own_entries | set(memory.voiced.values())
+    memory.own, memory.rest, memory.told = None, False, 0.0
     lea.save()
     assert Lea(lea.directory).brain.longterm.own_entries == own
 
@@ -403,3 +409,30 @@ def test_words_of_the_same_meaning_are_noticed_and_asked_about_once(lea):
     assert lea.doubt(question, told) is None and "essen" not in lea.state["helper_words"]
     # another subject was never told of: that is still asked about
     assert lea.doubt(tokenize("Was essen Esel?"), told)["kind"] == "unknown"
+
+
+def test_he_and_she_are_who_was_told_of_before(lea):
+    garden = [tokenize(s) for s in ("Emil Berghofer hat einen Garten.", "Er pflanzt dort Bohnen.")]
+    lea.read(garden, more=True)
+    lea.read([garden[1], tokenize("Sie schmecken ihm gut.")])
+    assert [len(s.get("before", ())) for s in lea.state["sentences"][-3:]] == [0, 1, 2]
+    lea.read([tokenize(s) for s in ("Klara Lindner hat ein Feld.", "Sie pflanzt dort Rüben.")])
+    for question, right in (("Was pflanzt Emil Berghofer?", "Er pflanzt dort Bohnen."),
+                            ("Was pflanzt Klara Lindner?", "Sie pflanzt dort Rüben.")):
+        question = tokenize(question)
+        lea.answer(question)
+        assert lea.state["sentences"][lea.found]["words"] == tokenize(right)
+        assert lea.doubt(question, tokenize(right)) is None
+    assert lea._named(question, lea.found) == tokenize("Klara Lindner hat ein Feld.")
+    # a sentence with a name of its own says nothing about the one before
+    lea.read([tokenize("Laura Eder hat ein Boot."), tokenize("Egon Plank malt Berge.")])
+    question = tokenize("Was malt Laura Eder?")
+    assert lea.doubt(question, lea.answer(question))["kind"] in ("apart", "babble")
+
+
+def test_the_same_sentence_in_another_story_is_kept_again_and_no_text_twice(lea):
+    one, two = ([tokenize(f"{name} singt ein Lied."), tokenize("Dann schweigt alles.")]
+                for name in ("Emil", "Klara"))
+    assert lea.read(one)["read"] == 2 and lea.read(two)["read"] == 2
+    assert lea.read(one) == {"read": 0, "known": 2} == lea.read(two)
+    assert lea.twin().state == lea.state

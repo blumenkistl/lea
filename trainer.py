@@ -55,8 +55,8 @@ class Trainer:
         steps, done = 3 * len(told) + len(turned), 0  # hear a fact, then two questions about it
         for fact in told:
             self._show("exam", done, steps)
-            if not twin.holds(fact.words):
-                twin.hear_sentence(list(fact.words), "exam")
+            if not twin.holds(fact.words, fact.before):
+                twin.hear_sentence(list(fact.words), "exam", fact.before)
             done += 1
         right = {False: 0, True: 0}
         for new in right:
@@ -81,9 +81,9 @@ class Trainer:
 
     def _read(self, facts: list[Fact] | list[Pair]) -> None:
         for fact in facts:
-            words = fact.heard if isinstance(fact, Pair) else fact.words
-            if not self.lea.holds(words):
-                self.lea.hear_sentence(list(words), "training")
+            words, before = ((fact.heard, ()) if isinstance(fact, Pair) else (fact.words, fact.before))
+            if not self.lea.holds(words, before):
+                self.lea.hear_sentence(list(words), "training", before)
 
     def _ask(self, fact: Fact, rng: np.random.Generator, run: dict) -> bool:
         """Whether the question is done with. A slip of the tongue is asked about again soon; where
@@ -100,7 +100,7 @@ class Trainer:
                                 "slip": first["remembered"]}]
             return not slip
         # words the right sentence lacks do not matter to the question
-        self.lea.confirm(question, words)
+        self.lea.confirm(question, [*(w for s in fact.before for w in s), *words])
         return True
 
     def _rephrase(self, pair: Pair, run: dict) -> None:
@@ -130,8 +130,9 @@ class Trainer:
                "rephrased": 0,
                "exams": [{"asked": 0, **self.exam(100 * number, held)}]}
         lea.state["training"].append(run)
-        known = [f for f in taught(chosen) if lea.holds(f.words)]  # read before; they return as review
-        unread = pick(rng, [f for f in taught(chosen) if not lea.holds(f.words)], len(chosen))
+        known = [f for f in taught(chosen) if lea.holds(f.words, f.before)]  # they return as review
+        unread = pick(rng, [f for f in taught(chosen) if not lea.holds(f.words, f.before)],
+                      len(chosen))
         missed: list[Fact] = []
         while run["ended"] is None:
             last = min(run["exams"][-1][k] for k in ("known_wording", "new_wording"))
@@ -171,7 +172,7 @@ class Trainer:
         lea.set_lesson_rate(1.0)
         lea.save()
         # now she hears the rest, so that she can be asked about everything that was chosen
-        rest = [f for f in chosen if not lea.holds(f.words)]
+        rest = [f for f in chosen if not lea.holds(f.words, f.before)]
         for at in range(0, len(rest), 10):
             if self.stop_requested.is_set():
                 break
@@ -179,7 +180,7 @@ class Trainer:
             with lea.lock:
                 self._read(rest[at:at + 10])
         # and what belongs together once more in a row, in a ring, so that she can start anywhere
-        groups = [g for g in rings(chosen) if all(lea.holds(f.words) for f in g)]
+        groups = [g for g in rings(chosen) if all(lea.holds(f.words, f.before) for f in g)]
         for at, group in enumerate(groups):
             if self.stop_requested.is_set():
                 break

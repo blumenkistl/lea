@@ -1,0 +1,109 @@
+--- vendor/cadence/src/cadence/longterm.py	2026-12-29 12:23:57.029172051 +0100
++++ probe/vendor/cadence/src/cadence/longterm.py	2026-12-29 12:41:29.563467018 +0100
+@@ -1443,6 +1443,10 @@
+         self.best, self.rest = bool(best), bool(rest)
+         self.asked = bool(asked)
+         self.alike = float(alike)
++        self.SURE = 1.5
++        self.told, self.veto, self._fits, self._whole = 0.0, 1.0, None, None
++        self._twins: dict[int, int] = {}  # a heard entry's place in the brain's own voice
++        self._after: dict[tuple[int, int], np.ndarray] = {}
+         self._beside: dict[int, _Beside] = {}  # each stream's entries side by side (``kin``)
+         self.counting = True  # with ``asked``: whether a question heard now is counted
+         self.own = None if own is None else int(own)
+@@ -1943,7 +1947,15 @@
+         weight = weight * (weight >= self.distinct * weight.max() - 1e-12)
+         kept = np.flatnonzero(weight)
+         postings = self._postings[row]
+-        if self.alike:
++        self._fits = None
++        if self.told and self.veto < 1:
++            self._fits = np.ones(n)
++            for i in kept:
++                twin = self._twins.get(int(cue[i]), -1)
++                if twin in postings:
++                    slots = np.setdiff1d(postings[twin], postings.get(int(cue[i]), ()))
++                    self._fits[slots] = np.minimum(self._fits[slots], self._suits(row, twin, slots))
++        if self.alike or self.told:
+             held_by = [self._meant(row, int(cue[i])) for i in kept]
+             parts = [slots for slots, _ in held_by]
+             shares = np.concatenate([weight[i] * share for i, (_, share) in
+@@ -1986,7 +1998,12 @@
+         postings = self._postings[row]
+         out = [np.asarray(postings.get(entry, ()), dtype=np.int64)]
+         shares = [np.ones(len(out[0]))]
+-        near, likeness = self.kin(row, entry)
++        twin = self._twins.get(entry, -1) if self.told else -1
++        if twin in postings:
++            slots = np.asarray(postings[twin], dtype=np.int64)
++            out.append(slots)
++            shares.append(self.told * (self._fits[slots] if self._fits is not None else 1.0) * np.ones(len(slots)))
++        near, likeness = self.kin(row, entry) if self.alike else ((none := np.zeros(0)), none)
+         for other, share in zip(near.tolist(), likeness.tolist(), strict=True):
+             slots = np.asarray(postings.get(other, ()), dtype=np.int64)
+             out.append(slots)
+@@ -1995,9 +2012,43 @@
+         slots, first = np.unique(np.concatenate(out), return_index=True)
+         return slots, np.concatenate(shares)[first]
+ 
+-    def _answered(self, row: int, question: np.ndarray, held: np.ndarray) -> np.ndarray:
++    def _suits(self, row: int, twin: int, slots: np.ndarray) -> np.ndarray:
++        """``veto`` where a record holds a word that is common, yet hardly ever heard after this."""
++        if self.veto >= 1:
++            return np.ones(len(slots))
++        key = (row, twin)
++        if key not in self._after or self._after[key][0] != self.stores[row].writes:
++            writes = self.stores[row].writes
++            if self._whole is None or self._whole[0] != writes:
++                # statements once each: what was heard in them, and what had been told before
++                told = {}
++                back = set(self._twins.values())
++                for held in self._members[row].values():
++                    h = tuple(e for e in held.tolist() if e not in self.own_entries)
++                    mine = {self._twins.get(e, -1) for e in h}
++                    t = frozenset(e for e in held.tolist() if e in back and e not in mine)
++                    told[h, t] = None
++                self._whole = (writes, [(k, t) for k, t in told if t])
++            with_, words, n = np.zeros(self.entries), np.zeros(self.entries), len(self._whole[1])
++            after = 0
++            for k, t in self._whole[1]:
++                words[list(k)] += 1
++                if twin in t:
++                    with_[list(k)] += 1
++                    after += 1
++            expected = after * words / max(n, 1)
++            odd = (expected >= 3.0) & (expected - with_ >= self.SURE * np.sqrt(expected))
++            self._after[key] = (self.stores[row].writes, odd)
++        odd = self._after[key][1]
++        return np.array([self.veto if odd[self._members[row][int(s)]].any() else 1.0 for s in slots])
++
++    def _answered(self, row: int, question: np.ndarray, held: np.ndarray,
++                  slot: int | None = None) -> np.ndarray:
+         """Which entries of the question ``held`` holds, themselves or as what is meant."""
+         out = np.isin(question, held)
++        if self.told and slot is not None:
++            whole = self._members[row][slot]
++            out |= np.array([self._twins.get(int(e), -1) in whole for e in question], dtype=bool)
+         if self.alike:
+             for i in np.flatnonzero(~out):
+                 near, likeness = self.kin(row, int(question[i]))
+@@ -2032,7 +2083,7 @@
+         held = held[~np.isin(held, list(self.own_entries))]
+         weight = self.weights(row, question)
+         rest = question[(weight >= self.distinct * weight.max()) 
+-                        & ~self._answered(row, question, held)]
++                        & ~self._answered(row, question, held, first)]
+         told = held[~np.isin(held, question)]
+         # a name leads on, a mark or a little word that many records hold does not
+         told = told[self.weights(row, told) >= self.NAMING * self.weights(row, held).mean()]
+@@ -2121,6 +2172,10 @@
+                     heard = self.entry(codes[row])
+                     if self.own is not None and not x[row, : self.own].any():
+                         self.own_entries.add(heard)
++                    elif self.own is not None and heard not in self._twins:
++                        twin = np.zeros((1, x.shape[1]))
++                        twin[0, self.own:] = x[row, : x.shape[1] - self.own]
++                        self._twins[heard] = self.entry(np.asarray(self.message.code(twin))[0])
+                     self._wsets[row].add(heard)
+                     if self.attention is not None:
+                         self._wlists[row].append(heard)

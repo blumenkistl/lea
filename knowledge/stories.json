@@ -1,0 +1,6177 @@
+{
+ "title": "Kurze Geschichten",
+ "source": "written by hand",
+ "facts": [
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 1",
+   "sentence": "Emil Berghofer geht am Samstag auf den *Flohmarkt .",
+   "questions": [
+    "Wohin geht Emil Berghofer am Samstag ?"
+   ],
+   "before": [],
+   "answer": "Flohmarkt"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 1",
+   "sentence": "Er kauft dort eine alte *Lampe .",
+   "questions": [
+    "Was kauft Emil Berghofer dort ?"
+   ],
+   "before": [
+    "Emil Berghofer geht am Samstag auf den Flohmarkt ."
+   ],
+   "answer": "Lampe"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 1",
+   "sentence": "Er bezahlt dafür zwanzig *Euro .",
+   "questions": [
+    "Wie bezahlt Emil Berghofer dafür ?"
+   ],
+   "before": [
+    "Emil Berghofer geht am Samstag auf den Flohmarkt .",
+    "Er kauft dort eine alte Lampe ."
+   ],
+   "answer": "Euro"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 1",
+   "sentence": "Zu Hause stellt er das Stück in den *Flur .",
+   "questions": [
+    "Wohin stellt Emil Berghofer das Stück ?"
+   ],
+   "before": [
+    "Emil Berghofer geht am Samstag auf den Flohmarkt .",
+    "Er kauft dort eine alte Lampe .",
+    "Er bezahlt dafür zwanzig Euro ."
+   ],
+   "answer": "Flur"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 2",
+   "sentence": "Nina Lindner fährt im Sommer ans *Meer .",
+   "questions": [
+    "Wohin fährt Nina Lindner im Sommer ?"
+   ],
+   "before": [],
+   "answer": "Meer"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 2",
+   "sentence": "Sie baut am Strand eine *Sandburg .",
+   "questions": [
+    "Was baut Nina Lindner am Strand ?"
+   ],
+   "before": [
+    "Nina Lindner fährt im Sommer ans Meer ."
+   ],
+   "answer": "Sandburg"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 2",
+   "sentence": "Sie findet im Sand eine *Muschel .",
+   "questions": [
+    "Was findet Nina Lindner im Sand ?"
+   ],
+   "before": [
+    "Nina Lindner fährt im Sommer ans Meer .",
+    "Sie baut am Strand eine Sandburg ."
+   ],
+   "answer": "Muschel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 2",
+   "sentence": "Am Abend isst sie gegrillten *Fisch .",
+   "questions": [
+    "Was isst Nina Lindner am Abend ?"
+   ],
+   "before": [
+    "Nina Lindner fährt im Sommer ans Meer .",
+    "Sie baut am Strand eine Sandburg .",
+    "Sie findet im Sand eine Muschel ."
+   ],
+   "answer": "Fisch"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 3",
+   "sentence": "Egon Aigner steht heute sehr *früh auf .",
+   "questions": [
+    "Wann steht Egon Aigner heute auf ?"
+   ],
+   "before": [],
+   "answer": "früh"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 3",
+   "sentence": "Er frühstückt ein Brötchen mit *Marmelade .",
+   "questions": [
+    "Womit frühstückt Egon Aigner ein Brötchen ?"
+   ],
+   "before": [
+    "Egon Aigner steht heute sehr früh auf ."
+   ],
+   "answer": "Marmelade"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 3",
+   "sentence": "Er trinkt dazu einen Becher *Milch .",
+   "questions": [
+    "Was trinkt Egon Aigner dazu ?"
+   ],
+   "before": [
+    "Egon Aigner steht heute sehr früh auf .",
+    "Er frühstückt ein Brötchen mit Marmelade ."
+   ],
+   "answer": "Milch"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 3",
+   "sentence": "Danach läuft er schnell zum *Bus .",
+   "questions": [
+    "Wohin läuft Egon Aigner danach schnell ?"
+   ],
+   "before": [
+    "Egon Aigner steht heute sehr früh auf .",
+    "Er frühstückt ein Brötchen mit Marmelade .",
+    "Er trinkt dazu einen Becher Milch ."
+   ],
+   "answer": "Bus"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 4",
+   "sentence": "Petra Brandl hat einen kleinen *Dackel .",
+   "questions": [
+    "Welchen Hund hat Petra Brandl ?"
+   ],
+   "before": [],
+   "answer": "Dackel"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 4",
+   "sentence": "Sie nennt ihn *Bello .",
+   "questions": [
+    "Wie nennt Petra Brandl ihn ?"
+   ],
+   "before": [
+    "Petra Brandl hat einen kleinen Dackel ."
+   ],
+   "answer": "Bello"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 4",
+   "sentence": "Sie wirft ihm im Garten einen *Tennisball zu .",
+   "questions": [
+    "Was wirft Petra Brandl ihm zu ?"
+   ],
+   "before": [
+    "Petra Brandl hat einen kleinen Dackel .",
+    "Sie nennt ihn Bello ."
+   ],
+   "answer": "Tennisball"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 4",
+   "sentence": "Nachts lässt sie ihn im *Körbchen schlafen .",
+   "questions": [
+    "Wo lässt Petra Brandl ihn schlafen ?"
+   ],
+   "before": [
+    "Petra Brandl hat einen kleinen Dackel .",
+    "Sie nennt ihn Bello .",
+    "Sie wirft ihm im Garten einen Tennisball zu ."
+   ],
+   "answer": "Körbchen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 5",
+   "sentence": "Jakob Eder backt für das Fest einen *Apfelkuchen .",
+   "questions": [
+    "Was backt Jakob Eder für das Fest ?"
+   ],
+   "before": [],
+   "answer": "Apfelkuchen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 5",
+   "sentence": "Er rührt den Teig mit einem *Holzlöffel .",
+   "questions": [
+    "Womit rührt Jakob Eder den Teig ?"
+   ],
+   "before": [
+    "Jakob Eder backt für das Fest einen Apfelkuchen ."
+   ],
+   "answer": "Holzlöffel"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 5",
+   "sentence": "Er streut oben *Mandeln darauf .",
+   "questions": [
+    "Was streut Jakob Eder darauf ?"
+   ],
+   "before": [
+    "Jakob Eder backt für das Fest einen Apfelkuchen .",
+    "Er rührt den Teig mit einem Holzlöffel ."
+   ],
+   "answer": "Mandeln"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 5",
+   "sentence": "Leider vergisst er das *Salz .",
+   "questions": [
+    "Was vergisst Jakob Eder leider ?"
+   ],
+   "before": [
+    "Jakob Eder backt für das Fest einen Apfelkuchen .",
+    "Er rührt den Teig mit einem Holzlöffel .",
+    "Er streut oben Mandeln darauf ."
+   ],
+   "answer": "Salz"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 6",
+   "sentence": "Sabine Fellner lernt seit Mai *Klavier .",
+   "questions": [
+    "Was lernt Sabine Fellner seit Mai ?"
+   ],
+   "before": [],
+   "answer": "Klavier"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 6",
+   "sentence": "Sie übt jeden Tag eine *Stunde .",
+   "questions": [
+    "Wie lange übt Sabine Fellner jeden Tag ?"
+   ],
+   "before": [
+    "Sabine Fellner lernt seit Mai Klavier ."
+   ],
+   "answer": "Stunde"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 6",
+   "sentence": "Sie spielt am liebsten *Walzer .",
+   "questions": [
+    "Was spielt Sabine Fellner am liebsten ?"
+   ],
+   "before": [
+    "Sabine Fellner lernt seit Mai Klavier .",
+    "Sie übt jeden Tag eine Stunde ."
+   ],
+   "answer": "Walzer"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 6",
+   "sentence": "Im Herbst tritt sie im *Festsaal auf .",
+   "questions": [
+    "Wo tritt Sabine Fellner im Herbst auf ?"
+   ],
+   "before": [
+    "Sabine Fellner lernt seit Mai Klavier .",
+    "Sie übt jeden Tag eine Stunde .",
+    "Sie spielt am liebsten Walzer ."
+   ],
+   "answer": "Festsaal"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 7",
+   "sentence": "Tobias Gruber zieht in eine neue *Wohnung .",
+   "questions": [
+    "Wohin zieht Tobias Gruber ?"
+   ],
+   "before": [],
+   "answer": "Wohnung"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 7",
+   "sentence": "Er streicht die Wände *gelb .",
+   "questions": [
+    "Wie streicht Tobias Gruber die Wände ?"
+   ],
+   "before": [
+    "Tobias Gruber zieht in eine neue Wohnung ."
+   ],
+   "answer": "gelb"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 7",
+   "sentence": "Er schraubt ein großes *Regal zusammen .",
+   "questions": [
+    "Was schraubt Tobias Gruber zusammen ?"
+   ],
+   "before": [
+    "Tobias Gruber zieht in eine neue Wohnung .",
+    "Er streicht die Wände gelb ."
+   ],
+   "answer": "Regal"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 7",
+   "sentence": "Zuletzt hängt er einen *Spiegel auf .",
+   "questions": [
+    "Was hängt Tobias Gruber zuletzt auf ?"
+   ],
+   "before": [
+    "Tobias Gruber zieht in eine neue Wohnung .",
+    "Er streicht die Wände gelb .",
+    "Er schraubt ein großes Regal zusammen ."
+   ],
+   "answer": "Spiegel"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 8",
+   "sentence": "Laura Haider wandert am Sonntag auf eine *Alm .",
+   "questions": [
+    "Wohin wandert Laura Haider am Sonntag ?"
+   ],
+   "before": [],
+   "answer": "Alm"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 8",
+   "sentence": "Sie trägt einen schweren *Rucksack .",
+   "questions": [
+    "Was trägt Laura Haider ?"
+   ],
+   "before": [
+    "Laura Haider wandert am Sonntag auf eine Alm ."
+   ],
+   "answer": "Rucksack"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 8",
+   "sentence": "Sie begegnet unterwegs einem *Hirsch .",
+   "questions": [
+    "Wem begegnet Laura Haider unterwegs ?"
+   ],
+   "before": [
+    "Laura Haider wandert am Sonntag auf eine Alm .",
+    "Sie trägt einen schweren Rucksack ."
+   ],
+   "answer": "Hirsch"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 8",
+   "sentence": "Oben bestellt sie eine heiße *Suppe .",
+   "questions": [
+    "Was bestellt Laura Haider oben ?"
+   ],
+   "before": [
+    "Laura Haider wandert am Sonntag auf eine Alm .",
+    "Sie trägt einen schweren Rucksack .",
+    "Sie begegnet unterwegs einem Hirsch ."
+   ],
+   "answer": "Suppe"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 9",
+   "sentence": "Fabian Hofstätter arbeitet in einer *Bäckerei .",
+   "questions": [
+    "Wo arbeitet Fabian Hofstätter ?"
+   ],
+   "before": [],
+   "answer": "Bäckerei"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 9",
+   "sentence": "Er beginnt dort schon um *vier .",
+   "questions": [
+    "Wann beginnt Fabian Hofstätter dort ?"
+   ],
+   "before": [
+    "Fabian Hofstätter arbeitet in einer Bäckerei ."
+   ],
+   "answer": "vier"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 9",
+   "sentence": "Er trägt bei der Arbeit eine *Schürze .",
+   "questions": [
+    "Was trägt Fabian Hofstätter bei der Arbeit ?"
+   ],
+   "before": [
+    "Fabian Hofstätter arbeitet in einer Bäckerei .",
+    "Er beginnt dort schon um vier ."
+   ],
+   "answer": "Schürze"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 9",
+   "sentence": "Mittags macht er eine kurze *Pause .",
+   "questions": [
+    "Was macht Fabian Hofstätter mittags ?"
+   ],
+   "before": [
+    "Fabian Hofstätter arbeitet in einer Bäckerei .",
+    "Er beginnt dort schon um vier .",
+    "Er trägt bei der Arbeit eine Schürze ."
+   ],
+   "answer": "Pause"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 10",
+   "sentence": "Klara Kainz sucht seit gestern den *Schlüssel .",
+   "questions": [
+    "Was sucht Klara Kainz seit gestern ?"
+   ],
+   "before": [],
+   "answer": "Schlüssel"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 10",
+   "sentence": "Sie schaut zuerst unter dem *Sofa nach .",
+   "questions": [
+    "Wo schaut Klara Kainz zuerst nach ?"
+   ],
+   "before": [
+    "Klara Kainz sucht seit gestern den Schlüssel ."
+   ],
+   "answer": "Sofa"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 10",
+   "sentence": "Sie fragt sogar den *Nachbarn .",
+   "questions": [
+    "Wen fragt Klara Kainz sogar ?"
+   ],
+   "before": [
+    "Klara Kainz sucht seit gestern den Schlüssel .",
+    "Sie schaut zuerst unter dem Sofa nach ."
+   ],
+   "answer": "Nachbarn"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 10",
+   "sentence": "Endlich entdeckt sie das Ding in der *Jackentasche .",
+   "questions": [
+    "Wo entdeckt Klara Kainz das Ding ?"
+   ],
+   "before": [
+    "Klara Kainz sucht seit gestern den Schlüssel .",
+    "Sie schaut zuerst unter dem Sofa nach .",
+    "Sie fragt sogar den Nachbarn ."
+   ],
+   "answer": "Jackentasche"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 11",
+   "sentence": "Moritz Kofler liegt mit *Schnupfen im Bett .",
+   "questions": [
+    "Womit liegt Moritz Kofler im Bett ?"
+   ],
+   "before": [],
+   "answer": "Schnupfen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 11",
+   "sentence": "Er schluckt einen bitteren *Saft .",
+   "questions": [
+    "Was schluckt Moritz Kofler ?"
+   ],
+   "before": [
+    "Moritz Kofler liegt mit Schnupfen im Bett ."
+   ],
+   "answer": "Saft"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 11",
+   "sentence": "Er liest dabei einen langen *Krimi .",
+   "questions": [
+    "Was liest Moritz Kofler dabei ?"
+   ],
+   "before": [
+    "Moritz Kofler liegt mit Schnupfen im Bett .",
+    "Er schluckt einen bitteren Saft ."
+   ],
+   "answer": "Krimi"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 11",
+   "sentence": "Erst am *Mittwoch steht er wieder auf .",
+   "questions": [
+    "Wann steht Moritz Kofler wieder auf ?"
+   ],
+   "before": [
+    "Moritz Kofler liegt mit Schnupfen im Bett .",
+    "Er schluckt einen bitteren Saft .",
+    "Er liest dabei einen langen Krimi ."
+   ],
+   "answer": "Mittwoch"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 12",
+   "sentence": "Hanna Lackner pflanzt im Frühling *Tomaten .",
+   "questions": [
+    "Was pflanzt Hanna Lackner im Frühling ?"
+   ],
+   "before": [],
+   "answer": "Tomaten"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 12",
+   "sentence": "Sie gießt die Beete mit *Regenwasser .",
+   "questions": [
+    "Womit gießt Hanna Lackner die Beete ?"
+   ],
+   "before": [
+    "Hanna Lackner pflanzt im Frühling Tomaten ."
+   ],
+   "answer": "Regenwasser"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 12",
+   "sentence": "Sie verjagt eine freche *Amsel .",
+   "questions": [
+    "Wen verjagt Hanna Lackner ?"
+   ],
+   "before": [
+    "Hanna Lackner pflanzt im Frühling Tomaten .",
+    "Sie gießt die Beete mit Regenwasser ."
+   ],
+   "answer": "Amsel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 12",
+   "sentence": "Im Juli verschenkt sie die halbe *Ernte .",
+   "questions": [
+    "Was verschenkt Hanna Lackner im Juli ?"
+   ],
+   "before": [
+    "Hanna Lackner pflanzt im Frühling Tomaten .",
+    "Sie gießt die Beete mit Regenwasser .",
+    "Sie verjagt eine freche Amsel ."
+   ],
+   "answer": "Ernte"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 13",
+   "sentence": "Emil Leitner reist mit dem *Nachtzug nach Norden .",
+   "questions": [
+    "Womit reist Emil Leitner nach Norden ?"
+   ],
+   "before": [],
+   "answer": "Nachtzug"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 13",
+   "sentence": "Er schläft unterwegs auf einer harten *Bank .",
+   "questions": [
+    "Worauf schläft Emil Leitner unterwegs ?"
+   ],
+   "before": [
+    "Emil Leitner reist mit dem Nachtzug nach Norden ."
+   ],
+   "answer": "Bank"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 13",
+   "sentence": "Er verliert beim Umsteigen den *Regenschirm .",
+   "questions": [
+    "Was verliert Emil Leitner beim Umsteigen ?"
+   ],
+   "before": [
+    "Emil Leitner reist mit dem Nachtzug nach Norden .",
+    "Er schläft unterwegs auf einer harten Bank ."
+   ],
+   "answer": "Regenschirm"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 13",
+   "sentence": "Am Ziel wartet eine *Tante auf Emil Leitner .",
+   "questions": [
+    "Wer wartet am Ziel auf Emil Leitner ?"
+   ],
+   "before": [
+    "Emil Leitner reist mit dem Nachtzug nach Norden .",
+    "Er schläft unterwegs auf einer harten Bank .",
+    "Er verliert beim Umsteigen den Regenschirm ."
+   ],
+   "answer": "Tante"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 14",
+   "sentence": "Nina Mayrhofer repariert ein altes *Fahrrad .",
+   "questions": [
+    "Was repariert Nina Mayrhofer ?"
+   ],
+   "before": [],
+   "answer": "Fahrrad"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 14",
+   "sentence": "Sie braucht dafür eine kleine *Zange .",
+   "questions": [
+    "Was braucht Nina Mayrhofer dafür ?"
+   ],
+   "before": [
+    "Nina Mayrhofer repariert ein altes Fahrrad ."
+   ],
+   "answer": "Zange"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 14",
+   "sentence": "Sie schmiert alles mit *Öl ein .",
+   "questions": [
+    "Womit schmiert Nina Mayrhofer alles ein ?"
+   ],
+   "before": [
+    "Nina Mayrhofer repariert ein altes Fahrrad .",
+    "Sie braucht dafür eine kleine Zange ."
+   ],
+   "answer": "Öl"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 14",
+   "sentence": "Nach drei *Stunden ist sie endlich fertig .",
+   "questions": [
+    "Wann ist Nina Mayrhofer endlich fertig ?"
+   ],
+   "before": [
+    "Nina Mayrhofer repariert ein altes Fahrrad .",
+    "Sie braucht dafür eine kleine Zange .",
+    "Sie schmiert alles mit Öl ein ."
+   ],
+   "answer": "Stunden"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 15",
+   "sentence": "Egon Moosbrugger malt ein großes *Bild .",
+   "questions": [
+    "Was malt Egon Moosbrugger ?"
+   ],
+   "before": [],
+   "answer": "Bild"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 15",
+   "sentence": "Er nimmt dafür *Kreide .",
+   "questions": [
+    "Was nimmt Egon Moosbrugger dafür ?"
+   ],
+   "before": [
+    "Egon Moosbrugger malt ein großes Bild ."
+   ],
+   "answer": "Kreide"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 15",
+   "sentence": "Er mischt Rot mit *Gelb .",
+   "questions": [
+    "Womit mischt Egon Moosbrugger Rot ?"
+   ],
+   "before": [
+    "Egon Moosbrugger malt ein großes Bild .",
+    "Er nimmt dafür Kreide ."
+   ],
+   "answer": "Gelb"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 15",
+   "sentence": "Das Ergebnis schenkt er der *Großmutter .",
+   "questions": [
+    "Wem schenkt Egon Moosbrugger das Ergebnis ?"
+   ],
+   "before": [
+    "Egon Moosbrugger malt ein großes Bild .",
+    "Er nimmt dafür Kreide .",
+    "Er mischt Rot mit Gelb ."
+   ],
+   "answer": "Großmutter"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 16",
+   "sentence": "Petra Neubauer angelt am Morgen im *Teich .",
+   "questions": [
+    "Wo angelt Petra Neubauer am Morgen ?"
+   ],
+   "before": [],
+   "answer": "Teich"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 16",
+   "sentence": "Sie wartet dort auf einem *Klappstuhl .",
+   "questions": [
+    "Worauf wartet Petra Neubauer dort ?"
+   ],
+   "before": [
+    "Petra Neubauer angelt am Morgen im Teich ."
+   ],
+   "answer": "Klappstuhl"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 16",
+   "sentence": "Sie fängt nur einen alten *Stiefel .",
+   "questions": [
+    "Was fängt Petra Neubauer nur ?"
+   ],
+   "before": [
+    "Petra Neubauer angelt am Morgen im Teich .",
+    "Sie wartet dort auf einem Klappstuhl ."
+   ],
+   "answer": "Stiefel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 16",
+   "sentence": "Trotzdem pfeift sie ein fröhliches *Lied .",
+   "questions": [
+    "Was pfeift Petra Neubauer trotzdem ?"
+   ],
+   "before": [
+    "Petra Neubauer angelt am Morgen im Teich .",
+    "Sie wartet dort auf einem Klappstuhl .",
+    "Sie fängt nur einen alten Stiefel ."
+   ],
+   "answer": "Lied"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 17",
+   "sentence": "Jakob Oberhuber räumt den *Dachboden auf .",
+   "questions": [
+    "Was räumt Jakob Oberhuber auf ?"
+   ],
+   "before": [],
+   "answer": "Dachboden"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 17",
+   "sentence": "Er stößt dort auf eine verstaubte *Kiste .",
+   "questions": [
+    "Worauf stößt Jakob Oberhuber dort ?"
+   ],
+   "before": [
+    "Jakob Oberhuber räumt den Dachboden auf ."
+   ],
+   "answer": "Kiste"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 17",
+   "sentence": "Er niest vor lauter Staub *dreimal .",
+   "questions": [
+    "Wie oft niest Jakob Oberhuber vor lauter Staub ?"
+   ],
+   "before": [
+    "Jakob Oberhuber räumt den Dachboden auf .",
+    "Er stößt dort auf eine verstaubte Kiste ."
+   ],
+   "answer": "dreimal"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 17",
+   "sentence": "Den Fund zeigt er stolz dem *Bruder .",
+   "questions": [
+    "Wem zeigt Jakob Oberhuber stolz den Fund ?"
+   ],
+   "before": [
+    "Jakob Oberhuber räumt den Dachboden auf .",
+    "Er stößt dort auf eine verstaubte Kiste .",
+    "Er niest vor lauter Staub dreimal ."
+   ],
+   "answer": "Bruder"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 18",
+   "sentence": "Sabine Pichler schreibt der Schwester eine *Postkarte .",
+   "questions": [
+    "Was schreibt Sabine Pichler der Schwester ?"
+   ],
+   "before": [],
+   "answer": "Postkarte"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 18",
+   "sentence": "Sie erzählt darin vom *Urlaub .",
+   "questions": [
+    "Wovon erzählt Sabine Pichler darin ?"
+   ],
+   "before": [
+    "Sabine Pichler schreibt der Schwester eine Postkarte ."
+   ],
+   "answer": "Urlaub"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 18",
+   "sentence": "Sie klebt eine *Briefmarke darauf .",
+   "questions": [
+    "Was klebt Sabine Pichler darauf ?"
+   ],
+   "before": [
+    "Sabine Pichler schreibt der Schwester eine Postkarte .",
+    "Sie erzählt darin vom Urlaub ."
+   ],
+   "answer": "Briefmarke"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 18",
+   "sentence": "Dann bringt sie alles zur *Post .",
+   "questions": [
+    "Wohin bringt Sabine Pichler dann alles ?"
+   ],
+   "before": [
+    "Sabine Pichler schreibt der Schwester eine Postkarte .",
+    "Sie erzählt darin vom Urlaub .",
+    "Sie klebt eine Briefmarke darauf ."
+   ],
+   "answer": "Post"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 19",
+   "sentence": "Tobias Plank besucht am Nachmittag den *Tierpark .",
+   "questions": [
+    "Was besucht Tobias Plank am Nachmittag ?"
+   ],
+   "before": [],
+   "answer": "Tierpark"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 19",
+   "sentence": "Er bestaunt dort einen riesigen *Leoparden .",
+   "questions": [
+    "Wen bestaunt Tobias Plank dort ?"
+   ],
+   "before": [
+    "Tobias Plank besucht am Nachmittag den Tierpark ."
+   ],
+   "answer": "Leoparden"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 19",
+   "sentence": "Er nascht eine Tüte *Popcorn .",
+   "questions": [
+    "Was nascht Tobias Plank ?"
+   ],
+   "before": [
+    "Tobias Plank besucht am Nachmittag den Tierpark .",
+    "Er bestaunt dort einen riesigen Leoparden ."
+   ],
+   "answer": "Popcorn"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 19",
+   "sentence": "Müde fährt er mit der *Straßenbahn heim .",
+   "questions": [
+    "Womit fährt Tobias Plank müde heim ?"
+   ],
+   "before": [
+    "Tobias Plank besucht am Nachmittag den Tierpark .",
+    "Er bestaunt dort einen riesigen Leoparden .",
+    "Er nascht eine Tüte Popcorn ."
+   ],
+   "answer": "Straßenbahn"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 20",
+   "sentence": "Laura Rainer strickt einen warmen *Schal .",
+   "questions": [
+    "Was strickt Laura Rainer ?"
+   ],
+   "before": [],
+   "answer": "Schal"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 20",
+   "sentence": "Sie benutzt dafür *rote Wolle .",
+   "questions": [
+    "Welche Wolle benutzt Laura Rainer dafür ?"
+   ],
+   "before": [
+    "Laura Rainer strickt einen warmen Schal ."
+   ],
+   "answer": "rote"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 20",
+   "sentence": "Sie sitzt dabei am *Kamin .",
+   "questions": [
+    "Wo sitzt Laura Rainer dabei ?"
+   ],
+   "before": [
+    "Laura Rainer strickt einen warmen Schal .",
+    "Sie benutzt dafür rote Wolle ."
+   ],
+   "answer": "Kamin"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 20",
+   "sentence": "Im *Winter ist sie damit fertig .",
+   "questions": [
+    "Wann ist Laura Rainer damit fertig ?"
+   ],
+   "before": [
+    "Laura Rainer strickt einen warmen Schal .",
+    "Sie benutzt dafür rote Wolle .",
+    "Sie sitzt dabei am Kamin ."
+   ],
+   "answer": "Winter"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 21",
+   "sentence": "Fabian Reiter gewinnt beim Turnier einen *Pokal .",
+   "questions": [
+    "Was gewinnt Fabian Reiter beim Turnier ?"
+   ],
+   "before": [],
+   "answer": "Pokal"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 21",
+   "sentence": "Er springt vor Freude in die *Luft .",
+   "questions": [
+    "Wohin springt Fabian Reiter vor Freude ?"
+   ],
+   "before": [
+    "Fabian Reiter gewinnt beim Turnier einen Pokal ."
+   ],
+   "answer": "Luft"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 21",
+   "sentence": "Er ruft gleich den *Trainer an .",
+   "questions": [
+    "Wen ruft Fabian Reiter gleich an ?"
+   ],
+   "before": [
+    "Fabian Reiter gewinnt beim Turnier einen Pokal .",
+    "Er springt vor Freude in die Luft ."
+   ],
+   "answer": "Trainer"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 21",
+   "sentence": "Am Abend feiert er mit *Limonade .",
+   "questions": [
+    "Womit feiert Fabian Reiter am Abend ?"
+   ],
+   "before": [
+    "Fabian Reiter gewinnt beim Turnier einen Pokal .",
+    "Er springt vor Freude in die Luft .",
+    "Er ruft gleich den Trainer an ."
+   ],
+   "answer": "Limonade"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 22",
+   "sentence": "Klara Riegler übernachtet im Wald in einem *Zelt .",
+   "questions": [
+    "Worin übernachtet Klara Riegler im Wald ?"
+   ],
+   "before": [],
+   "answer": "Zelt"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 22",
+   "sentence": "Sie sammelt trockenes *Holz .",
+   "questions": [
+    "Was sammelt Klara Riegler ?"
+   ],
+   "before": [
+    "Klara Riegler übernachtet im Wald in einem Zelt ."
+   ],
+   "answer": "Holz"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 22",
+   "sentence": "Sie hört in der Nacht eine *Eule .",
+   "questions": [
+    "Was hört Klara Riegler in der Nacht ?"
+   ],
+   "before": [
+    "Klara Riegler übernachtet im Wald in einem Zelt .",
+    "Sie sammelt trockenes Holz ."
+   ],
+   "answer": "Eule"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 22",
+   "sentence": "Vor Schreck versteckt sie sich unter der *Decke .",
+   "questions": [
+    "Wo versteckt Klara Riegler sich vor Schreck ?"
+   ],
+   "before": [
+    "Klara Riegler übernachtet im Wald in einem Zelt .",
+    "Sie sammelt trockenes Holz .",
+    "Sie hört in der Nacht eine Eule ."
+   ],
+   "answer": "Decke"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 23",
+   "sentence": "Moritz Schachner spart lange für eine *Kamera .",
+   "questions": [
+    "Wofür spart Moritz Schachner lange ?"
+   ],
+   "before": [],
+   "answer": "Kamera"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 23",
+   "sentence": "Er steckt jede Münze in ein *Sparschwein .",
+   "questions": [
+    "Wohin steckt Moritz Schachner jede Münze ?"
+   ],
+   "before": [
+    "Moritz Schachner spart lange für eine Kamera ."
+   ],
+   "answer": "Sparschwein"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 23",
+   "sentence": "Er zählt das Ersparte immer am *Montag .",
+   "questions": [
+    "Wann zählt Moritz Schachner das Ersparte ?"
+   ],
+   "before": [
+    "Moritz Schachner spart lange für eine Kamera .",
+    "Er steckt jede Münze in ein Sparschwein ."
+   ],
+   "answer": "Montag"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 23",
+   "sentence": "Nach einem *Jahr reicht es Moritz Schachner .",
+   "questions": [
+    "Wann reicht es Moritz Schachner ?"
+   ],
+   "before": [
+    "Moritz Schachner spart lange für eine Kamera .",
+    "Er steckt jede Münze in ein Sparschwein .",
+    "Er zählt das Ersparte immer am Montag ."
+   ],
+   "answer": "Jahr"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 24",
+   "sentence": "Hanna Schober verpasst am Morgen die *Straßenbahn .",
+   "questions": [
+    "Was verpasst Hanna Schober am Morgen ?"
+   ],
+   "before": [],
+   "answer": "Straßenbahn"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 24",
+   "sentence": "Sie ärgert sich über den *Wecker .",
+   "questions": [
+    "Worüber ärgert Hanna Schober sich ?"
+   ],
+   "before": [
+    "Hanna Schober verpasst am Morgen die Straßenbahn ."
+   ],
+   "answer": "Wecker"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 24",
+   "sentence": "Sie geht darum zu *Fuß weiter .",
+   "questions": [
+    "Wie geht Hanna Schober darum weiter ?"
+   ],
+   "before": [
+    "Hanna Schober verpasst am Morgen die Straßenbahn .",
+    "Sie ärgert sich über den Wecker ."
+   ],
+   "answer": "Fuß"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 24",
+   "sentence": "Der *Chef wartet schon ungeduldig auf Hanna Schober .",
+   "questions": [
+    "Wer wartet schon ungeduldig auf Hanna Schober ?"
+   ],
+   "before": [
+    "Hanna Schober verpasst am Morgen die Straßenbahn .",
+    "Sie ärgert sich über den Wecker .",
+    "Sie geht darum zu Fuß weiter ."
+   ],
+   "answer": "Chef"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 25",
+   "sentence": "Emil Schwaiger trifft Nina Stadler im *Kaffeehaus .",
+   "questions": [
+    "Wo trifft Emil Schwaiger Nina Stadler ?"
+   ],
+   "before": [],
+   "answer": "Kaffeehaus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 25",
+   "sentence": "Er bestellt einen heißen *Kakao .",
+   "questions": [
+    "Was bestellt Emil Schwaiger ?"
+   ],
+   "before": [
+    "Emil Schwaiger trifft Nina Stadler im Kaffeehaus ."
+   ],
+   "answer": "Kakao"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 25",
+   "sentence": "Sie bestellt eine kalte *Limonade .",
+   "questions": [
+    "Was bestellt Nina Stadler ?"
+   ],
+   "before": [
+    "Emil Schwaiger trifft Nina Stadler im Kaffeehaus .",
+    "Er bestellt einen heißen Kakao ."
+   ],
+   "answer": "Limonade"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 25",
+   "sentence": "Er redet lange über die *Arbeit .",
+   "questions": [
+    "Worüber redet Emil Schwaiger lange ?"
+   ],
+   "before": [
+    "Emil Schwaiger trifft Nina Stadler im Kaffeehaus .",
+    "Er bestellt einen heißen Kakao .",
+    "Sie bestellt eine kalte Limonade ."
+   ],
+   "answer": "Arbeit"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 25",
+   "sentence": "Sie redet lieber über das *Fernsehen .",
+   "questions": [
+    "Worüber redet Nina Stadler lieber ?"
+   ],
+   "before": [
+    "Emil Schwaiger trifft Nina Stadler im Kaffeehaus .",
+    "Er bestellt einen heißen Kakao .",
+    "Sie bestellt eine kalte Limonade .",
+    "Er redet lange über die Arbeit ."
+   ],
+   "answer": "Fernsehen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 26",
+   "sentence": "Petra Steindl spielt mit Egon Strasser *Mühle .",
+   "questions": [
+    "Was spielt Petra Steindl mit Egon Strasser ?"
+   ],
+   "before": [],
+   "answer": "Mühle"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 26",
+   "sentence": "Sie gewinnt die erste *Runde .",
+   "questions": [
+    "Was gewinnt Petra Steindl ?"
+   ],
+   "before": [
+    "Petra Steindl spielt mit Egon Strasser Mühle ."
+   ],
+   "answer": "Runde"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 26",
+   "sentence": "Er gewinnt später das *Endspiel .",
+   "questions": [
+    "Was gewinnt Egon Strasser später ?"
+   ],
+   "before": [
+    "Petra Steindl spielt mit Egon Strasser Mühle .",
+    "Sie gewinnt die erste Runde ."
+   ],
+   "answer": "Endspiel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 26",
+   "sentence": "Sie freut sich über einen *Keks .",
+   "questions": [
+    "Worüber freut Petra Steindl sich ?"
+   ],
+   "before": [
+    "Petra Steindl spielt mit Egon Strasser Mühle .",
+    "Sie gewinnt die erste Runde .",
+    "Er gewinnt später das Endspiel ."
+   ],
+   "answer": "Keks"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 26",
+   "sentence": "Er freut sich über eine *Medaille .",
+   "questions": [
+    "Worüber freut Egon Strasser sich ?"
+   ],
+   "before": [
+    "Petra Steindl spielt mit Egon Strasser Mühle .",
+    "Sie gewinnt die erste Runde .",
+    "Er gewinnt später das Endspiel .",
+    "Sie freut sich über einen Keks ."
+   ],
+   "answer": "Medaille"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 27",
+   "sentence": "Jakob Thaler kocht mit Sabine Unger ein großes *Abendessen .",
+   "questions": [
+    "Was kocht Jakob Thaler mit Sabine Unger ?"
+   ],
+   "before": [],
+   "answer": "Abendessen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 27",
+   "sentence": "Er schneidet die *Zwiebeln .",
+   "questions": [
+    "Was schneidet Jakob Thaler ?"
+   ],
+   "before": [
+    "Jakob Thaler kocht mit Sabine Unger ein großes Abendessen ."
+   ],
+   "answer": "Zwiebeln"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 27",
+   "sentence": "Sie schneidet das *Fleisch .",
+   "questions": [
+    "Was schneidet Sabine Unger ?"
+   ],
+   "before": [
+    "Jakob Thaler kocht mit Sabine Unger ein großes Abendessen .",
+    "Er schneidet die Zwiebeln ."
+   ],
+   "answer": "Fleisch"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 27",
+   "sentence": "Er wäscht danach die *Teller ab .",
+   "questions": [
+    "Was wäscht Jakob Thaler danach ab ?"
+   ],
+   "before": [
+    "Jakob Thaler kocht mit Sabine Unger ein großes Abendessen .",
+    "Er schneidet die Zwiebeln .",
+    "Sie schneidet das Fleisch ."
+   ],
+   "answer": "Teller"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 27",
+   "sentence": "Sie wäscht danach die *Gläser ab .",
+   "questions": [
+    "Was wäscht Sabine Unger danach ab ?"
+   ],
+   "before": [
+    "Jakob Thaler kocht mit Sabine Unger ein großes Abendessen .",
+    "Er schneidet die Zwiebeln .",
+    "Sie schneidet das Fleisch .",
+    "Er wäscht danach die Teller ab ."
+   ],
+   "answer": "Gläser"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 28",
+   "sentence": "Laura Wimmer fährt mit Tobias Winkler in die *Alpen .",
+   "questions": [
+    "Wohin fährt Laura Wimmer mit Tobias Winkler ?"
+   ],
+   "before": [],
+   "answer": "Alpen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 28",
+   "sentence": "Sie packt warme *Socken ein .",
+   "questions": [
+    "Was packt Laura Wimmer ein ?"
+   ],
+   "before": [
+    "Laura Wimmer fährt mit Tobias Winkler in die Alpen ."
+   ],
+   "answer": "Socken"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 28",
+   "sentence": "Er packt eine *Landkarte ein .",
+   "questions": [
+    "Was packt Tobias Winkler ein ?"
+   ],
+   "before": [
+    "Laura Wimmer fährt mit Tobias Winkler in die Alpen .",
+    "Sie packt warme Socken ein ."
+   ],
+   "answer": "Landkarte"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 28",
+   "sentence": "Sie schläft unten im *Stockbett .",
+   "questions": [
+    "Wo schläft Laura Wimmer ?"
+   ],
+   "before": [
+    "Laura Wimmer fährt mit Tobias Winkler in die Alpen .",
+    "Sie packt warme Socken ein .",
+    "Er packt eine Landkarte ein ."
+   ],
+   "answer": "Stockbett"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 28",
+   "sentence": "Er schläft oben auf dem *Heuboden .",
+   "questions": [
+    "Wo schläft Tobias Winkler ?"
+   ],
+   "before": [
+    "Laura Wimmer fährt mit Tobias Winkler in die Alpen .",
+    "Sie packt warme Socken ein .",
+    "Er packt eine Landkarte ein .",
+    "Sie schläft unten im Stockbett ."
+   ],
+   "answer": "Heuboden"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 29",
+   "sentence": "Fabian Zauner hilft Klara Zeller beim *Umzug .",
+   "questions": [
+    "Wobei hilft Fabian Zauner Klara Zeller ?"
+   ],
+   "before": [],
+   "answer": "Umzug"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 29",
+   "sentence": "Er trägt die schweren *Kisten .",
+   "questions": [
+    "Was trägt Fabian Zauner ?"
+   ],
+   "before": [
+    "Fabian Zauner hilft Klara Zeller beim Umzug ."
+   ],
+   "answer": "Kisten"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 29",
+   "sentence": "Sie trägt nur eine *Lampe .",
+   "questions": [
+    "Was trägt Klara Zeller nur ?"
+   ],
+   "before": [
+    "Fabian Zauner hilft Klara Zeller beim Umzug .",
+    "Er trägt die schweren Kisten ."
+   ],
+   "answer": "Lampe"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 29",
+   "sentence": "Er verlangt dafür ein *Abendbrot .",
+   "questions": [
+    "Was verlangt Fabian Zauner dafür ?"
+   ],
+   "before": [
+    "Fabian Zauner hilft Klara Zeller beim Umzug .",
+    "Er trägt die schweren Kisten .",
+    "Sie trägt nur eine Lampe ."
+   ],
+   "answer": "Abendbrot"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 29",
+   "sentence": "Sie verlangt nach einer *Pause .",
+   "questions": [
+    "Wonach verlangt Klara Zeller ?"
+   ],
+   "before": [
+    "Fabian Zauner hilft Klara Zeller beim Umzug .",
+    "Er trägt die schweren Kisten .",
+    "Sie trägt nur eine Lampe .",
+    "Er verlangt dafür ein Abendbrot ."
+   ],
+   "answer": "Pause"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 30",
+   "sentence": "Hanna Auinger schenkt Moritz Bichler zum Geburtstag ein *Buch .",
+   "questions": [
+    "Was schenkt Hanna Auinger Moritz Bichler zum Geburtstag ?"
+   ],
+   "before": [],
+   "answer": "Buch"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 30",
+   "sentence": "Er bedankt sich mit einem *Lächeln .",
+   "questions": [
+    "Womit bedankt Moritz Bichler sich ?"
+   ],
+   "before": [
+    "Hanna Auinger schenkt Moritz Bichler zum Geburtstag ein Buch ."
+   ],
+   "answer": "Lächeln"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 30",
+   "sentence": "Sie singt ein *Ständchen .",
+   "questions": [
+    "Was singt Hanna Auinger ?"
+   ],
+   "before": [
+    "Hanna Auinger schenkt Moritz Bichler zum Geburtstag ein Buch .",
+    "Er bedankt sich mit einem Lächeln ."
+   ],
+   "answer": "Ständchen"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 30",
+   "sentence": "Er singt die zweite *Strophe .",
+   "questions": [
+    "Was singt Moritz Bichler ?"
+   ],
+   "before": [
+    "Hanna Auinger schenkt Moritz Bichler zum Geburtstag ein Buch .",
+    "Er bedankt sich mit einem Lächeln .",
+    "Sie singt ein Ständchen ."
+   ],
+   "answer": "Strophe"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 31",
+   "sentence": "Emil Danner sitzt im Zug neben Nina *Ebner .",
+   "questions": [
+    "Neben wem sitzt Emil Danner im Zug ?"
+   ],
+   "before": [],
+   "answer": "Ebner"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 31",
+   "sentence": "Er liest eine dicke *Zeitung .",
+   "questions": [
+    "Was liest Emil Danner ?"
+   ],
+   "before": [
+    "Emil Danner sitzt im Zug neben Nina Ebner ."
+   ],
+   "answer": "Zeitung"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 31",
+   "sentence": "Sie liest ein dünnes *Heft .",
+   "questions": [
+    "Was liest Nina Ebner ?"
+   ],
+   "before": [
+    "Emil Danner sitzt im Zug neben Nina Ebner .",
+    "Er liest eine dicke Zeitung ."
+   ],
+   "answer": "Heft"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 31",
+   "sentence": "Er steigt schon in *Wels aus .",
+   "questions": [
+    "Wo steigt Emil Danner aus ?"
+   ],
+   "before": [
+    "Emil Danner sitzt im Zug neben Nina Ebner .",
+    "Er liest eine dicke Zeitung .",
+    "Sie liest ein dünnes Heft ."
+   ],
+   "answer": "Wels"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 31",
+   "sentence": "Sie steigt erst in *Bludenz aus .",
+   "questions": [
+    "Wo steigt Nina Ebner aus ?"
+   ],
+   "before": [
+    "Emil Danner sitzt im Zug neben Nina Ebner .",
+    "Er liest eine dicke Zeitung .",
+    "Sie liest ein dünnes Heft .",
+    "Er steigt schon in Wels aus ."
+   ],
+   "answer": "Bludenz"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 32",
+   "sentence": "Petra Feichtinger streitet mit Egon Gasser über den *Zaun .",
+   "questions": [
+    "Worüber streitet Petra Feichtinger mit Egon Gasser ?"
+   ],
+   "before": [],
+   "answer": "Zaun"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 32",
+   "sentence": "Sie schimpft wie ein *Rohrspatz .",
+   "questions": [
+    "Wie schimpft Petra Feichtinger ?"
+   ],
+   "before": [
+    "Petra Feichtinger streitet mit Egon Gasser über den Zaun ."
+   ],
+   "answer": "Rohrspatz"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 32",
+   "sentence": "Er schweigt wie ein *Grab .",
+   "questions": [
+    "Wie schweigt Egon Gasser ?"
+   ],
+   "before": [
+    "Petra Feichtinger streitet mit Egon Gasser über den Zaun .",
+    "Sie schimpft wie ein Rohrspatz ."
+   ],
+   "answer": "Grab"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 32",
+   "sentence": "Sie bringt am Abend *Tulpen vorbei .",
+   "questions": [
+    "Was bringt Petra Feichtinger am Abend vorbei ?"
+   ],
+   "before": [
+    "Petra Feichtinger streitet mit Egon Gasser über den Zaun .",
+    "Sie schimpft wie ein Rohrspatz .",
+    "Er schweigt wie ein Grab ."
+   ],
+   "answer": "Tulpen"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 32",
+   "sentence": "Er bringt am Morgen *Semmeln vorbei .",
+   "questions": [
+    "Was bringt Egon Gasser am Morgen vorbei ?"
+   ],
+   "before": [
+    "Petra Feichtinger streitet mit Egon Gasser über den Zaun .",
+    "Sie schimpft wie ein Rohrspatz .",
+    "Er schweigt wie ein Grab .",
+    "Sie bringt am Abend Tulpen vorbei ."
+   ],
+   "answer": "Semmeln"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 33",
+   "sentence": "Jakob Hechenberger geht mit Sabine Hinterleitner in den *Zoo .",
+   "questions": [
+    "Wohin geht Jakob Hechenberger mit Sabine Hinterleitner ?"
+   ],
+   "before": [],
+   "answer": "Zoo"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 33",
+   "sentence": "Er füttert die *Ziegen .",
+   "questions": [
+    "Wen füttert Jakob Hechenberger ?"
+   ],
+   "before": [
+    "Jakob Hechenberger geht mit Sabine Hinterleitner in den Zoo ."
+   ],
+   "answer": "Ziegen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 33",
+   "sentence": "Sie füttert einen *Esel .",
+   "questions": [
+    "Wen füttert Sabine Hinterleitner ?"
+   ],
+   "before": [
+    "Jakob Hechenberger geht mit Sabine Hinterleitner in den Zoo .",
+    "Er füttert die Ziegen ."
+   ],
+   "answer": "Esel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 33",
+   "sentence": "Er fotografiert die *Giraffe .",
+   "questions": [
+    "Was fotografiert Jakob Hechenberger ?"
+   ],
+   "before": [
+    "Jakob Hechenberger geht mit Sabine Hinterleitner in den Zoo .",
+    "Er füttert die Ziegen .",
+    "Sie füttert einen Esel ."
+   ],
+   "answer": "Giraffe"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 33",
+   "sentence": "Sie fotografiert den *Bären .",
+   "questions": [
+    "Was fotografiert Sabine Hinterleitner ?"
+   ],
+   "before": [
+    "Jakob Hechenberger geht mit Sabine Hinterleitner in den Zoo .",
+    "Er füttert die Ziegen .",
+    "Sie füttert einen Esel .",
+    "Er fotografiert die Giraffe ."
+   ],
+   "answer": "Bären"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 34",
+   "sentence": "Laura Jungwirth arbeitet mit Tobias Kirchner im *Krankenhaus .",
+   "questions": [
+    "Wo arbeitet Laura Jungwirth mit Tobias Kirchner ?"
+   ],
+   "before": [],
+   "answer": "Krankenhaus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 34",
+   "sentence": "Sie kommt jeden Tag mit dem *Rad .",
+   "questions": [
+    "Womit kommt Laura Jungwirth jeden Tag ?"
+   ],
+   "before": [
+    "Laura Jungwirth arbeitet mit Tobias Kirchner im Krankenhaus ."
+   ],
+   "answer": "Rad"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 34",
+   "sentence": "Er kommt jeden Tag mit der *Bahn .",
+   "questions": [
+    "Womit kommt Tobias Kirchner jeden Tag ?"
+   ],
+   "before": [
+    "Laura Jungwirth arbeitet mit Tobias Kirchner im Krankenhaus .",
+    "Sie kommt jeden Tag mit dem Rad ."
+   ],
+   "answer": "Bahn"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 34",
+   "sentence": "Sie geht um *fünf heim .",
+   "questions": [
+    "Wann geht Laura Jungwirth heim ?"
+   ],
+   "before": [
+    "Laura Jungwirth arbeitet mit Tobias Kirchner im Krankenhaus .",
+    "Sie kommt jeden Tag mit dem Rad .",
+    "Er kommt jeden Tag mit der Bahn ."
+   ],
+   "answer": "fünf"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 34",
+   "sentence": "Er geht um *acht heim .",
+   "questions": [
+    "Wann geht Tobias Kirchner heim ?"
+   ],
+   "before": [
+    "Laura Jungwirth arbeitet mit Tobias Kirchner im Krankenhaus .",
+    "Sie kommt jeden Tag mit dem Rad .",
+    "Er kommt jeden Tag mit der Bahn .",
+    "Sie geht um fünf heim ."
+   ],
+   "answer": "acht"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 35",
+   "sentence": "Fabian Langthaler tanzt mit Klara Mitterer einen *Tango .",
+   "questions": [
+    "Was tanzt Fabian Langthaler mit Klara Mitterer ?"
+   ],
+   "before": [],
+   "answer": "Tango"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 35",
+   "sentence": "Er trägt einen schwarzen *Gürtel .",
+   "questions": [
+    "Was trägt Fabian Langthaler ?"
+   ],
+   "before": [
+    "Fabian Langthaler tanzt mit Klara Mitterer einen Tango ."
+   ],
+   "answer": "Gürtel"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 35",
+   "sentence": "Sie trägt eine goldene *Kette .",
+   "questions": [
+    "Was trägt Klara Mitterer ?"
+   ],
+   "before": [
+    "Fabian Langthaler tanzt mit Klara Mitterer einen Tango .",
+    "Er trägt einen schwarzen Gürtel ."
+   ],
+   "answer": "Kette"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 35",
+   "sentence": "Er stolpert über den *Teppich .",
+   "questions": [
+    "Worüber stolpert Fabian Langthaler ?"
+   ],
+   "before": [
+    "Fabian Langthaler tanzt mit Klara Mitterer einen Tango .",
+    "Er trägt einen schwarzen Gürtel .",
+    "Sie trägt eine goldene Kette ."
+   ],
+   "answer": "Teppich"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 35",
+   "sentence": "Sie stolpert über die *Stufe .",
+   "questions": [
+    "Worüber stolpert Klara Mitterer ?"
+   ],
+   "before": [
+    "Fabian Langthaler tanzt mit Klara Mitterer einen Tango .",
+    "Er trägt einen schwarzen Gürtel .",
+    "Sie trägt eine goldene Kette .",
+    "Er stolpert über den Teppich ."
+   ],
+   "answer": "Stufe"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 36",
+   "sentence": "Hanna Niederwieser sucht mit Moritz Ortner im Wald *Schwammerl .",
+   "questions": [
+    "Was sucht Hanna Niederwieser mit Moritz Ortner im Wald ?"
+   ],
+   "before": [],
+   "answer": "Schwammerl"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 36",
+   "sentence": "Sie findet einen *Steinpilz .",
+   "questions": [
+    "Was findet Hanna Niederwieser ?"
+   ],
+   "before": [
+    "Hanna Niederwieser sucht mit Moritz Ortner im Wald Schwammerl ."
+   ],
+   "answer": "Steinpilz"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 36",
+   "sentence": "Er findet ein *Schneckenhaus .",
+   "questions": [
+    "Was findet Moritz Ortner ?"
+   ],
+   "before": [
+    "Hanna Niederwieser sucht mit Moritz Ortner im Wald Schwammerl .",
+    "Sie findet einen Steinpilz ."
+   ],
+   "answer": "Schneckenhaus"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 36",
+   "sentence": "Sie ruft laut nach *Hilfe .",
+   "questions": [
+    "Wonach ruft Hanna Niederwieser laut ?"
+   ],
+   "before": [
+    "Hanna Niederwieser sucht mit Moritz Ortner im Wald Schwammerl .",
+    "Sie findet einen Steinpilz .",
+    "Er findet ein Schneckenhaus ."
+   ],
+   "answer": "Hilfe"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 36",
+   "sentence": "Er ruft leise nach dem *Hund .",
+   "questions": [
+    "Wonach ruft Moritz Ortner leise ?"
+   ],
+   "before": [
+    "Hanna Niederwieser sucht mit Moritz Ortner im Wald Schwammerl .",
+    "Sie findet einen Steinpilz .",
+    "Er findet ein Schneckenhaus .",
+    "Sie ruft laut nach Hilfe ."
+   ],
+   "answer": "Hund"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 37",
+   "sentence": "Emil Pointner baut mit Nina Raab ein *Baumhaus .",
+   "questions": [
+    "Was baut Emil Pointner mit Nina Raab ?"
+   ],
+   "before": [],
+   "answer": "Baumhaus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 37",
+   "sentence": "Er holt die *Säge .",
+   "questions": [
+    "Was holt Emil Pointner ?"
+   ],
+   "before": [
+    "Emil Pointner baut mit Nina Raab ein Baumhaus ."
+   ],
+   "answer": "Säge"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 37",
+   "sentence": "Sie holt den *Hammer .",
+   "questions": [
+    "Was holt Nina Raab ?"
+   ],
+   "before": [
+    "Emil Pointner baut mit Nina Raab ein Baumhaus .",
+    "Er holt die Säge ."
+   ],
+   "answer": "Hammer"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 37",
+   "sentence": "Er verletzt sich am *Daumen .",
+   "questions": [
+    "Wo verletzt Emil Pointner sich ?"
+   ],
+   "before": [
+    "Emil Pointner baut mit Nina Raab ein Baumhaus .",
+    "Er holt die Säge .",
+    "Sie holt den Hammer ."
+   ],
+   "answer": "Daumen"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 37",
+   "sentence": "Sie klebt sofort ein *Pflaster darauf .",
+   "questions": [
+    "Was klebt Nina Raab sofort darauf ?"
+   ],
+   "before": [
+    "Emil Pointner baut mit Nina Raab ein Baumhaus .",
+    "Er holt die Säge .",
+    "Sie holt den Hammer .",
+    "Er verletzt sich am Daumen ."
+   ],
+   "answer": "Pflaster"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 38",
+   "sentence": "Petra Sailer lernt mit Egon Tanzer für die *Prüfung .",
+   "questions": [
+    "Wofür lernt Petra Sailer mit Egon Tanzer ?"
+   ],
+   "before": [],
+   "answer": "Prüfung"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 38",
+   "sentence": "Sie versteht nur die *Einleitung .",
+   "questions": [
+    "Was versteht Petra Sailer nur ?"
+   ],
+   "before": [
+    "Petra Sailer lernt mit Egon Tanzer für die Prüfung ."
+   ],
+   "answer": "Einleitung"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 38",
+   "sentence": "Er versteht das ganze *Kapitel .",
+   "questions": [
+    "Was versteht Egon Tanzer ?"
+   ],
+   "before": [
+    "Petra Sailer lernt mit Egon Tanzer für die Prüfung .",
+    "Sie versteht nur die Einleitung ."
+   ],
+   "answer": "Kapitel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 38",
+   "sentence": "Sie bekommt am Ende einen *Dreier .",
+   "questions": [
+    "Was bekommt Petra Sailer am Ende ?"
+   ],
+   "before": [
+    "Petra Sailer lernt mit Egon Tanzer für die Prüfung .",
+    "Sie versteht nur die Einleitung .",
+    "Er versteht das ganze Kapitel ."
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 38",
+   "sentence": "Er bekommt am Ende eine *Eins .",
+   "questions": [
+    "Was bekommt Egon Tanzer am Ende ?"
+   ],
+   "before": [
+    "Petra Sailer lernt mit Egon Tanzer für die Prüfung .",
+    "Sie versteht nur die Einleitung .",
+    "Er versteht das ganze Kapitel .",
+    "Sie bekommt am Ende einen Dreier ."
+   ],
+   "answer": "Eins"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 39",
+   "sentence": "Sabine Vogler geht am Samstag auf den *Bauernmarkt .",
+   "questions": [
+    "Wohin geht Sabine Vogler am Samstag ?"
+   ],
+   "before": [],
+   "answer": "Bauernmarkt"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 39",
+   "sentence": "Sie kauft dort eine alte *Vase .",
+   "questions": [
+    "Was kauft Sabine Vogler dort ?"
+   ],
+   "before": [
+    "Sabine Vogler geht am Samstag auf den Bauernmarkt ."
+   ],
+   "answer": "Vase"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 39",
+   "sentence": "Sie bezahlt dafür zwanzig *Kronen .",
+   "questions": [
+    "Wie bezahlt Sabine Vogler dafür ?"
+   ],
+   "before": [
+    "Sabine Vogler geht am Samstag auf den Bauernmarkt .",
+    "Sie kauft dort eine alte Vase ."
+   ],
+   "answer": "Kronen"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 39",
+   "sentence": "Zu Hause stellt sie das Stück in den *Keller .",
+   "questions": [
+    "Wohin stellt Sabine Vogler das Stück ?"
+   ],
+   "before": [
+    "Sabine Vogler geht am Samstag auf den Bauernmarkt .",
+    "Sie kauft dort eine alte Vase .",
+    "Sie bezahlt dafür zwanzig Kronen ."
+   ],
+   "answer": "Keller"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 40",
+   "sentence": "Jakob Weidinger fährt im Sommer ans *Ufer .",
+   "questions": [
+    "Wohin fährt Jakob Weidinger im Sommer ?"
+   ],
+   "before": [],
+   "answer": "Ufer"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 40",
+   "sentence": "Er baut am Strand eine *Hütte .",
+   "questions": [
+    "Was baut Jakob Weidinger am Strand ?"
+   ],
+   "before": [
+    "Jakob Weidinger fährt im Sommer ans Ufer ."
+   ],
+   "answer": "Hütte"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 40",
+   "sentence": "Er findet im Sand eine *Münze .",
+   "questions": [
+    "Was findet Jakob Weidinger im Sand ?"
+   ],
+   "before": [
+    "Jakob Weidinger fährt im Sommer ans Ufer .",
+    "Er baut am Strand eine Hütte ."
+   ],
+   "answer": "Münze"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 40",
+   "sentence": "Am Abend isst er gegrillten *Mais .",
+   "questions": [
+    "Was isst Jakob Weidinger am Abend ?"
+   ],
+   "before": [
+    "Jakob Weidinger fährt im Sommer ans Ufer .",
+    "Er baut am Strand eine Hütte .",
+    "Er findet im Sand eine Münze ."
+   ],
+   "answer": "Mais"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 41",
+   "sentence": "Laura Wieser steht heute sehr *spät auf .",
+   "questions": [
+    "Wann steht Laura Wieser heute auf ?"
+   ],
+   "before": [],
+   "answer": "spät"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 41",
+   "sentence": "Sie frühstückt ein Brötchen mit *Honig .",
+   "questions": [
+    "Womit frühstückt Laura Wieser ein Brötchen ?"
+   ],
+   "before": [
+    "Laura Wieser steht heute sehr spät auf ."
+   ],
+   "answer": "Honig"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 41",
+   "sentence": "Sie trinkt dazu einen Becher *Orangensaft .",
+   "questions": [
+    "Was trinkt Laura Wieser dazu ?"
+   ],
+   "before": [
+    "Laura Wieser steht heute sehr spät auf .",
+    "Sie frühstückt ein Brötchen mit Honig ."
+   ],
+   "answer": "Orangensaft"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 41",
+   "sentence": "Danach läuft sie schnell zum *Zug .",
+   "questions": [
+    "Wohin läuft Laura Wieser danach schnell ?"
+   ],
+   "before": [
+    "Laura Wieser steht heute sehr spät auf .",
+    "Sie frühstückt ein Brötchen mit Honig .",
+    "Sie trinkt dazu einen Becher Orangensaft ."
+   ],
+   "answer": "Zug"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 42",
+   "sentence": "Tobias Zehetner hat einen kleinen *Pudel .",
+   "questions": [
+    "Welchen Hund hat Tobias Zehetner ?"
+   ],
+   "before": [],
+   "answer": "Pudel"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 42",
+   "sentence": "Er nennt ihn *Waldi .",
+   "questions": [
+    "Wie nennt Tobias Zehetner ihn ?"
+   ],
+   "before": [
+    "Tobias Zehetner hat einen kleinen Pudel ."
+   ],
+   "answer": "Waldi"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 42",
+   "sentence": "Er wirft ihm im Garten einen *Stock zu .",
+   "questions": [
+    "Was wirft Tobias Zehetner ihm zu ?"
+   ],
+   "before": [
+    "Tobias Zehetner hat einen kleinen Pudel .",
+    "Er nennt ihn Waldi ."
+   ],
+   "answer": "Stock"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 42",
+   "sentence": "Nachts lässt er ihn im *Vorzimmer schlafen .",
+   "questions": [
+    "Wo lässt Tobias Zehetner ihn schlafen ?"
+   ],
+   "before": [
+    "Tobias Zehetner hat einen kleinen Pudel .",
+    "Er nennt ihn Waldi .",
+    "Er wirft ihm im Garten einen Stock zu ."
+   ],
+   "answer": "Vorzimmer"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 43",
+   "sentence": "Klara Achleitner backt für das Fest einen *Marmorkuchen .",
+   "questions": [
+    "Was backt Klara Achleitner für das Fest ?"
+   ],
+   "before": [],
+   "answer": "Marmorkuchen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 43",
+   "sentence": "Sie rührt den Teig mit einem *Schneebesen .",
+   "questions": [
+    "Womit rührt Klara Achleitner den Teig ?"
+   ],
+   "before": [
+    "Klara Achleitner backt für das Fest einen Marmorkuchen ."
+   ],
+   "answer": "Schneebesen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 43",
+   "sentence": "Sie streut oben *Puderzucker darauf .",
+   "questions": [
+    "Was streut Klara Achleitner darauf ?"
+   ],
+   "before": [
+    "Klara Achleitner backt für das Fest einen Marmorkuchen .",
+    "Sie rührt den Teig mit einem Schneebesen ."
+   ],
+   "answer": "Puderzucker"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 43",
+   "sentence": "Leider vergisst sie das *Backpulver .",
+   "questions": [
+    "Was vergisst Klara Achleitner leider ?"
+   ],
+   "before": [
+    "Klara Achleitner backt für das Fest einen Marmorkuchen .",
+    "Sie rührt den Teig mit einem Schneebesen .",
+    "Sie streut oben Puderzucker darauf ."
+   ],
+   "answer": "Backpulver"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 44",
+   "sentence": "Fabian Buchinger lernt seit Mai *Trompete .",
+   "questions": [
+    "Was lernt Fabian Buchinger seit Mai ?"
+   ],
+   "before": [],
+   "answer": "Trompete"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 44",
+   "sentence": "Er übt jeden Tag eine *Viertelstunde .",
+   "questions": [
+    "Wie lange übt Fabian Buchinger jeden Tag ?"
+   ],
+   "before": [
+    "Fabian Buchinger lernt seit Mai Trompete ."
+   ],
+   "answer": "Viertelstunde"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 44",
+   "sentence": "Er spielt am liebsten *Märsche .",
+   "questions": [
+    "Was spielt Fabian Buchinger am liebsten ?"
+   ],
+   "before": [
+    "Fabian Buchinger lernt seit Mai Trompete .",
+    "Er übt jeden Tag eine Viertelstunde ."
+   ],
+   "answer": "Märsche"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 44",
+   "sentence": "Im Herbst tritt er im *Gemeindehaus auf .",
+   "questions": [
+    "Wo tritt Fabian Buchinger im Herbst auf ?"
+   ],
+   "before": [
+    "Fabian Buchinger lernt seit Mai Trompete .",
+    "Er übt jeden Tag eine Viertelstunde .",
+    "Er spielt am liebsten Märsche ."
+   ],
+   "answer": "Gemeindehaus"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 45",
+   "sentence": "Hanna Dorfer zieht in eine neue *Villa .",
+   "questions": [
+    "Wohin zieht Hanna Dorfer ?"
+   ],
+   "before": [],
+   "answer": "Villa"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 45",
+   "sentence": "Sie streicht die Wände *hellblau .",
+   "questions": [
+    "Wie streicht Hanna Dorfer die Wände ?"
+   ],
+   "before": [
+    "Hanna Dorfer zieht in eine neue Villa ."
+   ],
+   "answer": "hellblau"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 45",
+   "sentence": "Sie schraubt ein großes *Hochbett zusammen .",
+   "questions": [
+    "Was schraubt Hanna Dorfer zusammen ?"
+   ],
+   "before": [
+    "Hanna Dorfer zieht in eine neue Villa .",
+    "Sie streicht die Wände hellblau ."
+   ],
+   "answer": "Hochbett"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 45",
+   "sentence": "Zuletzt hängt sie einen *Kalender auf .",
+   "questions": [
+    "Was hängt Hanna Dorfer zuletzt auf ?"
+   ],
+   "before": [
+    "Hanna Dorfer zieht in eine neue Villa .",
+    "Sie streicht die Wände hellblau .",
+    "Sie schraubt ein großes Hochbett zusammen ."
+   ],
+   "answer": "Kalender"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 46",
+   "sentence": "Moritz Eisl wandert am Sonntag auf eine *Anhöhe .",
+   "questions": [
+    "Wohin wandert Moritz Eisl am Sonntag ?"
+   ],
+   "before": [],
+   "answer": "Anhöhe"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 46",
+   "sentence": "Er trägt einen schweren *Korb .",
+   "questions": [
+    "Was trägt Moritz Eisl ?"
+   ],
+   "before": [
+    "Moritz Eisl wandert am Sonntag auf eine Anhöhe ."
+   ],
+   "answer": "Korb"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 46",
+   "sentence": "Er begegnet unterwegs einem *Förster .",
+   "questions": [
+    "Wem begegnet Moritz Eisl unterwegs ?"
+   ],
+   "before": [
+    "Moritz Eisl wandert am Sonntag auf eine Anhöhe .",
+    "Er trägt einen schweren Korb ."
+   ],
+   "answer": "Förster"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 46",
+   "sentence": "Oben bestellt er eine heiße *Brühe .",
+   "questions": [
+    "Was bestellt Moritz Eisl oben ?"
+   ],
+   "before": [
+    "Moritz Eisl wandert am Sonntag auf eine Anhöhe .",
+    "Er trägt einen schweren Korb .",
+    "Er begegnet unterwegs einem Förster ."
+   ],
+   "answer": "Brühe"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 47",
+   "sentence": "Nina Fuchsberger arbeitet in einer *Gärtnerei .",
+   "questions": [
+    "Wo arbeitet Nina Fuchsberger ?"
+   ],
+   "before": [],
+   "answer": "Gärtnerei"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 47",
+   "sentence": "Sie beginnt dort schon um *sechs .",
+   "questions": [
+    "Wann beginnt Nina Fuchsberger dort ?"
+   ],
+   "before": [
+    "Nina Fuchsberger arbeitet in einer Gärtnerei ."
+   ],
+   "answer": "sechs"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 47",
+   "sentence": "Sie trägt bei der Arbeit eine *Haube .",
+   "questions": [
+    "Was trägt Nina Fuchsberger bei der Arbeit ?"
+   ],
+   "before": [
+    "Nina Fuchsberger arbeitet in einer Gärtnerei .",
+    "Sie beginnt dort schon um sechs ."
+   ],
+   "answer": "Haube"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 47",
+   "sentence": "Mittags macht sie eine kurze *Besorgung .",
+   "questions": [
+    "Was macht Nina Fuchsberger mittags ?"
+   ],
+   "before": [
+    "Nina Fuchsberger arbeitet in einer Gärtnerei .",
+    "Sie beginnt dort schon um sechs .",
+    "Sie trägt bei der Arbeit eine Haube ."
+   ],
+   "answer": "Besorgung"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 48",
+   "sentence": "Emil Gschwandtner sucht seit gestern den *Ausweis .",
+   "questions": [
+    "Was sucht Emil Gschwandtner seit gestern ?"
+   ],
+   "before": [],
+   "answer": "Ausweis"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 48",
+   "sentence": "Er schaut zuerst unter dem *Teppich nach .",
+   "questions": [
+    "Wo schaut Emil Gschwandtner zuerst nach ?"
+   ],
+   "before": [
+    "Emil Gschwandtner sucht seit gestern den Ausweis ."
+   ],
+   "answer": "Teppich"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 48",
+   "sentence": "Er fragt sogar den *Briefträger .",
+   "questions": [
+    "Wen fragt Emil Gschwandtner sogar ?"
+   ],
+   "before": [
+    "Emil Gschwandtner sucht seit gestern den Ausweis .",
+    "Er schaut zuerst unter dem Teppich nach ."
+   ],
+   "answer": "Briefträger"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 48",
+   "sentence": "Endlich entdeckt er das Ding in der *Brotdose .",
+   "questions": [
+    "Wo entdeckt Emil Gschwandtner das Ding ?"
+   ],
+   "before": [
+    "Emil Gschwandtner sucht seit gestern den Ausweis .",
+    "Er schaut zuerst unter dem Teppich nach .",
+    "Er fragt sogar den Briefträger ."
+   ],
+   "answer": "Brotdose"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 49",
+   "sentence": "Petra Berghofer liegt mit *Husten im Bett .",
+   "questions": [
+    "Womit liegt Petra Berghofer im Bett ?"
+   ],
+   "before": [],
+   "answer": "Husten"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 49",
+   "sentence": "Sie schluckt einen bitteren *Tropfen .",
+   "questions": [
+    "Was schluckt Petra Berghofer ?"
+   ],
+   "before": [
+    "Petra Berghofer liegt mit Husten im Bett ."
+   ],
+   "answer": "Tropfen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 49",
+   "sentence": "Sie liest dabei einen langen *Roman .",
+   "questions": [
+    "Was liest Petra Berghofer dabei ?"
+   ],
+   "before": [
+    "Petra Berghofer liegt mit Husten im Bett .",
+    "Sie schluckt einen bitteren Tropfen ."
+   ],
+   "answer": "Roman"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 49",
+   "sentence": "Erst am *Freitag steht sie wieder auf .",
+   "questions": [
+    "Wann steht Petra Berghofer wieder auf ?"
+   ],
+   "before": [
+    "Petra Berghofer liegt mit Husten im Bett .",
+    "Sie schluckt einen bitteren Tropfen .",
+    "Sie liest dabei einen langen Roman ."
+   ],
+   "answer": "Freitag"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 50",
+   "sentence": "Egon Lindner pflanzt im Frühling *Gurken .",
+   "questions": [
+    "Was pflanzt Egon Lindner im Frühling ?"
+   ],
+   "before": [],
+   "answer": "Gurken"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 50",
+   "sentence": "Er gießt die Beete mit *Brunnenwasser .",
+   "questions": [
+    "Womit gießt Egon Lindner die Beete ?"
+   ],
+   "before": [
+    "Egon Lindner pflanzt im Frühling Gurken ."
+   ],
+   "answer": "Brunnenwasser"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 50",
+   "sentence": "Er verjagt eine freche *Krähe .",
+   "questions": [
+    "Wen verjagt Egon Lindner ?"
+   ],
+   "before": [
+    "Egon Lindner pflanzt im Frühling Gurken .",
+    "Er gießt die Beete mit Brunnenwasser ."
+   ],
+   "answer": "Krähe"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 50",
+   "sentence": "Im Juli verschenkt er die halbe *Kiste .",
+   "questions": [
+    "Was verschenkt Egon Lindner im Juli ?"
+   ],
+   "before": [
+    "Egon Lindner pflanzt im Frühling Gurken .",
+    "Er gießt die Beete mit Brunnenwasser .",
+    "Er verjagt eine freche Krähe ."
+   ],
+   "answer": "Kiste"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 51",
+   "sentence": "Sabine Aigner reist mit dem *Reisebus nach Norden .",
+   "questions": [
+    "Womit reist Sabine Aigner nach Norden ?"
+   ],
+   "before": [],
+   "answer": "Reisebus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 51",
+   "sentence": "Sie schläft unterwegs auf einer harten *Pritsche .",
+   "questions": [
+    "Worauf schläft Sabine Aigner unterwegs ?"
+   ],
+   "before": [
+    "Sabine Aigner reist mit dem Reisebus nach Norden ."
+   ],
+   "answer": "Pritsche"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 51",
+   "sentence": "Sie verliert beim Umsteigen den *Hut .",
+   "questions": [
+    "Was verliert Sabine Aigner beim Umsteigen ?"
+   ],
+   "before": [
+    "Sabine Aigner reist mit dem Reisebus nach Norden .",
+    "Sie schläft unterwegs auf einer harten Pritsche ."
+   ],
+   "answer": "Hut"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 51",
+   "sentence": "Am Ziel wartet eine *Cousine auf Sabine Aigner .",
+   "questions": [
+    "Wer wartet am Ziel auf Sabine Aigner ?"
+   ],
+   "before": [
+    "Sabine Aigner reist mit dem Reisebus nach Norden .",
+    "Sie schläft unterwegs auf einer harten Pritsche .",
+    "Sie verliert beim Umsteigen den Hut ."
+   ],
+   "answer": "Cousine"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 52",
+   "sentence": "Jakob Brandl repariert ein altes *Moped .",
+   "questions": [
+    "Was repariert Jakob Brandl ?"
+   ],
+   "before": [],
+   "answer": "Moped"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 52",
+   "sentence": "Er braucht dafür eine kleine *Schraube .",
+   "questions": [
+    "Was braucht Jakob Brandl dafür ?"
+   ],
+   "before": [
+    "Jakob Brandl repariert ein altes Moped ."
+   ],
+   "answer": "Schraube"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 52",
+   "sentence": "Er schmiert alles mit *Fett ein .",
+   "questions": [
+    "Womit schmiert Jakob Brandl alles ein ?"
+   ],
+   "before": [
+    "Jakob Brandl repariert ein altes Moped .",
+    "Er braucht dafür eine kleine Schraube ."
+   ],
+   "answer": "Fett"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 52",
+   "sentence": "Nach drei *Tagen ist er endlich fertig .",
+   "questions": [
+    "Wann ist Jakob Brandl endlich fertig ?"
+   ],
+   "before": [
+    "Jakob Brandl repariert ein altes Moped .",
+    "Er braucht dafür eine kleine Schraube .",
+    "Er schmiert alles mit Fett ein ."
+   ],
+   "answer": "Tagen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 53",
+   "sentence": "Laura Eder malt ein großes *Plakat .",
+   "questions": [
+    "Was malt Laura Eder ?"
+   ],
+   "before": [],
+   "answer": "Plakat"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 53",
+   "sentence": "Sie nimmt dafür *Wasserfarben .",
+   "questions": [
+    "Was nimmt Laura Eder dafür ?"
+   ],
+   "before": [
+    "Laura Eder malt ein großes Plakat ."
+   ],
+   "answer": "Wasserfarben"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 53",
+   "sentence": "Sie mischt Rot mit *Weiß .",
+   "questions": [
+    "Womit mischt Laura Eder Rot ?"
+   ],
+   "before": [
+    "Laura Eder malt ein großes Plakat .",
+    "Sie nimmt dafür Wasserfarben ."
+   ],
+   "answer": "Weiß"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 53",
+   "sentence": "Das Ergebnis schenkt sie der *Lehrerin .",
+   "questions": [
+    "Wem schenkt Laura Eder das Ergebnis ?"
+   ],
+   "before": [
+    "Laura Eder malt ein großes Plakat .",
+    "Sie nimmt dafür Wasserfarben .",
+    "Sie mischt Rot mit Weiß ."
+   ],
+   "answer": "Lehrerin"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 54",
+   "sentence": "Tobias Fellner angelt am Morgen im *Fluss .",
+   "questions": [
+    "Wo angelt Tobias Fellner am Morgen ?"
+   ],
+   "before": [],
+   "answer": "Fluss"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 54",
+   "sentence": "Er wartet dort auf einem *Baumstamm .",
+   "questions": [
+    "Worauf wartet Tobias Fellner dort ?"
+   ],
+   "before": [
+    "Tobias Fellner angelt am Morgen im Fluss ."
+   ],
+   "answer": "Baumstamm"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 54",
+   "sentence": "Er fängt nur einen alten *Schuh .",
+   "questions": [
+    "Was fängt Tobias Fellner nur ?"
+   ],
+   "before": [
+    "Tobias Fellner angelt am Morgen im Fluss .",
+    "Er wartet dort auf einem Baumstamm ."
+   ],
+   "answer": "Schuh"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 54",
+   "sentence": "Trotzdem pfeift er ein fröhliches *Liedchen .",
+   "questions": [
+    "Was pfeift Tobias Fellner trotzdem ?"
+   ],
+   "before": [
+    "Tobias Fellner angelt am Morgen im Fluss .",
+    "Er wartet dort auf einem Baumstamm .",
+    "Er fängt nur einen alten Schuh ."
+   ],
+   "answer": "Liedchen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 55",
+   "sentence": "Klara Gruber räumt den *Kleiderschrank auf .",
+   "questions": [
+    "Was räumt Klara Gruber auf ?"
+   ],
+   "before": [],
+   "answer": "Kleiderschrank"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 55",
+   "sentence": "Sie stößt dort auf eine verstaubte *Puppe .",
+   "questions": [
+    "Worauf stößt Klara Gruber dort ?"
+   ],
+   "before": [
+    "Klara Gruber räumt den Kleiderschrank auf ."
+   ],
+   "answer": "Puppe"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 55",
+   "sentence": "Sie niest vor lauter Staub *fünfmal .",
+   "questions": [
+    "Wie oft niest Klara Gruber vor lauter Staub ?"
+   ],
+   "before": [
+    "Klara Gruber räumt den Kleiderschrank auf .",
+    "Sie stößt dort auf eine verstaubte Puppe ."
+   ],
+   "answer": "fünfmal"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 55",
+   "sentence": "Den Fund zeigt sie stolz dem *Großvater .",
+   "questions": [
+    "Wem zeigt Klara Gruber stolz den Fund ?"
+   ],
+   "before": [
+    "Klara Gruber räumt den Kleiderschrank auf .",
+    "Sie stößt dort auf eine verstaubte Puppe .",
+    "Sie niest vor lauter Staub fünfmal ."
+   ],
+   "answer": "Großvater"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 56",
+   "sentence": "Fabian Haider schreibt der Schwester eine *Nachricht .",
+   "questions": [
+    "Was schreibt Fabian Haider der Schwester ?"
+   ],
+   "before": [],
+   "answer": "Nachricht"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 56",
+   "sentence": "Er erzählt darin vom *Umzug .",
+   "questions": [
+    "Wovon erzählt Fabian Haider darin ?"
+   ],
+   "before": [
+    "Fabian Haider schreibt der Schwester eine Nachricht ."
+   ],
+   "answer": "Umzug"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 56",
+   "sentence": "Er klebt eine *Blume darauf .",
+   "questions": [
+    "Was klebt Fabian Haider darauf ?"
+   ],
+   "before": [
+    "Fabian Haider schreibt der Schwester eine Nachricht .",
+    "Er erzählt darin vom Umzug ."
+   ],
+   "answer": "Blume"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 56",
+   "sentence": "Dann bringt er alles zur *Nachbarin .",
+   "questions": [
+    "Wohin bringt Fabian Haider dann alles ?"
+   ],
+   "before": [
+    "Fabian Haider schreibt der Schwester eine Nachricht .",
+    "Er erzählt darin vom Umzug .",
+    "Er klebt eine Blume darauf ."
+   ],
+   "answer": "Nachbarin"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 57",
+   "sentence": "Hanna Hofstätter besucht am Nachmittag den *Zirkus .",
+   "questions": [
+    "Was besucht Hanna Hofstätter am Nachmittag ?"
+   ],
+   "before": [],
+   "answer": "Zirkus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 57",
+   "sentence": "Sie bestaunt dort einen riesigen *Löwen .",
+   "questions": [
+    "Wen bestaunt Hanna Hofstätter dort ?"
+   ],
+   "before": [
+    "Hanna Hofstätter besucht am Nachmittag den Zirkus ."
+   ],
+   "answer": "Löwen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 57",
+   "sentence": "Sie nascht eine Tüte *Lakritze .",
+   "questions": [
+    "Was nascht Hanna Hofstätter ?"
+   ],
+   "before": [
+    "Hanna Hofstätter besucht am Nachmittag den Zirkus .",
+    "Sie bestaunt dort einen riesigen Löwen ."
+   ],
+   "answer": "Lakritze"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 57",
+   "sentence": "Müde fährt sie mit der *Seilbahn heim .",
+   "questions": [
+    "Womit fährt Hanna Hofstätter müde heim ?"
+   ],
+   "before": [
+    "Hanna Hofstätter besucht am Nachmittag den Zirkus .",
+    "Sie bestaunt dort einen riesigen Löwen .",
+    "Sie nascht eine Tüte Lakritze ."
+   ],
+   "answer": "Seilbahn"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 58",
+   "sentence": "Moritz Kainz strickt einen warmen *Pullover .",
+   "questions": [
+    "Was strickt Moritz Kainz ?"
+   ],
+   "before": [],
+   "answer": "Pullover"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 58",
+   "sentence": "Er benutzt dafür *graue Wolle .",
+   "questions": [
+    "Welche Wolle benutzt Moritz Kainz dafür ?"
+   ],
+   "before": [
+    "Moritz Kainz strickt einen warmen Pullover ."
+   ],
+   "answer": "graue"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 58",
+   "sentence": "Er sitzt dabei am *Fenster .",
+   "questions": [
+    "Wo sitzt Moritz Kainz dabei ?"
+   ],
+   "before": [
+    "Moritz Kainz strickt einen warmen Pullover .",
+    "Er benutzt dafür graue Wolle ."
+   ],
+   "answer": "Fenster"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 58",
+   "sentence": "Im *Januar ist er damit fertig .",
+   "questions": [
+    "Wann ist Moritz Kainz damit fertig ?"
+   ],
+   "before": [
+    "Moritz Kainz strickt einen warmen Pullover .",
+    "Er benutzt dafür graue Wolle .",
+    "Er sitzt dabei am Fenster ."
+   ],
+   "answer": "Januar"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 59",
+   "sentence": "Nina Kofler gewinnt beim Turnier einen *Gutschein .",
+   "questions": [
+    "Was gewinnt Nina Kofler beim Turnier ?"
+   ],
+   "before": [],
+   "answer": "Gutschein"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 59",
+   "sentence": "Sie springt vor Freude in die *Höhe .",
+   "questions": [
+    "Wohin springt Nina Kofler vor Freude ?"
+   ],
+   "before": [
+    "Nina Kofler gewinnt beim Turnier einen Gutschein ."
+   ],
+   "answer": "Höhe"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 59",
+   "sentence": "Sie ruft gleich den *Vater an .",
+   "questions": [
+    "Wen ruft Nina Kofler gleich an ?"
+   ],
+   "before": [
+    "Nina Kofler gewinnt beim Turnier einen Gutschein .",
+    "Sie springt vor Freude in die Höhe ."
+   ],
+   "answer": "Vater"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 59",
+   "sentence": "Am Abend feiert sie mit *Torte .",
+   "questions": [
+    "Womit feiert Nina Kofler am Abend ?"
+   ],
+   "before": [
+    "Nina Kofler gewinnt beim Turnier einen Gutschein .",
+    "Sie springt vor Freude in die Höhe .",
+    "Sie ruft gleich den Vater an ."
+   ],
+   "answer": "Torte"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 60",
+   "sentence": "Emil Lackner übernachtet im Wald in einem *Schlafsack .",
+   "questions": [
+    "Worin übernachtet Emil Lackner im Wald ?"
+   ],
+   "before": [],
+   "answer": "Schlafsack"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 60",
+   "sentence": "Er sammelt trockenes *Laub .",
+   "questions": [
+    "Was sammelt Emil Lackner ?"
+   ],
+   "before": [
+    "Emil Lackner übernachtet im Wald in einem Schlafsack ."
+   ],
+   "answer": "Laub"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 60",
+   "sentence": "Er hört in der Nacht eine *Grille .",
+   "questions": [
+    "Was hört Emil Lackner in der Nacht ?"
+   ],
+   "before": [
+    "Emil Lackner übernachtet im Wald in einem Schlafsack .",
+    "Er sammelt trockenes Laub ."
+   ],
+   "answer": "Grille"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 60",
+   "sentence": "Vor Schreck versteckt er sich unter der *Plane .",
+   "questions": [
+    "Wo versteckt Emil Lackner sich vor Schreck ?"
+   ],
+   "before": [
+    "Emil Lackner übernachtet im Wald in einem Schlafsack .",
+    "Er sammelt trockenes Laub .",
+    "Er hört in der Nacht eine Grille ."
+   ],
+   "answer": "Plane"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 61",
+   "sentence": "Petra Leitner spart lange für eine *Gitarre .",
+   "questions": [
+    "Wofür spart Petra Leitner lange ?"
+   ],
+   "before": [],
+   "answer": "Gitarre"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 61",
+   "sentence": "Sie steckt jede Münze in ein *Einmachglas .",
+   "questions": [
+    "Wohin steckt Petra Leitner jede Münze ?"
+   ],
+   "before": [
+    "Petra Leitner spart lange für eine Gitarre ."
+   ],
+   "answer": "Einmachglas"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 61",
+   "sentence": "Sie zählt das Ersparte immer am *Sonntag .",
+   "questions": [
+    "Wann zählt Petra Leitner das Ersparte ?"
+   ],
+   "before": [
+    "Petra Leitner spart lange für eine Gitarre .",
+    "Sie steckt jede Münze in ein Einmachglas ."
+   ],
+   "answer": "Sonntag"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 61",
+   "sentence": "Nach einem *Monat reicht es Petra Leitner .",
+   "questions": [
+    "Wann reicht es Petra Leitner ?"
+   ],
+   "before": [
+    "Petra Leitner spart lange für eine Gitarre .",
+    "Sie steckt jede Münze in ein Einmachglas .",
+    "Sie zählt das Ersparte immer am Sonntag ."
+   ],
+   "answer": "Monat"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 62",
+   "sentence": "Egon Mayrhofer verpasst am Morgen die *Fähre .",
+   "questions": [
+    "Was verpasst Egon Mayrhofer am Morgen ?"
+   ],
+   "before": [],
+   "answer": "Fähre"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 62",
+   "sentence": "Er ärgert sich über den *Fahrplan .",
+   "questions": [
+    "Worüber ärgert Egon Mayrhofer sich ?"
+   ],
+   "before": [
+    "Egon Mayrhofer verpasst am Morgen die Fähre ."
+   ],
+   "answer": "Fahrplan"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 62",
+   "sentence": "Er geht darum zu *zweit weiter .",
+   "questions": [
+    "Wie geht Egon Mayrhofer darum weiter ?"
+   ],
+   "before": [
+    "Egon Mayrhofer verpasst am Morgen die Fähre .",
+    "Er ärgert sich über den Fahrplan ."
+   ],
+   "answer": "zweit"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 62",
+   "sentence": "Der *Meister wartet schon ungeduldig auf Egon Mayrhofer .",
+   "questions": [
+    "Wer wartet schon ungeduldig auf Egon Mayrhofer ?"
+   ],
+   "before": [
+    "Egon Mayrhofer verpasst am Morgen die Fähre .",
+    "Er ärgert sich über den Fahrplan .",
+    "Er geht darum zu zweit weiter ."
+   ],
+   "answer": "Meister"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 63",
+   "sentence": "Sabine Moosbrugger trifft Jakob Neubauer im *Wirtshaus .",
+   "questions": [
+    "Wo trifft Sabine Moosbrugger Jakob Neubauer ?"
+   ],
+   "before": [],
+   "answer": "Wirtshaus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 63",
+   "sentence": "Sie bestellt einen heißen *Mokka .",
+   "questions": [
+    "Was bestellt Sabine Moosbrugger ?"
+   ],
+   "before": [
+    "Sabine Moosbrugger trifft Jakob Neubauer im Wirtshaus ."
+   ],
+   "answer": "Mokka"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 63",
+   "sentence": "Er bestellt eine kalte *Buttermilch .",
+   "questions": [
+    "Was bestellt Jakob Neubauer ?"
+   ],
+   "before": [
+    "Sabine Moosbrugger trifft Jakob Neubauer im Wirtshaus .",
+    "Sie bestellt einen heißen Mokka ."
+   ],
+   "answer": "Buttermilch"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 63",
+   "sentence": "Sie redet lange über die *Politik .",
+   "questions": [
+    "Worüber redet Sabine Moosbrugger lange ?"
+   ],
+   "before": [
+    "Sabine Moosbrugger trifft Jakob Neubauer im Wirtshaus .",
+    "Sie bestellt einen heißen Mokka .",
+    "Er bestellt eine kalte Buttermilch ."
+   ],
+   "answer": "Politik"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 63",
+   "sentence": "Er redet lieber über das *Essen .",
+   "questions": [
+    "Worüber redet Jakob Neubauer lieber ?"
+   ],
+   "before": [
+    "Sabine Moosbrugger trifft Jakob Neubauer im Wirtshaus .",
+    "Sie bestellt einen heißen Mokka .",
+    "Er bestellt eine kalte Buttermilch .",
+    "Sie redet lange über die Politik ."
+   ],
+   "answer": "Essen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 64",
+   "sentence": "Tobias Oberhuber spielt mit Laura Pichler *Karten .",
+   "questions": [
+    "Was spielt Tobias Oberhuber mit Laura Pichler ?"
+   ],
+   "before": [],
+   "answer": "Karten"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 64",
+   "sentence": "Er gewinnt die erste *Partie .",
+   "questions": [
+    "Was gewinnt Tobias Oberhuber ?"
+   ],
+   "before": [
+    "Tobias Oberhuber spielt mit Laura Pichler Karten ."
+   ],
+   "answer": "Partie"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 64",
+   "sentence": "Sie gewinnt später das *Rückspiel .",
+   "questions": [
+    "Was gewinnt Laura Pichler später ?"
+   ],
+   "before": [
+    "Tobias Oberhuber spielt mit Laura Pichler Karten .",
+    "Er gewinnt die erste Partie ."
+   ],
+   "answer": "Rückspiel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 64",
+   "sentence": "Er freut sich über einen *Apfel .",
+   "questions": [
+    "Worüber freut Tobias Oberhuber sich ?"
+   ],
+   "before": [
+    "Tobias Oberhuber spielt mit Laura Pichler Karten .",
+    "Er gewinnt die erste Partie .",
+    "Sie gewinnt später das Rückspiel ."
+   ],
+   "answer": "Apfel"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 64",
+   "sentence": "Sie freut sich über eine *Tafel .",
+   "questions": [
+    "Worüber freut Laura Pichler sich ?"
+   ],
+   "before": [
+    "Tobias Oberhuber spielt mit Laura Pichler Karten .",
+    "Er gewinnt die erste Partie .",
+    "Sie gewinnt später das Rückspiel .",
+    "Er freut sich über einen Apfel ."
+   ],
+   "answer": "Tafel"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 65",
+   "sentence": "Klara Plank kocht mit Fabian Rainer ein großes *Mittagessen .",
+   "questions": [
+    "Was kocht Klara Plank mit Fabian Rainer ?"
+   ],
+   "before": [],
+   "answer": "Mittagessen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 65",
+   "sentence": "Sie schneidet die *Karotten .",
+   "questions": [
+    "Was schneidet Klara Plank ?"
+   ],
+   "before": [
+    "Klara Plank kocht mit Fabian Rainer ein großes Mittagessen ."
+   ],
+   "answer": "Karotten"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 65",
+   "sentence": "Er schneidet das *Weißbrot .",
+   "questions": [
+    "Was schneidet Fabian Rainer ?"
+   ],
+   "before": [
+    "Klara Plank kocht mit Fabian Rainer ein großes Mittagessen .",
+    "Sie schneidet die Karotten ."
+   ],
+   "answer": "Weißbrot"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 65",
+   "sentence": "Sie wäscht danach die *Töpfe ab .",
+   "questions": [
+    "Was wäscht Klara Plank danach ab ?"
+   ],
+   "before": [
+    "Klara Plank kocht mit Fabian Rainer ein großes Mittagessen .",
+    "Sie schneidet die Karotten .",
+    "Er schneidet das Weißbrot ."
+   ],
+   "answer": "Töpfe"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 65",
+   "sentence": "Er wäscht danach die *Gabeln ab .",
+   "questions": [
+    "Was wäscht Fabian Rainer danach ab ?"
+   ],
+   "before": [
+    "Klara Plank kocht mit Fabian Rainer ein großes Mittagessen .",
+    "Sie schneidet die Karotten .",
+    "Er schneidet das Weißbrot .",
+    "Sie wäscht danach die Töpfe ab ."
+   ],
+   "answer": "Gabeln"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 66",
+   "sentence": "Moritz Reiter fährt mit Hanna Riegler in die *Steiermark .",
+   "questions": [
+    "Wohin fährt Moritz Reiter mit Hanna Riegler ?"
+   ],
+   "before": [],
+   "answer": "Steiermark"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 66",
+   "sentence": "Er packt warme *Handschuhe ein .",
+   "questions": [
+    "Was packt Moritz Reiter ein ?"
+   ],
+   "before": [
+    "Moritz Reiter fährt mit Hanna Riegler in die Steiermark ."
+   ],
+   "answer": "Handschuhe"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 66",
+   "sentence": "Sie packt eine *Taschenlampe ein .",
+   "questions": [
+    "Was packt Hanna Riegler ein ?"
+   ],
+   "before": [
+    "Moritz Reiter fährt mit Hanna Riegler in die Steiermark .",
+    "Er packt warme Handschuhe ein ."
+   ],
+   "answer": "Taschenlampe"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 66",
+   "sentence": "Er schläft unten im *Gästezimmer .",
+   "questions": [
+    "Wo schläft Moritz Reiter ?"
+   ],
+   "before": [
+    "Moritz Reiter fährt mit Hanna Riegler in die Steiermark .",
+    "Er packt warme Handschuhe ein .",
+    "Sie packt eine Taschenlampe ein ."
+   ],
+   "answer": "Gästezimmer"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 66",
+   "sentence": "Sie schläft oben auf dem *Balkon .",
+   "questions": [
+    "Wo schläft Hanna Riegler ?"
+   ],
+   "before": [
+    "Moritz Reiter fährt mit Hanna Riegler in die Steiermark .",
+    "Er packt warme Handschuhe ein .",
+    "Sie packt eine Taschenlampe ein .",
+    "Er schläft unten im Gästezimmer ."
+   ],
+   "answer": "Balkon"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 67",
+   "sentence": "Nina Schachner hilft Emil Schober beim *Hausbau .",
+   "questions": [
+    "Wobei hilft Nina Schachner Emil Schober ?"
+   ],
+   "before": [],
+   "answer": "Hausbau"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 67",
+   "sentence": "Sie trägt die schweren *Bretter .",
+   "questions": [
+    "Was trägt Nina Schachner ?"
+   ],
+   "before": [
+    "Nina Schachner hilft Emil Schober beim Hausbau ."
+   ],
+   "answer": "Bretter"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 67",
+   "sentence": "Er trägt nur eine *Pflanze .",
+   "questions": [
+    "Was trägt Emil Schober nur ?"
+   ],
+   "before": [
+    "Nina Schachner hilft Emil Schober beim Hausbau .",
+    "Sie trägt die schweren Bretter ."
+   ],
+   "answer": "Pflanze"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 67",
+   "sentence": "Sie verlangt dafür ein *Bier .",
+   "questions": [
+    "Was verlangt Nina Schachner dafür ?"
+   ],
+   "before": [
+    "Nina Schachner hilft Emil Schober beim Hausbau .",
+    "Sie trägt die schweren Bretter .",
+    "Er trägt nur eine Pflanze ."
+   ],
+   "answer": "Bier"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 67",
+   "sentence": "Er verlangt nach einer *Leiter .",
+   "questions": [
+    "Wonach verlangt Emil Schober ?"
+   ],
+   "before": [
+    "Nina Schachner hilft Emil Schober beim Hausbau .",
+    "Sie trägt die schweren Bretter .",
+    "Er trägt nur eine Pflanze .",
+    "Sie verlangt dafür ein Bier ."
+   ],
+   "answer": "Leiter"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 68",
+   "sentence": "Egon Schwaiger schenkt Petra Stadler zum Geburtstag ein *Halstuch .",
+   "questions": [
+    "Was schenkt Egon Schwaiger Petra Stadler zum Geburtstag ?"
+   ],
+   "before": [],
+   "answer": "Halstuch"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 68",
+   "sentence": "Sie bedankt sich mit einem *Handschlag .",
+   "questions": [
+    "Womit bedankt Petra Stadler sich ?"
+   ],
+   "before": [
+    "Egon Schwaiger schenkt Petra Stadler zum Geburtstag ein Halstuch ."
+   ],
+   "answer": "Handschlag"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 68",
+   "sentence": "Er singt ein *Volkslied .",
+   "questions": [
+    "Was singt Egon Schwaiger ?"
+   ],
+   "before": [
+    "Egon Schwaiger schenkt Petra Stadler zum Geburtstag ein Halstuch .",
+    "Sie bedankt sich mit einem Handschlag ."
+   ],
+   "answer": "Volkslied"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 68",
+   "sentence": "Sie singt die zweite *Stimme .",
+   "questions": [
+    "Was singt Petra Stadler ?"
+   ],
+   "before": [
+    "Egon Schwaiger schenkt Petra Stadler zum Geburtstag ein Halstuch .",
+    "Sie bedankt sich mit einem Handschlag .",
+    "Er singt ein Volkslied ."
+   ],
+   "answer": "Stimme"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 69",
+   "sentence": "Sabine Steindl sitzt im Zug neben Jakob *Strasser .",
+   "questions": [
+    "Neben wem sitzt Sabine Steindl im Zug ?"
+   ],
+   "before": [],
+   "answer": "Strasser"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 69",
+   "sentence": "Sie liest eine dicke *Zeitschrift .",
+   "questions": [
+    "Was liest Sabine Steindl ?"
+   ],
+   "before": [
+    "Sabine Steindl sitzt im Zug neben Jakob Strasser ."
+   ],
+   "answer": "Zeitschrift"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 69",
+   "sentence": "Er liest ein dünnes *Büchlein .",
+   "questions": [
+    "Was liest Jakob Strasser ?"
+   ],
+   "before": [
+    "Sabine Steindl sitzt im Zug neben Jakob Strasser .",
+    "Sie liest eine dicke Zeitschrift ."
+   ],
+   "answer": "Büchlein"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 69",
+   "sentence": "Sie steigt schon in *Villach aus .",
+   "questions": [
+    "Wo steigt Sabine Steindl aus ?"
+   ],
+   "before": [
+    "Sabine Steindl sitzt im Zug neben Jakob Strasser .",
+    "Sie liest eine dicke Zeitschrift .",
+    "Er liest ein dünnes Büchlein ."
+   ],
+   "answer": "Villach"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 69",
+   "sentence": "Er steigt erst in *Kufstein aus .",
+   "questions": [
+    "Wo steigt Jakob Strasser aus ?"
+   ],
+   "before": [
+    "Sabine Steindl sitzt im Zug neben Jakob Strasser .",
+    "Sie liest eine dicke Zeitschrift .",
+    "Er liest ein dünnes Büchlein .",
+    "Sie steigt schon in Villach aus ."
+   ],
+   "answer": "Kufstein"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 70",
+   "sentence": "Tobias Thaler streitet mit Laura Unger über den *Lärm .",
+   "questions": [
+    "Worüber streitet Tobias Thaler mit Laura Unger ?"
+   ],
+   "before": [],
+   "answer": "Lärm"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 70",
+   "sentence": "Er schimpft wie ein *Kutscher .",
+   "questions": [
+    "Wie schimpft Tobias Thaler ?"
+   ],
+   "before": [
+    "Tobias Thaler streitet mit Laura Unger über den Lärm ."
+   ],
+   "answer": "Kutscher"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 70",
+   "sentence": "Sie schweigt wie ein *Stein .",
+   "questions": [
+    "Wie schweigt Laura Unger ?"
+   ],
+   "before": [
+    "Tobias Thaler streitet mit Laura Unger über den Lärm .",
+    "Er schimpft wie ein Kutscher ."
+   ],
+   "answer": "Stein"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 70",
+   "sentence": "Er bringt am Abend *Pralinen vorbei .",
+   "questions": [
+    "Was bringt Tobias Thaler am Abend vorbei ?"
+   ],
+   "before": [
+    "Tobias Thaler streitet mit Laura Unger über den Lärm .",
+    "Er schimpft wie ein Kutscher .",
+    "Sie schweigt wie ein Stein ."
+   ],
+   "answer": "Pralinen"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 70",
+   "sentence": "Sie bringt am Morgen *Eier vorbei .",
+   "questions": [
+    "Was bringt Laura Unger am Morgen vorbei ?"
+   ],
+   "before": [
+    "Tobias Thaler streitet mit Laura Unger über den Lärm .",
+    "Er schimpft wie ein Kutscher .",
+    "Sie schweigt wie ein Stein .",
+    "Er bringt am Abend Pralinen vorbei ."
+   ],
+   "answer": "Eier"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 71",
+   "sentence": "Klara Wimmer geht mit Fabian Winkler in den *Prater .",
+   "questions": [
+    "Wohin geht Klara Wimmer mit Fabian Winkler ?"
+   ],
+   "before": [],
+   "answer": "Prater"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 71",
+   "sentence": "Sie füttert die *Affen .",
+   "questions": [
+    "Wen füttert Klara Wimmer ?"
+   ],
+   "before": [
+    "Klara Wimmer geht mit Fabian Winkler in den Prater ."
+   ],
+   "answer": "Affen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 71",
+   "sentence": "Er füttert einen *Papagei .",
+   "questions": [
+    "Wen füttert Fabian Winkler ?"
+   ],
+   "before": [
+    "Klara Wimmer geht mit Fabian Winkler in den Prater .",
+    "Sie füttert die Affen ."
+   ],
+   "answer": "Papagei"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 71",
+   "sentence": "Sie fotografiert die *Schlange .",
+   "questions": [
+    "Was fotografiert Klara Wimmer ?"
+   ],
+   "before": [
+    "Klara Wimmer geht mit Fabian Winkler in den Prater .",
+    "Sie füttert die Affen .",
+    "Er füttert einen Papagei ."
+   ],
+   "answer": "Schlange"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 71",
+   "sentence": "Er fotografiert den *Pinguin .",
+   "questions": [
+    "Was fotografiert Fabian Winkler ?"
+   ],
+   "before": [
+    "Klara Wimmer geht mit Fabian Winkler in den Prater .",
+    "Sie füttert die Affen .",
+    "Er füttert einen Papagei .",
+    "Sie fotografiert die Schlange ."
+   ],
+   "answer": "Pinguin"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 72",
+   "sentence": "Moritz Zauner arbeitet mit Hanna Zeller im *Gasthof .",
+   "questions": [
+    "Wo arbeitet Moritz Zauner mit Hanna Zeller ?"
+   ],
+   "before": [],
+   "answer": "Gasthof"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 72",
+   "sentence": "Er kommt jeden Tag mit dem *Motorrad .",
+   "questions": [
+    "Womit kommt Moritz Zauner jeden Tag ?"
+   ],
+   "before": [
+    "Moritz Zauner arbeitet mit Hanna Zeller im Gasthof ."
+   ],
+   "answer": "Motorrad"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 72",
+   "sentence": "Sie kommt jeden Tag mit der *U-Bahn .",
+   "questions": [
+    "Womit kommt Hanna Zeller jeden Tag ?"
+   ],
+   "before": [
+    "Moritz Zauner arbeitet mit Hanna Zeller im Gasthof .",
+    "Er kommt jeden Tag mit dem Motorrad ."
+   ],
+   "answer": "U-Bahn"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 72",
+   "sentence": "Er geht um *drei heim .",
+   "questions": [
+    "Wann geht Moritz Zauner heim ?"
+   ],
+   "before": [
+    "Moritz Zauner arbeitet mit Hanna Zeller im Gasthof .",
+    "Er kommt jeden Tag mit dem Motorrad .",
+    "Sie kommt jeden Tag mit der U-Bahn ."
+   ],
+   "answer": "drei"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 72",
+   "sentence": "Sie geht um *neun heim .",
+   "questions": [
+    "Wann geht Hanna Zeller heim ?"
+   ],
+   "before": [
+    "Moritz Zauner arbeitet mit Hanna Zeller im Gasthof .",
+    "Er kommt jeden Tag mit dem Motorrad .",
+    "Sie kommt jeden Tag mit der U-Bahn .",
+    "Er geht um drei heim ."
+   ],
+   "answer": "neun"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 73",
+   "sentence": "Nina Auinger tanzt mit Emil Bichler einen *Foxtrott .",
+   "questions": [
+    "Was tanzt Nina Auinger mit Emil Bichler ?"
+   ],
+   "before": [],
+   "answer": "Foxtrott"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 73",
+   "sentence": "Sie trägt einen schwarzen *Umhang .",
+   "questions": [
+    "Was trägt Nina Auinger ?"
+   ],
+   "before": [
+    "Nina Auinger tanzt mit Emil Bichler einen Foxtrott ."
+   ],
+   "answer": "Umhang"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 73",
+   "sentence": "Er trägt eine goldene *Brosche .",
+   "questions": [
+    "Was trägt Emil Bichler ?"
+   ],
+   "before": [
+    "Nina Auinger tanzt mit Emil Bichler einen Foxtrott .",
+    "Sie trägt einen schwarzen Umhang ."
+   ],
+   "answer": "Brosche"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 73",
+   "sentence": "Sie stolpert über den *Koffer .",
+   "questions": [
+    "Worüber stolpert Nina Auinger ?"
+   ],
+   "before": [
+    "Nina Auinger tanzt mit Emil Bichler einen Foxtrott .",
+    "Sie trägt einen schwarzen Umhang .",
+    "Er trägt eine goldene Brosche ."
+   ],
+   "answer": "Koffer"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 73",
+   "sentence": "Er stolpert über die *Schwelle .",
+   "questions": [
+    "Worüber stolpert Emil Bichler ?"
+   ],
+   "before": [
+    "Nina Auinger tanzt mit Emil Bichler einen Foxtrott .",
+    "Sie trägt einen schwarzen Umhang .",
+    "Er trägt eine goldene Brosche .",
+    "Sie stolpert über den Koffer ."
+   ],
+   "answer": "Schwelle"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 74",
+   "sentence": "Egon Danner sucht mit Petra Ebner im Wald *Heidelbeeren .",
+   "questions": [
+    "Was sucht Egon Danner mit Petra Ebner im Wald ?"
+   ],
+   "before": [],
+   "answer": "Heidelbeeren"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 74",
+   "sentence": "Er findet einen *Tannenzapfen .",
+   "questions": [
+    "Was findet Egon Danner ?"
+   ],
+   "before": [
+    "Egon Danner sucht mit Petra Ebner im Wald Heidelbeeren ."
+   ],
+   "answer": "Tannenzapfen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 74",
+   "sentence": "Sie findet ein *Vogelnest .",
+   "questions": [
+    "Was findet Petra Ebner ?"
+   ],
+   "before": [
+    "Egon Danner sucht mit Petra Ebner im Wald Heidelbeeren .",
+    "Er findet einen Tannenzapfen ."
+   ],
+   "answer": "Vogelnest"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 74",
+   "sentence": "Er ruft laut nach *Wasser .",
+   "questions": [
+    "Wonach ruft Egon Danner laut ?"
+   ],
+   "before": [
+    "Egon Danner sucht mit Petra Ebner im Wald Heidelbeeren .",
+    "Er findet einen Tannenzapfen .",
+    "Sie findet ein Vogelnest ."
+   ],
+   "answer": "Wasser"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 74",
+   "sentence": "Sie ruft leise nach dem *Weg .",
+   "questions": [
+    "Wonach ruft Petra Ebner leise ?"
+   ],
+   "before": [
+    "Egon Danner sucht mit Petra Ebner im Wald Heidelbeeren .",
+    "Er findet einen Tannenzapfen .",
+    "Sie findet ein Vogelnest .",
+    "Er ruft laut nach Wasser ."
+   ],
+   "answer": "Weg"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 75",
+   "sentence": "Sabine Feichtinger baut mit Jakob Gasser ein *Floß .",
+   "questions": [
+    "Was baut Sabine Feichtinger mit Jakob Gasser ?"
+   ],
+   "before": [],
+   "answer": "Floß"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 75",
+   "sentence": "Sie holt die *Bohrmaschine .",
+   "questions": [
+    "Was holt Sabine Feichtinger ?"
+   ],
+   "before": [
+    "Sabine Feichtinger baut mit Jakob Gasser ein Floß ."
+   ],
+   "answer": "Bohrmaschine"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 75",
+   "sentence": "Er holt den *Hobel .",
+   "questions": [
+    "Was holt Jakob Gasser ?"
+   ],
+   "before": [
+    "Sabine Feichtinger baut mit Jakob Gasser ein Floß .",
+    "Sie holt die Bohrmaschine ."
+   ],
+   "answer": "Hobel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 75",
+   "sentence": "Sie verletzt sich am *Ellbogen .",
+   "questions": [
+    "Wo verletzt Sabine Feichtinger sich ?"
+   ],
+   "before": [
+    "Sabine Feichtinger baut mit Jakob Gasser ein Floß .",
+    "Sie holt die Bohrmaschine .",
+    "Er holt den Hobel ."
+   ],
+   "answer": "Ellbogen"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 75",
+   "sentence": "Er klebt sofort ein *Verbandstuch darauf .",
+   "questions": [
+    "Was klebt Jakob Gasser sofort darauf ?"
+   ],
+   "before": [
+    "Sabine Feichtinger baut mit Jakob Gasser ein Floß .",
+    "Sie holt die Bohrmaschine .",
+    "Er holt den Hobel .",
+    "Sie verletzt sich am Ellbogen ."
+   ],
+   "answer": "Verbandstuch"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 76",
+   "sentence": "Tobias Hechenberger lernt mit Laura Hinterleitner für die *Fahrprüfung .",
+   "questions": [
+    "Wofür lernt Tobias Hechenberger mit Laura Hinterleitner ?"
+   ],
+   "before": [],
+   "answer": "Fahrprüfung"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 76",
+   "sentence": "Er versteht nur die *Überschrift .",
+   "questions": [
+    "Was versteht Tobias Hechenberger nur ?"
+   ],
+   "before": [
+    "Tobias Hechenberger lernt mit Laura Hinterleitner für die Fahrprüfung ."
+   ],
+   "answer": "Überschrift"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 76",
+   "sentence": "Sie versteht das ganze *Thema .",
+   "questions": [
+    "Was versteht Laura Hinterleitner ?"
+   ],
+   "before": [
+    "Tobias Hechenberger lernt mit Laura Hinterleitner für die Fahrprüfung .",
+    "Er versteht nur die Überschrift ."
+   ],
+   "answer": "Thema"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 76",
+   "sentence": "Er bekommt am Ende einen *Vierer .",
+   "questions": [
+    "Was bekommt Tobias Hechenberger am Ende ?"
+   ],
+   "before": [
+    "Tobias Hechenberger lernt mit Laura Hinterleitner für die Fahrprüfung .",
+    "Er versteht nur die Überschrift .",
+    "Sie versteht das ganze Thema ."
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 76",
+   "sentence": "Sie bekommt am Ende eine *Auszeichnung .",
+   "questions": [
+    "Was bekommt Laura Hinterleitner am Ende ?"
+   ],
+   "before": [
+    "Tobias Hechenberger lernt mit Laura Hinterleitner für die Fahrprüfung .",
+    "Er versteht nur die Überschrift .",
+    "Sie versteht das ganze Thema .",
+    "Er bekommt am Ende einen Vierer ."
+   ],
+   "answer": "Auszeichnung"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 77",
+   "sentence": "Fabian Jungwirth geht am Samstag auf den *Christkindlmarkt .",
+   "questions": [
+    "Wohin geht Fabian Jungwirth am Samstag ?"
+   ],
+   "before": [],
+   "answer": "Christkindlmarkt"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 77",
+   "sentence": "Er kauft dort eine alte *Truhe .",
+   "questions": [
+    "Was kauft Fabian Jungwirth dort ?"
+   ],
+   "before": [
+    "Fabian Jungwirth geht am Samstag auf den Christkindlmarkt ."
+   ],
+   "answer": "Truhe"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 77",
+   "sentence": "Er bezahlt dafür zwanzig *Dollar .",
+   "questions": [
+    "Wie bezahlt Fabian Jungwirth dafür ?"
+   ],
+   "before": [
+    "Fabian Jungwirth geht am Samstag auf den Christkindlmarkt .",
+    "Er kauft dort eine alte Truhe ."
+   ],
+   "answer": "Dollar"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 77",
+   "sentence": "Zu Hause stellt er das Stück in den *Wintergarten .",
+   "questions": [
+    "Wohin stellt Fabian Jungwirth das Stück ?"
+   ],
+   "before": [
+    "Fabian Jungwirth geht am Samstag auf den Christkindlmarkt .",
+    "Er kauft dort eine alte Truhe .",
+    "Er bezahlt dafür zwanzig Dollar ."
+   ],
+   "answer": "Wintergarten"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 78",
+   "sentence": "Klara Kirchner fährt im Sommer ans *Kap .",
+   "questions": [
+    "Wohin fährt Klara Kirchner im Sommer ?"
+   ],
+   "before": [],
+   "answer": "Kap"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 78",
+   "sentence": "Sie baut am Strand eine *Mauer .",
+   "questions": [
+    "Was baut Klara Kirchner am Strand ?"
+   ],
+   "before": [
+    "Klara Kirchner fährt im Sommer ans Kap ."
+   ],
+   "answer": "Mauer"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 78",
+   "sentence": "Sie findet im Sand eine *Flaschenpost .",
+   "questions": [
+    "Was findet Klara Kirchner im Sand ?"
+   ],
+   "before": [
+    "Klara Kirchner fährt im Sommer ans Kap .",
+    "Sie baut am Strand eine Mauer ."
+   ],
+   "answer": "Flaschenpost"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 78",
+   "sentence": "Am Abend isst sie gegrillten *Tintenfisch .",
+   "questions": [
+    "Was isst Klara Kirchner am Abend ?"
+   ],
+   "before": [
+    "Klara Kirchner fährt im Sommer ans Kap .",
+    "Sie baut am Strand eine Mauer .",
+    "Sie findet im Sand eine Flaschenpost ."
+   ],
+   "answer": "Tintenfisch"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 79",
+   "sentence": "Moritz Langthaler steht heute sehr *ungern auf .",
+   "questions": [
+    "Wann steht Moritz Langthaler heute auf ?"
+   ],
+   "before": [],
+   "answer": "ungern"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 79",
+   "sentence": "Er frühstückt ein Brötchen mit *Schinken .",
+   "questions": [
+    "Womit frühstückt Moritz Langthaler ein Brötchen ?"
+   ],
+   "before": [
+    "Moritz Langthaler steht heute sehr ungern auf ."
+   ],
+   "answer": "Schinken"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 79",
+   "sentence": "Er trinkt dazu einen Becher *Apfelsaft .",
+   "questions": [
+    "Was trinkt Moritz Langthaler dazu ?"
+   ],
+   "before": [
+    "Moritz Langthaler steht heute sehr ungern auf .",
+    "Er frühstückt ein Brötchen mit Schinken ."
+   ],
+   "answer": "Apfelsaft"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 79",
+   "sentence": "Danach läuft er schnell zum *Büro .",
+   "questions": [
+    "Wohin läuft Moritz Langthaler danach schnell ?"
+   ],
+   "before": [
+    "Moritz Langthaler steht heute sehr ungern auf .",
+    "Er frühstückt ein Brötchen mit Schinken .",
+    "Er trinkt dazu einen Becher Apfelsaft ."
+   ],
+   "answer": "Büro"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 80",
+   "sentence": "Hanna Mitterer hat einen kleinen *Terrier .",
+   "questions": [
+    "Welchen Hund hat Hanna Mitterer ?"
+   ],
+   "before": [],
+   "answer": "Terrier"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 80",
+   "sentence": "Sie nennt ihn *Struppi .",
+   "questions": [
+    "Wie nennt Hanna Mitterer ihn ?"
+   ],
+   "before": [
+    "Hanna Mitterer hat einen kleinen Terrier ."
+   ],
+   "answer": "Struppi"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 80",
+   "sentence": "Sie wirft ihm im Garten einen *Kauknochen zu .",
+   "questions": [
+    "Was wirft Hanna Mitterer ihm zu ?"
+   ],
+   "before": [
+    "Hanna Mitterer hat einen kleinen Terrier .",
+    "Sie nennt ihn Struppi ."
+   ],
+   "answer": "Kauknochen"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 80",
+   "sentence": "Nachts lässt sie ihn im *Schuppen schlafen .",
+   "questions": [
+    "Wo lässt Hanna Mitterer ihn schlafen ?"
+   ],
+   "before": [
+    "Hanna Mitterer hat einen kleinen Terrier .",
+    "Sie nennt ihn Struppi .",
+    "Sie wirft ihm im Garten einen Kauknochen zu ."
+   ],
+   "answer": "Schuppen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 81",
+   "sentence": "Emil Niederwieser backt für das Fest einen *Käsekuchen .",
+   "questions": [
+    "Was backt Emil Niederwieser für das Fest ?"
+   ],
+   "before": [],
+   "answer": "Käsekuchen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 81",
+   "sentence": "Er rührt den Teig mit einem *Mixer .",
+   "questions": [
+    "Womit rührt Emil Niederwieser den Teig ?"
+   ],
+   "before": [
+    "Emil Niederwieser backt für das Fest einen Käsekuchen ."
+   ],
+   "answer": "Mixer"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 81",
+   "sentence": "Er streut oben *Streusel darauf .",
+   "questions": [
+    "Was streut Emil Niederwieser darauf ?"
+   ],
+   "before": [
+    "Emil Niederwieser backt für das Fest einen Käsekuchen .",
+    "Er rührt den Teig mit einem Mixer ."
+   ],
+   "answer": "Streusel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 81",
+   "sentence": "Leider vergisst er das *Mehl .",
+   "questions": [
+    "Was vergisst Emil Niederwieser leider ?"
+   ],
+   "before": [
+    "Emil Niederwieser backt für das Fest einen Käsekuchen .",
+    "Er rührt den Teig mit einem Mixer .",
+    "Er streut oben Streusel darauf ."
+   ],
+   "answer": "Mehl"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 82",
+   "sentence": "Nina Ortner lernt seit Mai *Cello .",
+   "questions": [
+    "Was lernt Nina Ortner seit Mai ?"
+   ],
+   "before": [],
+   "answer": "Cello"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 82",
+   "sentence": "Sie übt jeden Tag eine *Weile .",
+   "questions": [
+    "Wie lange übt Nina Ortner jeden Tag ?"
+   ],
+   "before": [
+    "Nina Ortner lernt seit Mai Cello ."
+   ],
+   "answer": "Weile"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 82",
+   "sentence": "Sie spielt am liebsten *Volkslieder .",
+   "questions": [
+    "Was spielt Nina Ortner am liebsten ?"
+   ],
+   "before": [
+    "Nina Ortner lernt seit Mai Cello .",
+    "Sie übt jeden Tag eine Weile ."
+   ],
+   "answer": "Volkslieder"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 82",
+   "sentence": "Im Herbst tritt sie im *Theater auf .",
+   "questions": [
+    "Wo tritt Nina Ortner im Herbst auf ?"
+   ],
+   "before": [
+    "Nina Ortner lernt seit Mai Cello .",
+    "Sie übt jeden Tag eine Weile .",
+    "Sie spielt am liebsten Volkslieder ."
+   ],
+   "answer": "Theater"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 83",
+   "sentence": "Egon Pointner zieht in eine neue *Dachkammer .",
+   "questions": [
+    "Wohin zieht Egon Pointner ?"
+   ],
+   "before": [],
+   "answer": "Dachkammer"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 83",
+   "sentence": "Er streicht die Wände *grün .",
+   "questions": [
+    "Wie streicht Egon Pointner die Wände ?"
+   ],
+   "before": [
+    "Egon Pointner zieht in eine neue Dachkammer ."
+   ],
+   "answer": "grün"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 83",
+   "sentence": "Er schraubt ein großes *Büffet zusammen .",
+   "questions": [
+    "Was schraubt Egon Pointner zusammen ?"
+   ],
+   "before": [
+    "Egon Pointner zieht in eine neue Dachkammer .",
+    "Er streicht die Wände grün ."
+   ],
+   "answer": "Büffet"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 83",
+   "sentence": "Zuletzt hängt er einen *Wandteppich auf .",
+   "questions": [
+    "Was hängt Egon Pointner zuletzt auf ?"
+   ],
+   "before": [
+    "Egon Pointner zieht in eine neue Dachkammer .",
+    "Er streicht die Wände grün .",
+    "Er schraubt ein großes Büffet zusammen ."
+   ],
+   "answer": "Wandteppich"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 84",
+   "sentence": "Petra Raab wandert am Sonntag auf eine *Burg .",
+   "questions": [
+    "Wohin wandert Petra Raab am Sonntag ?"
+   ],
+   "before": [],
+   "answer": "Burg"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 84",
+   "sentence": "Sie trägt einen schweren *Mantel .",
+   "questions": [
+    "Was trägt Petra Raab ?"
+   ],
+   "before": [
+    "Petra Raab wandert am Sonntag auf eine Burg ."
+   ],
+   "answer": "Mantel"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 84",
+   "sentence": "Sie begegnet unterwegs einem *Dachs .",
+   "questions": [
+    "Wem begegnet Petra Raab unterwegs ?"
+   ],
+   "before": [
+    "Petra Raab wandert am Sonntag auf eine Burg .",
+    "Sie trägt einen schweren Mantel ."
+   ],
+   "answer": "Dachs"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 84",
+   "sentence": "Oben bestellt sie eine heiße *Milch .",
+   "questions": [
+    "Was bestellt Petra Raab oben ?"
+   ],
+   "before": [
+    "Petra Raab wandert am Sonntag auf eine Burg .",
+    "Sie trägt einen schweren Mantel .",
+    "Sie begegnet unterwegs einem Dachs ."
+   ],
+   "answer": "Milch"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 85",
+   "sentence": "Jakob Sailer arbeitet in einer *Tischlerei .",
+   "questions": [
+    "Wo arbeitet Jakob Sailer ?"
+   ],
+   "before": [],
+   "answer": "Tischlerei"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 85",
+   "sentence": "Er beginnt dort schon um *sieben .",
+   "questions": [
+    "Wann beginnt Jakob Sailer dort ?"
+   ],
+   "before": [
+    "Jakob Sailer arbeitet in einer Tischlerei ."
+   ],
+   "answer": "sieben"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 85",
+   "sentence": "Er trägt bei der Arbeit eine *Schutzbrille .",
+   "questions": [
+    "Was trägt Jakob Sailer bei der Arbeit ?"
+   ],
+   "before": [
+    "Jakob Sailer arbeitet in einer Tischlerei .",
+    "Er beginnt dort schon um sieben ."
+   ],
+   "answer": "Schutzbrille"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 85",
+   "sentence": "Mittags macht er eine kurze *Runde .",
+   "questions": [
+    "Was macht Jakob Sailer mittags ?"
+   ],
+   "before": [
+    "Jakob Sailer arbeitet in einer Tischlerei .",
+    "Er beginnt dort schon um sieben .",
+    "Er trägt bei der Arbeit eine Schutzbrille ."
+   ],
+   "answer": "Runde"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 86",
+   "sentence": "Sabine Tanzer sucht seit gestern den *Geldbeutel .",
+   "questions": [
+    "Was sucht Sabine Tanzer seit gestern ?"
+   ],
+   "before": [],
+   "answer": "Geldbeutel"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 86",
+   "sentence": "Sie schaut zuerst unter dem *Schreibtisch nach .",
+   "questions": [
+    "Wo schaut Sabine Tanzer zuerst nach ?"
+   ],
+   "before": [
+    "Sabine Tanzer sucht seit gestern den Geldbeutel ."
+   ],
+   "answer": "Schreibtisch"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 86",
+   "sentence": "Sie fragt sogar den *Hausmeister .",
+   "questions": [
+    "Wen fragt Sabine Tanzer sogar ?"
+   ],
+   "before": [
+    "Sabine Tanzer sucht seit gestern den Geldbeutel .",
+    "Sie schaut zuerst unter dem Schreibtisch nach ."
+   ],
+   "answer": "Hausmeister"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 86",
+   "sentence": "Endlich entdeckt sie das Ding in der *Waschmaschine .",
+   "questions": [
+    "Wo entdeckt Sabine Tanzer das Ding ?"
+   ],
+   "before": [
+    "Sabine Tanzer sucht seit gestern den Geldbeutel .",
+    "Sie schaut zuerst unter dem Schreibtisch nach .",
+    "Sie fragt sogar den Hausmeister ."
+   ],
+   "answer": "Waschmaschine"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 87",
+   "sentence": "Tobias Vogler liegt mit *Halsweh im Bett .",
+   "questions": [
+    "Womit liegt Tobias Vogler im Bett ?"
+   ],
+   "before": [],
+   "answer": "Halsweh"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 87",
+   "sentence": "Er schluckt einen bitteren *Sirup .",
+   "questions": [
+    "Was schluckt Tobias Vogler ?"
+   ],
+   "before": [
+    "Tobias Vogler liegt mit Halsweh im Bett ."
+   ],
+   "answer": "Sirup"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 87",
+   "sentence": "Er liest dabei einen langen *Reisebericht .",
+   "questions": [
+    "Was liest Tobias Vogler dabei ?"
+   ],
+   "before": [
+    "Tobias Vogler liegt mit Halsweh im Bett .",
+    "Er schluckt einen bitteren Sirup ."
+   ],
+   "answer": "Reisebericht"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 87",
+   "sentence": "Erst am *Dienstag steht er wieder auf .",
+   "questions": [
+    "Wann steht Tobias Vogler wieder auf ?"
+   ],
+   "before": [
+    "Tobias Vogler liegt mit Halsweh im Bett .",
+    "Er schluckt einen bitteren Sirup .",
+    "Er liest dabei einen langen Reisebericht ."
+   ],
+   "answer": "Dienstag"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 88",
+   "sentence": "Laura Weidinger pflanzt im Frühling *Bohnen .",
+   "questions": [
+    "Was pflanzt Laura Weidinger im Frühling ?"
+   ],
+   "before": [],
+   "answer": "Bohnen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 88",
+   "sentence": "Sie gießt die Beete mit *Teichwasser .",
+   "questions": [
+    "Womit gießt Laura Weidinger die Beete ?"
+   ],
+   "before": [
+    "Laura Weidinger pflanzt im Frühling Bohnen ."
+   ],
+   "answer": "Teichwasser"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 88",
+   "sentence": "Sie verjagt eine freche *Schnecke .",
+   "questions": [
+    "Wen verjagt Laura Weidinger ?"
+   ],
+   "before": [
+    "Laura Weidinger pflanzt im Frühling Bohnen .",
+    "Sie gießt die Beete mit Teichwasser ."
+   ],
+   "answer": "Schnecke"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 88",
+   "sentence": "Im Juli verschenkt sie die halbe *Schüssel .",
+   "questions": [
+    "Was verschenkt Laura Weidinger im Juli ?"
+   ],
+   "before": [
+    "Laura Weidinger pflanzt im Frühling Bohnen .",
+    "Sie gießt die Beete mit Teichwasser .",
+    "Sie verjagt eine freche Schnecke ."
+   ],
+   "answer": "Schüssel"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 89",
+   "sentence": "Fabian Wieser reist mit dem *Schiff nach Norden .",
+   "questions": [
+    "Womit reist Fabian Wieser nach Norden ?"
+   ],
+   "before": [],
+   "answer": "Schiff"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 89",
+   "sentence": "Er schläft unterwegs auf einer harten *Matratze .",
+   "questions": [
+    "Worauf schläft Fabian Wieser unterwegs ?"
+   ],
+   "before": [
+    "Fabian Wieser reist mit dem Schiff nach Norden ."
+   ],
+   "answer": "Matratze"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 89",
+   "sentence": "Er verliert beim Umsteigen den *Handschuh .",
+   "questions": [
+    "Was verliert Fabian Wieser beim Umsteigen ?"
+   ],
+   "before": [
+    "Fabian Wieser reist mit dem Schiff nach Norden .",
+    "Er schläft unterwegs auf einer harten Matratze ."
+   ],
+   "answer": "Handschuh"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 89",
+   "sentence": "Am Ziel wartet eine *Freundin auf Fabian Wieser .",
+   "questions": [
+    "Wer wartet am Ziel auf Fabian Wieser ?"
+   ],
+   "before": [
+    "Fabian Wieser reist mit dem Schiff nach Norden .",
+    "Er schläft unterwegs auf einer harten Matratze .",
+    "Er verliert beim Umsteigen den Handschuh ."
+   ],
+   "answer": "Freundin"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 90",
+   "sentence": "Klara Zehetner repariert ein altes *Radio .",
+   "questions": [
+    "Was repariert Klara Zehetner ?"
+   ],
+   "before": [],
+   "answer": "Radio"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 90",
+   "sentence": "Sie braucht dafür eine kleine *Feile .",
+   "questions": [
+    "Was braucht Klara Zehetner dafür ?"
+   ],
+   "before": [
+    "Klara Zehetner repariert ein altes Radio ."
+   ],
+   "answer": "Feile"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 90",
+   "sentence": "Sie schmiert alles mit *Wachs ein .",
+   "questions": [
+    "Womit schmiert Klara Zehetner alles ein ?"
+   ],
+   "before": [
+    "Klara Zehetner repariert ein altes Radio .",
+    "Sie braucht dafür eine kleine Feile ."
+   ],
+   "answer": "Wachs"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 90",
+   "sentence": "Nach drei *Wochen ist sie endlich fertig .",
+   "questions": [
+    "Wann ist Klara Zehetner endlich fertig ?"
+   ],
+   "before": [
+    "Klara Zehetner repariert ein altes Radio .",
+    "Sie braucht dafür eine kleine Feile .",
+    "Sie schmiert alles mit Wachs ein ."
+   ],
+   "answer": "Wochen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 91",
+   "sentence": "Moritz Achleitner malt ein großes *Schild .",
+   "questions": [
+    "Was malt Moritz Achleitner ?"
+   ],
+   "before": [],
+   "answer": "Schild"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 91",
+   "sentence": "Er nimmt dafür *Ölfarben .",
+   "questions": [
+    "Was nimmt Moritz Achleitner dafür ?"
+   ],
+   "before": [
+    "Moritz Achleitner malt ein großes Schild ."
+   ],
+   "answer": "Ölfarben"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 91",
+   "sentence": "Er mischt Rot mit *Blau .",
+   "questions": [
+    "Womit mischt Moritz Achleitner Rot ?"
+   ],
+   "before": [
+    "Moritz Achleitner malt ein großes Schild .",
+    "Er nimmt dafür Ölfarben ."
+   ],
+   "answer": "Blau"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 91",
+   "sentence": "Das Ergebnis schenkt er der *Schule .",
+   "questions": [
+    "Wem schenkt Moritz Achleitner das Ergebnis ?"
+   ],
+   "before": [
+    "Moritz Achleitner malt ein großes Schild .",
+    "Er nimmt dafür Ölfarben .",
+    "Er mischt Rot mit Blau ."
+   ],
+   "answer": "Schule"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 92",
+   "sentence": "Hanna Buchinger angelt am Morgen im *Stausee .",
+   "questions": [
+    "Wo angelt Hanna Buchinger am Morgen ?"
+   ],
+   "before": [],
+   "answer": "Stausee"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 92",
+   "sentence": "Sie wartet dort auf einem *Steg .",
+   "questions": [
+    "Worauf wartet Hanna Buchinger dort ?"
+   ],
+   "before": [
+    "Hanna Buchinger angelt am Morgen im Stausee ."
+   ],
+   "answer": "Steg"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 92",
+   "sentence": "Sie fängt nur einen alten *Eimer .",
+   "questions": [
+    "Was fängt Hanna Buchinger nur ?"
+   ],
+   "before": [
+    "Hanna Buchinger angelt am Morgen im Stausee .",
+    "Sie wartet dort auf einem Steg ."
+   ],
+   "answer": "Eimer"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 92",
+   "sentence": "Trotzdem pfeift sie ein fröhliches *Stück .",
+   "questions": [
+    "Was pfeift Hanna Buchinger trotzdem ?"
+   ],
+   "before": [
+    "Hanna Buchinger angelt am Morgen im Stausee .",
+    "Sie wartet dort auf einem Steg .",
+    "Sie fängt nur einen alten Eimer ."
+   ],
+   "answer": "Stück"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 93",
+   "sentence": "Emil Dorfer räumt den *Speicher auf .",
+   "questions": [
+    "Was räumt Emil Dorfer auf ?"
+   ],
+   "before": [],
+   "answer": "Speicher"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 93",
+   "sentence": "Er stößt dort auf eine verstaubte *Uhr .",
+   "questions": [
+    "Worauf stößt Emil Dorfer dort ?"
+   ],
+   "before": [
+    "Emil Dorfer räumt den Speicher auf ."
+   ],
+   "answer": "Uhr"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 93",
+   "sentence": "Er niest vor lauter Staub *zehnmal .",
+   "questions": [
+    "Wie oft niest Emil Dorfer vor lauter Staub ?"
+   ],
+   "before": [
+    "Emil Dorfer räumt den Speicher auf .",
+    "Er stößt dort auf eine verstaubte Uhr ."
+   ],
+   "answer": "zehnmal"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 93",
+   "sentence": "Den Fund zeigt er stolz dem *Onkel .",
+   "questions": [
+    "Wem zeigt Emil Dorfer stolz den Fund ?"
+   ],
+   "before": [
+    "Emil Dorfer räumt den Speicher auf .",
+    "Er stößt dort auf eine verstaubte Uhr .",
+    "Er niest vor lauter Staub zehnmal ."
+   ],
+   "answer": "Onkel"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 94",
+   "sentence": "Nina Eisl schreibt der Schwester eine *Einladung .",
+   "questions": [
+    "Was schreibt Nina Eisl der Schwester ?"
+   ],
+   "before": [],
+   "answer": "Einladung"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 94",
+   "sentence": "Sie erzählt darin vom *Schulfest .",
+   "questions": [
+    "Wovon erzählt Nina Eisl darin ?"
+   ],
+   "before": [
+    "Nina Eisl schreibt der Schwester eine Einladung ."
+   ],
+   "answer": "Schulfest"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 94",
+   "sentence": "Sie klebt eine *Feder darauf .",
+   "questions": [
+    "Was klebt Nina Eisl darauf ?"
+   ],
+   "before": [
+    "Nina Eisl schreibt der Schwester eine Einladung .",
+    "Sie erzählt darin vom Schulfest ."
+   ],
+   "answer": "Feder"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 94",
+   "sentence": "Dann bringt sie alles zur *Haltestelle .",
+   "questions": [
+    "Wohin bringt Nina Eisl dann alles ?"
+   ],
+   "before": [
+    "Nina Eisl schreibt der Schwester eine Einladung .",
+    "Sie erzählt darin vom Schulfest .",
+    "Sie klebt eine Feder darauf ."
+   ],
+   "answer": "Haltestelle"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 95",
+   "sentence": "Egon Fuchsberger besucht am Nachmittag den *Jahrmarkt .",
+   "questions": [
+    "Was besucht Egon Fuchsberger am Nachmittag ?"
+   ],
+   "before": [],
+   "answer": "Jahrmarkt"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 95",
+   "sentence": "Er bestaunt dort einen riesigen *Strauß .",
+   "questions": [
+    "Wen bestaunt Egon Fuchsberger dort ?"
+   ],
+   "before": [
+    "Egon Fuchsberger besucht am Nachmittag den Jahrmarkt ."
+   ],
+   "answer": "Strauß"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 95",
+   "sentence": "Er nascht eine Tüte *Mandeln .",
+   "questions": [
+    "Was nascht Egon Fuchsberger ?"
+   ],
+   "before": [
+    "Egon Fuchsberger besucht am Nachmittag den Jahrmarkt .",
+    "Er bestaunt dort einen riesigen Strauß ."
+   ],
+   "answer": "Mandeln"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 95",
+   "sentence": "Müde fährt er mit der *Kutsche heim .",
+   "questions": [
+    "Womit fährt Egon Fuchsberger müde heim ?"
+   ],
+   "before": [
+    "Egon Fuchsberger besucht am Nachmittag den Jahrmarkt .",
+    "Er bestaunt dort einen riesigen Strauß .",
+    "Er nascht eine Tüte Mandeln ."
+   ],
+   "answer": "Kutsche"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 96",
+   "sentence": "Petra Gschwandtner strickt einen warmen *Pulswärmer .",
+   "questions": [
+    "Was strickt Petra Gschwandtner ?"
+   ],
+   "before": [],
+   "answer": "Pulswärmer"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 96",
+   "sentence": "Sie benutzt dafür *violette Wolle .",
+   "questions": [
+    "Welche Wolle benutzt Petra Gschwandtner dafür ?"
+   ],
+   "before": [
+    "Petra Gschwandtner strickt einen warmen Pulswärmer ."
+   ],
+   "answer": "violette"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 96",
+   "sentence": "Sie sitzt dabei am *Ofen .",
+   "questions": [
+    "Wo sitzt Petra Gschwandtner dabei ?"
+   ],
+   "before": [
+    "Petra Gschwandtner strickt einen warmen Pulswärmer .",
+    "Sie benutzt dafür violette Wolle ."
+   ],
+   "answer": "Ofen"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 96",
+   "sentence": "Im *Advent ist sie damit fertig .",
+   "questions": [
+    "Wann ist Petra Gschwandtner damit fertig ?"
+   ],
+   "before": [
+    "Petra Gschwandtner strickt einen warmen Pulswärmer .",
+    "Sie benutzt dafür violette Wolle .",
+    "Sie sitzt dabei am Ofen ."
+   ],
+   "answer": "Advent"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 97",
+   "sentence": "Jakob Berghofer gewinnt beim Turnier einen *Geschenkkorb .",
+   "questions": [
+    "Was gewinnt Jakob Berghofer beim Turnier ?"
+   ],
+   "before": [],
+   "answer": "Geschenkkorb"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 97",
+   "sentence": "Er springt vor Freude in die *Pfütze .",
+   "questions": [
+    "Wohin springt Jakob Berghofer vor Freude ?"
+   ],
+   "before": [
+    "Jakob Berghofer gewinnt beim Turnier einen Geschenkkorb ."
+   ],
+   "answer": "Pfütze"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 97",
+   "sentence": "Er ruft gleich den *Freund an .",
+   "questions": [
+    "Wen ruft Jakob Berghofer gleich an ?"
+   ],
+   "before": [
+    "Jakob Berghofer gewinnt beim Turnier einen Geschenkkorb .",
+    "Er springt vor Freude in die Pfütze ."
+   ],
+   "answer": "Freund"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 97",
+   "sentence": "Am Abend feiert er mit *Feuerwerk .",
+   "questions": [
+    "Womit feiert Jakob Berghofer am Abend ?"
+   ],
+   "before": [
+    "Jakob Berghofer gewinnt beim Turnier einen Geschenkkorb .",
+    "Er springt vor Freude in die Pfütze .",
+    "Er ruft gleich den Freund an ."
+   ],
+   "answer": "Feuerwerk"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 98",
+   "sentence": "Sabine Lindner übernachtet im Wald in einem *Wohnwagen .",
+   "questions": [
+    "Worin übernachtet Sabine Lindner im Wald ?"
+   ],
+   "before": [],
+   "answer": "Wohnwagen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 98",
+   "sentence": "Sie sammelt trockenes *Reisig .",
+   "questions": [
+    "Was sammelt Sabine Lindner ?"
+   ],
+   "before": [
+    "Sabine Lindner übernachtet im Wald in einem Wohnwagen ."
+   ],
+   "answer": "Reisig"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 98",
+   "sentence": "Sie hört in der Nacht eine *Wildkatze .",
+   "questions": [
+    "Was hört Sabine Lindner in der Nacht ?"
+   ],
+   "before": [
+    "Sabine Lindner übernachtet im Wald in einem Wohnwagen .",
+    "Sie sammelt trockenes Reisig ."
+   ],
+   "answer": "Wildkatze"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 98",
+   "sentence": "Vor Schreck versteckt sie sich unter der *Fichte .",
+   "questions": [
+    "Wo versteckt Sabine Lindner sich vor Schreck ?"
+   ],
+   "before": [
+    "Sabine Lindner übernachtet im Wald in einem Wohnwagen .",
+    "Sie sammelt trockenes Reisig .",
+    "Sie hört in der Nacht eine Wildkatze ."
+   ],
+   "answer": "Fichte"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 99",
+   "sentence": "Tobias Aigner spart lange für eine *Nähmaschine .",
+   "questions": [
+    "Wofür spart Tobias Aigner lange ?"
+   ],
+   "before": [],
+   "answer": "Nähmaschine"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 99",
+   "sentence": "Er steckt jede Münze in ein *Kästchen .",
+   "questions": [
+    "Wohin steckt Tobias Aigner jede Münze ?"
+   ],
+   "before": [
+    "Tobias Aigner spart lange für eine Nähmaschine ."
+   ],
+   "answer": "Kästchen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 99",
+   "sentence": "Er zählt das Ersparte immer am *Donnerstag .",
+   "questions": [
+    "Wann zählt Tobias Aigner das Ersparte ?"
+   ],
+   "before": [
+    "Tobias Aigner spart lange für eine Nähmaschine .",
+    "Er steckt jede Münze in ein Kästchen ."
+   ],
+   "answer": "Donnerstag"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 99",
+   "sentence": "Nach einem *Halbjahr reicht es Tobias Aigner .",
+   "questions": [
+    "Wann reicht es Tobias Aigner ?"
+   ],
+   "before": [
+    "Tobias Aigner spart lange für eine Nähmaschine .",
+    "Er steckt jede Münze in ein Kästchen .",
+    "Er zählt das Ersparte immer am Donnerstag ."
+   ],
+   "answer": "Halbjahr"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 100",
+   "sentence": "Laura Brandl verpasst am Morgen die *Schnellbahn .",
+   "questions": [
+    "Was verpasst Laura Brandl am Morgen ?"
+   ],
+   "before": [],
+   "answer": "Schnellbahn"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 100",
+   "sentence": "Sie ärgert sich über den *Stau .",
+   "questions": [
+    "Worüber ärgert Laura Brandl sich ?"
+   ],
+   "before": [
+    "Laura Brandl verpasst am Morgen die Schnellbahn ."
+   ],
+   "answer": "Stau"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 100",
+   "sentence": "Sie geht darum zu *dritt weiter .",
+   "questions": [
+    "Wie geht Laura Brandl darum weiter ?"
+   ],
+   "before": [
+    "Laura Brandl verpasst am Morgen die Schnellbahn .",
+    "Sie ärgert sich über den Stau ."
+   ],
+   "answer": "dritt"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 100",
+   "sentence": "Der *Kapitän wartet schon ungeduldig auf Laura Brandl .",
+   "questions": [
+    "Wer wartet schon ungeduldig auf Laura Brandl ?"
+   ],
+   "before": [
+    "Laura Brandl verpasst am Morgen die Schnellbahn .",
+    "Sie ärgert sich über den Stau .",
+    "Sie geht darum zu dritt weiter ."
+   ],
+   "answer": "Kapitän"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 101",
+   "sentence": "Fabian Eder trifft Klara Fellner im *Eissalon .",
+   "questions": [
+    "Wo trifft Fabian Eder Klara Fellner ?"
+   ],
+   "before": [],
+   "answer": "Eissalon"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 101",
+   "sentence": "Er bestellt einen heißen *Punsch .",
+   "questions": [
+    "Was bestellt Fabian Eder ?"
+   ],
+   "before": [
+    "Fabian Eder trifft Klara Fellner im Eissalon ."
+   ],
+   "answer": "Punsch"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 101",
+   "sentence": "Sie bestellt eine kalte *Schorle .",
+   "questions": [
+    "Was bestellt Klara Fellner ?"
+   ],
+   "before": [
+    "Fabian Eder trifft Klara Fellner im Eissalon .",
+    "Er bestellt einen heißen Punsch ."
+   ],
+   "answer": "Schorle"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 101",
+   "sentence": "Er redet lange über die *Ferien .",
+   "questions": [
+    "Worüber redet Fabian Eder lange ?"
+   ],
+   "before": [
+    "Fabian Eder trifft Klara Fellner im Eissalon .",
+    "Er bestellt einen heißen Punsch .",
+    "Sie bestellt eine kalte Schorle ."
+   ],
+   "answer": "Ferien"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 101",
+   "sentence": "Sie redet lieber über das *Kino .",
+   "questions": [
+    "Worüber redet Klara Fellner lieber ?"
+   ],
+   "before": [
+    "Fabian Eder trifft Klara Fellner im Eissalon .",
+    "Er bestellt einen heißen Punsch .",
+    "Sie bestellt eine kalte Schorle .",
+    "Er redet lange über die Ferien ."
+   ],
+   "answer": "Kino"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 102",
+   "sentence": "Hanna Gruber spielt mit Moritz Haider *Domino .",
+   "questions": [
+    "Was spielt Hanna Gruber mit Moritz Haider ?"
+   ],
+   "before": [],
+   "answer": "Domino"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 102",
+   "sentence": "Sie gewinnt die erste *Hälfte .",
+   "questions": [
+    "Was gewinnt Hanna Gruber ?"
+   ],
+   "before": [
+    "Hanna Gruber spielt mit Moritz Haider Domino ."
+   ],
+   "answer": "Hälfte"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 102",
+   "sentence": "Er gewinnt später das *Finale .",
+   "questions": [
+    "Was gewinnt Moritz Haider später ?"
+   ],
+   "before": [
+    "Hanna Gruber spielt mit Moritz Haider Domino .",
+    "Sie gewinnt die erste Hälfte ."
+   ],
+   "answer": "Finale"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 102",
+   "sentence": "Sie freut sich über einen *Aufkleber .",
+   "questions": [
+    "Worüber freut Hanna Gruber sich ?"
+   ],
+   "before": [
+    "Hanna Gruber spielt mit Moritz Haider Domino .",
+    "Sie gewinnt die erste Hälfte .",
+    "Er gewinnt später das Finale ."
+   ],
+   "answer": "Aufkleber"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 102",
+   "sentence": "Er freut sich über eine *Urkunde .",
+   "questions": [
+    "Worüber freut Moritz Haider sich ?"
+   ],
+   "before": [
+    "Hanna Gruber spielt mit Moritz Haider Domino .",
+    "Sie gewinnt die erste Hälfte .",
+    "Er gewinnt später das Finale .",
+    "Sie freut sich über einen Aufkleber ."
+   ],
+   "answer": "Urkunde"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 103",
+   "sentence": "Emil Hofstätter kocht mit Nina Kainz ein großes *Festmahl .",
+   "questions": [
+    "Was kocht Emil Hofstätter mit Nina Kainz ?"
+   ],
+   "before": [],
+   "answer": "Festmahl"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 103",
+   "sentence": "Er schneidet die *Paprika .",
+   "questions": [
+    "Was schneidet Emil Hofstätter ?"
+   ],
+   "before": [
+    "Emil Hofstätter kocht mit Nina Kainz ein großes Festmahl ."
+   ],
+   "answer": "Paprika"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 103",
+   "sentence": "Sie schneidet das *Kraut .",
+   "questions": [
+    "Was schneidet Nina Kainz ?"
+   ],
+   "before": [
+    "Emil Hofstätter kocht mit Nina Kainz ein großes Festmahl .",
+    "Er schneidet die Paprika ."
+   ],
+   "answer": "Kraut"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 103",
+   "sentence": "Er wäscht danach die *Pfannen ab .",
+   "questions": [
+    "Was wäscht Emil Hofstätter danach ab ?"
+   ],
+   "before": [
+    "Emil Hofstätter kocht mit Nina Kainz ein großes Festmahl .",
+    "Er schneidet die Paprika .",
+    "Sie schneidet das Kraut ."
+   ],
+   "answer": "Pfannen"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 103",
+   "sentence": "Sie wäscht danach die *Schüsseln ab .",
+   "questions": [
+    "Was wäscht Nina Kainz danach ab ?"
+   ],
+   "before": [
+    "Emil Hofstätter kocht mit Nina Kainz ein großes Festmahl .",
+    "Er schneidet die Paprika .",
+    "Sie schneidet das Kraut .",
+    "Er wäscht danach die Pfannen ab ."
+   ],
+   "answer": "Schüsseln"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 104",
+   "sentence": "Petra Kofler fährt mit Egon Lackner in die *Wachau .",
+   "questions": [
+    "Wohin fährt Petra Kofler mit Egon Lackner ?"
+   ],
+   "before": [],
+   "answer": "Wachau"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 104",
+   "sentence": "Sie packt warme *Hosen ein .",
+   "questions": [
+    "Was packt Petra Kofler ein ?"
+   ],
+   "before": [
+    "Petra Kofler fährt mit Egon Lackner in die Wachau ."
+   ],
+   "answer": "Hosen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 104",
+   "sentence": "Er packt eine *Thermoskanne ein .",
+   "questions": [
+    "Was packt Egon Lackner ein ?"
+   ],
+   "before": [
+    "Petra Kofler fährt mit Egon Lackner in die Wachau .",
+    "Sie packt warme Hosen ein ."
+   ],
+   "answer": "Thermoskanne"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 104",
+   "sentence": "Sie schläft unten im *Erdgeschoss .",
+   "questions": [
+    "Wo schläft Petra Kofler ?"
+   ],
+   "before": [
+    "Petra Kofler fährt mit Egon Lackner in die Wachau .",
+    "Sie packt warme Hosen ein .",
+    "Er packt eine Thermoskanne ein ."
+   ],
+   "answer": "Erdgeschoss"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 104",
+   "sentence": "Er schläft oben auf dem *Dach .",
+   "questions": [
+    "Wo schläft Egon Lackner ?"
+   ],
+   "before": [
+    "Petra Kofler fährt mit Egon Lackner in die Wachau .",
+    "Sie packt warme Hosen ein .",
+    "Er packt eine Thermoskanne ein .",
+    "Sie schläft unten im Erdgeschoss ."
+   ],
+   "answer": "Dach"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 105",
+   "sentence": "Jakob Leitner hilft Sabine Mayrhofer beim *Putzen .",
+   "questions": [
+    "Wobei hilft Jakob Leitner Sabine Mayrhofer ?"
+   ],
+   "before": [],
+   "answer": "Putzen"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 105",
+   "sentence": "Er trägt die schweren *Matratzen .",
+   "questions": [
+    "Was trägt Jakob Leitner ?"
+   ],
+   "before": [
+    "Jakob Leitner hilft Sabine Mayrhofer beim Putzen ."
+   ],
+   "answer": "Matratzen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 105",
+   "sentence": "Sie trägt nur eine *Schachtel .",
+   "questions": [
+    "Was trägt Sabine Mayrhofer nur ?"
+   ],
+   "before": [
+    "Jakob Leitner hilft Sabine Mayrhofer beim Putzen .",
+    "Er trägt die schweren Matratzen ."
+   ],
+   "answer": "Schachtel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 105",
+   "sentence": "Er verlangt dafür ein *Trinkgeld .",
+   "questions": [
+    "Was verlangt Jakob Leitner dafür ?"
+   ],
+   "before": [
+    "Jakob Leitner hilft Sabine Mayrhofer beim Putzen .",
+    "Er trägt die schweren Matratzen .",
+    "Sie trägt nur eine Schachtel ."
+   ],
+   "answer": "Trinkgeld"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 105",
+   "sentence": "Sie verlangt nach einer *Dusche .",
+   "questions": [
+    "Wonach verlangt Sabine Mayrhofer ?"
+   ],
+   "before": [
+    "Jakob Leitner hilft Sabine Mayrhofer beim Putzen .",
+    "Er trägt die schweren Matratzen .",
+    "Sie trägt nur eine Schachtel .",
+    "Er verlangt dafür ein Trinkgeld ."
+   ],
+   "answer": "Dusche"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 106",
+   "sentence": "Laura Moosbrugger schenkt Tobias Neubauer zum Geburtstag ein *Armband .",
+   "questions": [
+    "Was schenkt Laura Moosbrugger Tobias Neubauer zum Geburtstag ?"
+   ],
+   "before": [],
+   "answer": "Armband"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 106",
+   "sentence": "Er bedankt sich mit einem *Kuchen .",
+   "questions": [
+    "Womit bedankt Tobias Neubauer sich ?"
+   ],
+   "before": [
+    "Laura Moosbrugger schenkt Tobias Neubauer zum Geburtstag ein Armband ."
+   ],
+   "answer": "Kuchen"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 106",
+   "sentence": "Sie singt ein *Duett .",
+   "questions": [
+    "Was singt Laura Moosbrugger ?"
+   ],
+   "before": [
+    "Laura Moosbrugger schenkt Tobias Neubauer zum Geburtstag ein Armband .",
+    "Er bedankt sich mit einem Kuchen ."
+   ],
+   "answer": "Duett"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 106",
+   "sentence": "Er singt die zweite *Zeile .",
+   "questions": [
+    "Was singt Tobias Neubauer ?"
+   ],
+   "before": [
+    "Laura Moosbrugger schenkt Tobias Neubauer zum Geburtstag ein Armband .",
+    "Er bedankt sich mit einem Kuchen .",
+    "Sie singt ein Duett ."
+   ],
+   "answer": "Zeile"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 107",
+   "sentence": "Fabian Oberhuber sitzt im Zug neben Klara *Pichler .",
+   "questions": [
+    "Neben wem sitzt Fabian Oberhuber im Zug ?"
+   ],
+   "before": [],
+   "answer": "Pichler"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 107",
+   "sentence": "Er liest eine dicke *Broschüre .",
+   "questions": [
+    "Was liest Fabian Oberhuber ?"
+   ],
+   "before": [
+    "Fabian Oberhuber sitzt im Zug neben Klara Pichler ."
+   ],
+   "answer": "Broschüre"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 107",
+   "sentence": "Sie liest ein dünnes *Merkblatt .",
+   "questions": [
+    "Was liest Klara Pichler ?"
+   ],
+   "before": [
+    "Fabian Oberhuber sitzt im Zug neben Klara Pichler .",
+    "Er liest eine dicke Broschüre ."
+   ],
+   "answer": "Merkblatt"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 107",
+   "sentence": "Er steigt schon in *Bregenz aus .",
+   "questions": [
+    "Wo steigt Fabian Oberhuber aus ?"
+   ],
+   "before": [
+    "Fabian Oberhuber sitzt im Zug neben Klara Pichler .",
+    "Er liest eine dicke Broschüre .",
+    "Sie liest ein dünnes Merkblatt ."
+   ],
+   "answer": "Bregenz"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 107",
+   "sentence": "Sie steigt erst in *Leoben aus .",
+   "questions": [
+    "Wo steigt Klara Pichler aus ?"
+   ],
+   "before": [
+    "Fabian Oberhuber sitzt im Zug neben Klara Pichler .",
+    "Er liest eine dicke Broschüre .",
+    "Sie liest ein dünnes Merkblatt .",
+    "Er steigt schon in Bregenz aus ."
+   ],
+   "answer": "Leoben"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 108",
+   "sentence": "Hanna Plank streitet mit Moritz Rainer über den *Parkplatz .",
+   "questions": [
+    "Worüber streitet Hanna Plank mit Moritz Rainer ?"
+   ],
+   "before": [],
+   "answer": "Parkplatz"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 108",
+   "sentence": "Sie schimpft wie ein *Seemann .",
+   "questions": [
+    "Wie schimpft Hanna Plank ?"
+   ],
+   "before": [
+    "Hanna Plank streitet mit Moritz Rainer über den Parkplatz ."
+   ],
+   "answer": "Seemann"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 108",
+   "sentence": "Er schweigt wie ein *Fisch .",
+   "questions": [
+    "Wie schweigt Moritz Rainer ?"
+   ],
+   "before": [
+    "Hanna Plank streitet mit Moritz Rainer über den Parkplatz .",
+    "Sie schimpft wie ein Seemann ."
+   ],
+   "answer": "Fisch"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 108",
+   "sentence": "Sie bringt am Abend *Wein vorbei .",
+   "questions": [
+    "Was bringt Hanna Plank am Abend vorbei ?"
+   ],
+   "before": [
+    "Hanna Plank streitet mit Moritz Rainer über den Parkplatz .",
+    "Sie schimpft wie ein Seemann .",
+    "Er schweigt wie ein Fisch ."
+   ],
+   "answer": "Wein"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 108",
+   "sentence": "Er bringt am Morgen *Krapfen vorbei .",
+   "questions": [
+    "Was bringt Moritz Rainer am Morgen vorbei ?"
+   ],
+   "before": [
+    "Hanna Plank streitet mit Moritz Rainer über den Parkplatz .",
+    "Sie schimpft wie ein Seemann .",
+    "Er schweigt wie ein Fisch .",
+    "Sie bringt am Abend Wein vorbei ."
+   ],
+   "answer": "Krapfen"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 109",
+   "sentence": "Emil Reiter geht mit Nina Riegler in den *Streichelzoo .",
+   "questions": [
+    "Wohin geht Emil Reiter mit Nina Riegler ?"
+   ],
+   "before": [],
+   "answer": "Streichelzoo"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 109",
+   "sentence": "Er füttert die *Enten .",
+   "questions": [
+    "Wen füttert Emil Reiter ?"
+   ],
+   "before": [
+    "Emil Reiter geht mit Nina Riegler in den Streichelzoo ."
+   ],
+   "answer": "Enten"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 109",
+   "sentence": "Sie füttert einen *Seehund .",
+   "questions": [
+    "Wen füttert Nina Riegler ?"
+   ],
+   "before": [
+    "Emil Reiter geht mit Nina Riegler in den Streichelzoo .",
+    "Er füttert die Enten ."
+   ],
+   "answer": "Seehund"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 109",
+   "sentence": "Er fotografiert die *Robbe .",
+   "questions": [
+    "Was fotografiert Emil Reiter ?"
+   ],
+   "before": [
+    "Emil Reiter geht mit Nina Riegler in den Streichelzoo .",
+    "Er füttert die Enten .",
+    "Sie füttert einen Seehund ."
+   ],
+   "answer": "Robbe"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 109",
+   "sentence": "Sie fotografiert den *Tiger .",
+   "questions": [
+    "Was fotografiert Nina Riegler ?"
+   ],
+   "before": [
+    "Emil Reiter geht mit Nina Riegler in den Streichelzoo .",
+    "Er füttert die Enten .",
+    "Sie füttert einen Seehund .",
+    "Er fotografiert die Robbe ."
+   ],
+   "answer": "Tiger"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 110",
+   "sentence": "Petra Schachner arbeitet mit Egon Schober im *Kindergarten .",
+   "questions": [
+    "Wo arbeitet Petra Schachner mit Egon Schober ?"
+   ],
+   "before": [],
+   "answer": "Kindergarten"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 110",
+   "sentence": "Sie kommt jeden Tag mit dem *Roller .",
+   "questions": [
+    "Womit kommt Petra Schachner jeden Tag ?"
+   ],
+   "before": [
+    "Petra Schachner arbeitet mit Egon Schober im Kindergarten ."
+   ],
+   "answer": "Roller"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 110",
+   "sentence": "Er kommt jeden Tag mit der *Fähre .",
+   "questions": [
+    "Womit kommt Egon Schober jeden Tag ?"
+   ],
+   "before": [
+    "Petra Schachner arbeitet mit Egon Schober im Kindergarten .",
+    "Sie kommt jeden Tag mit dem Roller ."
+   ],
+   "answer": "Fähre"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 110",
+   "sentence": "Sie geht um *zwölf heim .",
+   "questions": [
+    "Wann geht Petra Schachner heim ?"
+   ],
+   "before": [
+    "Petra Schachner arbeitet mit Egon Schober im Kindergarten .",
+    "Sie kommt jeden Tag mit dem Roller .",
+    "Er kommt jeden Tag mit der Fähre ."
+   ],
+   "answer": "zwölf"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 110",
+   "sentence": "Er geht um *zehn heim .",
+   "questions": [
+    "Wann geht Egon Schober heim ?"
+   ],
+   "before": [
+    "Petra Schachner arbeitet mit Egon Schober im Kindergarten .",
+    "Sie kommt jeden Tag mit dem Roller .",
+    "Er kommt jeden Tag mit der Fähre .",
+    "Sie geht um zwölf heim ."
+   ],
+   "answer": "zehn"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 111",
+   "sentence": "Jakob Schwaiger tanzt mit Sabine Stadler einen *Csárdás .",
+   "questions": [
+    "Was tanzt Jakob Schwaiger mit Sabine Stadler ?"
+   ],
+   "before": [],
+   "answer": "Csárdás"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 111",
+   "sentence": "Er trägt einen schwarzen *Frack .",
+   "questions": [
+    "Was trägt Jakob Schwaiger ?"
+   ],
+   "before": [
+    "Jakob Schwaiger tanzt mit Sabine Stadler einen Csárdás ."
+   ],
+   "answer": "Frack"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 111",
+   "sentence": "Sie trägt eine goldene *Maske .",
+   "questions": [
+    "Was trägt Sabine Stadler ?"
+   ],
+   "before": [
+    "Jakob Schwaiger tanzt mit Sabine Stadler einen Csárdás .",
+    "Er trägt einen schwarzen Frack ."
+   ],
+   "answer": "Maske"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 111",
+   "sentence": "Er stolpert über den *Kellner .",
+   "questions": [
+    "Worüber stolpert Jakob Schwaiger ?"
+   ],
+   "before": [
+    "Jakob Schwaiger tanzt mit Sabine Stadler einen Csárdás .",
+    "Er trägt einen schwarzen Frack .",
+    "Sie trägt eine goldene Maske ."
+   ],
+   "answer": "Kellner"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 111",
+   "sentence": "Sie stolpert über die *Katze .",
+   "questions": [
+    "Worüber stolpert Sabine Stadler ?"
+   ],
+   "before": [
+    "Jakob Schwaiger tanzt mit Sabine Stadler einen Csárdás .",
+    "Er trägt einen schwarzen Frack .",
+    "Sie trägt eine goldene Maske .",
+    "Er stolpert über den Kellner ."
+   ],
+   "answer": "Katze"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 112",
+   "sentence": "Laura Steindl sucht mit Tobias Strasser im Wald *Kastanien .",
+   "questions": [
+    "Was sucht Laura Steindl mit Tobias Strasser im Wald ?"
+   ],
+   "before": [],
+   "answer": "Kastanien"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 112",
+   "sentence": "Sie findet einen *Pfifferling .",
+   "questions": [
+    "Was findet Laura Steindl ?"
+   ],
+   "before": [
+    "Laura Steindl sucht mit Tobias Strasser im Wald Kastanien ."
+   ],
+   "answer": "Pfifferling"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 112",
+   "sentence": "Er findet ein *Hufeisen .",
+   "questions": [
+    "Was findet Tobias Strasser ?"
+   ],
+   "before": [
+    "Laura Steindl sucht mit Tobias Strasser im Wald Kastanien .",
+    "Sie findet einen Pfifferling ."
+   ],
+   "answer": "Hufeisen"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 112",
+   "sentence": "Sie ruft laut nach *Verstärkung .",
+   "questions": [
+    "Wonach ruft Laura Steindl laut ?"
+   ],
+   "before": [
+    "Laura Steindl sucht mit Tobias Strasser im Wald Kastanien .",
+    "Sie findet einen Pfifferling .",
+    "Er findet ein Hufeisen ."
+   ],
+   "answer": "Verstärkung"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 112",
+   "sentence": "Er ruft leise nach dem *Echo .",
+   "questions": [
+    "Wonach ruft Tobias Strasser leise ?"
+   ],
+   "before": [
+    "Laura Steindl sucht mit Tobias Strasser im Wald Kastanien .",
+    "Sie findet einen Pfifferling .",
+    "Er findet ein Hufeisen .",
+    "Sie ruft laut nach Verstärkung ."
+   ],
+   "answer": "Echo"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 113",
+   "sentence": "Fabian Thaler baut mit Klara Unger ein *Gartenhaus .",
+   "questions": [
+    "Was baut Fabian Thaler mit Klara Unger ?"
+   ],
+   "before": [],
+   "answer": "Gartenhaus"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 113",
+   "sentence": "Er holt die *Axt .",
+   "questions": [
+    "Was holt Fabian Thaler ?"
+   ],
+   "before": [
+    "Fabian Thaler baut mit Klara Unger ein Gartenhaus ."
+   ],
+   "answer": "Axt"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 113",
+   "sentence": "Sie holt den *Werkzeugkasten .",
+   "questions": [
+    "Was holt Klara Unger ?"
+   ],
+   "before": [
+    "Fabian Thaler baut mit Klara Unger ein Gartenhaus .",
+    "Er holt die Axt ."
+   ],
+   "answer": "Werkzeugkasten"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 113",
+   "sentence": "Er verletzt sich am *Knie .",
+   "questions": [
+    "Wo verletzt Fabian Thaler sich ?"
+   ],
+   "before": [
+    "Fabian Thaler baut mit Klara Unger ein Gartenhaus .",
+    "Er holt die Axt .",
+    "Sie holt den Werkzeugkasten ."
+   ],
+   "answer": "Knie"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 113",
+   "sentence": "Sie klebt sofort ein *Tuch darauf .",
+   "questions": [
+    "Was klebt Klara Unger sofort darauf ?"
+   ],
+   "before": [
+    "Fabian Thaler baut mit Klara Unger ein Gartenhaus .",
+    "Er holt die Axt .",
+    "Sie holt den Werkzeugkasten .",
+    "Er verletzt sich am Knie ."
+   ],
+   "answer": "Tuch"
+  },
+  {
+   "topic": "stories, sentence 1",
+   "subject": "story 114",
+   "sentence": "Hanna Wimmer lernt mit Moritz Winkler für die *Matura .",
+   "questions": [
+    "Wofür lernt Hanna Wimmer mit Moritz Winkler ?"
+   ],
+   "before": [],
+   "answer": "Matura"
+  },
+  {
+   "topic": "stories, sentence 2",
+   "subject": "story 114",
+   "sentence": "Sie versteht nur die *Tabelle .",
+   "questions": [
+    "Was versteht Hanna Wimmer nur ?"
+   ],
+   "before": [
+    "Hanna Wimmer lernt mit Moritz Winkler für die Matura ."
+   ],
+   "answer": "Tabelle"
+  },
+  {
+   "topic": "stories, sentence 3",
+   "subject": "story 114",
+   "sentence": "Er versteht das ganze *Beispiel .",
+   "questions": [
+    "Was versteht Moritz Winkler ?"
+   ],
+   "before": [
+    "Hanna Wimmer lernt mit Moritz Winkler für die Matura .",
+    "Sie versteht nur die Tabelle ."
+   ],
+   "answer": "Beispiel"
+  },
+  {
+   "topic": "stories, sentence 4",
+   "subject": "story 114",
+   "sentence": "Sie bekommt am Ende einen *Trostpreis .",
+   "questions": [
+    "Was bekommt Hanna Wimmer am Ende ?"
+   ],
+   "before": [
+    "Hanna Wimmer lernt mit Moritz Winkler für die Matura .",
+    "Sie versteht nur die Tabelle .",
+    "Er versteht das ganze Beispiel ."
+   ],
+   "answer": "Trostpreis"
+  },
+  {
+   "topic": "stories, sentence 5",
+   "subject": "story 114",
+   "sentence": "Er bekommt am Ende eine *Belohnung .",
+   "questions": [
+    "Was bekommt Moritz Winkler am Ende ?"
+   ],
+   "before": [
+    "Hanna Wimmer lernt mit Moritz Winkler für die Matura .",
+    "Sie versteht nur die Tabelle .",
+    "Er versteht das ganze Beispiel .",
+    "Sie bekommt am Ende einen Trostpreis ."
+   ],
+   "answer": "Belohnung"
+  }
+ ]
+}

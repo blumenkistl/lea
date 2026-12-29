@@ -1,0 +1,43 @@
+--- lea.py	2026-12-29 12:17:42.991004664 +0100
++++ probe/lea.py	2026-12-29 12:37:46.302133752 +0100
+@@ -394,14 +394,14 @@
+         return x
+ 
+     def _listen(self, words: list[str], said: list[str], then: str | None = None,
+-                told: list[str] | None = None) -> None:
++                told: list[str] | None = None, context: tuple[str, ...] = ()) -> None:
+         """Hear the words with their pieces, the sentence she has just told and her own last words in
+         a fresh stream, then the turn: the next word is due. Where the reader says it (``then``), it
+         is written into the records.
+ 
+         Up to her own last words the moments are the same for every word of a sentence, so her state
+         there is kept and resumed; a lesson ends it."""
+-        heard = (tuple(words), tuple(told or ()), self.brain)
++        heard = (tuple(words), tuple(told or ()), context, self.brain)
+         if self._still_hears is not None and self._still_hears[0] == heard:
+             resume(self.brain, self._still_hears[1])
+         else:
+@@ -410,6 +410,8 @@
+                 moments += [self._heard(word), *(self._moment("piece " + p) for p in pieces(word))]
+             if told:
+                 moments.append(self._moment(*("own told " + w.lower() for w in told), own=True))
++            for w in context:
++                moments += [self._moment(w, own=True), *(self._moment("piece " + p, own=True) for p in pieces(w))]
+             self.brain.reset()
+             for moment in moments:
+                 self.brain.act(moment, greedy=True)
+@@ -431,12 +433,12 @@
+         finally:
+             memory.alike = ALIKE
+ 
+-    def hear_sentence(self, words: list[str], source: str) -> None:
++    def hear_sentence(self, words: list[str], source: str, context: tuple[str, ...] = ()) -> None:
+         if self._records + len(words) > RECORDS:
+             raise LeaError("Leas Gedächtnis ist voll.")
+         with self._told():
+             for i, word in enumerate(words):
+-                self._listen(words, words[:i], word)
++                self._listen(words, words[:i], word, context=context)
+         self._take_readings(None)
+         self.state["sentences"].append({"words": words, "source": source})
+         number = len(self.state["sentences"]) - 1
