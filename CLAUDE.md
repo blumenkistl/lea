@@ -319,5 +319,7 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Anders als im Prototyp: Nachgefragt wird nur bei Wörtern aus `FOLLOWING`; ohne sie vergisst sie das Gespräch.
 - Spielwelt (`playworld/`, Plan und Ergebnisse in `PLAYWORLD.md`): eigenes kleines Brain, das Folgen von Handlungen vorhersagt.
   Stufe 1 bestanden (nie erlebte Paare 99 %, schwere Fassung 92 %; Backpropagation 100 und 98 %).
+  Stufe 2 bestanden: nur mit Wörtern gefragt, die nie mit einer Folge zu hören waren, 98 % und schwer 90 % (ohne `bound` 14/43).
+  Wunsch des Nutzers: danach eine Seite "Spielwelt" im UI, mit eigenem Brain neben Lea.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

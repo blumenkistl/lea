@@ -1,6 +1,6 @@
 # Plan: eine Spielwelt, in der ein Brain Folgen lernt
 
-Stand 30.12.2026. Stufe 1 ist gebaut und bestanden (Ergebnis am Ende), Stufe 2 bis 4 sind Entwurf.
+Stand 30.12.2026. Stufe 1 und 2 sind gebaut und bestanden (Ergebnisse am Ende), Stufe 3 und 4 sind Entwurf.
 
 ## Frage
 
@@ -110,3 +110,30 @@ Paaren aus Ding und Handlung nie erlebt, je 4 Fragen dazu mit zufälliger Farbe 
 - Einzige Einstellung: `learning_surprise=False`, gewählt auf den Brains 100 und 101. Sonst unverändertes Cadence.
 - Jedes Erlebnis ist ein Moment für sich, das Gedächtnis des Brains wird nicht gefragt. Die Handlung bekommt es vorgegeben, und
   Form und Material sieht es als fertige Messwerte, nicht als Bild.
+
+## Ergebnis Stufe 2 (30.12.2026)
+
+`python playworld/run_words.py --founders 0 1 2 3 4 5 --out playworld/results/stage2.jsonl`, 3.000 Erlebnisse je Brain und in
+den ersten 600 dazu je ein Ding und eine Handlung mit Namen. Gefragt wird nur mit Wörtern ("Kugel, Glas, fallen"), nach den 27
+nie erlebten Paaren. Jedes Wort ist ein Zufallsmuster ohne Bedeutung. Mittel über 6 Brains in Prozent:
+
+- **zusammen** (Plan): Beim Erleben hört das Brain die Wörter mit.
+- **getrennt** (schwer): Dinge und Handlungen werden einzeln benannt, ohne Folge; Folgen erlebt es stumm. Kein Wort war je
+  zusammen mit einer Folge zu hören, auch nicht das Wort einer Handlung mit dem eines Dings.
+
+| | zusammen, eigene Folgen | zusammen, gemeinsame | getrennt, eigene | getrennt, gemeinsame |
+|---|---|---|---|---|
+| Brain | 99,4 | 96,9 | 98,2 | **89,5** (82 bis 96) |
+| ohne Aufzeichnungen (`bound=None`) | 100 | 95,1 | 13,6 | 43,2 |
+| falsche Namen | 12,3 | 38,2 | 8,0 | 28,4 |
+| zwei Netze, Aufbau von Hand vorgegeben | 98,8 | 85,8 | 98,8 | 85,8 |
+
+- Bestanden: alle 6 Brains über 70 % in allen vier Fassungen.
+- Die Fassung des Plans belegt keine Verbindung zum Gesehenen: Sie gelingt auch ohne Aufzeichnungen, als reine Wortregel.
+  Erst "getrennt" zeigt den Weg vom Wort über das Gesehene zur Folge; ohne Aufzeichnungen bleibt dort Raten.
+- Das leistet ein vorhandener Teil von Cadence (`bound`, records of bound moments): Das Wort bringt zurück, was mit ihm zu
+  sehen war, und das Brain antwortet darauf. Die Verbindung Wort-Ding steckt in diesen Aufzeichnungen, nicht in den Synapsen.
+- Die zwei Netze hatten gleich viele Erlebnisse; in Stufe 1 kam das Netz mit doppelt so vielen auf 98 %. Sie rechnen rund
+  200-mal schneller. Ein Vorteil von Cadence ist damit nicht belegt.
+- Grenzen: 15 Wörter, die eines Moments zugleich gehört, keine Sätze und keine Reihenfolge. Alle 36 Dinge wurden benannt.
+  Die Folge ist eine Auswahl aus 3 oder 7 Antworten, kein gesprochenes Wort.

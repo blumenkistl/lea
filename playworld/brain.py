@@ -5,6 +5,7 @@ came, as a lesson on its own answer."""
 
 from __future__ import annotations
 
+import copy
 import sys
 from dataclasses import replace
 from pathlib import Path
@@ -13,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "vendor" / "cadence
 
 import cadence as cd  # noqa: E402
 import numpy as np  # noqa: E402
+from words import CELLS, Lexicon  # noqa: E402
 from world import ACTS, EYES, Trial, observe  # noqa: E402
 
 
@@ -37,3 +39,35 @@ class Player:
     def predict(self, trials: list[Trial]) -> np.ndarray:
         """Free answers of a brain at rest, which learns nothing from them."""
         return np.asarray(self.brain.predict(observe(trials))).reshape(-1)
+
+
+class Listener:
+    """The brain of stage 2: it also hears. What is named is kept in its records of bound moments;
+    a word heard alone brings back what was seen with it, and the brain settles on that."""
+
+    def __init__(self, outcomes: int, seed: int, lexicon: Lexicon, code: int = 512,
+                 bound: int | None = 2048, reads: str = "both", modules: tuple[int, ...] = (128,),
+                 **settings) -> None:
+        self.lexicon = lexicon
+        self.brain = cd.Brain.compose(
+            senses={"eyes": EYES.widths, "act": len(ACTS), "words": CELLS}, actions=outcomes,
+            code=code, bound=bound, cortex_reads=reads, modules=modules, seed=seed, backend="cpu",
+            **settings)
+
+    def name(self, t: Trial, heard: np.ndarray, act: bool) -> None:
+        """A thing or an act is shown and named; nothing comes of it."""
+        seen = observe([t])
+        self.brain.reset()
+        self.brain.act({"act" if act else "eyes": seen["act" if act else "eyes"], "words": heard},
+                       greedy=True)
+
+    def live(self, t: Trial, right: int, heard: np.ndarray | None) -> None:
+        self.brain.reset()
+        self.brain.lesson({**observe([t]), **({} if heard is None else {"words": heard})}, [right])
+
+    def predict(self, trials: list[Trial], sight: bool) -> np.ndarray:
+        """Free answers of a copy, each at rest: to what it sees, or to words alone."""
+        twin = copy.deepcopy(self.brain)
+        twin.reset()
+        given = observe(trials) if sight else {"words": self.lexicon.whole(trials)}
+        return np.asarray(twin.act(given, greedy=True)).reshape(-1)

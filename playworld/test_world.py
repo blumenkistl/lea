@@ -2,9 +2,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import brain  # noqa: E402, F401  (puts the fork on the path)
 import numpy as np  # noqa: E402
-from world import ACTS, FORMS, MATERIALS, NAMED, SHARED, label, split, trial  # noqa: E402
+from brain import Listener  # noqa: E402
+from words import Lexicon  # noqa: E402
+from world import ACTS, FORMS, MATERIALS, NAMED, SHARED, label, observe, split, trial  # noqa: E402
 
 
 def test_what_is_examined_was_never_lived_but_everything_about_it_was():
@@ -33,3 +34,27 @@ def test_colour_and_size_never_matter():
     rng = np.random.default_rng(1)
     for pair in ((f, m, a) for f in FORMS for m in MATERIALS for a in ACTS):
         assert len({label(trial(rng, pair), NAMED) for _ in range(8)}) == 1
+
+
+def test_a_word_is_a_token_and_a_thing_is_named_without_its_act():
+    lexicon = Lexicon(0)
+    rng = np.random.default_rng(2)
+    glass, act = trial(rng, ("ball", "glass", "drop")), trial(rng, ("plate", "wood", "drop"))
+    assert len({code.tobytes() for code in lexicon.codes.values()}) == 15
+    whole = np.maximum(lexicon.thing([glass]), lexicon.act([act]))
+    assert np.array_equal(whole, lexicon.whole([glass]))
+    assert not np.array_equal(Lexicon(1).codes["glass"], lexicon.codes["glass"])
+
+
+def test_a_name_heard_alone_brings_back_what_was_seen_with_it():
+    brain = Listener(3, 0, Lexicon(0))
+    rng = np.random.default_rng(3)
+    for material in ("glass", "wood", "rubber"):
+        for form in ("ball", "block"):
+            for _ in range(3):
+                shown = trial(rng, (form, material, "push"))
+                brain.name(shown, brain.lexicon.thing([shown]), act=False)
+    asked = trial(rng, ("ball", "glass", "push"))
+    back = brain.brain.complete({"words": brain.lexicon.thing([asked])})["eyes"]["material"]
+    right = observe([asked])["eyes"]["material"]
+    assert float((back * right).sum() / np.linalg.norm(back) / np.linalg.norm(right)) > 0.95
