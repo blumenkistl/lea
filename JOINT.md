@@ -1,6 +1,7 @@
 # Plan: ein gemeinsames Brain für Sätze und Erlebtes
 
-Stand 30.12.2026, Entwurf. Gebaut ist nichts davon; gemessen sind nur die Vorversuche unten (je ein Brain).
+Stand 30.12.2026. Schritt 1 (die Option im Fork) ist gebaut und getestet; gemessen sind sonst nur die Vorversuche unten
+(je ein Brain).
 
 ## Frage
 
@@ -38,7 +39,7 @@ Nicht geprüft: Lernen, Speichern und Laden, und ob beides nach längerem Üben 
 
 Jeder beginnt erst, wenn der vorige bestanden ist. Einstellen auf Brains 100 und 101, Schlussprüfung einmal auf 0 bis 3.
 
-1. **Fork:** die Erlaubnis mit Tests.
+1. **Fork:** die Erlaubnis mit Tests. Erledigt.
 2. **Nebeneinander:** kleine Satzmenge und 1.500 Erlebnisse, gemischt geübt. Bestanden, bei 3 von 4 Brains:
    - Fragen zu Sätzen höchstens 5 Punkte schlechter als ein Brain, das nur Sätze übt;
    - nie erlebte Paare, nur mit Wörtern gefragt: mindestens 70 %.
