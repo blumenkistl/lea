@@ -1,6 +1,6 @@
 # Plan: eine Spielwelt, in der ein Brain Folgen lernt
 
-Stand 30.12.2026, Entwurf. Noch nichts davon ist gebaut oder gemessen.
+Stand 30.12.2026. Stufe 1 ist gebaut und bestanden (Ergebnis am Ende), Stufe 2 bis 4 sind Entwurf.
 
 ## Frage
 
@@ -87,3 +87,26 @@ wie viele Erlebnisse nötig sind.
 
 `playworld/world.py` (Dinge, Handlungen, Folgen), `playworld/brain.py`, `playworld/arms.py` (Vergleiche),
 `playworld/run.py` (Stufen und Prüfungen), Ergebnisse in `playworld/results/`.
+
+## Ergebnis Stufe 1 (30.12.2026)
+
+`python playworld/run.py --founders 0 1 2 3 4 5 --out playworld/results/stage1.jsonl`, 6.000 Erlebnisse je Brain, 27 von 108
+Paaren aus Ding und Handlung nie erlebt, je 4 Fragen dazu mit zufälliger Farbe und Größe. Mittel über 6 Brains in Prozent:
+
+| | eigene Folgen je Handlung (Plan) | gemeinsame Folgen (schwer) |
+|---|---|---|
+| Brain | 99,1 (alle 6 über 80) | 91,5 (97, 96, 100, 89, 87, 80; 5 über 80, das sechste 79,6) |
+| Nachschlagetabelle | 40,1 | 40,1 |
+| einfacher Lerner (zählt nur zusammen) | 100 | 78,1 (3 über 80) |
+| Netz mit Backpropagation, 128 verborgene Neuronen | 100 | 98,2 (alle 6) |
+| Brain mit vertauschten Folgen | 43,0 | 41,5 |
+
+- Der Plan war in einem Punkt zu leicht: Kommt jede Folge nur bei einer Handlung vor, genügt Zusammenzählen. Darum die schwere
+  Fassung mit weg / bleibt / kaputt; sie kam vor der ersten Messung dazu. Die Grenze von 80 % liegt dort nur knapp über dem
+  einfachen Lerner, der Abstand im Mittel ist 13 Punkte.
+- Das Verknüpfen von Handlung und Eigenschaft gelingt hier. Das Netz mit Backpropagation ist genauer und rund 30-mal schneller;
+  ein Vorteil von Cadence ist damit nicht gezeigt.
+- Das Brain schwankt zwischen den Prüfungen (schwere Fassung im Mittel 87, 93, 94, 93, 97, 92). Gewertet ist die letzte.
+- Einzige Einstellung: `learning_surprise=False`, gewählt auf den Brains 100 und 101. Sonst unverändertes Cadence.
+- Jedes Erlebnis ist ein Moment für sich, das Gedächtnis des Brains wird nicht gefragt. Die Handlung bekommt es vorgegeben, und
+  Form und Material sieht es als fertige Messwerte, nicht als Bild.

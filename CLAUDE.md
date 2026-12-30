@@ -317,5 +317,7 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   der Themen (3 unnötige Nachfragen, "Wonach", "Hund"). Offen: "Und" zieht Sätze mit "und" an ("Ich kenne die Astronomen
   Kepler, Galilei und Halley"), darum gehen "Und die Hauptstadt?" und einzelne Personen daneben.
   Anders als im Prototyp: Nachgefragt wird nur bei Wörtern aus `FOLLOWING`; ohne sie vergisst sie das Gespräch.
+- Spielwelt (`playworld/`, Plan und Ergebnisse in `PLAYWORLD.md`): eigenes kleines Brain, das Folgen von Handlungen vorhersagt.
+  Stufe 1 bestanden (nie erlebte Paare 99 %, schwere Fassung 92 %; Backpropagation 100 und 98 %).
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.
