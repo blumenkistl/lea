@@ -12,7 +12,7 @@ import time
 import numpy as np
 
 from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, rings, taught
-from lea import Lea, LeaError, same, written
+from lea import Lea, LeaError, in_full, same, written
 from rephrasing import Pair, pairs
 
 NEW = 6  # facts read per round
@@ -62,7 +62,9 @@ class Trainer:
         for new in right:
             for fact in told:
                 self._show("exam", done, steps)
-                right[new] += same(twin.answer(fact.question(rng, new)), fact.words)
+                question = fact.question(rng, new)
+                said, full = twin.answer(question), in_full(fact.words, fact.before, question)
+                right[new] += same(said, fact.words) or full is not None and same(said, full)
                 done += 1
         out = {"known_wording": round(right[False] / len(told), 3),
                "new_wording": round(right[True] / len(told), 3)}
@@ -89,14 +91,14 @@ class Trainer:
         """Whether the question is done with. A slip of the tongue is asked about again soon; where
         she remembered another sentence, asking again would change nothing."""
         question, words = fact.question(rng), list(fact.words)
-        wrong = self.lea.teach(question, words)
+        wrong = self.lea.teach(question, words, full=in_full(words, fact.before, question))
         run["asked"] += 1
         if wrong:
             run["corrected"] += 1
             first, slip = wrong[0], any(w["remembered"] for w in wrong)
             run["mistakes"] = [*run["mistakes"][-19:],
                                {"question": written(question), "right": written(words),
-                                "said": written([*words[:first["at"]], first["said"]]),
+                                "said": written([*first["so_far"], first["said"]]),
                                 "slip": first["remembered"]}]
             return not slip
         # words the right sentence lacks do not matter to the question

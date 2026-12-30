@@ -12,7 +12,20 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
-from lea import ASK, CHOICES, ECHO, SILENCE, Lea, LeaError, pieces, related, spelling, tokenize, written
+from lea import (
+    ASK,
+    CHOICES,
+    ECHO,
+    SILENCE,
+    Lea,
+    LeaError,
+    in_full,
+    pieces,
+    related,
+    spelling,
+    tokenize,
+    written,
+)
 from rephrasing import pairs
 from server import make_handler
 from trainer import Trainer
@@ -292,6 +305,7 @@ def test_two_facts_answer_one_question(tmp_path):
     memory = lea.brain.longterm
     own = memory.own_entries | set(memory.voiced.values())
     memory.own, memory.rest, memory.told, memory.unsaid = None, False, 0.0, False
+    memory.naming = False
     lea.save()
     assert Lea(lea.directory).brain.longterm.own_entries == own
 
@@ -453,3 +467,33 @@ def test_for_another_order_her_memory_goes_on_with_the_words_not_said_yet(lea):
         assert due("Karl Winter starb im Jahr 1950 .", said) == [word]
     assert due("Rita Sommer kam in Graz zur Welt .", "In") == ["Graz"]
     assert due("Rita Sommer kam in Graz zur Welt .", "In Graz kam Rita Sommer") == ["zur"]
+
+
+def test_she_answers_with_the_name_where_her_sentence_says_he_or_she(lea, monkeypatch):
+    monkeypatch.setattr(type(lea.brain.longterm), "KNOWN", 2.0)  # a few sentences are to be enough
+    monkeypatch.setattr(type(lea.brain.longterm), "NAMES", 2)
+    does = ("pflanzt dort Bohnen", "trinkt gern Tee", "kauft ein Heft", "singt ein Lied", "holt das Rad")
+    for first, last, who in (("Emil", "Berghofer", "Er"), ("Klara", "Lindner", "Sie"),
+                             ("Egon", "Tanzer", "Er"), ("Petra", "Raab", "Sie")):
+        for what in does:
+            lea.brain.reset()
+            garden = tokenize(f"{first} {last} hat einen Garten.")
+            lea.hear_sentence(tokenize(f"{who} {what}."), "user", [garden])
+        lea.hear_sentence(tokenize(f"{first} {last} hat einen Garten."), "user")
+    question = tokenize("Was pflanzt Klara Lindner?")
+    lea._listen(question, [])
+    lea.brain.act(SILENCE, greedy=True)
+    assert lea._remembers("Klara")
+    assert lea.state["sentences"][lea.recalled()]["words"][0] == "Sie"  # and not where the name stands
+    entry = lea.ask("Was pflanzt Klara Lindner?")
+    entry = lea.correct(entry["id"], "Klara Lindner pflanzt dort Bohnen.")
+    assert not lea.holds(tokenize("Klara Lindner pflanzt dort Bohnen."))  # the same sentence, not a new one
+    assert entry["correction"]["found"] and not entry["correction"]["told"]
+
+
+def test_a_right_answer_may_hold_the_name():
+    before = [tokenize("Jakob Huemer trifft Laura Stein im Park.")]
+    said = in_full(tokenize("Danach läuft er heim."), before, tokenize("Wohin läuft Jakob Huemer danach?"))
+    assert written(said) == "Danach läuft Jakob Huemer heim."
+    assert in_full(tokenize("Er läuft heim."), before, tokenize("Wer läuft heim?")) is None
+    assert in_full(tokenize("Der Park ist groß."), before, tokenize("Was macht Laura Stein?")) is None

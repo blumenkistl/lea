@@ -129,6 +129,24 @@ class LeaError(ValueError):
     """A request Lea cannot carry out. The message is shown to the user, hence German."""
 
 
+def in_full(sentence: Iterable[str], before: Iterable[Iterable[str]],
+            question: list[str]) -> list[str] | None:
+    """The sentence with the question's name for its first "er" or "sie", or None where it has none:
+    what a right answer may be too, for the teacher and the page. She never sees it."""
+    words, asked = list(sentence), {w for w in question if w[0].isupper()}
+    at = next((i for i, w in enumerate(words) if w.lower() in ("er", "sie")), None)
+    for told in before if at is not None else ():
+        name: list[str] = []
+        for word in told:
+            if word in asked and word not in words:
+                name.append(word)
+            elif name:
+                break
+        if name:
+            return [*words[:at], *name, *words[at + 1:]]
+    return None
+
+
 def is_word(token: str) -> bool:
     return bool(re.match(r"\w", token))
 
@@ -190,6 +208,7 @@ class Lea:
         self._still_hears: tuple | None = None  # the words heard last, and the brain's state then
         self._certainty = 1.0  # the lowest of the sentence she is saying
         self.latest: dict | None = None  # readings of the latest answer, for the page
+        self._naming = False  # whether she is saying a name where her sentence says "er" or "sie"
         self._text: list[tuple[str, ...]] = []  # the last sentences of a text that is still being read
         self.training = False  # set by the trainer: the page may not change Lea meanwhile
         self._put_away_old_life()
@@ -220,7 +239,8 @@ class Lea:
             backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
             longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
             longterm_motor=0.05, longterm_rest=True, longterm_own=OWN,
-            longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True)
+            longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True,
+            longterm_named=True)
         self.brain.longterm.counting = False  # but in ``hear_question``
         self.state = {"format": FORMAT, "born": time.strftime("%Y-%m-%d %H:%M"), "seed": seed,
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
@@ -235,7 +255,8 @@ class Lea:
         a sentence, goes on with it. What she had heard from others is told from her own voice by the
         words she knows."""
         memory = brain.longterm
-        memory.match, memory.alike, memory.told, memory.unsaid = MATCH, ALIKE, ECHO, True
+        memory.match, memory.alike, memory.told = MATCH, ALIKE, ECHO
+        memory.unsaid = memory.naming = True
         memory.asked, memory.counting = True, False  # she counts from here on, in ``hear_question``
         if memory.own is not None:
             return
@@ -294,6 +315,7 @@ class Lea:
         other.directory, other.lock, other.training = None, threading.RLock(), False
         other.latest = other.found = other.through = other._still_hears = None
         other.state, other._text = copy.deepcopy(self.state), []
+        other._naming = False
         other.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
         other._link_facts(other.brain)
         other._index()
@@ -436,7 +458,9 @@ class Lea:
             self._still_hears = (heard, stream_state(self.brain))
         turn = np.zeros((1, INPUTS))
         turn[0, TURN] = 1.0
-        repeats = said if to_rephrase(words) is not None else []
+        # from "er" to a name and back her memory needs to know how far she has come, as there
+        self._naming = bool(said) and (self._naming or self.brain.longterm.named is not None)
+        repeats = said if to_rephrase(words) is not None or self._naming else []
         for moment in (*(self._moment(w.lower(), own=True) for w in repeats),
                        self._own_voice([*(told or []), *said]), turn):
             self.brain.act(moment, greedy=True)
@@ -570,8 +594,11 @@ class Lea:
                 "helper_words": len({*state["helper_words"], *ASKING}), "latest": self.latest}
 
     def recalled(self) -> int | None:
-        """The sentence whose record the brain itself read for its latest word."""
-        return self._sentence_of(int(np.asarray(self.brain.longterm.read_slots).reshape(-1)[0]))
+        """The sentence whose record the brain itself read for its latest word; where it gave a name
+        for "er" or "sie", the sentence with that word."""
+        memory = self.brain.longterm
+        return self._sentence_of(int(np.asarray(memory.read_slots).reshape(-1)[0])
+                                 if memory.named is None else memory.named)
 
     def _sentence_of(self, record: int) -> int | None:
         return (self.state["spans"][bisect_right(self._starts, record) - 1][0] if record >= 0
@@ -613,7 +640,13 @@ class Lea:
         if said[-1] is None:
             return {"kind": "babble", "words": []}
         # she found a sentence with every word of the question, but said something else
-        return None if same(said, sentence) else {"kind": "slip", "words": []}
+        return None if self.says(said, question, self.found) else {"kind": "slip", "words": []}
+
+    def says(self, said: list[str | None], question: list[str], number: int) -> bool:
+        """Whether she said this sentence, as it was told or with the name the question gives."""
+        kept = self.state["sentences"][number]
+        full = in_full(kept["words"], kept.get("before", ()), question)
+        return same(said, kept["words"]) or full is not None and same(said, full)
 
     def _context(self, number: int | None) -> list[str]:
         """The words of what was read before a sentence she keeps, where it speaks of somebody named
@@ -688,20 +721,25 @@ class Lea:
         self.brain.act(SILENCE, greedy=True)
         self.brain.longterm.counting = False
 
-    def teach(self, question: list[str], sentence: list[str], by_heart: bool = True) -> list[dict]:
+    def teach(self, question: list[str], sentence: list[str], by_heart: bool = True,
+              full: list[str] | None = None) -> list[dict]:
         """She speaks; where her next word is wrong the teacher says the right one and goes on.
 
         A word is practised only where she remembered it and said another. Where she remembered
         another sentence, a lesson would teach her to say what she does not remember, and that
         spoils how she says what she does. What is not to be known ``by_heart``, a sentence in
-        another order, no record holds: there every wrong word is practised."""
+        another order, no record holds: there every wrong word is practised. With ``full``, the same
+        sentence with a name for its "er", she may say either; her memory decides."""
         wrong = []
         self.hear_question(question)
-        for i, word in enumerate(sentence):
-            said = self._next_word(question, sentence[:i])
+        i = -1
+        while (i := i + 1) < len(sentence):
+            said, word = self._next_word(question, sentence[:i]), sentence[i]
+            if full and full[i] != word and self._remembers(full[i]):
+                sentence, full, word = full, None, full[i]
             if said is not None and said.lower() == word.lower():
                 continue
-            wrong.append({"at": i, "said": said, "remembered": self._remembers(word)})
+            wrong.append({"at": i, "said": said, "so_far": sentence[:i], "remembered": self._remembers(word)})
             if by_heart and not wrong[-1]["remembered"]:
                 continue
             target = np.eye(CHOICES)[spelling(self._spell(word))].reshape(1, -1)
@@ -774,7 +812,10 @@ class Lea:
             self.hear_question(words)
             said = self.answer(words)
             doubt = self.doubt(words, said)
-            more = (self.go_on(said) if doubt is None and TELL & {w.lower() for w in words}
+            # in the ring stands the sentence as it was told
+            named = self.found is not None and self.says(said, words, self.found)
+            told = self.state["sentences"][self.found]["words"] if named else said
+            more = (self.go_on(told) if doubt is None and TELL & {w.lower() for w in words}
                     else [])
             entry = {"id": len(self.state["conversation"]) + 1, "question": words, "said": said,
                      "answer": written(said), "more": [written(x) for x in more],
@@ -829,6 +870,14 @@ class Lea:
             entry = self._latest(entry_id)
             question = entry["question"]
             rephrased = to_rephrase(question) is not None  # practised only: no record is to hold it
+            full = None
+            if entry["found"] is not None and not self.holds(words):
+                kept = self.state["sentences"][entry["found"]]
+                full = in_full(kept["words"], kept.get("before", ()), question)
+                if full is not None and same(full, words):
+                    words = list(kept["words"])  # with a name for "er" it is still the sentence told
+                else:
+                    full = None
             told = not rephrased and (entry["recalled"] is None or not same(entry["recalled"], words))
             if told:
                 if not self.holds(words):
@@ -839,14 +888,14 @@ class Lea:
                 said = self.answer(question)
                 found = rephrased or (self.found is not None and same(
                     self.state["sentences"][self.found]["words"], words))
-                learned = same(said, words)
+                learned = same(said, words) or full is not None and same(said, full)
                 if learned or not found or rounds == ROUNDS:
                     break
-                self.teach(question, words, by_heart=not rephrased)
+                self.teach(question, words, by_heart=not rephrased, full=full)
                 rounds += 1
             if found and not told and not rephrased:
                 self.confirm(question, [*self._context(self.found), *words])  # she had the right one
-            entry["correction"] = {"sentence": written(words), "told": told, "found": found,
+            entry["correction"] = {"sentence": written(full or words), "told": told, "found": found,
                                    "practice": rounds, "learned": learned}
         return entry
 

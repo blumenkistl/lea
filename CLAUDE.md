@@ -298,5 +298,12 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
 - `physics.py`, Gebiet Physik: 130 Tatsachen, eigene Sätze. Schmelz- und Siedepunkte und Namensgeber gegen Wikidata (CC0)
   geprüft (`--check`; Wolfram dort 3410, hier 3422). Jeder Begriff steht nur in einem Satz, sonst findet "Was ist die
   Kraft?" den falschen. Kopie nach 54 Fragen: 120 von 120 Physikfragen, anderes Wissen 78 von 80.
+- Antworten mit Namen (29.12.2026, eingebaut): Option `longterm_named` im Fork (braucht `longterm_unsaid`). Steht im gefundenen
+  Satz "er/sie" und nennt die Frage die Person, sagt das Gedächtnis den Namen aus dem Satz davor. Welche Wörter für Namen
+  stehen, liest es aus den Einträgen (`KNOWN`, `NAMES`): folgt manchen Namen oft, anderen nie. Von allen häufigen Wörtern der
+  Kopie sind das genau "er" und "sie"; dafür müssen die kurzen Geschichten gelesen sein, sonst bleibt es bei "er/sie".
+  Kopie, 1 Seed: 80 Geschichtenfragen vor/nach 120 Übungen: 69/70 mit Namen, 7/7 mit "er/sie", 4/3 falsch; anderes Wissen
+  80/80. Fünf neue Geschichten: 12 von 12. `named` ist der Eintrag mit "er/sie", nicht der mit dem Namen (für `found`).
+  `in_full` sagt Lehrer und Seite, dass beide Antworten gelten; Lea sieht es nie.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.

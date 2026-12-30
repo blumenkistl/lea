@@ -1,0 +1,19 @@
+# Answers with a name for "er" and "sie" (longterm_named), a copy of a trained Lea, one seed (29 Dec 2026)
+## five stories written after the option was built, asked as on the page
+ok  Was betrachtet Tobias Kern ? -> Tobias Kern betrachtet ein altes Schiff. 
+ok  Was fotografiert Petra Lang ? -> Petra Lang fotografiert eine Statue. 
+ok  Was kauft Petra Lang später ? -> Später kauft Petra Lang eine Postkarte. 
+ok  Wo arbeitet Hanna Moser ? -> Dort arbeitet Hanna Moser in einer Bäckerei. 
+ok  Wo wohnt Hanna Moser ? -> Hanna Moser wohnt neben einer Brücke. 
+ok  Was braucht Fabian Winkler dafür ? -> Fabian Winkler braucht dafür einen neuen Reifen. 
+ok  Was verkauft Fabian Winkler am Sonntag ? -> Am Sonntag verkauft Fabian Winkler den Traktor. 
+ok  Was sammelt Sabine Graf danach ? -> Sabine Graf sammelt danach zehn Eier. 
+ok  Was backt Sabine Graf ? -> Dann backt Sabine Graf einen Kuchen. 
+ok  Wann probt Moritz Falk ? -> Moritz Falk probt jeden Dienstag. 
+ok  Wohin reist Moritz Falk im Sommer ? -> Im Sommer reist Moritz Falk nach Ungarn. 
+ok  Wer braucht einen neuen Reifen ? -> Er braucht dafür einen neuen Reifen. 
+12 / 12
+## 80 questions on the training stories and 80 others, before and after 120 questions of training
+before {'named': 69, 'plain': 7, 'wrong': 4, 'asks_back': 8} other 80 / 80
+None 120 4 done [{'asked': 0, 'known_wording': 0.95, 'new_wording': 0.933}, {'asked': 120, 'known_wording': 0.983, 'new_wording': 0.95}] 181 s
+after {'named': 70, 'plain': 7, 'wrong': 3, 'asks_back': 7} other 80 / 80
