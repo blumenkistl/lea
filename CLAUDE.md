@@ -324,6 +324,6 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Üben lernt in 20 bis 40 Beispielen und zerstört das Übrige (75 und 45 %).
   Seite "Spielwelt" (`#spielwelt`, `playworld/play.py`): dieses Brain mit eigenen Folgen je Handlung, Leben in `life-playworld/`,
   getrennt von Lea; ihr Zurücksetzen lässt es unberührt. `understood` macht aus deutschen Formen die 15 Wörter, mehr nicht.
-  Verbinden mit Lea: nur als ein gemeinsames neues Brain regelkonform (`graft` lehnt Brains mit `bound` ab); Vorschlag nach Stufe 3.
+  Verbinden mit Lea: Plan in `JOINT.md` (ein neues Brain; `bound` braucht im Fork `cortex_reads="observation"` mit `message`).
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.
