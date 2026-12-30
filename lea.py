@@ -70,6 +70,9 @@ OWN = TURN + 1  # her own voice is heard on channels of its own
 INPUTS = OWN + fx.WIDTH
 ALIKE = 0.9  # what a word counts that she uses like the one a sentence lacks
 ECHO = 0.9  # what a word counts that only the sentences before one hold
+TALK = 0.2  # what the last question and answer count beside a question
+FITS = 0.37  # the share of them that a sentence must hold where several could answer the question
+STRANGE = 0.25  # below this share the question is about something else
 BEFORE = 5  # sentences of a text that still ring in her while she hears the next one
 MATCH = 0.4  # the share of a question that a sentence must hold to be remembered
 # neurons between hearing and memory on one side and speaking on the other. A Lea born with 512 goes on
@@ -90,6 +93,8 @@ ASK = ["Sag", "anders", ":"]  # and then a sentence: she is to say it in another
 # with one of these a sentence speaks of somebody or something named before it
 PRONOUNS = set("""er sie ihn ihm ihr ihnen sein seine seinen seinem seiner ihre ihren ihrem
 ihrer""".split())
+# with one of these a question goes on with the talk
+FOLLOWING = {"er", "sie", "es", "ihn", "ihm", "ihr", "und", "dort", "da", "land"}
 LOOSE = {"ist", "hat", "von", "für"}  # words that may change with the order
 TELL = {"erzähl", "erzähle", "erzählst", "erzählen", "weißt"}
 FOLD = str.maketrans({"ä": "a", "ö": "o", "ü": "u", "ß": "s"})
@@ -208,6 +213,7 @@ class Lea:
         self._still_hears: tuple | None = None  # the words heard last, and the brain's state then
         self._certainty = 1.0  # the lowest of the sentence she is saying
         self.latest: dict | None = None  # readings of the latest answer, for the page
+        self.talk: list[str] = []  # the last question and answer, while she hears one that may go on
         self._naming = False  # whether she is saying a name where her sentence says "er" or "sie"
         self._text: list[tuple[str, ...]] = []  # the last sentences of a text that is still being read
         self.training = False  # set by the trainer: the page may not change Lea meanwhile
@@ -240,7 +246,7 @@ class Lea:
             longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
             longterm_motor=0.05, longterm_rest=True, longterm_own=OWN,
             longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True,
-            longterm_named=True)
+            longterm_named=True, longterm_talked=TALK)
         self.brain.longterm.counting = False  # but in ``hear_question``
         self.state = {"format": FORMAT, "born": time.strftime("%Y-%m-%d %H:%M"), "seed": seed,
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
@@ -257,6 +263,7 @@ class Lea:
         memory = brain.longterm
         memory.match, memory.alike, memory.told = MATCH, ALIKE, ECHO
         memory.unsaid = memory.naming = True
+        memory.talked = TALK
         memory.asked, memory.counting = True, False  # she counts from here on, in ``hear_question``
         if memory.own is not None:
             return
@@ -315,7 +322,7 @@ class Lea:
         other.directory, other.lock, other.training = None, threading.RLock(), False
         other.latest = other.found = other.through = other._still_hears = None
         other.state, other._text = copy.deepcopy(self.state), []
-        other._naming = False
+        other._naming, other.talk = False, []
         other.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
         other._link_facts(other.brain)
         other._index()
@@ -437,15 +444,17 @@ class Lea:
         a fresh stream, then the turn: the next word is due. Where the reader says it (``then``), it
         is written into the records. Asked for another order she also hears all she has said, so that
         her memory goes on with the words still to be said. What was read ``before`` still
-        rings in her, in her own voice.
+        rings in her, in her own voice. A question she hears after what was just talked about
+        (``talk``), as she would repeat it to herself.
 
         Up to her own last words the moments are the same for every word of a sentence, so her state
         there is kept and resumed; a lesson ends it."""
-        heard = (tuple(words), tuple(told or ()), self._key([], before), self.brain)
+        talk = self.talk if words and then is None else []
+        heard = (tuple(words), tuple(talk), tuple(told or ()), self._key([], before), self.brain)
         if self._still_hears is not None and self._still_hears[0] == heard:
             resume(self.brain, self._still_hears[1])
         else:
-            moments = []
+            moments = [self._moment(w, own=True) for w in talk]
             for word in words:
                 moments += [self._heard(word), *(self._moment("piece " + p) for p in pieces(word))]
             if told:
@@ -540,6 +549,43 @@ class Lea:
                 self.through = self._sentence_of(self.brain.longterm.linked.get(0, -1))
         return said
 
+    @contextmanager
+    def _talking(self, talk: list[str]):
+        """While she hears a question again as she was asked it."""
+        self.talk = talk
+        try:
+            yield
+        finally:
+            self.talk = []
+
+    def _last_talk(self) -> list[str]:
+        """The words of the last question and of its answer, a wrong or missing one left out."""
+        conversation = self.state["conversation"]
+        if not conversation or to_rephrase(conversation[-1]["question"]) is not None:
+            return []
+        last = conversation[-1]
+        words = list(last["question"])
+        if last.get("correction"):
+            words += tokenize(last["correction"]["sentence"])
+        elif not last.get("doubt"):
+            words += [w for w in last["said"] if w]
+        return list(dict.fromkeys(w.lower() for w in words if is_word(w)))
+
+    def _goes_on(self, question: list[str]) -> bool:
+        """She hears the question after the talk. Where it is about something else she forgets the
+        talk; False where the question needs it, yet it does not say which sentence is meant."""
+        if not self.talk:
+            return True
+        self._listen(question, [])
+        self.brain.act(SILENCE, greedy=True)
+        equal, share = self.brain.longterm.fit or (1, 0.0)
+        if share >= (FITS if equal > 1 else STRANGE):
+            return True
+        if equal > 1 and FOLLOWING & {w.lower() for w in question}:
+            return False
+        self.talk = []
+        return True
+
     def go_on(self, first: list[str]) -> list[list[str | None]]:
         """What she tells after the first sentence. She no longer hears the question, only what she has
         just told: with it, the sentence that answers best would come again and again. She is stopped
@@ -606,8 +652,9 @@ class Lea:
 
     def missing(self, question: list[str], words: list[str]) -> list[str]:
         """The question's words, helper words aside, that these words do not hold. Another form and
-        a slip of the pen count as held (``related``)."""
+        a slip of the pen count as held (``related``), and so do "er" or "und" after a talk."""
         held = {*map(str.lower, words), *self.state["helper_words"], *ASKING}
+        held |= FOLLOWING if self.talk else set()
         return [w for w in dict.fromkeys(question) if is_word(w) and w.lower() not in held
                 and not any(related(w, h, w.lower() in self._cases) for h in words)]
 
@@ -808,10 +855,12 @@ class Lea:
         if to_rephrase(words) is not None and not self.state.get("rephrases"):
             raise LeaError("Sätze umformen lernt nur eine neue Lea, von Anfang an. "
                            "Diese hier würde dabei ihre Antworten verlernen.")
-        with self._transaction(learns=False):
+        talk = self._last_talk() if to_rephrase(words) is None else []
+        with self._transaction(learns=False), self._talking(talk):
             self.hear_question(words)
+            clear = self._goes_on(words)
             said = self.answer(words)
-            doubt = self.doubt(words, said)
+            doubt = self.doubt(words, said) if clear else {"kind": "lost", "words": []}
             # in the ring stands the sentence as it was told
             named = self.found is not None and self.says(said, words, self.found)
             told = self.state["sentences"][self.found]["words"] if named else said
@@ -826,6 +875,8 @@ class Lea:
                      "found": self.found,
                      "named": self._named(words, self.found),  # who "er" or "sie" is
                      "doubt": doubt,
+                     "talk": self.talk,  # what she heard it after, and the question that was
+                     "after": self.state["conversation"][-1]["question"] if self.talk else None,
                      # the order of reading and asking, so that a larger brain can relive this life
                      "sentences_before": len(self.state["sentences"]),
                      "reward": None, "correction": None}
@@ -843,7 +894,7 @@ class Lea:
     def reward(self, entry_id: int) -> dict:
         """Praise for a whole sentence. She says it once more, and each word she says as before is
         rewarded as the actual outcome of that action."""
-        with self._transaction():
+        with self._transaction(), self._talking(self._latest(entry_id).get("talk", [])):
             entry = self._latest(entry_id)
             if entry["reward"] or entry["correction"]:
                 raise LeaError("Dazu hast du schon etwas gesagt. Stell die Frage noch einmal.")
@@ -866,7 +917,7 @@ class Lea:
         """The right sentence for the latest question. A new one is told to her first; then she
         practises saying it, unless the question leads her to another sentence."""
         words = self.sentence(tokenize(text))
-        with self._transaction():
+        with self._transaction(), self._talking(self._latest(entry_id).get("talk", [])):
             entry = self._latest(entry_id)
             question = entry["question"]
             rephrased = to_rephrase(question) is not None  # practised only: no record is to hold it

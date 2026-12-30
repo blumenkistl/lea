@@ -305,6 +305,7 @@ def test_two_facts_answer_one_question(tmp_path):
     memory = lea.brain.longterm
     own = memory.own_entries | set(memory.voiced.values())
     memory.own, memory.rest, memory.told, memory.unsaid = None, False, 0.0, False
+    memory.talked = 0.0
     memory.naming = False
     lea.save()
     assert Lea(lea.directory).brain.longterm.own_entries == own
@@ -497,3 +498,18 @@ def test_a_right_answer_may_hold_the_name():
     assert written(said) == "Danach läuft Jakob Huemer heim."
     assert in_full(tokenize("Er läuft heim."), before, tokenize("Wer läuft heim?")) is None
     assert in_full(tokenize("Der Park ist groß."), before, tokenize("Was macht Laura Stein?")) is None
+
+
+def test_a_question_may_go_on_with_the_last_one(lea):
+    lea.read([tokenize(x) for x in ("Karl Winter starb im Jahr 1950.", "Karl Winter kam in Graz zur Welt.",
+                                    "Rita Sommer starb im Jahr 1960.", "Rita Sommer kam in Linz zur Welt.")])
+    sentences = [" ".join(s["words"]) for s in lea.state["sentences"]]
+    for name, town in (("Karl Winter", "Graz"), ("Rita Sommer", "Linz")):
+        lea.ask(f"Wann starb {name}?")
+        entry = lea.ask("Und wo kam er zur Welt?")
+        assert town in entry["recalled"] and written(entry["after"]) == f"Wann starb {name}?"
+    lea.ask("Wann starb Karl Winter?")
+    entry = lea.ask("Wo kam Rita Sommer zur Welt?")  # another matter
+    assert "Linz" in entry["recalled"]
+    lea.correct(entry["id"], "Rita Sommer kam in Linz zur Welt.")
+    assert not lea.talk and [" ".join(s["words"]) for s in lea.state["sentences"]] == sentences

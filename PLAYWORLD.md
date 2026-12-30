@@ -1,0 +1,89 @@
+# Plan: eine Spielwelt, in der ein Brain Folgen lernt
+
+Stand 30.12.2026, Entwurf. Noch nichts davon ist gebaut oder gemessen.
+
+## Frage
+
+Kann ein Cadence-Brain aus eigenem Ausprobieren lernen, was passiert, und das auf Dinge übertragen, mit denen es diese
+Handlung nie erlebt hat? Und kann es darüber mit Wörtern Auskunft geben, die es dabei gehört hat?
+
+Lea kann das nicht: Sie findet Sätze wieder. Dieser Versuch bekommt darum ein eigenes, kleines Brain. Leas Leben bleibt
+unberührt.
+
+## Was es schon gibt
+
+`vendor/cadence/benchmarks/playroom` ist die Spielwelt des Cadence-Projekts: ein Raum mit Dingen (Art, Farbe, Form, Größe,
+Material), eine Bezugsperson, die zeigt, benennt, fragt und belohnt, dazu eine Nachschlagetabelle und ein einfacher Lerner
+als Vergleich. Was fehlt: Das Brain kann dort nichts bewegen und keine Folgen erleben. Dinge, die es selbst bewegt, sind im
+Fahrplan des Projekts erst Schritt 9 (#408). Wir nehmen Raum, Dinge und Sinne von dort und ergänzen nur Handlungen und Folgen.
+
+Cadence hat kein eingebautes Lernen, wie sich die Umgebung verändert. Wir prüfen zuerst, ob die vorhandenen Teile reichen:
+Die Vorhersage ist eine Antwort des Brains, und was wirklich geschah, ist die Lektion.
+
+## Die Welt
+
+| Handlung | Folge | entscheidend |
+|---|---|---|
+| schieben | rollt / rutscht | Form: rund oder nicht |
+| fallen lassen | zerbricht / springt / bleibt liegen | Material: Glas, Gummi, anderes |
+| ins Wasser legen | schwimmt / sinkt | Material: Holz und Gummi schwimmen, Glas und Metall sinken |
+
+Farbe und Größe sind nie entscheidend; das muss das Brain selbst herausfinden. Die Regeln kennt nur die Welt, nicht das Brain.
+
+Ein Moment: Das Brain sieht ein Ding und die gewählte Handlung, sagt die Folge voraus, erlebt die wirkliche Folge und lernt
+aus dem Unterschied. Vorhergesagt wird immer, bevor die Folge zu sehen ist.
+
+## Stufen
+
+Jede Stufe hat eine Prüfung mit freien Antworten. Die nächste beginnt erst, wenn die vorige bestanden ist.
+
+1. **Folgen vorhersagen, ohne Wörter.** Geprüft mit Dingen, die das Brain kennt, aber mit dieser Handlung nie erlebt hat
+   (etwa: Glaskugel oft geschoben, nie fallen gelassen; andere Glasdinge fielen).
+   Bestanden: mindestens 80 % auf solchen Paaren, bei 5 von 6 Brains.
+2. **Wörter dazu.** Die Bezugsperson sagt beim Erleben kurze Sätze ("Ball rollt"). Geprüft: Das Brain hört nur
+   "Glas fallen", sieht nichts und nennt die Folge, auch für nie gehörte Paare.
+   Bestanden: mindestens 70 % auf nie gehörten Paaren, bei 5 von 6 Brains.
+3. **Umlernen.** Eine Regel ändert sich (die Gläser sind jetzt aus Kunststoff). Gemessen: wie viele Erlebnisse es bis zur
+   richtigen Vorhersage braucht und ob die übrigen Regeln erhalten bleiben (höchstens 5 Punkte Verlust).
+4. **Selbst aussuchen.** Das Brain wählt Ding und Handlung selbst (`live`). Gemessen: ob es mit eigener Wahl schneller lernt
+   als mit derselben Zahl zufälliger Erlebnisse.
+
+Danach, falls 1 bis 3 bestehen: überlegen, wie Lea und dieses Brain zusammenkommen. Leas Sätze einfach vorzulesen zählt
+nicht als Verstehen.
+
+## Vergleiche
+
+- **Nachschlagetabelle:** merkt sich jedes erlebte Paar. Sie muss bei neuen Paaren scheitern, sonst ist die Prüfung zu leicht.
+- **Einfacher Lerner** (`arms.py`, ein Ausleser ohne Gleichgewicht): Ist er so gut wie das Brain, zeigt die Aufgabe nichts
+  Besonderes an Cadence. Das wird so berichtet.
+- **Vertauschte Folgen:** gleich viele Erlebnisse, aber die Folge gehört zu einem anderen Ding. Hier muss das Brain auf
+  Raten fallen.
+
+## Regeln
+
+- Nur vorhandene Teile von Cadence, keine neue Option. Scheitert Stufe 1, erst Erfahrung und Einstellungen prüfen.
+- Kein Hilfsprogramm nennt dem Brain, welche Eigenschaft zählt.
+- Einstellen auf den Brains 100 und 101, Schlussprüfung einmal auf 0 bis 5. Alle Ergebnisse bleiben, auch schlechte.
+
+## Bekanntes Risiko
+
+Die Folge hängt von Handlung UND Eigenschaft ab. Genau dieses Verknüpfen gelang Cadence bisher schlecht: "the conjunction of
+a question with the thing seen does not form" (Fahrplan #109, Schritt 4, #338). Stufe 1 kann also scheitern. Dann wissen wir
+das nach kurzer Zeit und haben noch nichts Großes gebaut.
+
+## Dauer (Schätzung, Rechenzeit mit Bau)
+
+| Stufe | Dauer |
+|---|---|
+| 1 | etwa 20 bis 30 Minuten |
+| 2 | etwa 30 Minuten |
+| 3 | etwa 15 Minuten |
+| 4 | etwa 30 Minuten |
+
+Grundlage: Ein Moment im Playroom braucht rund 12 bis 15 ms, 3.000 Erlebnisse also unter einer Minute je Brain. Unsicher ist,
+wie viele Erlebnisse nötig sind.
+
+## Dateien
+
+`playworld/world.py` (Dinge, Handlungen, Folgen), `playworld/brain.py`, `playworld/arms.py` (Vergleiche),
+`playworld/run.py` (Stufen und Prüfungen), Ergebnisse in `playworld/results/`.

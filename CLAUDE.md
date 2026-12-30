@@ -305,5 +305,17 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Kopie, 1 Seed: 80 Geschichtenfragen vor/nach 120 Übungen: 69/70 mit Namen, 7/7 mit "er/sie", 4/3 falsch; anderes Wissen
   80/80. Fünf neue Geschichten: 12 von 12. `named` ist der Eintrag mit "er/sie", nicht der mit dem Namen (für `found`).
   `in_full` sagt Lehrer und Seite, dass beide Antworten gelten; Lea sieht es nie.
+- Rückfragen (30.12.2026, eingebaut): Option
+  `longterm_talked` im Fork. Vor einer Frage hört Lea die Wörter der letzten Frage und Antwort in eigener Stimme; "er/sie"
+  fällt aus der Suche, und unter ähnlich guten Einträgen zählt, wie viel vom Gespräch einer enthält (`TALK`).
+  `memory.fit` = (gleich gute Einträge für die Frage allein, Anteil am Gespräch): passt das Gespräch nicht, vergisst sie es
+  bei einem neuen Thema oder fragt nach (`Lea._goes_on`, `FITS`, `STRANGE`, Nachfrage "lost").
+  Messung am Prototyp (Kopie, 1 Lea, 2 Fragensätze), bisher -> mit Gespräch: "er/sie" 2 -> 95 von 101, Geschichten 27 -> 50
+  von 60, "Und X?" 29 -> 44 von 53, Länder 0 -> 27 von 79 (36 zu Recht, 14 unnötig nachgefragt), Themenwechsel 295 -> 294
+  von 300, nie Erzähltes: fragt bei 26 von 28 nach. 200 Übungen verbesserten das Finden nicht.
+  Der Einbau über `Lea.ask` an derselben Kopie: 22 von 25 Rückfragen zu Personen, 60 von 60 normale Fragen beim Wechseln
+  der Themen (3 unnötige Nachfragen, "Wonach", "Hund"). Offen: "Und" zieht Sätze mit "und" an ("Ich kenne die Astronomen
+  Kepler, Galilei und Halley"), darum gehen "Und die Hauptstadt?" und einzelne Personen daneben.
+  Anders als im Prototyp: Nachgefragt wird nur bei Wörtern aus `FOLLOWING`; ohne sie vergisst sie das Gespräch.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.
