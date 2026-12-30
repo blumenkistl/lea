@@ -320,6 +320,8 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
 - Spielwelt (`playworld/`, Plan und Ergebnisse in `PLAYWORLD.md`): eigenes kleines Brain, das Folgen von Handlungen vorhersagt.
   Stufe 1 bestanden (nie erlebte Paare 99 %, schwere Fassung 92 %; Backpropagation 100 und 98 %).
   Stufe 2 bestanden: nur mit Wörtern gefragt, die nie mit einer Folge zu hören waren, 98 % und schwer 90 % (ohne `bound` 14/43).
+  Stufe 3 bestanden: Regelwechsel (Glas springt) im gemischten Alltag nach rund 30 Beispielen gelernt, Übriges bleibt; einseitiges
+  Üben lernt in 20 bis 40 Beispielen und zerstört das Übrige (75 und 45 %).
   Seite "Spielwelt" (`#spielwelt`, `playworld/play.py`): dieses Brain mit eigenen Folgen je Handlung, Leben in `life-playworld/`,
   getrennt von Lea; ihr Zurücksetzen lässt es unberührt. `understood` macht aus deutschen Formen die 15 Wörter, mehr nicht.
   Verbinden mit Lea: nur als ein gemeinsames neues Brain regelkonform (`graft` lehnt Brains mit `bound` ab); Vorschlag nach Stufe 3.

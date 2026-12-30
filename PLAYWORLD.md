@@ -1,6 +1,6 @@
 # Plan: eine Spielwelt, in der ein Brain Folgen lernt
 
-Stand 30.12.2026. Stufe 1 und 2 sind gebaut und bestanden (Ergebnisse am Ende), Stufe 3 und 4 sind Entwurf.
+Stand 30.12.2026. Stufe 1 bis 3 sind gebaut und bestanden (Ergebnisse am Ende), Stufe 4 ist Entwurf.
 
 ## Frage
 
@@ -138,8 +138,48 @@ nie erlebten Paaren. Jedes Wort ist ein Zufallsmuster ohne Bedeutung. Mittel üb
 - Grenzen: 15 Wörter, die eines Moments zugleich gehört, keine Sätze und keine Reihenfolge. Alle 36 Dinge wurden benannt.
   Die Folge ist eine Auswahl aus 3 oder 7 Antworten, kein gesprochenes Wort.
 
+## Ergebnis Stufe 3 (30.12.2026)
+
+`python playworld/run_change.py --founders 0 1 2 3 4 5 --out playworld/results/stage3.jsonl`. Ein Brain aus Stufe 2 mit 3.000
+Erlebnissen lebt weiter, aber Glas springt beim Fallen jetzt hoch, statt zu zerbrechen. Fallen erlebt es nur 3 der 6 Glasdinge;
+nach den anderen 3 wird nur gefragt. Bestanden heißt: mindestens 80 % zu fallendem Glas (alle 6 Dinge) und höchstens 5 Punkte
+Verlust beim Übrigen, nach 1.600 Erlebnissen im Alltag, bei 5 von 6 Brains. Die 80 % kamen nach den Einstell-Läufen
+und vor der Schlussprüfung dazu, der Plan nannte nur den Verlust.
+
+**Alltag:** Das Leben geht weiter, etwa jedes 26. Erlebnis ist fallendes Glas. Mittel über 6 Brains in Prozent, gesehen:
+
+| Erlebnisse nach dem Wechsel | 0 | 200 | 400 | 800 | 1.600 |
+|---|---|---|---|---|---|
+| eigene Folgen: erlebtes Glas | 0 | 28 | 54 | 99 | 100 |
+| eigene Folgen: übriges Glas | 0 | 19 | 31 | 87 | 88 |
+| eigene Folgen: alles andere | 99 | 97 | 98 | 99 | 99 |
+| gemeinsame Folgen: erlebtes Glas | 0 | 13 | 27 | 83 | 100 |
+| gemeinsame Folgen: übriges Glas | 0 | 9 | 9 | 73 | 91 |
+| gemeinsame Folgen: alles andere | 98 | 96 | 98 | 97 | 98 |
+
+- Bestanden: 5 von 6 Brains (eigene Folgen; das sechste 67 %) und 6 von 6 (gemeinsame). Größter Verlust 2,5 Punkte.
+- 800 Erlebnisse sind rund 30 Mal fallendes Glas. Die alte Regel hält lange, dann kippt die Antwort.
+- Nur mit Wörtern gefragt: übriges Glas 83 und 72 %, größter Verlust beim Übrigen 5,8 Punkte.
+- Gleich lang weitergelebt ohne Wechsel: höchstens 1,5 Punkte Verlust, wenn es das Ding sieht.
+
+**Nur noch fallendes Glas:** Nach 20 (eigene) bis 40 (gemeinsame Folgen) Erlebnissen ist die neue Regel da, aber das Übrige
+fällt von 99 auf 75 und von 98 auf 45 %. **Zur Hälfte Glas, zur Hälfte Alltag:** nach 40 Erlebnissen gelernt, das Übrige fällt
+zwischendurch auf 85 und 79 % und steht nach 320 bei 95 und 91 %; die Grenze von 5 Punkten ist auch dort verfehlt.
+
+| Vergleich, Alltag nach 1.600 | bestanden, eigene | bestanden, gemeinsame |
+|---|---|---|
+| Brain | 5 von 6 | 6 von 6 |
+| Netz mit Backpropagation (nicht eingestellt) | 6 von 6 | 3 von 6 |
+| Nachschlagetabelle | 0 | 0 |
+
+- Das Netz vergisst bei einseitigem Üben ebenso (88 und 46 %), lernt aber aus weniger Beispielen um.
+- Umlernen ohne Schaden braucht hier also gemischte Erfahrung. Schnell und schadlos zugleich gelang nicht.
+- Einstell-Läufe auf 100 und 101 in `stage3-settings.jsonl`: Lernen nur aus Fehlern (`learning_surprise` an) war schlechter;
+  ein Lauf mit 512 verborgenen Neuronen lief in die Zeitgrenze und fehlt.
+
 ## Die Seite "Spielwelt"
 
 `python server.py`, dann "Spielwelt" im Menü: üben, ausprobieren, nur mit Wörtern fragen. Das Brain ist das aus Stufe 2
 (Fassung "getrennt", eigene Folgen je Handlung) und lebt in `life-playworld/` neben Lea weiter. Beim Üben kommen 27 Paare nie vor;
-probiert man eines davon selbst aus, ist es erlebt und fällt aus der Prüfung.
+probiert man eines davon selbst aus, ist es erlebt und fällt aus der Prüfung. Fehlt in einer Frage ein Wort, fragt die Seite
+(nicht das Brain) danach.
