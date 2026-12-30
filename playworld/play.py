@@ -33,6 +33,8 @@ THING = {"ball": "kugeln?", "egg": "ei(?:er|es|s)?", "roller": "walzen?",
          "block": "klotz(?:es)?|klötze", "plate": "tellern?|tellers", "stick": "stab(?:es|s)?|stäbe"}
 DONE = {"push": r"\w*(?:stoß|stoss|stöß|stöss|schieb|schub)\w*", "drop": r"\w*(?:fall|fäll|fiel)\w*",
         "water": r"\w*wasser\w*"}
+THE = {"ball": "die Kugel", "egg": "das Ei", "roller": "die Walze", "block": "der Klotz",
+       "plate": "der Teller", "stick": "der Stab"}
 NAMES = 600  # so many things and acts are named, one of each beside an experience
 SETTINGS = {"learning_surprise": False}  # as in the study
 
@@ -214,14 +216,26 @@ class Play:
                 raise
             return {**out, "status": self.status()}
 
-    def ask(self, text: str) -> dict:
-        """The brain hears the words alone; what they bring back, and what it says will come."""
+    def ask(self, text: str, before: str = "") -> dict:
+        """The brain hears the words alone; what they bring back, and what it says will come. Where
+        one is missing, the page asks for it (``asks``), and the answer comes with the question
+        ``before`` it. This asking back is the program's, not the brain's."""
         said = understood(text)
+        if not any(said.values()):
+            raise PlayError("Davon kenne ich kein Wort. Zum Beispiel: „Was passiert, wenn eine "
+                            "Glaskugel herunterfällt?“")
+        for part, words in understood(before).items():
+            said[part] = said[part] or words
         for part, name in (("form", "ein Ding"), ("material", "ein Material"),
                            ("act", "eine Handlung")):
-            if len(said[part]) != 1:
-                raise PlayError(f"Bitte genau {name} nennen. Zum Beispiel: „Was passiert, wenn eine "
-                                "Glaskugel herunterfällt?“")
+            if len(said[part]) > 1:
+                raise PlayError(f"Bitte nur {name} auf einmal nennen.")
+        thing = THE[next(iter(said["form"]))] if said["form"] else "das Ding"
+        for part, question, options in (("form", "Welches Ding meinst du?", FORMS),
+                                        ("material", f"Woraus ist {thing}?", MATERIALS),
+                                        ("act", f"Und {thing}: Was macht man damit?", ACTS)):
+            if not said[part]:
+                return {"asks": question, "options": [GERMAN[name] for name in options]}
         t = Trial(*(next(iter(said[part])) for part in ("form", "material", "act")), "red", 0.5)
         with self.lock:
             self._idle()

@@ -114,10 +114,11 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="play-verdict" role="status"></div><div id="play-leans"></div>
 </section>
 <section data-page="spielwelt" hidden><h2>Nur mit Wörtern fragen</h2>
-<p class="muted">Jetzt sieht das Brain nichts. Es hört nur drei Wörter: Ding, Material und Handlung. Den Rest der Frage überhört es. Keines dieser Wörter hat es je zusammen mit einer Folge gehört.</p>
+<p class="muted">Jetzt sieht das Brain nichts. Es hört nur drei Wörter: Ding, Material und Handlung. Den Rest der Frage überhört es. Fehlt eines der Wörter, fragt die Seite danach. Keines dieser Wörter hat es je zusammen mit einer Folge gehört.</p>
 <form class="row" id="play-form"><input type="text" id="play-question" aria-label="Frage an das Spielwelt-Brain" placeholder="Was passiert, wenn eine Glaskugel herunterfällt?" autocomplete="off"><button class="primary">Fragen</button></form>
 <p class="muted" id="play-words" style="margin-top:12px"></p>
 <div id="play-error" class="error" role="alert"></div>
+<div id="play-asks" class="asks" role="status" hidden></div>
 <div id="play-answer" aria-live="polite"></div>
 </section></main>
 <section id="hud" data-page="fragen training" aria-label="Messwerte des Brains"><h2>Brain <span class="live" id="hud-live" hidden>● trainiert</span></h2><div id="hud-body"></div></section></div>
@@ -607,11 +608,11 @@ async function playCall(route, data) {
   catch (error) { $('play-exam').className = 'error'; $('play-exam').textContent = error.message === 'Gibt es nicht.' ? 'Der laufende Server kennt die Spielwelt noch nicht. Bitte server.py neu starten.' : error.message;
     if (play?.running) playTimer = setTimeout(() => playCall('play'), 3000); }
 }
-$('play-practise').onclick = () => { clearVerdict(); $('play-answer').replaceChildren(); playCall('play-practise', {trials: $('play-trials').valueAsNumber || 0}); };
+$('play-practise').onclick = () => { clearVerdict(); $('play-answer').replaceChildren(); openQuestion = ''; showAsks(); playCall('play-practise', {trials: $('play-trials').valueAsNumber || 0}); };
 $('play-stop').onclick = () => playCall('play-stop', {});
 $('play-reset').onclick = () => {
   if (!confirm('Das Spielwelt-Brain zurücksetzen? Alles, was es erlebt hat, geht verloren. Lea bleibt, wie sie ist.')) return;
-  clearVerdict(); $('play-answer').replaceChildren(); playCall('play-reset', {});
+  clearVerdict(); $('play-answer').replaceChildren(); openQuestion = ''; showAsks(); playCall('play-reset', {});
 };
 $('play-never').onclick = () => {
   const [form, material, act] = play.never[Math.floor(Math.random() * play.never.length)];
@@ -639,6 +640,18 @@ async function tryOut(act) {
 }
 $('play-expect').onclick = () => tryOut(false);
 $('play-do').onclick = () => tryOut(true);
+let openQuestion = '';  // a question still lacking a word, until it is given
+function showAsks(asks, options) {
+  const box = $('play-asks'), row = el('div', null, 'row');
+  box.hidden = !asks;
+  if (!asks) return box.replaceChildren();
+  for (const option of options) {
+    const button = el('button', option);
+    button.onclick = () => { $('play-question').value = option; $('play-form').requestSubmit(); };
+    row.append(button);
+  }
+  box.replaceChildren(el('div', openQuestion, 'muted'), el('div', asks), row);
+}
 $('play-form').onsubmit = async event => {
   event.preventDefault();
   const button = event.target.querySelector('button'), text = $('play-question').value.trim();
@@ -646,13 +659,17 @@ $('play-form').onsubmit = async event => {
   button.disabled = true;
   $('play-error').textContent = '';
   try {
-    const {heard, recalls, expects, times} = await api('play-ask', {text}), entry = el('div', null, 'entry');
+    const result = await api('play-ask', {text, before: openQuestion}), {heard, recalls, expects, times} = result, entry = el('div', null, 'entry');
+    const asked = openQuestion ? `${openQuestion} – ${text}` : text;
+    openQuestion = result.asks ? asked : '';
+    $('play-question').value = '';
+    showAsks(result.asks, result.options);
+    if (result.asks) { button.disabled = false; $('play-question').focus(); return; }
     const back = [recalls.form, recalls.material, recalls.act].map(name => name ? german(name) : 'nichts').join(' · ');
-    entry.append(el('div', text), el('div', german(expects[0].outcome), 'answer'),
+    entry.append(el('div', asked), el('div', german(expects[0].outcome), 'answer'),
       el('div', `Gehört: ${heard.map(german).join(' · ')}`, 'muted'),
       el('div', `Dabei fällt ihm ein: ${back}`, 'muted'), el('div', lived(times), 'muted'), leans(expects));
     $('play-answer').prepend(entry);
-    $('play-question').value = '';
   } catch (error) { $('play-error').textContent = error.message; }
   button.disabled = Boolean(play?.running);
 };

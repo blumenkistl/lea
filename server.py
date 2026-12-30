@@ -39,7 +39,7 @@ def make_handler(lea: Lea, trainer: Trainer, port: int,
         routes |= {"/api/play-practise": lambda d: play.practise(d["trials"]),
                    "/api/play-stop": lambda d: play.stop(),
                    "/api/play-expect": play.expect, "/api/play-do": play.do,
-                   "/api/play-ask": lambda d: play.ask(d["text"]),
+                   "/api/play-ask": lambda d: play.ask(d["text"], d.get("before", "")),
                    "/api/play-reset": lambda d: play.reset()}
 
     class Handler(BaseHTTPRequestHandler):

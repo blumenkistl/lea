@@ -43,9 +43,22 @@ def test_it_practises_answers_and_goes_on_after_a_restart(tmp_path):
     assert again.reset()["trials"] == 0 and len(list(tmp_path.iterdir())) == 2
 
 
+def test_a_missing_word_is_asked_for_and_the_answer_completes_the_question(tmp_path):
+    play = Play(tmp_path)
+    first = "Was passiert, wenn ein Teller herunterfällt?"
+    back = play.ask(first)
+    assert back["asks"] == "Woraus ist der Teller?" and "Porzellan" in back["options"]
+    assert play.ask("aus Porzellan", first)["heard"] == ["plate", "china", "drop"]
+    # a whole new question does not lean on the open one
+    assert play.ask("Holzkugel anstoßen", first)["heard"] == ["ball", "wood", "push"]
+    assert "damit" in play.ask("Glaskugel")["asks"] and "Welches" in play.ask("fallen")["asks"]
+    for option in play.ask("Glaskugel")["options"]:
+        assert play.ask(option, "Glaskugel")["heard"][:2] == ["ball", "glass"]
+
+
 def test_what_it_cannot_carry_out_changes_nothing(tmp_path):
     play = Play(tmp_path)
-    for text in ("", "Was passiert mit der Kugel?", "Glaskugel und Holzkugel fallen"):
+    for text in ("", "Was passiert mit der Katze?", "Glaskugel und Holzkugel fallen"):
         with pytest.raises(PlayError):
             play.ask(text)
     with pytest.raises(PlayError):
