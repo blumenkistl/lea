@@ -6,10 +6,13 @@ came, as a lesson on its own answer."""
 from __future__ import annotations
 
 import copy
+import os
 import sys
 from dataclasses import replace
 from pathlib import Path
 
+for _name in ("NUMBA_NUM_THREADS", "OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
+    os.environ.setdefault(_name, "1")  # before numba: a small brain is no faster on more
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "vendor" / "cadence" / "src"))
 
 import cadence as cd  # noqa: E402
@@ -67,7 +70,15 @@ class Listener:
 
     def predict(self, trials: list[Trial], sight: bool) -> np.ndarray:
         """Free answers of a copy, each at rest: to what it sees, or to words alone."""
+        return self._answer(trials, sight)[1]
+
+    def shares(self, t: Trial, sight: bool) -> np.ndarray:
+        """How strongly the settled brain leans to each outcome; the largest is its answer."""
+        agent = self._answer([t], sight)[0].basal_ganglia
+        return np.asarray(agent.probabilities(agent.state)).reshape(-1)
+
+    def _answer(self, trials: list[Trial], sight: bool) -> tuple[cd.Brain, np.ndarray]:
         twin = copy.deepcopy(self.brain)
         twin.reset()
         given = observe(trials) if sight else {"words": self.lexicon.whole(trials)}
-        return np.asarray(twin.act(given, greedy=True)).reshape(-1)
+        return twin, np.asarray(twin.act(given, greedy=True)).reshape(-1)

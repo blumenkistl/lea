@@ -7,16 +7,22 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from lea import HERE, Lea, LeaError
 from trainer import Trainer
 
+sys.path.insert(0, str(HERE / "playworld"))
+
+from play import Play, PlayError  # noqa: E402
+
 MAX_BODY = 2_000_000
 
 
-def make_handler(lea: Lea, trainer: Trainer, port: int) -> type[BaseHTTPRequestHandler]:
+def make_handler(lea: Lea, trainer: Trainer, port: int,
+                 play: Play | None = None) -> type[BaseHTTPRequestHandler]:
     allowed_hosts = {f"localhost:{port}", f"127.0.0.1:{port}"}
     routes = {
         "/api/read": lambda d: lea.read(d["sentences"], bool(d.get("more"))),
@@ -29,6 +35,12 @@ def make_handler(lea: Lea, trainer: Trainer, port: int) -> type[BaseHTTPRequestH
         "/api/undo-training": lambda d: (lea.undo_training(), trainer.status())[1],
         "/api/reset": lambda d: trainer.reset(),
     }
+    if play:  # a second, small brain with a life of its own
+        routes |= {"/api/play-practise": lambda d: play.practise(d["trials"]),
+                   "/api/play-stop": lambda d: play.stop(),
+                   "/api/play-expect": play.expect, "/api/play-do": play.do,
+                   "/api/play-ask": lambda d: play.ask(d["text"]),
+                   "/api/play-reset": lambda d: play.reset()}
 
     class Handler(BaseHTTPRequestHandler):
         def _send(self, code: int, body: bytes, content_type: str) -> None:
@@ -58,6 +70,8 @@ def make_handler(lea: Lea, trainer: Trainer, port: int) -> type[BaseHTTPRequestH
                 self._json(200, lea.status())
             elif self.path == "/api/training":
                 self._json(200, trainer.status())
+            elif self.path == "/api/play" and play:
+                self._json(200, play.status())
             else:
                 self._json(404, {"error": "Gibt es nicht."})
 
@@ -74,12 +88,12 @@ def make_handler(lea: Lea, trainer: Trainer, port: int) -> type[BaseHTTPRequestH
                 return self._json(413, {"error": "Das ist zu groß."})
             try:
                 self._json(200, routes[self.path](json.loads(self.rfile.read(length))))
-            except LeaError as error:
+            except (LeaError, PlayError) as error:
                 self._json(400, {"error": str(error)})
-            except (KeyError, TypeError, AttributeError, UnicodeDecodeError, json.JSONDecodeError):
+            except (KeyError, TypeError, ValueError, AttributeError):
                 self._json(400, {"error": "Unverständliche Anfrage."})
             except (RuntimeError, OSError) as error:
-                self._json(500, {"error": f"Das hat nicht geklappt, Lea ist unverändert: {error}"})
+                self._json(500, {"error": f"Das hat nicht geklappt, es gilt der Stand davor: {error}"})
 
         def log_message(self, *args) -> None:
             pass
@@ -95,7 +109,8 @@ if __name__ == "__main__":
     # bind first: a second server on the same life must not touch it
     server = ThreadingHTTPServer(("127.0.0.1", args.port), BaseHTTPRequestHandler)
     life = Lea(args.life)
-    server.RequestHandlerClass = make_handler(life, Trainer(life), args.port)
+    server.RequestHandlerClass = make_handler(
+        life, Trainer(life), args.port, Play(args.life.with_name(f"{args.life.name}-playworld")))
     if life.put_away:
         print("Lea hat jetzt ein größeres Brain und wurde dafür neu geboren. "
               f"Die alte liegt in {life.put_away}")

@@ -1,6 +1,7 @@
 # Lea's personal state
 life/
 life-old-*/
+life-playworld/
 __pycache__/
 .venv/
 .pytest_cache/

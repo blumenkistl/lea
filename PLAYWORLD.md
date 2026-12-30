@@ -137,3 +137,9 @@ nie erlebten Paaren. Jedes Wort ist ein Zufallsmuster ohne Bedeutung. Mittel üb
   200-mal schneller. Ein Vorteil von Cadence ist damit nicht belegt.
 - Grenzen: 15 Wörter, die eines Moments zugleich gehört, keine Sätze und keine Reihenfolge. Alle 36 Dinge wurden benannt.
   Die Folge ist eine Auswahl aus 3 oder 7 Antworten, kein gesprochenes Wort.
+
+## Die Seite "Spielwelt"
+
+`python server.py`, dann "Spielwelt" im Menü: üben, ausprobieren, nur mit Wörtern fragen. Das Brain ist das aus Stufe 2
+(Fassung "getrennt", eigene Folgen je Handlung) und lebt in `life-playworld/` neben Lea weiter. Beim Üben kommen 27 Paare nie vor;
+probiert man eines davon selbst aus, ist es erlebt und fällt aus der Prüfung.

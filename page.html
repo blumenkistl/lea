@@ -62,9 +62,14 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0;font-size:.87rem;color:var
 #tip{position:absolute;top:0;pointer-events:none;background:var(--bg);border:1px solid var(--line);padding:6px 10px;font-size:.8rem;white-space:nowrap}
 table{border-collapse:collapse;font-size:.87rem;margin-top:10px}th,td{text-align:left;font-weight:400;padding:4px 20px 4px 0;border-bottom:1px solid #14302f}
 details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87rem}
+#world{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--bg)}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px}.pick label{font-size:.8rem;color:var(--muted)}.pick select,.pick input{display:block;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:8px 10px;margin-top:4px;accent-color:var(--cyan)}
+.leans{display:grid;grid-template-columns:auto 1fr 3.5em;gap:4px 12px;align-items:center;margin-top:10px;font-size:.87rem}.leans b{font-weight:400}.leans .meter{grid-column:auto;height:8px;margin:0}.leans span{text-align:right;font-variant-numeric:tabular-nums}
+.stage:has(#hud[hidden]){grid-template-columns:minmax(0,1240px)}#play-stats{color:var(--muted);font-size:.87rem}
+#play-verdict{min-height:1.65em;margin-top:12px}
 </style></head><body>
-<div class="bar"><span>Λ CADENCE</span><nav aria-label="Seiten"><a href="#fragen">Fragen</a><a href="#training">Training <i id="nav-live" hidden>●</i></a></nav></div>
-<header><h1>LEA</h1><div id="stats">wacht auf …</div></header>
+<div class="bar"><span>Λ CADENCE</span><nav aria-label="Seiten"><a href="#fragen">Fragen</a><a href="#training">Training <i id="nav-live" hidden>●</i></a><a href="#spielwelt">Spielwelt</a></nav></div>
+<header><h1>LEA</h1><div id="stats" data-page="fragen training">wacht auf …</div><div id="play-stats" data-page="spielwelt" hidden></div></header>
 <div class="stage"><main>
 <section class="wide" data-page="training"><h2>Training</h2>
 <p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang bis zu 20 Minuten.</p>
@@ -93,8 +98,29 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div class="row"><label class="upload">Datei hochladen<input type="file" id="file" accept=".txt,.md,text/plain"></label><button class="primary" id="read-button">Lea vorlesen</button></div>
 <div id="message" role="status"></div>
 <details><summary>Was Lea sich gemerkt hat</summary><ul class="sentences" id="remembered"></ul></details>
+</section>
+<section class="wide" data-page="spielwelt" hidden><h2>Üben</h2>
+<p class="muted">In der Spielwelt lebt ein zweites, kleines Brain, getrennt von Lea. Es lernt aus Erlebtem statt aus Sätzen: Was passiert, wenn man etwas anstößt, fallen lässt oder ins Wasser legt? Beim Üben erlebt es zufällige Beispiele ohne Worte. Dazu werden ihm am Anfang Dinge und Handlungen gezeigt und benannt. 27 Kombinationen kommen beim Üben nie vor, nach ihnen fragt die Prüfung.</p>
+<div class="row"><label for="play-trials">Erlebnisse</label><input type="number" id="play-trials" min="1" max="10000" value="3000"><button class="primary" id="play-practise">Üben</button><button id="play-stop" hidden>Anhalten</button><button id="play-reset" class="danger">Spielwelt-Brain zurücksetzen</button></div>
+<div id="play-progress" hidden><div class="row"><span id="play-count"></span></div><div class="track" id="play-bar" role="progressbar" aria-label="Fortschritt beim Üben" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
+<div id="play-exam" class="muted" role="status" style="margin-top:12px"></div>
+<details id="play-exams" hidden><summary>Prüfungen als Tabelle</summary><table id="play-table"></table></details>
+</section>
+<section data-page="spielwelt" hidden><h2>Ausprobieren</h2>
+<p class="muted">Das Brain sieht das Ding und sagt, was es erwartet. Beim Ausprobieren passiert es wirklich, und es lernt daraus.</p>
+<svg id="world" viewBox="0 0 480 240" role="img" aria-label="Das Ding in der Spielwelt"></svg>
+<div class="pick" id="play-pick"></div>
+<div class="row"><button id="play-expect">Was erwartest du?</button><button class="primary" id="play-do">Ausprobieren</button><button id="play-never">Etwas nie Erlebtes wählen</button></div>
+<div id="play-verdict" role="status"></div><div id="play-leans"></div>
+</section>
+<section data-page="spielwelt" hidden><h2>Nur mit Wörtern fragen</h2>
+<p class="muted">Jetzt sieht das Brain nichts. Es hört nur drei Wörter: Ding, Material und Handlung. Den Rest der Frage überhört es. Keines dieser Wörter hat es je zusammen mit einer Folge gehört.</p>
+<form class="row" id="play-form"><input type="text" id="play-question" aria-label="Frage an das Spielwelt-Brain" placeholder="Was passiert, wenn eine Glaskugel herunterfällt?" autocomplete="off"><button class="primary">Fragen</button></form>
+<p class="muted" id="play-words" style="margin-top:12px"></p>
+<div id="play-error" class="error" role="alert"></div>
+<div id="play-answer" aria-live="polite"></div>
 </section></main>
-<section id="hud" aria-label="Messwerte des Brains"><h2>Brain <span class="live" id="hud-live" hidden>● trainiert</span></h2><div id="hud-body"></div></section></div>
+<section id="hud" data-page="fragen training" aria-label="Messwerte des Brains"><h2>Brain <span class="live" id="hud-live" hidden>● trainiert</span></h2><div id="hud-body"></div></section></div>
 <script>
 // Identifiers are English; every string shown to the user is German.
 const $ = id => document.getElementById(id);
@@ -463,13 +489,181 @@ $('undo-button').onclick = async () => {
   if (!confirm('Lea auf den Stand vor dem letzten Training zurücksetzen? Alles, was sie seitdem gelesen oder gelernt hat, geht verloren.')) return;
   shownExams = ''; await trainingCall('undo-training', {}); refresh();
 };
+// --- the play world ------------------------------------------------------------------------
+let play = null, playTimer = null;
+const german = name => play.german[name];
+const picked = () => ({form: $('pick-form').value, material: $('pick-material').value, act: $('pick-act').value,
+  colour: $('pick-colour').value, size: $('pick-size').valueAsNumber});
+const COLOUR = {red: '#ff6b5e', yellow: '#ffd24a', green: '#58d68d', blue: '#5aa9ff', white: '#eef4f3'};
+const GROUND = 200, WATER = 130;
+function svg(tag, attributes, parent) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  parent?.append(node);
+  return node;
+}
+/** Draws the thing where the act begins; returns the parts that move and half its height. */
+function drawThing({form, material, act, colour, size}) {
+  const world = $('world'), r = 14 + 26 * size;
+  world.replaceChildren();
+  const wet = act === 'water';
+  if (!wet) svg('line', {x1: 0, x2: 480, y1: GROUND, y2: GROUND, stroke: 'var(--muted)', 'stroke-width': 2}, world);
+  const [w, h, round] = {ball: [r, r, r], egg: [r * .8, r, r], roller: [r, r, r], block: [r, r * .8, 2],
+    plate: [r * 1.4, r * .22, r * .2], stick: [r * .25, r * 1.3, 3]}[form];
+  const place = svg('g', {}, world), thing = svg('g', {}, place);
+  const x = act === 'push' ? 110 : 240, y = act === 'push' ? GROUND - h : 24 + h;
+  place.setAttribute('transform', `translate(${x} ${y})`);
+  const look = {fill: COLOUR[colour], 'fill-opacity': material === 'glass' ? .4 : 1, stroke: '#ffffffaa',
+    'stroke-width': material === 'glass' || material === 'metal' || material === 'china' ? 2.5 : 0};
+  if (form === 'egg') svg('ellipse', {rx: w, ry: h, ...look}, thing);
+  else svg('rect', {x: -w, y: -h, width: 2 * w, height: 2 * h, rx: round, ...look}, thing);
+  if (form === 'roller') svg('circle', {r: r * .45, fill: 'none', stroke: '#041110', 'stroke-width': 2}, thing);
+  if (form === 'ball' || form === 'egg' || form === 'roller') svg('circle', {cx: r * .4, cy: -r * .4, r: 3, fill: '#041110'}, thing);
+  if (wet) svg('rect', {x: 0, y: WATER, width: 480, height: 240 - WATER, fill: '#2b8fd6', 'fill-opacity': .35}, world);
+  return {world, thing, r, h, x, y, colour: COLOUR[colour]};
+}
+function showOutcome(trial, came) {
+  const {world, thing, r, h, x, y, colour} = drawThing(trial);
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const move = (node, frames, duration) => node.animate(frames, {duration: still ? 0 : duration, fill: 'forwards', easing: 'ease-in-out'});
+  const at = (dx, dy, turn = 0) => ({transform: `translate(${dx}px,${dy}px) rotate(${turn}deg)`});
+  const down = GROUND - h - y;
+  if (came === 'rolls') move(thing, [at(0, 0), at(300, 0, 300 / r * 57)], 1600);
+  else if (came === 'slides') move(thing, [at(0, 0), at(60, 0)], 700);
+  else if (came === 'lies') move(thing, [at(0, 0), at(0, down)], 500);
+  else if (came === 'bounces') move(thing, [at(0, 0), at(0, down), at(20, down * .3), at(40, down), at(55, down * .65), at(70, down)], 1700);
+  else if (came === 'floats') move(thing, [at(0, 0), at(0, WATER - y + 14), at(0, WATER - y - 6), at(0, WATER - y)], 1500);
+  else if (came === 'sinks') move(thing, [at(0, 0), at(0, 236 - h - y)], 1500);
+  else move(thing, [at(0, 0), at(0, down)], 450).onfinish = () => {
+    if (!thing.isConnected) return;  // the next thing is already there
+    thing.remove();
+    for (let i = 0; i < 9; i++) {
+      const s = 5 + r * .25 * (i % 3), place = svg('g', {transform: `translate(${x} ${GROUND - s})`}, world);
+      const shard = svg('polygon', {points: `0,${-s} ${s},${s} ${-s},${s * .6}`, fill: colour, 'fill-opacity': .75, stroke: '#ffffffaa'}, place);
+      move(shard, [at(0, 0), at((i - 4) * 13, -30 - 9 * (i % 4), 90 * (i % 3)), at((i - 4) * 24, 0, 160 * (i % 3))], 600);
+    }
+  };
+}
+function leans(expects) {
+  const box = el('div', null, 'leans');
+  for (const {outcome, share} of expects.slice(0, 3)) {
+    const meter = el('div', null, 'meter'), fill = el('i');
+    fill.style.width = `${100 * share}%`;
+    meter.append(fill);
+    box.append(el('b', german(outcome)), meter, el('span', percent(share)));
+  }
+  return box;
+}
+const lived = times => times ? `Diese Kombination hat es schon ${number(times)}-mal erlebt.` : 'Diese Kombination hat es noch nie erlebt.';
+function clearVerdict() { $('play-verdict').textContent = ''; $('play-leans').replaceChildren(); }
+function renderPlay(status) {
+  const first = !play;
+  play = status;
+  if (first) {
+    const pick = (id, name, options) => {
+      const label = el('label', name), select = el('select');
+      select.id = `pick-${id}`;
+      for (const value of options) { const option = el('option', german(value)); option.value = value; select.append(option); }
+      label.append(select);
+      return label;
+    };
+    const size = el('label', 'Größe'), slider = el('input');
+    Object.assign(slider, {id: 'pick-size', type: 'range', min: .1, max: .9, step: .1, value: .5});
+    size.append(slider);
+    $('play-pick').replaceChildren(pick('form', 'Ding', play.forms), pick('material', 'Material', play.materials),
+      pick('act', 'Handlung', play.acts), pick('colour', 'Farbe', play.colours), size);
+    $('pick-act').value = 'drop';
+    $('play-pick').oninput = () => { clearVerdict(); drawThing(picked()); };
+    drawThing(picked());
+    const list = names => names.map(german).join(', ');
+    $('play-words').textContent = `Es kennt: ${list(play.forms)}; ${list(play.materials)}; ${list(play.acts)}.`;
+  }
+  const {running, progress, exams} = play, exam = exams.at(-1);
+  $('play-stats').textContent = `Spielwelt-Brain: geboren ${play.born} · ${number(play.neurons)} Neuronen · ${number(play.trials)} Erlebnisse · ${number(play.named)} Dinge und Handlungen benannt`;
+  for (const id of ['play-practise', 'play-trials', 'play-reset', 'play-expect', 'play-do']) $(id).disabled = running;
+  $('play-form').querySelector('button').disabled = running;
+  $('play-never').disabled = running || !play.never.length;
+  $('play-stop').hidden = !running;
+  $('play-progress').hidden = !progress;
+  if (progress) {
+    const share = Math.floor(100 * progress.done / progress.total);
+    $('play-count').textContent = `${share} % · ${number(progress.done)} von ${number(progress.total)} Erlebnissen`;
+    $('play-bar').setAttribute('aria-valuenow', share);
+    $('play-bar').firstElementChild.style.width = share + '%';
+  }
+  $('play-exam').className = play.problem ? 'error' : 'muted';
+  $('play-exam').textContent = play.problem ?? (running ? 'Das Brain übt …' : !exam ? 'Es hat noch nichts geübt und kann nur raten.'
+    : exam.pairs ? `Letzte Prüfung mit ${exam.pairs} nie erlebten Kombinationen: ${percent(exam.seen)} richtig, wenn es das Ding sieht, ${percent(exam.words)} nur mit Wörtern. Raten wären etwa 14 %.`
+      : 'Es hat inzwischen jede Kombination erlebt, für die Prüfung ist keine übrig.');
+  $('play-exams').hidden = !exam;
+  const row = (tag, cells) => { const r = el('tr'); r.append(...cells.map(c => el(tag, c))); return r; };
+  $('play-table').replaceChildren(row('th', ['Erlebnisse', 'gesehen', 'nur Wörter']),
+    ...exams.filter(e => e.pairs).map(e => row('td', [number(e.trials), percent(e.seen), percent(e.words)])));
+  clearTimeout(playTimer);
+  if (running) playTimer = setTimeout(() => playCall('play'), 500);
+}
+async function playCall(route, data) {
+  try { renderPlay(await api(route, data)); }
+  catch (error) { $('play-exam').className = 'error'; $('play-exam').textContent = error.message === 'Gibt es nicht.' ? 'Der laufende Server kennt die Spielwelt noch nicht. Bitte server.py neu starten.' : error.message;
+    if (play?.running) playTimer = setTimeout(() => playCall('play'), 3000); }
+}
+$('play-practise').onclick = () => { clearVerdict(); $('play-answer').replaceChildren(); playCall('play-practise', {trials: $('play-trials').valueAsNumber || 0}); };
+$('play-stop').onclick = () => playCall('play-stop', {});
+$('play-reset').onclick = () => {
+  if (!confirm('Das Spielwelt-Brain zurücksetzen? Alles, was es erlebt hat, geht verloren. Lea bleibt, wie sie ist.')) return;
+  clearVerdict(); $('play-answer').replaceChildren(); playCall('play-reset', {});
+};
+$('play-never').onclick = () => {
+  const [form, material, act] = play.never[Math.floor(Math.random() * play.never.length)];
+  Object.entries({form, material, act}).forEach(([key, value]) => { $(`pick-${key}`).value = value; });
+  clearVerdict(); drawThing(picked());
+};
+async function tryOut(act) {
+  const trial = picked(), buttons = ['play-expect', 'play-do'].map($);
+  buttons.forEach(b => { b.disabled = true; });
+  let failed = null;
+  try {
+    const result = await api(act ? 'play-do' : 'play-expect', trial), expected = result.expects[0].outcome;
+    const verdict = $('play-verdict');
+    verdict.className = '';
+    if (act) {
+      renderPlay(result.status);
+      showOutcome(trial, result.came);
+      verdict.textContent = expected === result.came ? `✓ Richtig erwartet: ${german(expected)}. ` : `✗ Erwartet: ${german(expected)}. Passiert: ${german(result.came)}. `;
+    } else { drawThing(trial); verdict.textContent = `Es erwartet: ${german(expected)}. `; }
+    verdict.append(el('span', act && !result.times ? 'Diese Kombination war neu.' : lived(result.times), 'muted'));
+    $('play-leans').replaceChildren(leans(result.expects));
+  } catch (error) { failed = error; }
+  buttons.forEach(b => { b.disabled = play.running; });
+  if (failed) { $('play-leans').replaceChildren(); $('play-verdict').className = 'error'; $('play-verdict').textContent = failed.message; }
+}
+$('play-expect').onclick = () => tryOut(false);
+$('play-do').onclick = () => tryOut(true);
+$('play-form').onsubmit = async event => {
+  event.preventDefault();
+  const button = event.target.querySelector('button'), text = $('play-question').value.trim();
+  if (button.disabled || !text) return;
+  button.disabled = true;
+  $('play-error').textContent = '';
+  try {
+    const {heard, recalls, expects, times} = await api('play-ask', {text}), entry = el('div', null, 'entry');
+    const back = [recalls.form, recalls.material, recalls.act].map(name => name ? german(name) : 'nichts').join(' · ');
+    entry.append(el('div', text), el('div', german(expects[0].outcome), 'answer'),
+      el('div', `Gehört: ${heard.map(german).join(' · ')}`, 'muted'),
+      el('div', `Dabei fällt ihm ein: ${back}`, 'muted'), el('div', lived(times), 'muted'), leans(expects));
+    $('play-answer').prepend(entry);
+    $('play-question').value = '';
+  } catch (error) { $('play-error').textContent = error.message; }
+  button.disabled = Boolean(play?.running);
+};
 // --- pages ---------------------------------------------------------------------------------
 function showPage() {
-  const page = location.hash === '#training' ? 'training' : 'fragen';
-  for (const part of document.querySelectorAll('[data-page]')) part.hidden = part.dataset.page !== page;
+  const page = {'#training': 'training', '#spielwelt': 'spielwelt'}[location.hash] ?? 'fragen';
+  for (const part of document.querySelectorAll('[data-page]')) part.hidden = !part.dataset.page.split(' ').includes(page);
   for (const link of document.querySelectorAll('nav a'))
     link.toggleAttribute('aria-current', link.hash === '#' + page);
-  document.title = `Lea: ${page === 'training' ? 'Training' : 'Fragen'}`;
+  document.title = `Lea: ${{training: 'Training', spielwelt: 'Spielwelt', fragen: 'Fragen'}[page]}`;
+  if (page === 'spielwelt') playCall('play');
   shownExams = '';  // a curve drawn while hidden has no width
   pollTraining();
 }
