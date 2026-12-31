@@ -1,0 +1,38 @@
+(100, 'seen', 400) 314 s {'shape': '6/6 right, 6/6 bring the other field too', 'material': '6/6 right, 6/6 bring the other field too'}
+   (400, {'seen': 59, 'question': 19, 'new wording': 19})
+   (800, {'seen': 81, 'question': 19, 'new wording': 0})
+   (1200, {'seen': 81, 'question': 19, 'new wording': 11})
+(101, 'seen', 400) 317 s {'shape': '6/6 right, 6/6 bring the other field too', 'material': '6/6 right, 5/6 bring the other field too'}
+   (400, {'seen': 56, 'question': 7, 'new wording': 11})
+   (800, {'seen': 81, 'question': 7, 'new wording': 0})
+   (1200, {'seen': 93, 'question': 7, 'new wording': 19})
+(100, 'asked', 400) 363 s {'shape': '6/6 right, 6/6 bring the other field too', 'material': '6/6 right, 6/6 bring the other field too'}
+   (400, {'seen': 56, 'question': 52, 'new wording': 19})
+   (800, {'seen': 70, 'question': 93, 'new wording': 11})
+   (1200, {'seen': 81, 'question': 100, 'new wording': 22})
+(101, 'asked', 400) 362 s {'shape': '6/6 right, 6/6 bring the other field too', 'material': '6/6 right, 5/6 bring the other field too'}
+   (400, {'seen': 33, 'question': 41, 'new wording': 7})
+   (800, {'seen': 63, 'question': 96, 'new wording': 4})
+   (1200, {'seen': 89, 'question': 100, 'new wording': 7})
+(100, 'asked', 0) 313 s None
+   (400, {'seen': 56, 'question': 85, 'new wording': 30})
+   (800, {'seen': 78, 'question': 100, 'new wording': 4})
+   (1200, {'seen': 93, 'question': 100, 'new wording': 4})
+(101, 'asked', 0) 312 s None
+   (400, {'seen': 41, 'question': 56, 'new wording': 0})
+   (800, {'seen': 78, 'question': 100, 'new wording': 15})
+   (1200, {'seen': 74, 'question': 100, 'new wording': 22})
+(100, 'asked, then seen', 400) 383 s {'shape': '6/6 right, 6/6 bring the other field too', 'material': '6/6 right, 6/6 bring the other field too'}
+   (400, {'seen': 67, 'question': 15, 'new wording': 0})
+   (800, {'seen': 70, 'question': 7, 'new wording': 15})
+   (1200, {'seen': 78, 'question': 22, 'new wording': 7})
+(101, 'asked, then seen', 400) 387 s {'shape': '6/6 right, 6/6 bring the other field too', 'material': '6/6 right, 5/6 bring the other field too'}
+   (400, {'seen': 44, 'question': 30, 'new wording': 4})
+   (800, {'seen': 63, 'question': 44, 'new wording': 7})
+   (1200, {'seen': 93, 'question': 37, 'new wording': 4})
+
+real	6m26.952s
+user	45m31.130s
+sys	0m24.500s
+
+[exited with code 0]

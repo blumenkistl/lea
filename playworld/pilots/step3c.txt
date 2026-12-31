@@ -1,0 +1,24 @@
+(100, 'both, named') 327 s
+   (800, {'seen': 60, 'known wording': 47, 'new wording': 40, 'held seen': 50, 'held asked': 42})
+   (1600, {'seen': 70, 'known wording': 73, 'new wording': 30, 'held seen': 62, 'held asked': 17})
+(101, 'both, named') 334 s
+   (800, {'seen': 55, 'known wording': 42, 'new wording': 25, 'held seen': 88, 'held asked': 25})
+   (1600, {'seen': 82, 'known wording': 88, 'new wording': 45, 'held seen': 92, 'held asked': 33})
+(100, 'both, not named') 269 s
+   (800, {'seen': 73, 'known wording': 50, 'new wording': 27, 'held seen': 100, 'held asked': 0})
+   (1600, {'seen': 73, 'known wording': 87, 'new wording': 30, 'held seen': 79, 'held asked': 8})
+(101, 'both, not named') 274 s
+   (800, {'seen': 55, 'known wording': 60, 'new wording': 30, 'held seen': 75, 'held asked': 17})
+   (1600, {'seen': 82, 'known wording': 75, 'new wording': 15, 'held seen': 96, 'held asked': 0})
+(100, 'questions only') 158 s
+   (800, {'seen': 0, 'known wording': 53, 'new wording': 27, 'held seen': 0, 'held asked': 8})
+   (1600, {'seen': 10, 'known wording': 90, 'new wording': 40, 'held seen': 0, 'held asked': 17})
+(101, 'questions only') 161 s
+   (800, {'seen': 0, 'known wording': 62, 'new wording': 20, 'held seen': 0, 'held asked': 17})
+   (1600, {'seen': 15, 'known wording': 92, 'new wording': 25, 'held seen': 0, 'held asked': 25})
+
+real	5m33.894s
+user	25m7.787s
+sys	0m11.761s
+
+[exited with code 0]

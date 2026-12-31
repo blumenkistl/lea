@@ -164,3 +164,142 @@ playworld/results/joint-second.jsonl`; 3.000 Erlebnisse, 600 Benennungen, Grenze
   (Sätze 97, 87, 62; Wörter 85, 78, 63). Die Schwankungen sind also nicht ganz weg.
 - Gemessen mit 512 Neuronen in der Mitte, nur Geografie und ohne Umformen. Leas volle Größe und ihr ganzes Wissen sind offen.
 - Kontrollen ohne `bound` und mit falschen Namen liefen nur im ersten Anlauf.
+
+## Schritt 3, Vorversuche (31.12.2026): Fragen gehen, aber nicht aus dem Erlebten
+
+Ohne Sätze, 256 Neuronen in der Mitte, Einstell-Brains 100 / 101, Fragen Wort für Wort gehört. Skripte und Ausgaben in
+`playworld/pilots/` (`step3`, `step3b`, `step3c`).
+
+1. Nur erlebt und benannt: nie erlebte Paare nacheinander gesehen 81 / 93 %, als Frage 19 / 7 %. Ein einzelnes Wort bringt sein
+   eigenes Merkmal immer richtig zurück (6 von 6 Formen und Materialien), aber bei 5 oder 6 von 6 auch ein fremdes: zu "Kugel"
+   irgendein Material.
+2. Hört es bei jedem zweiten Mal die Frage und erfährt die Folge: 100 / 100 % auf nie erlebten Paaren in der einen geübten
+   Frageform, 22 / 7 % in einer neuen. Ohne Benennen ebenso 100 %.
+3. Sechs Frageformen je Handlung, zwei weitere zur Prüfung; nach Porzellan und Kork wird beim Üben nie gefragt (1.600 Übungen,
+   20 und 24 Prüffragen):
+
+| | nie Erlebtes, bekannte Form | neue Form | Porzellan/Kork gesehen | Porzellan/Kork gefragt |
+|---|---|---|---|---|
+| erlebt, benannt, gefragt | 73 / 88 | 30 / 45 | 62 / 92 | 17 / 33 |
+| erlebt, gefragt, nicht benannt | 87 / 75 | 30 / 15 | 79 / 96 | 8 / 0 |
+| nur gefragt | 90 / 92 | 40 / 25 | 0 / 0 | 17 / 25 |
+
+- Entscheidend ist die letzte Spalte: Was das Brain nur gesehen und benannt hat, beantwortet es als Frage kaum besser als ein
+  Brain, das nie etwas erlebt hat. Die richtigen Antworten stammen aus geübten Fragen, nicht aus dem Erlebten.
+- Der Probelauf mit Sätzen ist darum nicht gestartet. Ein bestandenes "nie Erlebtes" als Frage genügt künftig nicht; Material,
+  nach dem nie gefragt wurde, gehört in die Prüfung.
+
+## Schritt 3, strengeres Zurückholen (31.12.2026): besser, reicht nicht
+
+`playworld/pilots/step3d_recall.py`, `step3e_match.py`, `step3f.py` (Ausgabe `step3f.txt`). Nur vorhandene Werte von `BoundRecords`
+geändert, im Versuch, nicht im Fork: `MATCH` 0,15 -> 0,45, `HEADS` 8 -> 16, `MOST` 0,3 -> 0,7.
+
+- Wörter bringen nun ihr eigenes Merkmal (12 von 12) und bei Brain 100 / 101 noch 0 / 3 von 12 Mal ein fremdes; "Was", "wenn", "aus",
+  "eine", "passiert" bringen nichts mehr.
+- Dazu eine zweite Erfahrung: Bei der Hälfte der Erlebnisse werden die Teile eines Dings und die Handlung nacheinander angesehen.
+
+Brains 100 / 101 nach 1.600 Übungen, sonst wie im dritten Vorversuch (Vergleich: "nur gefragt" 17 / 25 in der letzten Spalte):
+
+| | nie Erlebtes, bekannte Form | neue Form | Porzellan/Kork gesehen | Porzellan/Kork gefragt |
+|---|---|---|---|---|
+| im Ganzen, nie gefragt | 13 / 15 | 0 / 20 | 58 / 96 | 33 / 0 |
+| im Ganzen, gefragt | 93 / 92 | 33 / 65 | 67 / 92 | 17 / 42 |
+| Stück für Stück, nie gefragt | 37 / 30 | 17 / 20 | 58 / 96 | 17 / 0 |
+| Stück für Stück, gefragt | 100 / 92 | 77 / 40 | 83 / 96 | 58 / 33 |
+
+- Die letzte Fassung ist die beste, erreicht die nötigen 70 % aber nicht; der Wert schwankt auch zwischen den Prüfungen
+  (Brain 101 erst 50, dann 33 %). Zwei Brains, 24 Fragen auf 12 verschiedene Paare: ein Hinweis, kein Beleg.
+- Offen ist, warum Gesehenes gelingt und dasselbe Gehörte nicht, obwohl jedes Wort sein Merkmal zurückbringt. Nicht untersucht.
+
+## Schritt 3, das bleibende Bild (31.12.2026): Antworten aus dem Erlebten
+
+Ursache (`step3g_overlap.py`, ein Brain): Die held message hält je Moment einen Code des ganzen Moments. Dasselbe Ereignis zweimal
+gesehen hat dort 7,8 von 10 Einheiten gemeinsam, einmal gesehen und einmal gehört 0,5 (ein anderes Paar 0,25). Was ein Wort
+zurückbringt, ist beim nächsten Wort schon fast weg.
+
+`step3h.py` (im Versuch eingesetzt, noch keine Option im Fork): Was ein Moment in Augen und Handlung sieht oder zurückbringt, bleibt
+stehen, bis Neueres an seine Stelle tritt oder die Episode endet. Aufgezeichnet wird weiter nur, was die Sinne gaben. Am Ende der
+Frage steht dasselbe Bild da wie beim Sehen (Kosinus 1,0 bei Form, Material, Handlung; 36 Dinge, ein Brain). Werte sonst wie in
+`step3f`, Brains 100 / 101, 1.600 Übungen:
+
+| | nie Erlebtes, bekannte Form | neue Form | Porzellan/Kork gesehen | Porzellan/Kork gefragt |
+|---|---|---|---|---|
+| im Ganzen, nie gefragt | 27 / 32 | 60 / 20 | 83 / 100 | 17 / 25 |
+| im Ganzen, gefragt | 93 / 82 | 73 / 40 | 92 / 100 | 75 / 58 |
+| **Stück für Stück, nie gefragt** | 80 / 80 | 80 / 70 | 83 / 100 | **92 / 92** |
+| Stück für Stück, gefragt | 87 / 100 | 63 / 45 | 58 / 100 | 50 / 67 |
+| im Ganzen, gefragt, nie benannt | 97 / 88 | 37 / 30 | 75 / 88 | 0 / 0 |
+
+- Die beste Fassung hat beim Üben keine einzige Frage gehört, nur erlebt und benannt. Für sie sind alle Frageformen neu.
+- Ohne Benennen 0 / 0: Die Antwort kommt über die Wörter aus dem Erlebten. Ohne das bleibende Bild kam dieselbe Fassung auf 17 / 0.
+- Vorbehalte: zwei Einstell-Brains, die Fassung unter vieren ausgesucht, 24 Fragen auf 12 Paare, keine Sätze daneben. Die Fassungen
+  mit Fragen hatten nur halb so viele Erlebnisse; der Vergleich mit ihnen ist also nicht gleich.
+
+## Schritt 3 mit Leas Sätzen (31.12.2026): Fragen gelingen, die Sätze leiden
+
+Die Option ist im Fork: `bound_scene`, `bound_match`, `bound_heads`, `bound_most`. `playworld/run_asked.py`: 512 Neuronen in der
+Mitte, 594 Satzfragen, 1.600 Erlebnisse (jedes geübt, die Hälfte Stück für Stück), 600 Benennungen; gefragt auf Leas eigenem Weg in
+acht Frageformen, die beim Üben nie vorkommen. Einstell-Brains 100 / 101, nie erlebte Paare, 54 Fragen:
+
+| | Sätze, Mittel der letzten drei | gesehen | gefragt |
+|---|---|---|---|
+| gemischt | 75,6 / 62,2 | 93 / 100 | **93 / 98** |
+| nur Sätze | 92,2 / 83,9 | | |
+| nur Spielwelt | | 91 / 89 | 89 / 76 |
+
+- Beim Erlebten bestanden, bei den Sätzen nicht: 17 und 22 Punkte Abstand, erlaubt sind 5.
+- Anders als in Schritt 2 wurde hier jedes Erlebnis geübt, auch das richtig vorhergesagte. Ob das der Grund ist, ist nicht geprüft.
+- Ein erster Lauf (`results/asked-not-completed.jsonl`) zählt nicht: Leas Momente kamen als eine Zahlenreihe an, die Cadence nicht
+  aus den Aufzeichnungen ergänzt; gefragt 0 % in allen Fassungen. Jetzt nimmt sie jeden Moment Sinn für Sinn.
+
+### Nur aus Fehlern (31.12.2026): die Sätze halten, das Erlebte wird knapp
+
+Vor jeder Lektion sagt das Brain die Folge voraus und wird nur bei einem Fehler belehrt; sonst wie oben, nur gemischt, Brains
+100 / 101:
+
+| Grenze des Lehrers | Sätze gemischt | nur Sätze | gesehen | gefragt | Lektionen aus Erlebtem |
+|---|---|---|---|---|---|
+| 0,3 | 88,3 / 88,3 | 92,2 / 83,9 | 78 / 57 | 76 / 57 | 532 / 617 |
+| 0,45 | 90,0 / 91,1 | 96 / 94 (früherer Lauf, ohne die neue Option) | 83 / 68 | 74 / 65 | 496 / 612 |
+
+- Gefragt liegt es fast gleichauf mit gesehen: Der Weg über die Wörter verliert kaum noch etwas; es fehlt am Lernen der Folgen.
+- Drei der vier Läufe wurden beim Erlebten bis zuletzt besser. Schritt 2 brauchte 3.000 Erlebnisse, hier waren es 1.600.
+
+### 3.000 Erlebnisse (31.12.2026): die Sätze bestehen, die Namen werden vergessen
+
+Grenze 0,45, sonst wie oben, Brains 100 / 101:
+
+| | Sätze | gesehen, letzte Prüfung | gefragt, die vier Prüfungen |
+|---|---|---|---|
+| gemischt | 94,5 / 94,4 | 76 / 70 | 68, 78, 67, **7** / 54, 56, 63, **26** |
+| nur Sätze | 95,6 / 94,4 | | |
+
+- Ursache: Eine einmal gemachte Aufzeichnung vergisst Cadence nach 8 mal `bound` = 32.768 Momenten; benannt wurde nur am Anfang,
+  jedes Mal ein etwas anderes Ding. Was achtmal wiederkehrt, bleibt für immer (`BoundRecords.KEEP`).
+- Abhilfe ohne Eingriff in Cadence: Es werden immer dieselben 36 Spielsachen benannt. 600 Benennungen ergeben 82 Aufzeichnungen, alle
+  auf Dauer; nach 60.000 weiteren Momenten bringen alle 12 Wörter ihr Bild noch (`pilots/step3j_forgetting.py`, ein Brain, Momente nur gezählt).
+
+### Feste Spielsachen (31.12.2026): kein Vergessen mehr, knapp nicht bestanden
+
+Gemischt, 3.000 Erlebnisse, Grenze 0,45, Brains 100 / 101; "nur Sätze" 95,6 / 94,4:
+
+| Geübt wird ein Erlebnis | Sätze | gefragt, die vier Prüfungen | gesehen, letzte | Lektionen |
+|---|---|---|---|---|
+| nur bei Fehlern | 88,9 / 90,6 | 65, 74, 78, 70 / 54, 52, 72, 67 | 80 / 68 | 627 / 906 |
+| auch bei knappem Vorsprung (`--sure-play 0.45`) | 72,2 / 51,1 | 74, 85, 87, 85 / 57, 67, 80, 70 | 89 / 82 | 1.145 / 1.542 |
+
+- Der Einbruch am Ende ist weg. Keine Fassung hält bei beiden Brains beide Bedingungen.
+- In allen Läufen dieser Art gilt: Mehr Lektionen aus dem Erlebten heben das Erlebte und senken die Sätze.
+
+### Kleinere Lernschritte (31.12.2026): nicht bestanden
+
+Auch bei knappem Vorsprung geübt, Lektionen aus dem Erlebten mit einem Teil der Lernrate (`--gentle`), sonst wie oben:
+
+| Rate | Sätze | gefragt, die vier Prüfungen | gesehen, letzte |
+|---|---|---|---|
+| 0,5 | 80,6 / 65,5 | 83, 91, 91, 87 / 59, 65, 78, 78 | 91 / 93 |
+| 0,25 | 81,7 / 75,0 | 72, 91, 91, 87 / 57, 67, 80, 70 | 89 / 85 |
+
+- Das Erlebte besteht bei beiden Brains, die Sätze liegen 14 bis 29 Punkte zurück. Besser als mit voller Rate (72,2 / 51,1), aber
+  schlechter als "nur bei Fehlern" (88,9 / 90,6 bei 70 / 67). Das bleibt der beste Stand.
+- Alles mit 512 Neuronen in der Mitte. Leas echte Größe, 1.024, ist hier nicht gemessen; in Schritt 2 half sie nicht erkennbar.

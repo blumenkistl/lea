@@ -49,20 +49,43 @@ ARMS = {  # what is practised, and in which order
     "wrong names": {"wrong": True}}
 
 
-def joint_body(bound: int, code: int) -> None:
+def joint_body(bound: int, code: int, **reads) -> None:
     """Lea is born in this process with eyes and acts between her ears and her own
-    voice, which has to stay last; all else is as in Lea."""
+    voice, which has to stay last; all else is as in Lea. ``reads`` sets how her records of
+    bound moments are read."""
     real = home.Brain
 
-    class Born:
-        load = real.load
+    class Born(real):
+        """She takes a moment sense by sense: only then do her records of bound moments
+        complete it."""
+
+        def _senses_of(self, x):
+            if isinstance(x, dict):
+                return x
+            return {name: {k: x[:, a:b] for k, (a, b) in span.items()} if isinstance(span, dict)
+                    else x[:, span[0]:span[1]] for name, span in self._senses["named"].items()}
+
+        def act(self, x, **settings):
+            return super().act(self._senses_of(x), **settings)
+
+        def lesson(self, x, *args, **settings):
+            return super().lesson(self._senses_of(x), *args, **settings)
+
+        @staticmethod
+        def load(*args, **settings):
+            brain = real.load(*args, **settings)
+            brain.__class__ = Born
+            return brain
 
         @staticmethod
         def compose(inputs: int, actions: int, **settings):
-            extra = {"code": code, "bound": bound, "cortex_reads": "observation"} if bound else {}
-            return real.compose(senses={"heard": HEARD, "eyes": EYES.widths, "act": len(ACTS),
+            extra = {"code": code, "bound": bound, "cortex_reads": "observation",
+                     **reads} if bound else {}
+            brain = real.compose(senses={"heard": HEARD, "eyes": EYES.widths, "act": len(ACTS),
                                         "own": VOICE},
                                 actions=actions, **settings, **extra)
+            brain.__class__ = Born
+            return brain
 
     home.Brain = Born
     home.OWN = HEARD + SIGHT
@@ -135,14 +158,14 @@ class Pupil(home.Lea):
         return out
 
 
-def life(job: dict) -> dict:
+def life(job: dict, pupil: type[Pupil] = Pupil, **reads) -> dict:
     warnings.simplefilter("ignore")
     job = {**job, **ARMS[job["arm"]]}
-    joint_body(job["bound"], job["code"])
+    joint_body(job["bound"], job["code"], **reads)
     school.EXAM_FACTS, home.MIDDLE = job["exam_facts"], job["middle"]
     seed, start = job["founder"], time.time()
     with tempfile.TemporaryDirectory() as folder:
-        lea = Pupil(Path(folder), seed)
+        lea = pupil(Path(folder), seed)
         lea.only_wrong, lea.sure = job["only_wrong"], job["sure"]
         teacher = school.Trainer(lea)
         chosen = choose(job["categories"], "small")

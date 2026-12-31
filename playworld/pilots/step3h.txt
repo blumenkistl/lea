@@ -1,0 +1,35 @@
+scene heard against seen, cosine of shape, material, act: [1. 1. 1.] least [1. 1. 1.]
+(100, 'whole', False, True) 505 s {'shape': '6/6 right, 0/6 bring the other field too', 'material': '6/6 right, 0/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 77, 'three words': 20, 'known wording': 37, 'new wording': 43, 'held seen': 75, 'held asked': 50})
+   (1600, {'seen': 100, 'three words': 27, 'known wording': 27, 'new wording': 60, 'held seen': 83, 'held asked': 17})
+(101, 'whole', False, True) 511 s {'shape': '6/6 right, 2/6 bring the other field too', 'material': '6/6 right, 1/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 80, 'three words': 40, 'known wording': 32, 'new wording': 30, 'held seen': 100, 'held asked': 17})
+   (1600, {'seen': 85, 'three words': 40, 'known wording': 32, 'new wording': 20, 'held seen': 100, 'held asked': 25})
+(100, 'whole', True, True) 589 s {'shape': '6/6 right, 0/6 bring the other field too', 'material': '6/6 right, 0/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 80, 'three words': 67, 'known wording': 57, 'new wording': 47, 'held seen': 50, 'held asked': 50})
+   (1600, {'seen': 100, 'three words': 93, 'known wording': 93, 'new wording': 73, 'held seen': 92, 'held asked': 75})
+(101, 'whole', True, True) 591 s {'shape': '6/6 right, 2/6 bring the other field too', 'material': '6/6 right, 1/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 80, 'three words': 55, 'known wording': 82, 'new wording': 50, 'held seen': 100, 'held asked': 50})
+   (1600, {'seen': 90, 'three words': 50, 'known wording': 82, 'new wording': 40, 'held seen': 100, 'held asked': 58})
+(100, 'glances', False, True) 523 s {'shape': '6/6 right, 0/6 bring the other field too', 'material': '6/6 right, 0/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 53, 'three words': 47, 'known wording': 50, 'new wording': 40, 'held seen': 67, 'held asked': 67})
+   (1600, {'seen': 93, 'three words': 80, 'known wording': 80, 'new wording': 80, 'held seen': 83, 'held asked': 92})
+(101, 'glances', False, True) 537 s {'shape': '6/6 right, 2/6 bring the other field too', 'material': '6/6 right, 1/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 70, 'three words': 55, 'known wording': 62, 'new wording': 50, 'held seen': 88, 'held asked': 67})
+   (1600, {'seen': 92, 'three words': 65, 'known wording': 80, 'new wording': 70, 'held seen': 100, 'held asked': 92})
+(100, 'glances', True, True) 586 s {'shape': '6/6 right, 0/6 bring the other field too', 'material': '6/6 right, 0/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 70, 'three words': 47, 'known wording': 67, 'new wording': 67, 'held seen': 42, 'held asked': 50})
+   (1600, {'seen': 87, 'three words': 73, 'known wording': 87, 'new wording': 63, 'held seen': 58, 'held asked': 50})
+(101, 'glances', True, True) 593 s {'shape': '6/6 right, 2/6 bring the other field too', 'material': '6/6 right, 1/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 50, 'three words': 65, 'known wording': 78, 'new wording': 40, 'held seen': 83, 'held asked': 50})
+   (1600, {'seen': 88, 'three words': 55, 'known wording': 100, 'new wording': 45, 'held seen': 100, 'held asked': 67})
+(100, 'whole', True, False) 518 s {'shape': '0/6 right, 0/6 bring the other field too', 'material': '0/6 right, 0/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 70, 'three words': 7, 'known wording': 57, 'new wording': 20, 'held seen': 50, 'held asked': 0})
+   (1600, {'seen': 83, 'three words': 47, 'known wording': 97, 'new wording': 37, 'held seen': 75, 'held asked': 0})
+(101, 'whole', True, False) 528 s {'shape': '0/6 right, 0/6 bring the other field too', 'material': '0/6 right, 0/6 bring the other field too'} {'Was': [], 'wenn': [], 'aus': [], 'eine': [], 'passiert': []}
+   (800, {'seen': 52, 'three words': 20, 'known wording': 55, 'new wording': 25, 'held seen': 58, 'held asked': 42})
+   (1600, {'seen': 92, 'three words': 45, 'known wording': 88, 'new wording': 30, 'held seen': 88, 'held asked': 0})
+
+real	10m2.500s
+user	90m55.667s
+sys	0m34.729s

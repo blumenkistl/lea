@@ -4,4 +4,5 @@ line-length = 110
 
 [lint.per-file-ignores]
 "experiments/*" = ["E402"]
+"playworld/pilots/*" = ["E401", "E402", "E701", "E702", "E731", "F401", "F403", "F405", "F841", "B905", "B023", "I001"]
 "physics.py" = ["E501"]  # its tables hold one fact per line
