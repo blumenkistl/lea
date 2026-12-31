@@ -69,3 +69,66 @@ Scheitert Schritt 2 oder 3, bleiben es zwei Brains, und das wird so berichtet.
 
 Schritt 1 rund 30 Minuten. Schritt 2 mit Bau rund 60 Minuten, davon 20 bis 40 Rechenzeit; vorher misst ein kurzer Probelauf,
 ob das stimmt. Schritt 3 ähnlich. Über 40 Minuten Rechenzeit läuft nichts ohne Rückfrage.
+
+## Einstell-Läufe zu Schritt 2 (30.12.2026)
+
+`playworld/run_joint.py`, Brains 100 und 101, 512 statt 1.024 Neuronen in der Mitte, Geografie. Sätze: Mittel aus gewohnter und
+neuer Frageform (je Prüfung 30 Fakten, darum rund 8 Punkte Zufall). Rohdaten in `playworld/results/joint-settings.jsonl`.
+
+| | Sätze: nur Sätze | Sätze: gemischt | nie Erlebtes, nur Wörter: gemischt |
+|---|---|---|---|
+| 234 Fragen, 1.200 Erlebnisse | 73 / 82 | 13 / 75 | 91 / 89 |
+| 594 Fragen, 1.500 Erlebnisse | 78 / 85 | 75 / 65 | 87 / 74 |
+
+- Erlebtes hält die Grenze von 70 %, ohne `bound` fällt es auf 7 und 4 %.
+- Sätze: Brain 100 holt auf (3 Punkte Abstand), Brain 101 nicht (20 Punkte). Schritt 2 ist damit nicht bestanden.
+
+**Größe und Lernen nur aus Fehlern**, 594 Fragen und 1.500 Erlebnisse, Brains 100 / 101, Sätze in Prozent:
+
+| | letzte Prüfung | Mittel der letzten drei | nie Erlebtes, nur Wörter |
+|---|---|---|---|
+| 512, nur Sätze | 78 / 85 | 77 / 79 | |
+| 512, gemischt, jedes Erlebnis | 75 / 65 | 64 / 59 | 87 / 74 |
+| 512, gemischt, nur falsch Vorhergesagtes | 67 / 90 | 56 / 81 | 89 / 70 |
+| 1.024, nur Sätze | 77 / 87 | 86 / 74 | |
+| 1.024, gemischt, jedes Erlebnis | 65 / 70 | 78 / 57 | 78 / 76 |
+| 1.024, gemischt, nur falsch Vorhergesagtes | 68 / 92 | 61 / 84 | 85 / 74 |
+
+- Nur aus Fehlern zu lernen hilft im Mittel, die Größe nicht erkennbar. Kein Aufbau hält bei beiden Brains die 5 Punkte.
+- Die Prüfungen springen stark (512, nur Fehler, Brain 100: 55, 82, 18, 67).
+- **Versprecher sind knapp:** Ab Frage 300 war bei richtig erinnertem Wort in 100 von 101 Fällen in den gemischten Brains genau
+  einer der 8 Wortteile falsch, sonst zwei. Nur mit Sätzen (1.024) kam das 4 Mal vor.
+
+**Ein Lehrer, der auch Wackeliges übt** (`--sure`): Ein richtig erinnertes und richtig gesagtes Wort wird einmal nachgeübt, wenn in
+einem der 8 Teile der beste Laut weniger als die Grenze vor dem zweiten liegt. 512, Erlebnisse nur aus Fehlern, Brains 100 / 101:
+
+| Grenze | nur Sätze, Mittel der letzten drei | gemischt, Mittel der letzten drei | nie Erlebtes, nur Wörter |
+|---|---|---|---|
+| keine | 77 / 79 | 56 / 81 | 89 / 70 |
+| 0,3 | 92 / 84 | 94 / 87 | 80 / 74 |
+| 0,45 | 96 / 94 | 96 / 94 | 85 / 67 |
+
+- Versprecher bei richtig erinnertem Wort nach Frage 300: keine mehr, in allen acht Brains.
+- Festgelegt für die Schlussprüfung: Grenze 0,3, weil dort bei beiden Brains auch das Erlebte über 70 % liegt. Gewertet wird bei
+  den Sätzen das Mittel der letzten drei Prüfungen, weil einzelne mit 30 Fakten zu stark schwanken.
+
+## Schlussprüfung zu Schritt 2 (30.12.2026): nicht bestanden
+
+`python playworld/run_joint.py --founders 0 1 2 3 --workers 8 --arms mixed sentences "no records" "wrong names" --out
+playworld/results/joint.jsonl`, 512 Neuronen in der Mitte, 594 Fragen, 1.500 Erlebnisse, 300 Benennungen. Bestanden hieß: 3 von 4
+gemischten Brains höchstens 5 Punkte hinter ihrem reinen Satz-Brain (Mittel der letzten drei Prüfungen) und mindestens 70 % auf
+nie erlebten Paaren, nur mit Wörtern (letzte Prüfung, 54 Fragen).
+
+| Brain | nur Sätze | gemischt | nie Erlebtes, gesehen | nur Wörter | |
+|---|---|---|---|---|---|
+| 0 | 92,8 | 93,3 | 89 | 66,7 | nein |
+| 1 | 92,2 | 96,7 | 80 | 63,0 | nein |
+| 2 | 93,3 | 88,9 | 85 | 77,8 | ja |
+| 3 | 71,1 | 87,2 | 100 | 83,3 | ja |
+
+- Die Sätze halten bei allen vier. Das Erlebte hält nur bei zweien; im Mittel 73 %.
+- Nur Wörter ohne `bound`: 0 % bei allen; mit falschen Namen 4, 0, 4 und 15 %. Die Antworten kommen aus dem Erlebten.
+- In Stufe 2 der Spielwelt hatte das Brain doppelt so viele Erlebnisse und Benennungen (3.000 und 600) und kam auf 98 %. Ob das
+  der Grund ist, ist nicht geprüft.
+- Ein erster Lauf mit 20 Brains zugleich brach ohne Ergebnis ab, weil der Speicher nicht reichte; "nacheinander" entfiel darum.
+- Die Brains 0 bis 3 sind damit verbraucht; eine neue Schlussprüfung braucht andere.
