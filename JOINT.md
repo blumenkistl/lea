@@ -303,3 +303,32 @@ Auch bei knappem Vorsprung geübt, Lektionen aus dem Erlebten mit einem Teil der
 - Das Erlebte besteht bei beiden Brains, die Sätze liegen 14 bis 29 Punkte zurück. Besser als mit voller Rate (72,2 / 51,1), aber
   schlechter als "nur bei Fehlern" (88,9 / 90,6 bei 70 / 67). Das bleibt der beste Stand.
 - Alles mit 512 Neuronen in der Mitte. Leas echte Größe, 1.024, ist hier nicht gemessen; in Schritt 2 half sie nicht erkennbar.
+
+## Einbau in Lea (31.12.2026): ein einziges Brain
+
+Auf Geralds Entscheidung eingebaut, obwohl Schritt 3 seine Bedingungen knapp verfehlt (bester Stand 88,9 / 90,6 bei 70 / 67) und
+keine Schlussprüfung hat. `seeing.py` ist der Teil von Lea, der sieht und erlebt.
+
+- Eine neu geborene Lea hat Augen und Handlungen (`state["sees"]`), 1.024 mittlere Neuronen, die Fassung "nur bei Fehlern, 45 %,
+  feste Spielsachen". Ein älteres Leben geht mit seinem Körper ohne Augen weiter; ein Zurücksetzen gibt den neuen.
+- Training: je Wissensfrage fünf Erlebnisse (`trainer.PLAYED`), die Prüfung fragt auch nach nie erlebten Paaren.
+- Die Seite "Spielwelt" läuft auf Lea selbst (`play.Shared`), nur bei einer Lea ohne Augen auf dem kleinen Brain daneben.
+- Antwortet sie auf der Seite "Fragen" mit einem der sieben Folgen-Wörter, prüft `doubt` statt des Satzes, ob Ding, Material und
+  Handlung vor ihr standen. Fehlt eines, fragt die Seite nach. Das ändert weder ihr Bild noch ihre Antwort.
+- Beim Einbau gefunden: Der stille Moment nach dem Bild galt im Fork als erzählt. Jedes Erlebnis schrieb so mindestens einen Eintrag
+  ins Satzgedächtnis und verschob die Zuordnung der Sätze. Behoben: Die Langzeiteinträge hören mit `bound_scene` nur, was die Sinne
+  gaben. Alle Läufe oben zu Schritt 3 mit bleibendem Bild hatten den Fehler noch; ihre Zahlen sind danach nicht wiederholt.
+
+### Probelauf nach dem Einbau (31.12.2026)
+
+Leas eigener Trainer, nur Geografie, Umfang klein, 366 Fragen, je Frage 5 Erlebnisse, ein Einstell-Brain (100), 30 Fakten je Prüfung:
+
+| Mitte | Sätze (vertraut / neu) | gesehen | gefragt, die drei Prüfungen | Dauer |
+|---|---|---|---|---|
+| 1.024, nur Sätze | 97 / 97 | | | 24 min |
+| 1.024, gemischt | 97 / 97 | 96 | 52, 78, 67 | 34 min |
+| 512, gemischt | 93 / 93 | 96 | 48, 59, 59 | 26 min |
+
+- Ein einziges Brain und wenige Sätze: ein Hinweis, keine Schlussprüfung. Alle Gebiete zugleich und das Umformen sind nicht gemessen.
+- Wo sie falsch antwortet, stimmt das Bild (108 von 108 Fragen, ein Brain nach 750 Erlebnissen). Sie mischt die Teile zweier Wörter,
+  vor allem "zerbricht" mit "liegt", und sagt dann kein Wort. Die Seite sagt das jetzt so.

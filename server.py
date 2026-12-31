@@ -16,13 +16,13 @@ from trainer import Trainer
 
 sys.path.insert(0, str(HERE / "playworld"))
 
-from play import Play, PlayError  # noqa: E402
+from play import Play, PlayError, World  # noqa: E402
 
 MAX_BODY = 2_000_000
 
 
 def make_handler(lea: Lea, trainer: Trainer, port: int,
-                 play: Play | None = None) -> type[BaseHTTPRequestHandler]:
+                 play: Play | World | None = None) -> type[BaseHTTPRequestHandler]:
     allowed_hosts = {f"localhost:{port}", f"127.0.0.1:{port}"}
     routes = {
         "/api/read": lambda d: lea.read(d["sentences"], bool(d.get("more"))),
@@ -30,15 +30,16 @@ def make_handler(lea: Lea, trainer: Trainer, port: int,
         "/api/reward": lambda d: lea.reward(d["id"]),
         "/api/correct": lambda d: lea.correct(d["id"], d["sentence"]),
         "/api/train": lambda d: trainer.start(d["questions"], d.get("size", "large"),
-                                              d.get("categories"), bool(d.get("rephrase"))),
+                                              d.get("categories"), bool(d.get("rephrase")),
+                                              bool(d.get("play"))),
         "/api/stop-training": lambda d: trainer.stop(),
         "/api/undo-training": lambda d: (lea.undo_training(), trainer.status())[1],
         "/api/reset": lambda d: trainer.reset(),
     }
-    if play:  # a second, small brain with a life of its own
+    if play:  # her own eyes, or for a Lea born without them a second, small brain
         routes |= {"/api/play-practise": lambda d: play.practise(d["trials"]),
                    "/api/play-stop": lambda d: play.stop(),
-                   "/api/play-expect": play.expect, "/api/play-do": play.do,
+                   "/api/play-expect": lambda d: play.expect(d), "/api/play-do": lambda d: play.do(d),
                    "/api/play-ask": lambda d: play.ask(d["text"], d.get("before", "")),
                    "/api/play-reset": lambda d: play.reset()}
 
@@ -110,7 +111,7 @@ if __name__ == "__main__":
     server = ThreadingHTTPServer(("127.0.0.1", args.port), BaseHTTPRequestHandler)
     life = Lea(args.life)
     server.RequestHandlerClass = make_handler(
-        life, Trainer(life), args.port, Play(args.life.with_name(f"{args.life.name}-playworld")))
+        life, Trainer(life), args.port, World(life, args.life.with_name(f"{args.life.name}-playworld")))
     if life.put_away:
         print("Lea hat jetzt ein größeres Brain und wurde dafür neu geboren. "
               f"Die alte liegt in {life.put_away}")

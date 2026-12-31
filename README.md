@@ -1,6 +1,6 @@
 # Lea
 
-One continuing brain, composed from the unchanged Cadence library, that hears German sentences and
+One continuing brain, composed from a fork of the Cadence library, that hears German sentences and
 answers questions with whole sentences. A research prototype on
 [Cadence](https://github.com/muellerberndt/cadence). An automatic teacher trains her; a person reads
 to her, asks, corrects and rewards her in the browser.
@@ -18,6 +18,7 @@ move that directory away to start with a newborn Lea.
 | --- | --- |
 | `lea.py` | the brain, hearing, answering, reward, correction, saving |
 | `curriculum.py` | what the trainer teaches: categories, sizes, and the facts held out for exams |
+| `seeing.py` | her eyes and the play world: naming toys, living what comes of an act, answering from it |
 | `trainer.py` | the automatic teacher and its exams |
 | `server.py` | the local web server (this machine only) |
 | `page.html` | the page, in the look of cadence.floatingpragma.ai; its texts are German |
@@ -33,7 +34,8 @@ move that directory away to start with a newborn Lea.
 | `experiments/` | separate trials and the results of measurements |
 | `knowledge/*.json` | the facts by category; the trainer offers every file it finds here |
 | `knowledge/*.txt` | the same sentences to read, or to upload on the page |
-| `vendor/cadence` | a fork of Cadence, so far unchanged (git submodule) |
+| `playworld/` | the play world itself, its page and the measurements that led to one brain (`JOINT.md`) |
+| `vendor/cadence` | a fork of Cadence with opt-in options for Lea (git submodule) |
 | `research/` | the experiments that led here (German notes in `CLAUDE.md`) |
 | `test_lea.py` | checks (needs `pytest`) |
 

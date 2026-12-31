@@ -16,7 +16,6 @@ from lea import (
     ASK,
     CHOICES,
     ECHO,
-    SILENCE,
     Lea,
     LeaError,
     in_full,
@@ -27,7 +26,8 @@ from lea import (
     written,
 )
 from rephrasing import pairs
-from server import make_handler
+from seeing import Trial
+from server import World, make_handler
 from trainer import Trainer
 
 
@@ -75,7 +75,8 @@ def test_a_life_goes_on_after_a_restart(lea, tmp_path):
     first, second = (np.load(x.directory / x.state["brain_file"]) for x in (lea, twin))
     assert first.files == second.files
     # a question is not saved with the brain: the counts of what was heard may differ, no more
-    counts = {"brain", *("memories/longterm/" + x for x in ("heard", "moments", "asked_counts", "questions"))}
+    counts = {"brain", *("memories/longterm/" + x for x in ("heard", "moments", "asked_counts", "questions")),
+              *("bound/store/" + x for x in ("deep", "faded", "state"))}
     assert all(np.array_equal(first[k], second[k]) for k in first.files if k not in counts)
 
 
@@ -123,7 +124,7 @@ def test_she_tells_one_sentence_after_another(tmp_path):
                     wrong += 1
                     target = np.eye(CHOICES)[spelling(lea._spell(word))].reshape(1, -1)
                     lea._listen(question if before is None else [], words[:i], told=before)
-                    lea.brain.lesson(SILENCE, targets=target)
+                    lea.brain.lesson(lea._by_sense(lea.silence), targets=target)
         if not wrong:
             break
     assert [written(x) for x in lea.go_on(first)] == text[1:]
@@ -193,6 +194,43 @@ def test_a_shaky_word_is_practised_until_it_is_sure(lea):
     assert lea._lead() >= 0.45
 
 
+def test_she_answers_from_what_she_has_lived_in_the_brain_that_reads(lea):
+    assert lea.sees and lea.pictured() == {}
+    rng = np.random.default_rng(3)
+    for _ in range(160):
+        lea.name(list(lea.toys)[int(rng.integers(36))], ("push", "drop", "water")[int(rng.integers(3))], rng)
+    assert not lea.brain.bound.store.gone.any()
+    lea._next_word(tokenize("Was passiert, wenn ein Teller aus Porzellan herunterfällt?"), [])
+    assert lea.pictured() == {"form": "plate", "material": "china", "act": "drop"}
+    lea._next_word(tokenize("Wo wohnt Anna Gruber?"), [])  # a new question, and no picture
+    assert lea.pictured() == {}
+    glass, wood = (Trial("ball", m, "drop", "red", 0.5) for m in ("glass", "wood"))
+    for _ in range(40):
+        if lea.live(glass) & lea.live(wood):
+            break
+    assert [lea.expects(t)[0]["outcome"] for t in (glass, wood)] == ["breaks", "lies"]
+    lea.save()
+    assert Lea(lea.directory).world == lea.world
+    assert lea.doubt(tokenize("Was?"), ["zerbricht", "."], {"form": "ball", "act": "drop"}) == {
+        "kind": "unseen", "words": ["material"]}
+    assert lea.doubt(tokenize("Was?"), [None], {"form": "ball", "material": "glass", "act": "drop"}) == {
+        "kind": "wordless", "words": []}
+
+
+def test_a_life_begun_without_eyes_goes_on(tmp_path, monkeypatch):
+    monkeypatch.setattr("lea.MIDDLE", 128)
+    old = Lea(tmp_path / "life", sees=False)
+    old.read([tokenize("Anna Gruber wohnt in Seeburg.")])
+    again = Lea(tmp_path / "life")
+    assert not again.sees and again.brain.inputs == old.brain.inputs
+    again.ask("Wo wohnt Anna Gruber?")
+    assert again.state["conversation"][-1]["recalled"][-2] == "Seeburg"
+    with pytest.raises(LeaError):
+        Trainer(again).start(10, play=True)
+    again.reset()
+    assert again.sees
+
+
 def test_training_exams_leave_no_trace_and_training_can_be_undone(lea, monkeypatch):
     monkeypatch.setattr("trainer.EXAM_FACTS", 2)
     trainer = Trainer(lea)
@@ -203,7 +241,7 @@ def test_training_exams_leave_no_trace_and_training_can_be_undone(lea, monkeypat
     trainer.start(6, "small", ["chemistry"])
     with pytest.raises(LeaError):
         lea.ask("Wo wohnt Anna Gruber?")
-    trainer.thread.join(120)
+    trainer.thread.join(900)
     status = trainer.status()
     assert status["problem"] is None and status["run"]["ended"] == "done"
     assert {s["source"] for s in lea.state["sentences"]} == {"user", "training"}
@@ -309,7 +347,7 @@ def test_two_facts_answer_one_question(tmp_path):
     def read(question):
         """The sentence she finds, untrained, for each word she has to say."""
         lea._listen(tokenize(question), [])
-        lea.brain.act(SILENCE, greedy=True)
+        lea._act(lea.silence)
         return written(lea.state["sentences"][lea.recalled()]["words"])
 
     question = "Welche Währung hat das Land , in dem die Stadt {} liegt ?"
@@ -478,7 +516,7 @@ def test_for_another_order_her_memory_goes_on_with_the_words_not_said_yet(lea):
 
     def due(sentence, said):
         lea._listen([*ASK, *tokenize(sentence)], tokenize(said))
-        lea.brain.act(SILENCE, greedy=True)
+        lea._act(lea.silence)
         return [w for w in tokenize(sentence) if lea._remembers(w)]
 
     for said, word in (("Im", "Jahr"), ("Im Jahr", "1950"), ("Im Jahr 1950 starb", "Karl"),
@@ -501,7 +539,7 @@ def test_she_answers_with_the_name_where_her_sentence_says_he_or_she(lea, monkey
         lea.hear_sentence(tokenize(f"{first} {last} hat einen Garten."), "user")
     question = tokenize("Was pflanzt Klara Lindner?")
     lea._listen(question, [])
-    lea.brain.act(SILENCE, greedy=True)
+    lea._act(lea.silence)
     assert lea._remembers("Klara")
     assert lea.state["sentences"][lea.recalled()]["words"][0] == "Sie"  # and not where the name stands
     entry = lea.ask("Was pflanzt Klara Lindner?")
@@ -531,3 +569,32 @@ def test_a_question_may_go_on_with_the_last_one(lea):
     assert "Linz" in entry["recalled"]
     lea.correct(entry["id"], "Rita Sommer kam in Linz zur Welt.")
     assert not lea.talk and [" ".join(s["words"]) for s in lea.state["sentences"]] == sentences
+
+
+def test_the_play_world_runs_on_lea_herself_where_she_has_eyes(lea, tmp_path):
+    world = World(lea, tmp_path / "apart")
+    status = world.practise(12)
+    assert status["shared"]
+    with pytest.raises(LeaError):
+        lea.read([tokenize("Anna Gruber wohnt in Seeburg.")])
+    world.shared.thread.join()
+    assert world.status()["problem"] is None and lea.world["trials"] == 12 and not lea.training
+    assert 0 <= world.status()["exams"][-1]["words"] <= 1
+    form, material, act = lea.never_lived()[0]
+    thing = {"form": form, "material": material, "act": act, "colour": "red", "size": 0.5}
+    assert len(world.expect(thing)["expects"]) == 7
+    world.do(thing)
+    assert lea.times((form, material, act)) == 1
+    answer = world.ask("Was passiert, wenn ein Teller herunterfällt?", "")
+    assert answer["asks"]  # which material
+    assert len(world.ask("Was passiert, wenn ein Teller aus Porzellan herunterfällt?", "")["expects"]) == 7
+    assert not (tmp_path / "apart").exists()  # no second brain was born
+
+
+def test_training_can_mix_sentences_and_experiences(lea, monkeypatch):
+    monkeypatch.setattr("trainer.EXAM_FACTS", 2)
+    trainer = Trainer(lea)
+    trainer.run(4, "small", ["geography"], play=True)
+    run = lea.state["training"][-1]
+    assert run["played"] == 5 * run["asked"] == lea.world["trials"]
+    assert {"known_wording", "lived", "lived_seen"} <= set(run["exams"][-1])

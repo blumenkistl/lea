@@ -101,7 +101,8 @@ class Pupil(home.Lea):
         self.lessons = 0
         self.slips: list[list[int]] = []  # how many of the 8 parts were wrong, by question
         self.asked = 0
-        super().__init__(*args, **settings)
+        # the body of ``joint_body``, not the one Lea is born with since this was measured
+        super().__init__(*args, sees=False, **settings)
 
     def teach(self, *args, **settings) -> list[dict]:
         return super().teach(*args, **{**settings, "sure": self.sure})

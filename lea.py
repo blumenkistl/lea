@@ -52,6 +52,7 @@ import numpy as np  # noqa: E402
 from cadence import Brain  # noqa: E402
 
 from knowledge import TOKEN, tokenize  # noqa: E402
+from seeing import AS_SAID, EYES, SENSES, SIGHT, Seeing  # noqa: E402
 
 PARTS, CHOICES = 8, 4  # a word is said in 8 parts of 4: 65,536 spellings
 MAX_VOCABULARY = 50_000  # different words heard, below the 65,536 spellings
@@ -99,7 +100,7 @@ FOLLOWING = {"er", "sie", "es", "ihn", "ihm", "ihr", "und", "dort", "da", "land"
 LOOSE = {"ist", "hat", "von", "für"}  # words that may change with the order
 TELL = {"erzähl", "erzähle", "erzählst", "erzählen", "weißt"}
 FOLD = str.maketrans({"ä": "a", "ö": "o", "ü": "u", "ß": "s"})
-SILENCE = np.zeros((1, INPUTS))
+SILENCE = np.zeros((1, INPUTS))  # of a life without eyes
 
 
 def same(said: list[str | None], words: list[str]) -> bool:
@@ -203,8 +204,8 @@ def spelling(number: int) -> np.ndarray:
     return np.array(np.unravel_index(number, (CHOICES,) * PARTS))
 
 
-class Lea:
-    def __init__(self, directory: Path, seed: int = 0) -> None:
+class Lea(Seeing):
+    def __init__(self, directory: Path, seed: int = 0, sees: bool = True) -> None:
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
         self.lock = threading.RLock()
@@ -223,7 +224,7 @@ class Lea:
         if (self.directory / "life.json").exists():
             self._load()
         else:
-            self._be_born(seed)
+            self._be_born(seed, sees)
 
     def _put_away_old_life(self) -> None:
         """An older life cannot go on in this brain. Its directory is kept beside the new one."""
@@ -241,20 +242,33 @@ class Lea:
         self.directory.mkdir()
         self.put_away = place
 
-    def _be_born(self, seed: int) -> None:
-        self.brain = Brain.compose(
-            INPUTS, PARTS * CHOICES, slots=(CHOICES,) * PARTS, modules=(MIDDLE,), seed=seed,
-            backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
-            longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
-            longterm_motor=0.05, longterm_rest=True, longterm_own=OWN,
-            longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True,
-            longterm_named=True, longterm_talked=TALK)
-        self.brain.longterm.counting = False  # but in ``hear_question``
+    def _take_body(self) -> None:
+        """The channels of this life. Born with eyes she has them, and the acts, between her ears and
+        her own voice, which has to stay last. An older life goes on without."""
+        self.sees = bool(self.state.get("sees"))
+        sight = SIGHT if self.sees else 0
+        self.own, self.inputs = OWN + sight, INPUTS + sight
+        self.silence = np.zeros((1, self.inputs))
+        if self.sees:
+            self._open_eyes()
+
+    def _be_born(self, seed: int, sees: bool = True) -> None:
         self.state = {"format": FORMAT, "born": time.strftime("%Y-%m-%d %H:%M"), "seed": seed,
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
                       "spans": [], "conversation": [], "training": [], "helper_words": list(GRAMMAR),
                       # practised from birth on; later it would cost her the answers
-                      "rephrases": True}
+                      "rephrases": True, "sees": sees}
+        self._take_body()
+        senses = {"senses": {"heard": OWN, "eyes": EYES.widths, "act": SIGHT - sum(EYES.widths.values()),
+                             "own": INPUTS - OWN}, **SENSES} if sees else {"inputs": INPUTS}
+        self.brain = Brain.compose(
+            actions=PARTS * CHOICES, slots=(CHOICES,) * PARTS, modules=(MIDDLE,), seed=seed,
+            backend="cpu", message=280, message_fan_in=220, longterm=RECORDS, longterm_turn=TURN,
+            longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
+            longterm_motor=0.05, longterm_rest=True, longterm_own=self.own,
+            longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True,
+            longterm_named=True, longterm_talked=TALK, **senses)
+        self.brain.longterm.counting = False  # but in ``hear_question``
         self._index()
         self.save()
 
@@ -269,7 +283,7 @@ class Lea:
         memory.asked, memory.counting = True, False  # she counts from here on, in ``hear_question``
         if memory.own is not None:
             return
-        memory.rest, memory.own = True, OWN
+        memory.rest, memory.own = True, self.own
         heard = set()
         for key in self.state["spellings"]:
             for x in (self._heard(key), *(self._moment("piece " + p) for p in pieces(key))):
@@ -312,6 +326,7 @@ class Lea:
 
     def _load(self) -> None:
         self.state = json.loads((self.directory / "life.json").read_text(encoding="utf-8"))
+        self._take_body()
         self.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
         self._link_facts(self.brain)
         self._text = []
@@ -325,6 +340,7 @@ class Lea:
         other.latest = other.found = other.through = other._still_hears = None
         other.state, other._text = copy.deepcopy(self.state), []
         other._naming, other.talk, other.firmed = False, [], 0
+        other._take_body()
         other.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
         other._link_facts(other.brain)
         other._index()
@@ -363,6 +379,7 @@ class Lea:
             self.state = old
             self.state["version"] = max(old["version"], int(re.findall(r"\d+", current)[0]))
             self.state["brain_file"] = current  # replaced by the save below
+            self._take_body()
             self._index()
             self.save()
             shutil.rmtree(folder)
@@ -419,25 +436,59 @@ class Lea:
         return self.state["spellings"][key][0]
 
     def _heard(self, word: str) -> np.ndarray:
-        x = np.zeros((1, INPUTS))
+        x = np.zeros((1, self.inputs))
         x[0, fx.form(word.lower())] = 1.0
         x[0, fx.WIDTH + np.arange(PARTS) * CHOICES + spelling(self._spell(word))] = 1.0
         return x
 
-    @staticmethod
-    def _own_voice(said: list[str]) -> np.ndarray:
-        """Her last two words as she hears herself; at the start, that she has said nothing."""
-        last, before = [*(w.lower() for w in reversed(said[-2:])), "", ""][:2]
-        x = np.zeros((1, INPUTS))
-        x[0, OWN + fx.form("own last " + last)] = 1.0
-        x[0, OWN + fx.form("own before " + before)] = 1.0
+    def _act(self, moment: np.ndarray, **settings) -> np.ndarray:
+        """She lives one moment."""
+        return self.brain.act(self._by_sense(moment), **({"greedy": True} | settings))
+
+    def _by_sense(self, x: np.ndarray) -> np.ndarray | dict:
+        """With eyes a moment is given sense by sense: only so do the records of what she saw complete
+        what she hears."""
+        if not self.sees:
+            return x
+        return {name: {k: x[:, a:b] for k, (a, b) in span.items()} if isinstance(span, dict)
+                else x[:, span[0]:span[1]] for name, span in self.brain._senses["named"].items()}
+
+    def _turn(self) -> np.ndarray:
+        x = np.zeros((1, self.inputs))
+        x[0, TURN] = 1.0
         return x
 
-    @staticmethod
-    def _moment(*sounds: str, own: bool = False) -> np.ndarray:
-        x = np.zeros((1, INPUTS))
+    def _forget_moment(self) -> None:
+        self._still_hears = None
+        self.brain.reset()
+
+    def _share(self, word: str) -> float:
+        """How likely this word is now, at the brain's own temperature."""
+        actor = self.brain.basal_ganglia
+        chances = np.asarray(actor.probabilities(actor.state)).reshape(PARTS, CHOICES)
+        return float(np.prod(chances[np.arange(PARTS), spelling(self._spell(word))]))
+
+    def _practise_word(self, word: str) -> bool:
+        """She says her next word; where it is another than this one she gets one lesson."""
+        parts, before = spelling(self._spell(word)), stream_state(self.brain)
+        if np.array_equal(np.asarray(self._act(self.silence)).reshape(-1), parts):
+            return True
+        resume(self.brain, before)
+        self.brain.lesson(self._by_sense(self.silence), targets=np.eye(CHOICES)[parts].reshape(1, -1))
+        return False
+
+    def _own_voice(self, said: list[str]) -> np.ndarray:
+        """Her last two words as she hears herself; at the start, that she has said nothing."""
+        last, before = [*(w.lower() for w in reversed(said[-2:])), "", ""][:2]
+        x = np.zeros((1, self.inputs))
+        x[0, self.own + fx.form("own last " + last)] = 1.0
+        x[0, self.own + fx.form("own before " + before)] = 1.0
+        return x
+
+    def _moment(self, *sounds: str, own: bool = False) -> np.ndarray:
+        x = np.zeros((1, self.inputs))
         for sound in sounds:
-            x[0, own * OWN + fx.form(sound)] = 1.0
+            x[0, own * self.own + fx.form(sound)] = 1.0
         return x
 
     def _listen(self, words: list[str], said: list[str], then: str | None = None,
@@ -465,18 +516,16 @@ class Lea:
                 moments += [self._moment(x, own=True) for x in (word, *("piece " + p for p in pieces(word)))]
             self.brain.reset()
             for moment in moments:
-                self.brain.act(moment, greedy=True)
+                self._act(moment)
             self._still_hears = (heard, stream_state(self.brain))
-        turn = np.zeros((1, INPUTS))
-        turn[0, TURN] = 1.0
         # from "er" to a name and back her memory needs to know how far she has come, as there
         self._naming = bool(said) and (self._naming or self.brain.longterm.named is not None)
         repeats = said if to_rephrase(words) is not None or self._naming else []
         for moment in (*(self._moment(w.lower(), own=True) for w in repeats),
-                       self._own_voice([*(told or []), *said]), turn):
-            self.brain.act(moment, greedy=True)
+                       self._own_voice([*(told or []), *said]), self._turn()):
+            self._act(moment)
         if then is not None:
-            self.brain.act(self._heard(then), greedy=True)
+            self._act(self._heard(then))
 
     @contextmanager
     def _told(self):
@@ -523,7 +572,7 @@ class Lea:
                    told: list[str] | None = None) -> str | None:
         """The word she says next, or None for babble."""
         self._listen(question, said, told=told)
-        choice = np.asarray(self.brain.act(SILENCE, greedy=True)).reshape(-1)
+        choice = np.asarray(self._act(self.silence)).reshape(-1)
         agent = self.brain.basal_ganglia
         chance = self._chance(np.asarray(agent.probabilities(agent.state, temperature=TEMPERATURE))
                               .reshape(PARTS, CHOICES).argmax(1))
@@ -579,7 +628,7 @@ class Lea:
         if not self.talk:
             return True
         self._listen(question, [])
-        self.brain.act(SILENCE, greedy=True)
+        self._act(self.silence)
         equal, share = self.brain.longterm.fit or (1, 0.0)
         if share >= (FITS if equal > 1 else STRANGE):
             return True
@@ -667,7 +716,8 @@ class Lea:
         return [w for w in dict.fromkeys(question) if is_word(w) and w.lower() not in held
                 and not any(related(w, h, w.lower() in self._cases) for h in words)]
 
-    def doubt(self, question: list[str], said: list[str | None]) -> dict | None:
+    def doubt(self, question: list[str], said: list[str | None],
+              picture: dict[str, str] | None = None) -> dict | None:
         """Why Lea should ask back instead of answering, or None.
 
         Her certainty does not tell: she answers about strangers as surely as about people she
@@ -677,6 +727,11 @@ class Lea:
         if heard is not None:
             return (None if reordered(said, heard) else
                     {"kind": "babble" if said[-1] is None else "jumble", "words": []})
+        if picture is not None and said[0] in AS_SAID and said[-1] is not None:
+            missing = [part for part in ("form", "material", "act") if part not in picture]
+            return {"kind": "unseen", "words": missing} if missing else None
+        if picture is not None and said[0] is None and len(picture) == 3:
+            return {"kind": "wordless", "words": []}  # all she was asked about stands before her
         if self.found is None:
             return {"kind": "nothing", "words": []}
         if None not in said and self.holds(said) and not self.missing(question, said):
@@ -769,12 +824,10 @@ class Lea:
         self.brain.reset()
         for word in words:
             for moment in (self._heard(word), *(self._moment("piece " + p) for p in pieces(word))):
-                self.brain.act(moment, greedy=True)
-        turn = np.zeros((1, INPUTS))
-        turn[0, TURN] = 1.0
-        self.brain.act(turn, greedy=True)
+                self._act(moment)
+        self._act(self._turn())
         self.brain.longterm.counting = True
-        self.brain.act(SILENCE, greedy=True)
+        self._act(self.silence)
         self.brain.longterm.counting = False
 
     def teach(self, question: list[str], sentence: list[str], by_heart: bool = True,
@@ -811,7 +864,7 @@ class Lea:
             for _ in range(1 if right else LESSONS):
                 self._listen(question, sentence[:i])
                 # targets, not labels: a label is skipped once the best guess is right, sure or not
-                self.brain.lesson(SILENCE, targets=target)
+                self.brain.lesson(self._by_sense(self.silence), targets=target)
                 self._still_hears = None  # her synapses have changed
         return wrong
 
@@ -878,7 +931,8 @@ class Lea:
             self.hear_question(words)
             clear = self._goes_on(words)
             said = self.answer(words)
-            doubt = self.doubt(words, said) if clear else {"kind": "lost", "words": []}
+            picture = self.pictured() if self.sees and said[0] in {None, *AS_SAID} else None
+            doubt = self.doubt(words, said, picture) if clear else {"kind": "lost", "words": []}
             # in the ring stands the sentence as it was told
             named = self.found is not None and self.says(said, words, self.found)
             told = self.state["sentences"][self.found]["words"] if named else said
@@ -891,6 +945,8 @@ class Lea:
                      "through": None if self.through is None else
                      self.state["sentences"][self.through]["words"],
                      "found": self.found,
+                     # what stood before her when she said what she has lived, or found no word for it
+                     "picture": picture if said[0] or doubt and doubt["kind"] == "wordless" else None,
                      "named": self._named(words, self.found),  # who "er" or "sie" is
                      "doubt": doubt,
                      "talk": self.talk,  # what she heard it after, and the question that was
@@ -921,9 +977,10 @@ class Lea:
             question, said = entry["question"], entry["said"]
             for i, word in enumerate(said):
                 self._listen(question, said[:i])
-                choice = np.asarray(self.brain.act(SILENCE, temperature=TEMPERATURE)).reshape(-1)
+                choice = np.asarray(self._act(self.silence, greedy=False,
+                                              temperature=TEMPERATURE)).reshape(-1)
                 if np.array_equal(choice, spelling(self._spell(word))):
-                    self.brain.learn([1.0], [True], SILENCE)
+                    self.brain.learn([1.0], [True], self._by_sense(self.silence))
                     self._still_hears = None
             entry["reward"] = 1
             if to_rephrase(question) is None:
@@ -973,6 +1030,7 @@ class Lea:
             conversation = self.state["conversation"]
             own = [x["words"] for x in self.state["sentences"] if x["source"] == "user"]
             return {"born": self.state["born"], "brain": self.vitals(), "questions": len(conversation),
+                    "sees": self.sees, "lived": self.world["trials"] if self.sees else 0,
                     "corrections": sum(e["correction"] is not None for e in conversation),
                     "words": len(self.state["spellings"]), "sentence_count": len(own),
                     "trained_count": len(self.state["sentences"]) - len(own),

@@ -22,6 +22,8 @@ EXAM_FACTS = 60  # per exam, asked in both kinds of wording
 REPHRASED = 12  # sentences said in another order per round, beside the questions
 REPHRASED_EXAM = 30  # such sentences per exam, never practised
 REPHRASED_PASSED = 0.8  # and the share of them she must get right, where she practises that
+PLAYED = 5  # experiences in the play world beside each question, where she has eyes
+PLAYED_PASSED = 0.7  # and the share of questions about what she never lived that she must get right
 PASSED = 0.95  # training ends when two exams in a row reach this in both wordings
 # the better the last exam, the gentler the lessons, so that new words do not push out old ones
 GENTLER = ((0.8, 1.0), (0.9, 0.5), (1.01, 0.25))
@@ -46,9 +48,9 @@ class Trainer:
 
     # --- one training ---------------------------------------------------------------------------
 
-    def exam(self, number: int, pairs_held: list[Pair] | None = None) -> dict:
+    def exam(self, number: int, pairs_held: list[Pair] | None = None, play: bool = False) -> dict:
         """Share of questions about held-out facts answered with the right sentence, word for word,
-        and of held-out sentences said in the other order."""
+        of held-out sentences said in the other order, and of questions about what she never lived."""
         twin, rng = self.lea.twin(), np.random.default_rng([self.lea.state["seed"], 1, number])
         told = pick(rng, self.examined, EXAM_FACTS)
         turned = pick(rng, pairs_held or [], REPHRASED_EXAM)
@@ -75,7 +77,8 @@ class Trainer:
                 twin.hear_sentence(list(pair.heard), "exam")
             said += same(twin.answer(pair.question), pair.asked)
             done += 1
-        return {**out, **({"rephrased": round(said / len(turned), 3)} if turned else {})}
+        return {**out, **({"rephrased": round(said / len(turned), 3)} if turned else {}),
+                **(twin.world_exam(number) if play else {})}
 
     def _show(self, phase: str, done: int, total: int) -> None:
         """What the page's progress bar shows: "exam", "practice", "reading" or "telling"."""
@@ -119,7 +122,7 @@ class Trainer:
                                 "said": written([*pair.asked[:first["at"]], first["said"]])}]
 
     def run(self, questions: int, size: str = "large",
-            categories: list[str] | None = None, rephrase: bool = False) -> None:
+            categories: list[str] | None = None, rephrase: bool = False, play: bool = False) -> None:
         lea, categories = self.lea, categories or list(CATEGORIES)
         chosen, self.examined = choose(categories, size), examined(categories)
         number = len(lea.state["training"])
@@ -132,7 +135,9 @@ class Trainer:
                "categories": categories, "asked": 0,
                "corrected": 0, "mistakes": [], "ended": None,
                "rephrased": 0,
-               "exams": [{"asked": 0, **self.exam(100 * number, held)}]}
+               "exams": [{"asked": 0, **self.exam(100 * number, held, play)}]}
+        if play:
+            run["played"] = 0
         lea.state["training"].append(run)
         known = [f for f in taught(chosen) if lea.holds(f.words, f.before)]  # they return as review
         unread = pick(rng, [f for f in taught(chosen) if not lea.holds(f.words, f.before)],
@@ -162,14 +167,19 @@ class Trainer:
                         self._rephrase(task, run)
                     elif not self._ask(task, rng, run):
                         missed.append(task)
+                    for _ in range(PLAYED if play and not isinstance(task, Pair) else 0):
+                        lea.set_lesson_rate(rate)
+                        lea.play(rng)
+                        run["played"] += 1
             stopped = self.stop_requested.is_set()
             done = run["asked"] >= questions
             if stopped or done or run["asked"] >= run["exams"][-1]["asked"] + EXAM_EVERY:
                 lea.save()
                 run["exams"].append({"asked": run["asked"],
-                                     **self.exam(100 * number + len(run["exams"]), held)})
+                                     **self.exam(100 * number + len(run["exams"]), held, play)})
                 passed = [min(e["known_wording"], e["new_wording"]) >= PASSED
                           and e.get("rephrased", 1) >= REPHRASED_PASSED
+                          and e.get("lived", 1) >= PLAYED_PASSED
                           for e in run["exams"][-2:]]
                 run["ended"] = ("stopped" if stopped else "passed" if all(passed)
                                 else "done" if done else None)
@@ -197,7 +207,7 @@ class Trainer:
     # --- for the page ---------------------------------------------------------------------------
 
     def start(self, questions: int, size: str = "large",
-              categories: list[str] | None = None, rephrase: bool = False) -> dict:
+              categories: list[str] | None = None, rephrase: bool = False, play: bool = False) -> dict:
         if type(questions) is not int or not 1 <= questions <= 20_000:
             raise LeaError("Bitte 1 bis 20.000 Fragen wählen.")
         if size not in SIZES:
@@ -210,6 +220,8 @@ class Trainer:
             raise LeaError("Dieses Wissensgebiet gibt es nicht.")
         if rephrase and not self.lea.state.get("rephrases"):
             raise LeaError("Sätze umformen lernt nur eine neue Lea, von Anfang an.")
+        if play and not self.lea.sees:
+            raise LeaError("Diese Lea hat keine Augen. Die Spielwelt übt nur eine neu geborene Lea mit.")
         if rephrase and not {p.heard for p in pairs()} & {f.words for f in choose(categories, size)}:
             raise LeaError("Zum Umformen bitte auch Berühmte Personen oder Städte und Natur wählen.")
         with self.lea.lock:
@@ -219,13 +231,14 @@ class Trainer:
         self.stop_requested.clear()
         self.problem = None
         self.thread = threading.Thread(target=self._work, daemon=True,
-                                       args=(questions, size, categories, rephrase))
+                                       args=(questions, size, categories, rephrase, play))
         self.thread.start()
         return self.status()
 
-    def _work(self, questions: int, size: str, categories: list[str], rephrase: bool) -> None:
+    def _work(self, questions: int, size: str, categories: list[str], rephrase: bool,
+              play: bool) -> None:
         try:
-            self.run(questions, size, categories, rephrase)
+            self.run(questions, size, categories, rephrase, play)
         except Exception as error:  # the page must learn of it; the last saved life goes on
             with self.lea.lock:
                 self.lea._load()
@@ -249,5 +262,6 @@ class Trainer:
                 "progress": self.progress if self.lea.training else None,
                 "problem": self.problem, "run": runs[-1] if runs else None, "runs": len(runs),
                 "categories": COUNTS,
+                "can_play": self.lea.sees,
                 "can_rephrase": bool(self.lea.state.get("rephrases")),
                 "can_reset": True, "can_undo": (self.lea.directory / "before-training").exists()}

@@ -326,6 +326,10 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   getrennt von Lea; ihr Zurücksetzen lässt es unberührt. `understood` macht aus deutschen Formen die 15 Wörter, mehr nicht.
   Verbinden mit Lea: Plan in `JOINT.md` (ein neues Brain; `bound` braucht im Fork `cortex_reads="observation"` mit `message`).
   Schritt 2 (ein Brain für beides): erster Anlauf 2 von 4 Brains, zweiter mit doppelt so viel Spielwelt 3 von 4, bestanden (512, Geografie).
+  Schritt 3 (Fragen aus Erlebtem beantworten): bester Stand auf den Einstell-Brains Sätze 89/91 % (allein 96/94), nie Erlebtes 70/67 %,
+  knapp nicht bestanden, keine Schlussprüfung. Trotzdem auf Geralds Entscheidung eingebaut: `seeing.py`, eine neu geborene Lea hat Augen,
+  Training mit 5 Erlebnissen je Frage, Seite "Spielwelt" auf demselben Brain. Alte Leben laufen ohne Augen weiter. `FORMAT` dafür
+  nicht erhöht, sonst würde das laufende Leben weggelegt. Mit Augen dauert ein Schritt etwa 1,4-mal so lang.
 - Lehrer übt auch Wackeliges (`SURE` = 0,45, `Lea.teach(sure=)`, 31.12.2026): Versprecher bei richtig erinnertem Wort waren fast immer
   genau einer von 8 Wortteilen. Liegt der beste Laut eines Teils zu knapp vorn, gibt der Trainer eine Lektion mehr. Im Versuch
   (512, Geografie, 594 Fragen, Brains 100/101) richtige Sätze 77/79 -> 96/94 %. Mit den sanfteren Lektionen des Trainers

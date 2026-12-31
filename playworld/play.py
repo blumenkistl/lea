@@ -10,15 +10,21 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import threading
 import warnings
 from datetime import datetime
 from pathlib import Path
 
 import numpy as np
+
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+
 from brain import Listener, cd
 from words import Lexicon
 from world import ACTS, COLOURS, FORMS, MATERIALS, NAMED, Pair, Trial, label, observe, split, trial
+
+from seeing import question as asked_of
 
 GERMAN = {
     "ball": "Kugel", "egg": "Ei", "roller": "Walze", "block": "Klotz", "plate": "Teller",
@@ -266,11 +272,123 @@ class Play:
         return self.status()
 
     def status(self) -> dict:
+        return self._status(self.state["born"], self.listener.brain)
+
+    def _status(self, born: str, brain) -> dict:
         lived = set(self.state["lived"].copy())
         return {"running": self.running and self.progress is not None, "progress": self.progress,
-                "problem": self.problem, "born": self.state["born"], "trials": self.state["trials"],
+                "problem": self.problem, "born": born, "trials": self.state["trials"],
                 "named": self.state["named"], "names": NAMES, "exams": self.state["exams"],
                 "never": [list(p) for p in self.held if " ".join(p) not in lived],
-                "neurons": self.listener.brain.connectome.n, "german": GERMAN,
+                "neurons": brain.connectome.n, "german": GERMAN,
                 "forms": list(FORMS), "materials": list(MATERIALS), "acts": list(ACTS),
                 "colours": list(COLOURS)}
+
+
+class Shared(Play):
+    """The same page where Lea herself has eyes: one brain, her life, her memory and her words."""
+
+    def __init__(self, lea) -> None:
+        self.lea, self.lock = lea, lea.lock
+        self.stop_requested = threading.Event()
+        self.thread, self.progress, self.problem = None, None, None
+
+    @property
+    def held(self) -> list[Pair]:
+        return self.lea.held_pairs
+
+    @property
+    def state(self) -> dict:
+        return self.lea.world
+
+    def _idle(self) -> None:
+        super()._idle()
+        self.lea._not_training()
+
+    def practise(self, trials: int) -> dict:
+        if not isinstance(trials, int) or isinstance(trials, bool) or not 1 <= trials <= 10_000:
+            raise PlayError("Bitte eine Zahl zwischen 1 und 10.000 angeben.")
+        with self.lock:
+            self._idle()
+            self.lea.back_up()
+            self.lea.training = True
+        self.stop_requested.clear()
+        self.problem, self.progress = None, {"done": 0, "total": trials}
+        self.thread = threading.Thread(target=self._practise, args=(trials,), daemon=True)
+        self.thread.start()
+        return self.status()
+
+    def _practise(self, trials: int) -> None:
+        lea = self.lea
+        rng = np.random.default_rng([lea.state["seed"], 7, lea.world["trials"]])
+        try:
+            for i in range(trials):
+                if self.stop_requested.is_set():
+                    break
+                with self.lock:
+                    lea.play(rng)
+                self.progress = {"done": i + 1, "total": trials}
+            with self.lock:
+                lea.save()
+            self._exam()
+            with self.lock:
+                lea.save()
+        except Exception as error:  # noqa: BLE001  (the page says what happened)
+            with self.lock:
+                lea._load()
+            self.problem = f"Das Üben ist abgebrochen, es gilt der Stand davor: {error}"
+        finally:
+            self.progress = None
+            lea.training = False
+
+    def _exam(self) -> None:
+        world = self.lea.world
+        found = self.lea.twin().world_exam(world["trials"])
+        exam = {"trials": world["trials"], "pairs": len(self.lea.never_lived())}
+        if found:
+            exam |= {"seen": found["lived_seen"], "words": found["lived"]}
+        world["exams"] = [*world["exams"][-19:], exam]
+
+    def _expects(self, t: Trial, sight: bool) -> list[dict]:
+        if sight:
+            return self.lea.expects(t)
+        self.lea._next_word(asked_of(t, 0), [])  # she hears a whole question, word for word
+        return self.lea.weighs()
+
+    def _recalls(self, t: Trial) -> dict:
+        self.lea._next_word(asked_of(t, 0), [])
+        return {"form": None, "material": None, "act": None} | self.lea.pictured()
+
+    def _live(self, t: Trial) -> None:
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", RuntimeWarning)
+            self.lea.live(t)
+
+    def _save(self) -> None:
+        self.lea.save()
+
+    def _load(self) -> None:
+        self.lea._load()
+
+    def reset(self) -> dict:
+        raise PlayError("Hier spielt Lea selbst. Zurücksetzen geht auf der Seite „Training“.")
+
+    def status(self) -> dict:
+        return {**self._status(self.lea.state["born"], self.lea.brain), "shared": True,
+                "running": self.running}
+
+
+class World:
+    """What the page's play world runs on: Lea where she has eyes, else the small brain beside her."""
+
+    def __init__(self, lea, directory: Path) -> None:
+        self.lea, self.directory = lea, directory
+        self.apart: Play | None = None
+        self.shared = Shared(lea)
+
+    def __getattr__(self, name: str):
+        if self.lea.sees:
+            return getattr(self.shared, name)
+        if self.apart is None:
+            self.apart = Play(self.directory)
+        return getattr(self.apart, name)

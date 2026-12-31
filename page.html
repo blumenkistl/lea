@@ -77,15 +77,17 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button><button id="reset-button" class="danger" hidden>Lea zurücksetzen</button></div>
 <div class="row"><label id="rephrase-row" hidden><input type="checkbox" id="rephrase" checked> Auch Sätze umformen üben („Mark Twain starb im Jahr 1910.“ → „Im Jahr 1910 starb Mark Twain.“)</label></div>
 <p class="muted" id="rephrase-hint" hidden></p>
+<div class="row"><label id="with-play-row" hidden><input type="checkbox" id="with-play" checked> Dazu die Spielwelt: 5 Erlebnisse je Frage</label></div>
+<p class="muted" id="with-play-hint" hidden></p>
 <div id="progress" hidden><div class="row"><span id="progress-name"></span><span id="progress-count"></span></div>
 <div class="track" id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-name"><i></i></div></div>
 <div id="training-status" role="status"></div>
-<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span></div><div id="curve"></div>
+<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span><span id="lived-legend" hidden><i style="background:#d1607f"></i>nach nie Erlebtem gefragt</span></div><div id="curve"></div>
 <details><summary>Prüfungen als Tabelle</summary><table id="exam-table"></table></details>
 <details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
 </section>
 <section data-page="fragen"><h2>Fragen</h2>
-<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
+<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Hat sie auch in der Spielwelt geübt, frag sie: „Was passiert, wenn ein Teller aus Porzellan herunterfällt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
 <form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
 <p id="question-wait" class="asks" hidden>Lea trainiert gerade. Fragen und Vorlesen geht wieder, sobald sie fertig ist.</p>
 <div id="question-error" class="error" role="alert"></div>
@@ -100,7 +102,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <details><summary>Was Lea sich gemerkt hat</summary><ul class="sentences" id="remembered"></ul></details>
 </section>
 <section class="wide" data-page="spielwelt" hidden><h2>Üben</h2>
-<p class="muted">In der Spielwelt lebt ein zweites, kleines Brain, getrennt von Lea. Es lernt aus Erlebtem statt aus Sätzen: Was passiert, wenn man etwas anstößt, fallen lässt oder ins Wasser legt? Beim Üben erlebt es zufällige Beispiele ohne Worte. Dazu werden ihm am Anfang Dinge und Handlungen gezeigt und benannt. 27 Kombinationen kommen beim Üben nie vor, nach ihnen fragt die Prüfung.</p>
+<p class="muted"><span id="play-who">In der Spielwelt lebt ein zweites, kleines Brain, getrennt von Lea.</span> Es lernt aus Erlebtem statt aus Sätzen: Was passiert, wenn man etwas anstößt, fallen lässt oder ins Wasser legt? Beim Üben erlebt es zufällige Beispiele ohne Worte. Dazu werden ihm am Anfang Dinge und Handlungen gezeigt und benannt. 27 Kombinationen kommen beim Üben nie vor, nach ihnen fragt die Prüfung.</p>
 <div class="row"><label for="play-trials">Erlebnisse</label><input type="number" id="play-trials" min="1" max="10000" value="3000"><button class="primary" id="play-practise">Üben</button><button id="play-stop" hidden>Anhalten</button><button id="play-reset" class="danger">Spielwelt-Brain zurücksetzen</button></div>
 <div id="play-progress" hidden><div class="row"><span id="play-count"></span></div><div class="track" id="play-bar" role="progressbar" aria-label="Fortschritt beim Üben" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
 <div id="play-exam" class="muted" role="status" style="margin-top:12px"></div>
@@ -114,7 +116,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="play-verdict" role="status"></div><div id="play-leans"></div>
 </section>
 <section data-page="spielwelt" hidden><h2>Nur mit Wörtern fragen</h2>
-<p class="muted">Jetzt sieht das Brain nichts. Es hört nur drei Wörter: Ding, Material und Handlung. Den Rest der Frage überhört es. Fehlt eines der Wörter, fragt die Seite danach. Keines dieser Wörter hat es je zusammen mit einer Folge gehört.</p>
+<p class="muted">Jetzt sieht das Brain nichts. <span id="play-hears">Es hört nur drei Wörter: Ding, Material und Handlung. Den Rest der Frage überhört es.</span> Fehlt eines der Wörter, fragt die Seite danach. Keines dieser Wörter hat es je zusammen mit einer Folge gehört.</p>
 <form class="row" id="play-form"><input type="text" id="play-question" aria-label="Frage an das Spielwelt-Brain" placeholder="Was passiert, wenn eine Glaskugel herunterfällt?" autocomplete="off"><button class="primary">Fragen</button></form>
 <p class="muted" id="play-words" style="margin-top:12px"></p>
 <div id="play-error" class="error" role="alert"></div>
@@ -205,7 +207,8 @@ function renderEntry(entry, isLatest) {
   if (entry.through && !entry.doubt) box.append(el('div', `Zwei Sätze verknüpft, zuerst: ${written(entry.through)}`, 'muted'));
   if (entry.named && !entry.doubt) box.append(el('div', `Aus dem Zusammenhang: ${written(entry.named)}`, 'muted'));
   if (entry.after && !entry.doubt) box.append(el('div', `Als Rückfrage verstanden, zu: ${written(entry.after)}`, 'muted'));
-  if (entry.doubt) box.append(el('div', entry.recalled
+  if (entry.picture) box.append(el('div', `Aus Erlebtem, vor Augen: ${Object.values(entry.picture).map(x => LOOKS[x]).join(' · ') || 'nichts'}`, 'muted'));
+  if (entry.doubt && !entry.picture) box.append(el('div', entry.recalled
     ? `${['babble', 'slip'].includes(entry.doubt.kind) ? 'Erinnert sich an' : 'Am ehesten passt'}: ${written(entry.recalled)}`
     : 'Erinnert sich an keinen passenden Satz.', 'muted'));
   if (entry.reward) box.append(el('div', 'Gelobt.', 'outcome muted'));
@@ -219,10 +222,16 @@ function renderEntry(entry, isLatest) {
   if (isLatest && !entry.reward && !entry.correction?.learned) box.append(...feedbackControls(entry, box, babble));
   return box;
 }
+const MISSING = {form: 'das Ding', material: 'das Material', act: 'die Handlung'};
+const LOOKS = {ball: 'Kugel', egg: 'Ei', roller: 'Walze', block: 'Klotz', plate: 'Teller', stick: 'Stab', glass: 'Glas',
+  china: 'Porzellan', rubber: 'Gummi', cork: 'Kork', wood: 'Holz', metal: 'Metall', push: 'anstoßen', drop: 'fallen',
+  water: 'ins Wasser legen'};
 // The wording of these questions is fixed here; Lea's memory only decides whether one is asked.
 function followUp({kind, words, meant}) {
   const list = words.map(w => `„${w}“`).join(', ').replace(/, ([^,]*)$/, ' und $1');
   if (kind === 'nothing') return 'Dazu habe ich nichts gelesen. Erzählst du es mir?';
+  if (kind === 'unseen') return `Dazu fehlt mir ${words.map(w => MISSING[w]).join(' und ')}. Fragst du noch einmal mit allem in einem Satz?`;
+  if (kind === 'wordless') return 'Ich habe es vor Augen, aber das Wort dafür gelingt mir noch nicht. Mehr Erlebnisse in der Spielwelt helfen.';
   if (kind === 'lost') return 'Ich weiß nicht, wen oder was du meinst, oder ich habe dazu nichts gelesen. Nennst du mir den Namen?';
   if (kind === 'unknown') return `${list} ${words.length > 1 ? 'kommen' : 'kommt'} in keinem Satz vor, `
     + 'den ich mir gemerkt habe. Erzählst du es mir?';
@@ -292,7 +301,8 @@ $('question-form').onsubmit = async event => {
 
 // --- training ------------------------------------------------------------------------------
 const REPHRASED = ['rephrased', 'neue Sätze umgeformt', '#8f7ff0'];
-const seriesOf = exams => exams[0].rephrased == null ? SERIES : [...SERIES, REPHRASED];
+const LIVED = ['lived', 'nach nie Erlebtem gefragt', '#d1607f'];
+const seriesOf = exams => [...SERIES, ...[REPHRASED, LIVED].filter(s => exams[0][s[0]] != null)];
 const SERIES = [['known_wording', 'vertraute Frageform', '#1fa39e'], ['new_wording', 'neue Frageform', '#c9791f']];
 const percent = share => Math.round(share * 100) + ' %';
 function svg(tag, attributes, text) {
@@ -389,7 +399,12 @@ function renderTraining(training) {
   $('stop-button').disabled = training.stopping;
   $('undo-button').hidden = running || !training.can_undo;
   $('reset-button').hidden = !training.can_reset;  // a server started before this page cannot
-  $('reset-button').disabled = $('rephrase').disabled = running;
+  $('reset-button').disabled = $('rephrase').disabled = $('with-play').disabled = running;
+  $('with-play-row').hidden = !training.can_play;
+  $('with-play-hint').hidden = training.can_play == null;
+  $('with-play-hint').textContent = training.can_play
+    ? 'Lea sieht dann Dinge und erlebt, was mit ihnen passiert. Das Training dauert damit ungefähr doppelt so lange.'
+    : 'Diese Lea wurde ohne Augen geboren. Sehen und erleben kann nur eine neue Lea. Dafür musst du sie zurücksetzen.';
   $('rephrase-row').hidden = !training.can_rephrase;
   $('rephrase-hint').hidden = training.can_rephrase == null;
   $('rephrase-hint').textContent = training.can_rephrase
@@ -401,10 +416,11 @@ function renderTraining(training) {
   else if (!run) $('training-status').textContent = running ? 'Erste Prüfung läuft …' : 'Lea hat noch nie trainiert.';
   else {
     const exam = run.exams.at(-1), series = seriesOf(run.exams);
-    $('rephrased-legend').hidden = series === SERIES;
+    $('rephrased-legend').hidden = !series.includes(REPHRASED);
+    $('lived-legend').hidden = !series.includes(LIVED);
     $('training-status').textContent = `${running ? (training.stopping ? 'Wird angehalten …' : 'Lea trainiert …')
-      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.firmed ? `, ${number(run.firmed)} wackelige Wörter nachgeübt` : ''}${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}. `
-      + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform${series === SERIES ? '' : `, ${percent(exam.rephrased)} neue Sätze umgeformt`}.`;
+      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.firmed ? `, ${number(run.firmed)} wackelige Wörter nachgeübt` : ''}${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}${run.played ? `, ${number(run.played)} Erlebnisse` : ''}. `
+      + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform${series.slice(2).map(s => `, ${percent(exam[s[0]])} ${s[1]}`).join('')}.`;
     $('mistakes').replaceChildren(...run.mistakes.toReversed().map(m => {
       const kind = m.slip == null ? '' : m.slip ? 'versprochen' : 'falsch erinnert';
       const item = el('li', `${m.question} ${m.said} → richtig: `);
@@ -484,7 +500,7 @@ function renderHud(brain, running) {
   $('hud-live').hidden = !running;
 }
 const pollTraining = () => trainingCall('training');
-$('train-button').onclick = () => { shownExams = ''; trainingCall('train', {questions: $('goal').valueAsNumber || 0, size: $('size').value, categories: chosen(), rephrase: !$('rephrase-row').hidden && $('rephrase').checked}); };
+$('train-button').onclick = () => { shownExams = ''; trainingCall('train', {questions: $('goal').valueAsNumber || 0, size: $('size').value, categories: chosen(), rephrase: !$('rephrase-row').hidden && $('rephrase').checked, play: !$('with-play-row').hidden && $('with-play').checked}); };
 $('stop-button').onclick = () => trainingCall('stop-training', {});
 $('undo-button').onclick = async () => {
   if (!confirm('Lea auf den Stand vor dem letzten Training zurücksetzen? Alles, was sie seitdem gelesen oder gelernt hat, geht verloren.')) return;
@@ -580,7 +596,12 @@ function renderPlay(status) {
     $('play-words').textContent = `Es kennt: ${list(play.forms)}; ${list(play.materials)}; ${list(play.acts)}.`;
   }
   const {running, progress, exams} = play, exam = exams.at(-1);
-  $('play-stats').textContent = `Spielwelt-Brain: geboren ${play.born} · ${number(play.neurons)} Neuronen · ${number(play.trials)} Erlebnisse · ${number(play.named)} Dinge und Handlungen benannt`;
+  if (play.shared) {
+    $('play-who').textContent = 'Hier spielt Lea selbst, mit demselben Brain, das auch Sätze lernt.';
+    $('play-hears').textContent = 'Es hört eine ganze Frage mit Ding, Material und Handlung, Wort für Wort. Auf der Seite „Fragen“ geht das auch frei formuliert.';
+  }
+  $('play-reset').hidden = Boolean(play.shared);
+  $('play-stats').textContent = `${play.shared ? 'Lea' : 'Spielwelt-Brain'}: geboren ${play.born} · ${number(play.neurons)} Neuronen · ${number(play.trials)} Erlebnisse · ${number(play.named)} Dinge und Handlungen benannt`;
   for (const id of ['play-practise', 'play-trials', 'play-reset', 'play-expect', 'play-do']) $(id).disabled = running;
   $('play-form').querySelector('button').disabled = running;
   $('play-never').disabled = running || !play.never.length;
