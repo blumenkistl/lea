@@ -1,7 +1,7 @@
 # Plan: ein gemeinsames Brain für Sätze und Erlebtes
 
-Stand 30.12.2026. Schritt 1 (die Option im Fork) ist gebaut und getestet; gemessen sind sonst nur die Vorversuche unten
-(je ein Brain).
+Stand 31.12.2026. Schritt 1 (die Option im Fork) ist gebaut, Schritt 2 im zweiten Anlauf bestanden (3 von 4 Brains). Schritt 3
+und 4 sind Entwurf.
 
 ## Frage
 
@@ -132,3 +132,35 @@ nie erlebten Paaren, nur mit Wörtern (letzte Prüfung, 54 Fragen).
   der Grund ist, ist nicht geprüft.
 - Ein erster Lauf mit 20 Brains zugleich brach ohne Ergebnis ab, weil der Speicher nicht reichte; "nacheinander" entfiel darum.
 - Die Brains 0 bis 3 sind damit verbraucht; eine neue Schlussprüfung braucht andere.
+
+## Mehr Erlebnisse und Benennungen (31.12.2026)
+
+Gemischt, sonst wie in der Schlussprüfung, Einstell-Brains 100 / 101:
+
+| Erlebnisse | Benennungen | Sätze, Mittel der letzten drei | nie Erlebtes, nur Wörter |
+|---|---|---|---|
+| 1.500 | 300 | 94 / 87 | 80 / 74 |
+| 1.500 | 600 | 92 / 90 | 93 / 78 |
+| 3.000 | 600 | 90 / 96 | 89 / 82 |
+| nur Sätze | | 92 / 84 | |
+
+- Beide Fassungen mit 600 Benennungen halten bei beiden Brains beide Grenzen. Zwischen ihnen ist auf zwei Brains nichts
+  zu entscheiden; festgelegt für die nächste Schlussprüfung ist 3.000 und 600, wie in Stufe 2 der Spielwelt, auf den Brains 4 bis 7.
+
+## Zweite Schlussprüfung zu Schritt 2 (31.12.2026): bestanden, 3 von 4
+
+`python playworld/run_joint.py --founders 4 5 6 7 --workers 8 --arms mixed sentences --out
+playworld/results/joint-second.jsonl`; 3.000 Erlebnisse, 600 Benennungen, Grenzen und Wertung wie in der ersten.
+
+| Brain | nur Sätze | gemischt | Abstand | nie Erlebtes, gesehen | nur Wörter | |
+|---|---|---|---|---|---|---|
+| 4 | 88,9 | 88,3 | 0,6 | 91 | 88,9 | ja |
+| 5 | 89,4 | 81,7 | 7,8 | 96 | 63,0 | nein |
+| 6 | 90,6 | 87,2 | 3,3 | 96 | 92,6 | ja |
+| 7 | 95,6 | 92,2 | 3,3 | 82 | 85,2 | ja |
+
+- Das ist der zweite Anlauf: Der erste (Brains 0 bis 3, halb so viel Spielwelt) scheiterte mit 2 von 4.
+- Alle vier liegen etwas hinter dem reinen Satz-Brain, im Mittel 3,8 Punkte. Brain 5 fiel in der letzten Prüfung bei beidem ab
+  (Sätze 97, 87, 62; Wörter 85, 78, 63). Die Schwankungen sind also nicht ganz weg.
+- Gemessen mit 512 Neuronen in der Mitte, nur Geografie und ohne Umformen. Leas volle Größe und ihr ganzes Wissen sind offen.
+- Kontrollen ohne `bound` und mit falschen Namen liefen nur im ersten Anlauf.
