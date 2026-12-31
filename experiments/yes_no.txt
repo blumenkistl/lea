@@ -1,0 +1,70 @@
+{"seed": 100, "judges": "at once", "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 364, "corrected": {"yes/no": 174, "sentence": 88}, "new facts retold": 23, "practised": {"ja": 32, "nein": 20, "right": 26, "neither": 43}, "new facts": {"ja": 8, "nein": 12, "right": 10, "neither": 62}, "a new kind of sentence": {"ja": 13, "nein": 0, "right": 7, "neither": 54}}
+{"asked": 600, "seconds": 639, "corrected": {"yes/no": 156, "sentence": 40}, "new facts retold": 63, "practised": {"ja": 0, "nein": 10, "right": 5, "neither": 73}, "new facts": {"ja": 0, "nein": 12, "right": 6, "neither": 73}, "a new kind of sentence": {"ja": 3, "nein": 7, "right": 5, "neither": 55}}
+{"asked": 900, "seconds": 880, "corrected": {"yes/no": 164, "sentence": 25}, "new facts retold": 87, "practised": {"ja": 2, "nein": 0, "right": 1, "neither": 78}, "new facts": {"ja": 10, "nein": 0, "right": 5, "neither": 71}, "a new kind of sentence": {"ja": 17, "nein": 0, "right": 8, "neither": 51}}
+{"asked": 1200, "seconds": 1083, "corrected": {"yes/no": 157, "sentence": 4}, "new facts retold": 100, "practised": {"ja": 60, "nein": 5, "right": 32, "neither": 30}, "new facts": {"ja": 65, "nein": 0, "right": 32, "neither": 33}, "a new kind of sentence": {"ja": 37, "nein": 0, "right": 18, "neither": 38}}
+{"asked": 1500, "seconds": 1239, "corrected": {"yes/no": 155, "sentence": 3}, "new facts retold": 100, "practised": {"ja": 48, "nein": 20, "right": 34, "neither": 30}, "new facts": {"ja": 40, "nein": 10, "right": 25, "neither": 45}, "a new kind of sentence": {"ja": 20, "nein": 3, "right": 12, "neither": 43}}
+{"seed": 101, "judges": "at once", "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 360, "corrected": {"yes/no": 185, "sentence": 92}, "new facts retold": 3, "practised": {"ja": 30, "nein": 0, "right": 15, "neither": 58}, "new facts": {"ja": 18, "nein": 0, "right": 9, "neither": 66}, "a new kind of sentence": {"ja": 23, "nein": 0, "right": 12, "neither": 45}}
+{"asked": 600, "seconds": 628, "corrected": {"yes/no": 159, "sentence": 41}, "new facts retold": 57, "practised": {"ja": 22, "nein": 12, "right": 18, "neither": 53}, "new facts": {"ja": 15, "nein": 2, "right": 9, "neither": 64}, "a new kind of sentence": {"ja": 3, "nein": 13, "right": 8, "neither": 50}}
+{"asked": 900, "seconds": 862, "corrected": {"yes/no": 164, "sentence": 16}, "new facts retold": 90, "practised": {"ja": 2, "nein": 28, "right": 15, "neither": 60}, "new facts": {"ja": 8, "nein": 40, "right": 24, "neither": 53}, "a new kind of sentence": {"ja": 3, "nein": 30, "right": 17, "neither": 42}}
+{"asked": 1200, "seconds": 1073, "corrected": {"yes/no": 155, "sentence": 10}, "new facts retold": 97, "practised": {"ja": 8, "nein": 20, "right": 14, "neither": 56}, "new facts": {"ja": 8, "nein": 38, "right": 22, "neither": 47}, "a new kind of sentence": {"ja": 3, "nein": 13, "right": 8, "neither": 53}}
+{"asked": 1500, "seconds": 1232, "corrected": {"yes/no": 151, "sentence": 3}, "new facts retold": 100, "practised": {"ja": 40, "nein": 0, "right": 20, "neither": 50}, "new facts": {"ja": 22, "nein": 10, "right": 16, "neither": 58}, "a new kind of sentence": {"ja": 10, "nein": 7, "right": 8, "neither": 50}}
+{"seed": 100, "judges": "after the sentence", "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 300, "corrected": {"yes/no": 157, "sentence": 57}, "new facts retold": 90, "practised": {"ja": 0, "nein": 20, "right": 10, "neither": 64}, "new facts": {"ja": 0, "nein": 18, "right": 9, "neither": 66}, "a new kind of sentence": {"ja": 0, "nein": 10, "right": 5, "neither": 55}}
+{"asked": 600, "seconds": 501, "corrected": {"yes/no": 125, "sentence": 7}, "new facts retold": 97, "practised": {"ja": 0, "nein": 98, "right": 49, "neither": 3}, "new facts": {"ja": 0, "nein": 100, "right": 50, "neither": 1}, "a new kind of sentence": {"ja": 0, "nein": 100, "right": 50, "neither": 0}}
+{"asked": 900, "seconds": 686, "corrected": {"yes/no": 122, "sentence": 3}, "new facts retold": 97, "practised": {"ja": 75, "nein": 0, "right": 38, "neither": 24}, "new facts": {"ja": 75, "nein": 0, "right": 38, "neither": 21}, "a new kind of sentence": {"ja": 67, "nein": 0, "right": 33, "neither": 21}}
+{"asked": 1200, "seconds": 875, "corrected": {"yes/no": 127, "sentence": 3}, "new facts retold": 97, "practised": {"ja": 78, "nein": 10, "right": 44, "neither": 13}, "new facts": {"ja": 82, "nein": 0, "right": 41, "neither": 15}, "a new kind of sentence": {"ja": 93, "nein": 0, "right": 47, "neither": 5}}
+{"asked": 1500, "seconds": 1045, "corrected": {"yes/no": 115, "sentence": 0}, "new facts retold": 100, "practised": {"ja": 2, "nein": 78, "right": 40, "neither": 15}, "new facts": {"ja": 2, "nein": 70, "right": 36, "neither": 23}, "a new kind of sentence": {"ja": 0, "nein": 93, "right": 47, "neither": 4}}
+{"seed": 101, "judges": "after the sentence", "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 323, "corrected": {"yes/no": 174, "sentence": 63}, "new facts retold": 83, "practised": {"ja": 72, "nein": 0, "right": 36, "neither": 27}, "new facts": {"ja": 75, "nein": 0, "right": 38, "neither": 29}, "a new kind of sentence": {"ja": 80, "nein": 0, "right": 40, "neither": 13}}
+{"asked": 600, "seconds": 534, "corrected": {"yes/no": 127, "sentence": 10}, "new facts retold": 100, "practised": {"ja": 48, "nein": 18, "right": 32, "neither": 30}, "new facts": {"ja": 22, "nein": 20, "right": 21, "neither": 42}, "a new kind of sentence": {"ja": 63, "nein": 7, "right": 35, "neither": 16}}
+{"asked": 900, "seconds": 724, "corrected": {"yes/no": 123, "sentence": 3}, "new facts retold": 97, "practised": {"ja": 0, "nein": 88, "right": 44, "neither": 18}, "new facts": {"ja": 0, "nein": 95, "right": 48, "neither": 5}, "a new kind of sentence": {"ja": 0, "nein": 97, "right": 48, "neither": 3}}
+{"asked": 1200, "seconds": 891, "corrected": {"yes/no": 105, "sentence": 1}, "new facts retold": 100, "practised": {"ja": 12, "nein": 80, "right": 46, "neither": 9}, "new facts": {"ja": 5, "nein": 85, "right": 45, "neither": 4}, "a new kind of sentence": {"ja": 0, "nein": 100, "right": 50, "neither": 0}}
+{"asked": 1500, "seconds": 1063, "corrected": {"yes/no": 115, "sentence": 1}, "new facts retold": 93, "practised": {"ja": 62, "nein": 30, "right": 46, "neither": 6}, "new facts": {"ja": 48, "nein": 32, "right": 40, "neither": 19}, "a new kind of sentence": {"ja": 43, "nein": 33, "right": 38, "neither": 10}}
+
+With longterm_missing (--missing):
+{"seed": 100, "judges": "at once", "missing": true, "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 322, "corrected": {"yes/no": 116, "sentence": 93}, "new facts retold": 27, "practised": {"ja": 80, "nein": 48, "right": 64, "neither": 28}, "new facts": {"ja": 72, "nein": 78, "right": 75, "neither": 20}, "a new kind of sentence": {"ja": 37, "nein": 63, "right": 50, "neither": 30}}
+  a stranger: {'…': 1, 'ja': 14}
+{"asked": 600, "seconds": 526, "corrected": {"yes/no": 56, "sentence": 31}, "new facts retold": 77, "practised": {"ja": 95, "nein": 98, "right": 96, "neither": 2}, "new facts": {"ja": 95, "nein": 88, "right": 91, "neither": 7}, "a new kind of sentence": {"ja": 100, "nein": 80, "right": 90, "neither": 6}}
+  a stranger: {'ja': 11, '…': 4}
+{"asked": 900, "seconds": 671, "corrected": {"yes/no": 24, "sentence": 9}, "new facts retold": 97, "practised": {"ja": 85, "nein": 98, "right": 91, "neither": 6}, "new facts": {"ja": 90, "nein": 98, "right": 94, "neither": 5}, "a new kind of sentence": {"ja": 87, "nein": 93, "right": 90, "neither": 6}}
+  a stranger: {'ja': 15}
+{"asked": 1200, "seconds": 782, "corrected": {"yes/no": 2, "sentence": 1}, "new facts retold": 93, "practised": {"ja": 98, "nein": 95, "right": 96, "neither": 2}, "new facts": {"ja": 95, "nein": 98, "right": 96, "neither": 3}, "a new kind of sentence": {"ja": 93, "nein": 90, "right": 92, "neither": 5}}
+  a stranger: {'ja': 15}
+{"asked": 1500, "seconds": 869, "corrected": {"yes/no": 5, "sentence": 0}, "new facts retold": 100, "practised": {"ja": 100, "nein": 98, "right": 99, "neither": 0}, "new facts": {"ja": 98, "nein": 95, "right": 96, "neither": 3}, "a new kind of sentence": {"ja": 100, "nein": 90, "right": 95, "neither": 3}}
+  a stranger: {'ja': 15}
+{"seed": 101, "judges": "at once", "missing": true, "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 322, "corrected": {"yes/no": 117, "sentence": 85}, "new facts retold": 40, "practised": {"ja": 85, "nein": 68, "right": 76, "neither": 19}, "new facts": {"ja": 82, "nein": 80, "right": 81, "neither": 15}, "a new kind of sentence": {"ja": 47, "nein": 63, "right": 55, "neither": 27}}
+  a stranger: {'…': 15}
+{"asked": 600, "seconds": 499, "corrected": {"yes/no": 38, "sentence": 25}, "new facts retold": 67, "practised": {"ja": 98, "nein": 98, "right": 98, "neither": 2}, "new facts": {"ja": 100, "nein": 92, "right": 96, "neither": 3}, "a new kind of sentence": {"ja": 90, "nein": 80, "right": 85, "neither": 9}}
+  a stranger: {'…': 5, 'ja': 10}
+{"asked": 900, "seconds": 630, "corrected": {"yes/no": 10, "sentence": 8}, "new facts retold": 97, "practised": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "new facts": {"ja": 98, "nein": 95, "right": 96, "neither": 3}, "a new kind of sentence": {"ja": 67, "nein": 97, "right": 82, "neither": 11}}
+  a stranger: {'…': 5, 'ja': 10}
+{"asked": 1200, "seconds": 746, "corrected": {"yes/no": 7, "sentence": 1}, "new facts retold": 100, "practised": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "new facts": {"ja": 100, "nein": 90, "right": 95, "neither": 4}, "a new kind of sentence": {"ja": 83, "nein": 87, "right": 85, "neither": 9}}
+  a stranger: {'…': 5, 'ja': 10}
+{"asked": 1500, "seconds": 843, "corrected": {"yes/no": 4, "sentence": 0}, "new facts retold": 100, "practised": {"ja": 98, "nein": 100, "right": 99, "neither": 1}, "new facts": {"ja": 88, "nein": 98, "right": 92, "neither": 6}, "a new kind of sentence": {"ja": 77, "nein": 97, "right": 87, "neither": 8}}
+  a stranger: {'…': 5, 'ja': 10}
+{"seed": 100, "judges": "after the sentence", "missing": true, "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 263, "corrected": {"yes/no": 66, "sentence": 62}, "new facts retold": 67, "practised": {"ja": 100, "nein": 95, "right": 98, "neither": 1}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 100, "right": 100, "neither": 0}}
+  a stranger: {'…': 15}
+{"asked": 600, "seconds": 417, "corrected": {"yes/no": 11, "sentence": 7}, "new facts retold": 83, "practised": {"ja": 88, "nein": 98, "right": 92, "neither": 6}, "new facts": {"ja": 80, "nein": 100, "right": 90, "neither": 8}, "a new kind of sentence": {"ja": 83, "nein": 100, "right": 92, "neither": 5}}
+  a stranger: {'…': 15}
+{"asked": 900, "seconds": 551, "corrected": {"yes/no": 11, "sentence": 6}, "new facts retold": 93, "practised": {"ja": 92, "nein": 98, "right": 95, "neither": 3}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 100, "right": 100, "neither": 0}}
+  a stranger: {'…': 15}
+{"asked": 1200, "seconds": 662, "corrected": {"yes/no": 2, "sentence": 1}, "new facts retold": 97, "practised": {"ja": 100, "nein": 98, "right": 99, "neither": 0}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 100, "right": 100, "neither": 0}}
+  a stranger: {'…': 15}
+{"asked": 1500, "seconds": 769, "corrected": {"yes/no": 0, "sentence": 1}, "new facts retold": 100, "practised": {"ja": 98, "nein": 98, "right": 98, "neither": 1}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 100, "right": 100, "neither": 0}}
+  a stranger: {'…': 15}
+{"seed": 101, "judges": "after the sentence", "missing": true, "neurons": 512, "sentences": 320, "lessons on": 230, "held out": 50}
+{"asked": 300, "seconds": 245, "corrected": {"yes/no": 61, "sentence": 57}, "new facts retold": 80, "practised": {"ja": 100, "nein": 92, "right": 96, "neither": 3}, "new facts": {"ja": 100, "nein": 95, "right": 98, "neither": 2}, "a new kind of sentence": {"ja": 100, "nein": 90, "right": 95, "neither": 3}}
+  a stranger: {'ja': 15}
+{"asked": 600, "seconds": 386, "corrected": {"yes/no": 7, "sentence": 11}, "new facts retold": 100, "practised": {"ja": 92, "nein": 100, "right": 96, "neither": 3}, "new facts": {"ja": 98, "nein": 100, "right": 99, "neither": 1}, "a new kind of sentence": {"ja": 97, "nein": 100, "right": 98, "neither": 1}}
+  a stranger: {'…': 1, 'nein': 14}
+{"asked": 900, "seconds": 506, "corrected": {"yes/no": 6, "sentence": 1}, "new facts retold": 100, "practised": {"ja": 100, "nein": 98, "right": 99, "neither": 1}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 97, "right": 98, "neither": 1}}
+  a stranger: {'ja': 15}
+{"asked": 1200, "seconds": 622, "corrected": {"yes/no": 4, "sentence": 0}, "new facts retold": 100, "practised": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 100, "right": 100, "neither": 0}}
+  a stranger: {'…': 15}
+{"asked": 1500, "seconds": 732, "corrected": {"yes/no": 2, "sentence": 0}, "new facts retold": 100, "practised": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "new facts": {"ja": 100, "nein": 100, "right": 100, "neither": 0}, "a new kind of sentence": {"ja": 100, "nein": 100, "right": 100, "neither": 0}}
+  a stranger: {'nein': 15}

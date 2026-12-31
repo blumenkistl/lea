@@ -336,3 +336,9 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   (`GENTLER`) und in voller Größe nicht gemessen. Gilt nur für Trainerfragen, nicht für Umformen und Korrekturen auf der Seite.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.
+- Ja/Nein-Fragen (31.12.2026, Versuch, nicht eingebaut; `experiments/yes_no.py`, `yes_no.txt`; Brains 100/101, 512, ohne Augen, 320 Sätze,
+  1.000 Ja/Nein- neben 500 gewöhnlichen Fragen): Ohne Erweiterung nicht gelernt (neue Fakten 16-40 %, Raten 50 %). Mit der neuen Option
+  `longterm_missing` im Fork (das Gedächtnis zeigt die Wörter der Frage, die im gefundenen Satz fehlen): sofort "Ja"/"Nein" 96/92 %,
+  nach dem Satz ("..., nein") 100/100 %, ungeübte Satzart 95/87 und 100/100 %. Gewöhnliche Fragen 100 %.
+  Offen: Bei nie gehörten Namen antwortet sie beliebig (meist "ja"), also muss die Nachfrage vor dem Urteil stehen. Bekanntes Ding, aber
+  Tatsache nie erzählt: nicht geprüft, dort droht ein falsches "nein". Den Satz vor dem Urteil sagte im Versuch der Lehrer vor.
