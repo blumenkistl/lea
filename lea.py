@@ -62,6 +62,7 @@ TOLD = 100  # and after this many sentences; a ring ends earlier, where she woul
 PIECE = 5  # letters in a piece of a word
 ROUNDS = 5  # how often one correction is repeated at most
 LESSONS = 2  # lessons on a word she says wrong
+SURE = 0.45  # how far the best sound of every part must lead for a word not to be practised again
 TEMPERATURE = 0.01  # low: nearly always the best answer, yet open to reward
 LESSON_RATE = 0.003  # the library's own rate for a lesson
 STOP = "."
@@ -216,6 +217,7 @@ class Lea:
         self.talk: list[str] = []  # the last question and answer, while she hears one that may go on
         self._naming = False  # whether she is saying a name where her sentence says "er" or "sie"
         self._text: list[tuple[str, ...]] = []  # the last sentences of a text that is still being read
+        self.firmed = 0  # words said rightly but shakily that ``teach`` has practised
         self.training = False  # set by the trainer: the page may not change Lea meanwhile
         self._put_away_old_life()
         if (self.directory / "life.json").exists():
@@ -322,7 +324,7 @@ class Lea:
         other.directory, other.lock, other.training = None, threading.RLock(), False
         other.latest = other.found = other.through = other._still_hears = None
         other.state, other._text = copy.deepcopy(self.state), []
-        other._naming, other.talk = False, []
+        other._naming, other.talk, other.firmed = False, [], 0
         other.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
         other._link_facts(other.brain)
         other._index()
@@ -613,6 +615,13 @@ class Lea:
         chances = actor.probabilities(actor.state, temperature=TEMPERATURE)[0]
         return float(np.prod(chances.reshape(PARTS, CHOICES)[np.arange(PARTS), parts]))
 
+    def _lead(self) -> float:
+        """How far the best sound leads the second in the least sure part of the word just said."""
+        motor = self.brain.connectome.populations["motor"]
+        sounds = np.asarray(self.brain.basal_ganglia.state.activation)[0, motor]
+        ranked = np.sort(sounds.reshape(PARTS, CHOICES), axis=1)
+        return float((ranked[:, -1] - ranked[:, -2]).min())
+
     def _take_readings(self, certainty: float | None) -> None:
         """For the page; ``certainty`` is None while she listens."""
         settled = self.brain.last_settlement
@@ -769,14 +778,18 @@ class Lea:
         self.brain.longterm.counting = False
 
     def teach(self, question: list[str], sentence: list[str], by_heart: bool = True,
-              full: list[str] | None = None) -> list[dict]:
+              full: list[str] | None = None, sure: float = 0.0) -> list[dict]:
         """She speaks; where her next word is wrong the teacher says the right one and goes on.
 
         A word is practised only where she remembered it and said another. Where she remembered
         another sentence, a lesson would teach her to say what she does not remember, and that
         spoils how she says what she does. What is not to be known ``by_heart``, a sentence in
         another order, no record holds: there every wrong word is practised. With ``full``, the same
-        sentence with a name for its "er", she may say either; her memory decides."""
+        sentence with a name for its "er", she may say either; her memory decides.
+
+        A word she remembered and says rightly by a hair's breadth is lost again with the next few
+        lessons, mostly in one of its parts. Where a part leads by less than ``sure``, it gets one
+        lesson more; it does not count as wrong."""
         wrong = []
         self.hear_question(question)
         i = -1
@@ -784,13 +797,18 @@ class Lea:
             said, word = self._next_word(question, sentence[:i]), sentence[i]
             if full and full[i] != word and self._remembers(full[i]):
                 sentence, full, word = full, None, full[i]
-            if said is not None and said.lower() == word.lower():
-                continue
-            wrong.append({"at": i, "said": said, "so_far": sentence[:i], "remembered": self._remembers(word)})
-            if by_heart and not wrong[-1]["remembered"]:
-                continue
+            right = said is not None and said.lower() == word.lower()
+            if right:
+                if not by_heart or self._lead() >= sure or not self._remembers(word):
+                    continue
+                self.firmed += 1
+            else:
+                wrong.append({"at": i, "said": said, "so_far": sentence[:i],
+                              "remembered": self._remembers(word)})
+                if by_heart and not wrong[-1]["remembered"]:
+                    continue
             target = np.eye(CHOICES)[spelling(self._spell(word))].reshape(1, -1)
-            for _ in range(LESSONS):
+            for _ in range(1 if right else LESSONS):
                 self._listen(question, sentence[:i])
                 # targets, not labels: a label is skipped once the best guess is right, sure or not
                 self.brain.lesson(SILENCE, targets=target)

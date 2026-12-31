@@ -175,6 +175,24 @@ def test_server_refuses_foreign_requests_and_bad_input(lea):
         server.server_close()
 
 
+def test_a_shaky_word_is_practised_until_it_is_sure(lea):
+    question, sentence = tokenize("Wo wohnt Anna Gruber?"), tokenize("Anna Gruber wohnt in Seeburg.")
+    for _ in range(12):  # until she says it, by whatever breadth
+        if not lea.teach(question, sentence):
+            break
+    assert lea.firmed == 0 and not lea.teach(question, sentence)
+    lea.teach(question, sentence, sure=0.45)
+    assert lea.firmed > 0
+    for _ in range(20):  # one practised word may unsettle another, until all of them are sure
+        before = lea.firmed
+        if not lea.teach(question, sentence, sure=0.45) and lea.firmed == before:
+            break
+    else:
+        raise AssertionError("some word stayed shaky")
+    lea._next_word(question, [])
+    assert lea._lead() >= 0.45
+
+
 def test_training_exams_leave_no_trace_and_training_can_be_undone(lea, monkeypatch):
     monkeypatch.setattr("trainer.EXAM_FACTS", 2)
     trainer = Trainer(lea)

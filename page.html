@@ -72,7 +72,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <header><h1>LEA</h1><div id="stats" data-page="fragen training">wacht auf …</div><div id="play-stats" data-page="spielwelt" hidden></div></header>
 <div class="stage"><main>
 <section class="wide" data-page="training"><h2>Training</h2>
-<p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang bis zu 20 Minuten.</p>
+<p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Auch richtige Wörter übt er nach, wenn sie noch wackeln. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang bis zu 20 Minuten.</p>
 <fieldset class="row" id="categories"><legend>Wissensgebiete</legend></fieldset>
 <div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button><button id="reset-button" class="danger" hidden>Lea zurücksetzen</button></div>
 <div class="row"><label id="rephrase-row" hidden><input type="checkbox" id="rephrase" checked> Auch Sätze umformen üben („Mark Twain starb im Jahr 1910.“ → „Im Jahr 1910 starb Mark Twain.“)</label></div>
@@ -403,7 +403,7 @@ function renderTraining(training) {
     const exam = run.exams.at(-1), series = seriesOf(run.exams);
     $('rephrased-legend').hidden = series === SERIES;
     $('training-status').textContent = `${running ? (training.stopping ? 'Wird angehalten …' : 'Lea trainiert …')
-      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}. `
+      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.firmed ? `, ${number(run.firmed)} wackelige Wörter nachgeübt` : ''}${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}. `
       + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform${series === SERIES ? '' : `, ${percent(exam.rephrased)} neue Sätze umgeformt`}.`;
     $('mistakes').replaceChildren(...run.mistakes.toReversed().map(m => {
       const kind = m.slip == null ? '' : m.slip ? 'versprochen' : 'falsch erinnert';

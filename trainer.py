@@ -12,7 +12,7 @@ import time
 import numpy as np
 
 from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, rings, taught
-from lea import Lea, LeaError, in_full, same, written
+from lea import SURE, Lea, LeaError, in_full, same, written
 from rephrasing import Pair, pairs
 
 NEW = 6  # facts read per round
@@ -91,8 +91,10 @@ class Trainer:
         """Whether the question is done with. A slip of the tongue is asked about again soon; where
         she remembered another sentence, asking again would change nothing."""
         question, words = fact.question(rng), list(fact.words)
-        wrong = self.lea.teach(question, words, full=in_full(words, fact.before, question))
+        firmed = self.lea.firmed
+        wrong = self.lea.teach(question, words, full=in_full(words, fact.before, question), sure=SURE)
         run["asked"] += 1
+        run["firmed"] = run.get("firmed", 0) + self.lea.firmed - firmed
         if wrong:
             run["corrected"] += 1
             first, slip = wrong[0], any(w["remembered"] for w in wrong)

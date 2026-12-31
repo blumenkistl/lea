@@ -75,59 +75,23 @@ class Pupil(home.Lea):
     sure = 0.0  # how far the best sound of each part must lead for a word not to be practised
 
     def __init__(self, *args, **settings) -> None:
-        self.lessons = self.unsure = 0
-        self.margins: list[list[float]] = []  # of words said rightly, by question
+        self.lessons = 0
         self.slips: list[list[int]] = []  # how many of the 8 parts were wrong, by question
         self.asked = 0
         super().__init__(*args, **settings)
 
-    def _next_word(self, *args, **settings) -> str | None:
-        word = super()._next_word(*args, **settings)
-        agent = self.brain.basal_ganglia
-        said = np.asarray(agent.state.activation)[0, self.brain.connectome.populations["motor"]]
-        said = said.reshape(home.PARTS, home.CHOICES)
-        self._parts = said.argmax(1)
-        ranked = np.sort(said, axis=1)
-        self._margin = float((ranked[:, -1] - ranked[:, -2]).min())
-        return word
-
-    def teach(self, question: list[str], sentence: list[str], by_heart: bool = True,
-              full: list[str] | None = None) -> list[dict]:
-        """As Lea is taught; besides, a word she remembered and said rightly by a hair's breadth is
-        practised once. With ``sure`` 0 there is no such word."""
-        if not self.sure:
-            return super().teach(question, sentence, by_heart, full)
-        wrong: list[dict] = []
-        self.hear_question(question)
-        i = -1
-        while (i := i + 1) < len(sentence):
-            said, word = self._next_word(question, sentence[:i]), sentence[i]
-            if full and full[i] != word and home.Lea._remembers(self, full[i]):
-                sentence, full, word = full, None, full[i]
-            right = said is not None and said.lower() == word.lower()
-            if right:
-                self.margins.append([self.asked, round(self._margin, 4)])
-                if self._margin >= self.sure or not home.Lea._remembers(self, word):
-                    continue
-                self.unsure += 1
-            else:
-                wrong.append({"at": i, "said": said, "so_far": sentence[:i],
-                              "remembered": self._remembers(word)})
-                if by_heart and not wrong[-1]["remembered"]:
-                    continue
-            target = np.eye(home.CHOICES)[home.spelling(self._spell(word))].reshape(1, -1)
-            for _ in range(1 if right else home.LESSONS):
-                self._listen(question, sentence[:i])
-                self.brain.lesson(home.SILENCE, targets=target)
-                self._still_hears = None
-        return wrong
+    def teach(self, *args, **settings) -> list[dict]:
+        return super().teach(*args, **{**settings, "sure": self.sure})
 
     def _remembers(self, word: str) -> bool:
-        """Asked by ``teach`` where she said another word than this one."""
+        """Asked by ``teach`` about the word she was to say."""
         right = super()._remembers(word)
         if right:
-            wrong = int((self._parts != home.spelling(self._spell(word))).sum())
-            self.slips.append([self.asked, wrong])
+            agent = self.brain.basal_ganglia
+            parts = np.asarray(agent.probabilities(agent.state)).reshape(home.PARTS, -1).argmax(1)
+            wrong = int((parts != home.spelling(self._spell(word))).sum())
+            if wrong:
+                self.slips.append([self.asked, wrong])
         return right
 
     def _alone(self) -> None:
@@ -249,8 +213,8 @@ def life(job: dict) -> dict:
                 if (i + 1) * parts // rounds > i * parts // rounds:
                     exam()
         return {**job, "curve": curve, "corrected": run["corrected"], "mistakes": run["mistakes"][-5:],
-                "lessons": lea.lessons, "unsure": lea.unsure,
-                "margins": lea.margins[::20], "slips": lea.slips,
+                "lessons": lea.lessons, "unsure": lea.firmed,
+                "slips": lea.slips,
                 "clock": {k: round(v) for k, v in clock.items()},
                 "bound_records": 0 if not job["bound"] else int(lea.brain.bound.store.count),
                 "seconds": round(time.time() - start)}

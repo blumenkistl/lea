@@ -325,5 +325,10 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Seite "Spielwelt" (`#spielwelt`, `playworld/play.py`): dieses Brain mit eigenen Folgen je Handlung, Leben in `life-playworld/`,
   getrennt von Lea; ihr Zurücksetzen lässt es unberührt. `understood` macht aus deutschen Formen die 15 Wörter, mehr nicht.
   Verbinden mit Lea: Plan in `JOINT.md` (ein neues Brain; `bound` braucht im Fork `cortex_reads="observation"` mit `message`).
+  Schritt 2 (ein Brain für beides) am 30.12. nicht bestanden: Sätze halten bei 4 von 4, Erlebtes nur mit Wörtern bei 2 von 4 Brains.
+- Lehrer übt auch Wackeliges (`SURE` = 0,45, `Lea.teach(sure=)`, 31.12.2026): Versprecher bei richtig erinnertem Wort waren fast immer
+  genau einer von 8 Wortteilen. Liegt der beste Laut eines Teils zu knapp vorn, gibt der Trainer eine Lektion mehr. Im Versuch
+  (512, Geografie, 594 Fragen, Brains 100/101) richtige Sätze 77/79 -> 96/94 %. Mit den sanfteren Lektionen des Trainers
+  (`GENTLER`) und in voller Größe nicht gemessen. Gilt nur für Trainerfragen, nicht für Umformen und Korrekturen auf der Seite.
 - "Lea zurücksetzen" (`Lea.reset`) legt das alte Leben als `life-old-N` weg und beginnt ein neues.
 - Offen: Stufe 2 (eigene Texte mit Lückenfragen), "er/sie", Synonyme, eigene Sätze.
