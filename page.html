@@ -82,12 +82,12 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="progress" hidden><div class="row"><span id="progress-name"></span><span id="progress-count"></span></div>
 <div class="track" id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-name"><i></i></div></div>
 <div id="training-status" role="status"></div>
-<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span><span id="lived-legend" hidden><i style="background:#d1607f"></i>nach nie Erlebtem gefragt</span></div><div id="curve"></div>
+<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span><span id="lived-legend" hidden><i style="background:#d1607f"></i>nach nie Erlebtem gefragt</span><span id="judged-legend" hidden><i style="background:#5b8def"></i>Ja/Nein richtig</span></div><div id="curve"></div>
 <details><summary>Prüfungen als Tabelle</summary><table id="exam-table"></table></details>
 <details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
 </section>
 <section data-page="fragen"><h2>Fragen</h2>
-<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Hat sie auch in der Spielwelt geübt, frag sie: „Was passiert, wenn ein Teller aus Porzellan herunterfällt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
+<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Ja/Nein-Fragen gehen auch: „Ist Paris die Hauptstadt der Türkei?“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Hat sie auch in der Spielwelt geübt, frag sie: „Was passiert, wenn ein Teller aus Porzellan herunterfällt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
 <form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
 <p id="question-wait" class="asks" hidden>Lea trainiert gerade. Fragen und Vorlesen geht wieder, sobald sie fertig ist.</p>
 <div id="question-error" class="error" role="alert"></div>
@@ -203,7 +203,7 @@ function renderEntry(entry, isLatest) {
   box.append(el('div', written(entry.question)));
   if (entry.doubt) box.append(el('div', followUp(entry.doubt), 'asks'),
     el('div', `Gesagt hätte sie: ${entry.answer}`, 'muted'));
-  else box.append(el('div', [entry.answer, ...(entry.more || [])].join(' '), 'answer'));
+  else box.append(el('div', [...(entry.judged ? [entry.judged === 'ja' ? 'Ja.' : 'Nein, soweit ich weiß.'] : []), entry.answer, ...(entry.more || [])].join(' '), 'answer'));
   if (entry.through && !entry.doubt) box.append(el('div', `Zwei Sätze verknüpft, zuerst: ${written(entry.through)}`, 'muted'));
   if (entry.named && !entry.doubt) box.append(el('div', `Aus dem Zusammenhang: ${written(entry.named)}`, 'muted'));
   if (entry.after && !entry.doubt) box.append(el('div', `Als Rückfrage verstanden, zu: ${written(entry.after)}`, 'muted'));
@@ -259,6 +259,7 @@ function feedbackControls(entry, box, babble) {
   input.setAttribute('aria-label', 'Der richtige Satz');
   // she had the right sentence and only stumbled: offer it for practice
   if (['babble', 'slip'].includes(entry.doubt?.kind)) input.value = written(entry.recalled);
+  if (entry.judged) input.value = `${entry.judged === 'ja' ? 'Nein' : 'Ja'}. ${entry.answer}`;
   form.append(input, el('button', entry.doubt ? 'Erzählen und üben' : 'Korrigieren'));
   form.onsubmit = event => {
     event.preventDefault();
@@ -302,7 +303,8 @@ $('question-form').onsubmit = async event => {
 // --- training ------------------------------------------------------------------------------
 const REPHRASED = ['rephrased', 'neue Sätze umgeformt', '#8f7ff0'];
 const LIVED = ['lived', 'nach nie Erlebtem gefragt', '#d1607f'];
-const seriesOf = exams => [...SERIES, ...[REPHRASED, LIVED].filter(s => exams[0][s[0]] != null)];
+const JUDGED = ['judged', 'Ja/Nein richtig', '#5b8def'];
+const seriesOf = exams => [...SERIES, ...[REPHRASED, LIVED, JUDGED].filter(s => exams[0][s[0]] != null)];
 const SERIES = [['known_wording', 'vertraute Frageform', '#1fa39e'], ['new_wording', 'neue Frageform', '#c9791f']];
 const percent = share => Math.round(share * 100) + ' %';
 function svg(tag, attributes, text) {
@@ -418,8 +420,9 @@ function renderTraining(training) {
     const exam = run.exams.at(-1), series = seriesOf(run.exams);
     $('rephrased-legend').hidden = !series.includes(REPHRASED);
     $('lived-legend').hidden = !series.includes(LIVED);
+    $('judged-legend').hidden = !series.includes(JUDGED);
     $('training-status').textContent = `${running ? (training.stopping ? 'Wird angehalten …' : 'Lea trainiert …')
-      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.firmed ? `, ${number(run.firmed)} wackelige Wörter nachgeübt` : ''}${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}${run.played ? `, ${number(run.played)} Erlebnisse` : ''}. `
+      : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.firmed ? `, ${number(run.firmed)} wackelige Wörter nachgeübt` : ''}${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}${run.played ? `, ${number(run.played)} Erlebnisse` : ''}${run.judged ? `, ${number(run.judged)} Ja/Nein-Fragen` : ''}. `
       + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform${series.slice(2).map(s => `, ${percent(exam[s[0]])} ${s[1]}`).join('')}.`;
     $('mistakes').replaceChildren(...run.mistakes.toReversed().map(m => {
       const kind = m.slip == null ? '' : m.slip ? 'versprochen' : 'falsch erinnert';
@@ -513,7 +516,7 @@ const picked = () => ({form: $('pick-form').value, material: $('pick-material').
   colour: $('pick-colour').value, size: $('pick-size').valueAsNumber});
 const COLOUR = {red: '#ff6b5e', yellow: '#ffd24a', green: '#58d68d', blue: '#5aa9ff', white: '#eef4f3'};
 const GROUND = 200, WATER = 130;
-function svg(tag, attributes, parent) {
+function drawn(tag, attributes, parent) {
   const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
   for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
   parent?.append(node);
@@ -524,19 +527,19 @@ function drawThing({form, material, act, colour, size}) {
   const world = $('world'), r = 14 + 26 * size;
   world.replaceChildren();
   const wet = act === 'water';
-  if (!wet) svg('line', {x1: 0, x2: 480, y1: GROUND, y2: GROUND, stroke: 'var(--muted)', 'stroke-width': 2}, world);
+  if (!wet) drawn('line', {x1: 0, x2: 480, y1: GROUND, y2: GROUND, stroke: 'var(--muted)', 'stroke-width': 2}, world);
   const [w, h, round] = {ball: [r, r, r], egg: [r * .8, r, r], roller: [r, r, r], block: [r, r * .8, 2],
     plate: [r * 1.4, r * .22, r * .2], stick: [r * .25, r * 1.3, 3]}[form];
-  const place = svg('g', {}, world), thing = svg('g', {}, place);
+  const place = drawn('g', {}, world), thing = drawn('g', {}, place);
   const x = act === 'push' ? 110 : 240, y = act === 'push' ? GROUND - h : 24 + h;
   place.setAttribute('transform', `translate(${x} ${y})`);
   const look = {fill: COLOUR[colour], 'fill-opacity': material === 'glass' ? .4 : 1, stroke: '#ffffffaa',
     'stroke-width': material === 'glass' || material === 'metal' || material === 'china' ? 2.5 : 0};
-  if (form === 'egg') svg('ellipse', {rx: w, ry: h, ...look}, thing);
-  else svg('rect', {x: -w, y: -h, width: 2 * w, height: 2 * h, rx: round, ...look}, thing);
-  if (form === 'roller') svg('circle', {r: r * .45, fill: 'none', stroke: '#041110', 'stroke-width': 2}, thing);
-  if (form === 'ball' || form === 'egg' || form === 'roller') svg('circle', {cx: r * .4, cy: -r * .4, r: 3, fill: '#041110'}, thing);
-  if (wet) svg('rect', {x: 0, y: WATER, width: 480, height: 240 - WATER, fill: '#2b8fd6', 'fill-opacity': .35}, world);
+  if (form === 'egg') drawn('ellipse', {rx: w, ry: h, ...look}, thing);
+  else drawn('rect', {x: -w, y: -h, width: 2 * w, height: 2 * h, rx: round, ...look}, thing);
+  if (form === 'roller') drawn('circle', {r: r * .45, fill: 'none', stroke: '#041110', 'stroke-width': 2}, thing);
+  if (form === 'ball' || form === 'egg' || form === 'roller') drawn('circle', {cx: r * .4, cy: -r * .4, r: 3, fill: '#041110'}, thing);
+  if (wet) drawn('rect', {x: 0, y: WATER, width: 480, height: 240 - WATER, fill: '#2b8fd6', 'fill-opacity': .35}, world);
   return {world, thing, r, h, x, y, colour: COLOUR[colour]};
 }
 function showOutcome(trial, came) {
@@ -555,8 +558,8 @@ function showOutcome(trial, came) {
     if (!thing.isConnected) return;  // the next thing is already there
     thing.remove();
     for (let i = 0; i < 9; i++) {
-      const s = 5 + r * .25 * (i % 3), place = svg('g', {transform: `translate(${x} ${GROUND - s})`}, world);
-      const shard = svg('polygon', {points: `0,${-s} ${s},${s} ${-s},${s * .6}`, fill: colour, 'fill-opacity': .75, stroke: '#ffffffaa'}, place);
+      const s = 5 + r * .25 * (i % 3), place = drawn('g', {transform: `translate(${x} ${GROUND - s})`}, world);
+      const shard = drawn('polygon', {points: `0,${-s} ${s},${s} ${-s},${s * .6}`, fill: colour, 'fill-opacity': .75, stroke: '#ffffffaa'}, place);
       move(shard, [at(0, 0), at((i - 4) * 13, -30 - 9 * (i % 4), 90 * (i % 3)), at((i - 4) * 24, 0, 160 * (i % 3))], 600);
     }
   };

@@ -34,22 +34,33 @@ SAID = {"rolls": "rollt", "slides": "rutscht", "breaks": "zerbricht", "bounces":
 AS_SAID = {word: outcome for outcome, word in SAID.items()}
 ONE = {"ball": ("eine", "eine"), "egg": ("ein", "ein"), "roller": ("eine", "eine"),
        "block": ("ein", "einen"), "plate": ("ein", "einen"), "stick": ("ein", "einen")}
-QUESTIONS = {  # of the exams only: she never practises one
+# Asked about what she has lived, in whole questions; the last wording of each act is the exams' alone.
+# To see it all is not enough: "Was", "wenn" and "ein" lead to sentences after a thousand other questions.
+QUESTIONS = {
     "drop": ("Was passiert , wenn {a} {f} aus {m} herunterfällt ?",
              "Jemand lässt {n} {f} aus {m} fallen . Was geschieht dann ?",
+             "Was geschieht , wenn man {n} {f} aus {m} fallen lässt ?",
+             "{A} {f} aus {m} fällt herunter . Was passiert ?",
              "Wenn {a} {f} aus {m} fällt , was passiert dann ?"),
     "push": ("Was passiert , wenn man {n} {f} aus {m} anstößt ?",
              "Jemand stößt {n} {f} aus {m} an . Was geschieht dann ?",
+             "Was geschieht , wenn jemand {n} {f} aus {m} schiebt ?",
+             "Man schiebt {n} {f} aus {m} . Was passiert ?",
              "Wenn man {n} {f} aus {m} anstößt , was passiert dann ?"),
     "water": ("Was passiert , wenn man {n} {f} aus {m} ins Wasser legt ?",
               "Jemand legt {n} {f} aus {m} ins Wasser . Was geschieht dann ?",
+              "Was geschieht , wenn {a} {f} aus {m} ins Wasser fällt ?",
+              "{A} {f} aus {m} kommt ins Wasser . Was passiert ?",
               "Wenn {a} {f} aus {m} ins Wasser fällt , was passiert dann ?")}
+PRACTISED = 4  # wordings she is asked in while she practises
+ASKED_FROM = 100  # experiences before the first question about them
 PARTS_SEEN = {"form": ("eyes/shape", FORMS), "material": ("eyes/material", MATERIALS), "act": ("act", ACTS)}
 
 
 def question(t: Trial, wording: int) -> list[str]:
     who, whom = ONE[t.form]
-    asked = QUESTIONS[t.act][wording % 3].format(a=who, n=whom, f=NOUNS[t.form], m=NOUNS[t.material])
+    asked = QUESTIONS[t.act][wording].format(a=who, A=who.capitalize(), n=whom,
+                                             f=NOUNS[t.form], m=NOUNS[t.material])
     return asked.split()
 
 
@@ -69,11 +80,32 @@ class Seeing:
     # --- practice ------------------------------------------------------------------------------
 
     def play(self, rng: np.random.Generator) -> None:
-        """One experience, and while the words are still new also a toy and an act named."""
+        """One experience, and while the words are still new also a toy and an act named. After every
+        second one she is asked about something she has lived."""
         self.live(trial(rng, self.lived_pairs[int(rng.integers(len(self.lived_pairs)))]), rng)
         if self.world["named"] < NAMES:
             toys = list(self.toys)
             self.name(toys[int(rng.integers(len(toys)))], str(rng.choice(ACTS)), rng)
+        if self.world["trials"] >= ASKED_FROM and self.world["trials"] % 2 == 0:
+            lived = [p for p in self.lived_pairs if self.times(p)]
+            if lived:
+                pair = lived[int(rng.integers(len(lived)))]
+                self.asked_of(trial(rng, pair), int(rng.integers(PRACTISED)))
+
+    def asked_of(self, t: Trial, wording: int) -> bool:
+        """She is asked, in words only, what comes of something she has lived; where she says another word
+        she is taught the right one. Whether she had it right."""
+        heard, word = question(t, wording), SAID[NAMED[label(t, NAMED)]]
+        self._still_hears = None
+        self._listen(heard, [])
+        right = self._practise_word(word)
+        asked = self.world["asked"] = self.world.get("asked", 0) + 1
+        if asked % 4 == 0:
+            self._still_hears = None
+            self._listen(heard, [word])
+            self._practise_word(".")
+        self._forget_moment()
+        return right
 
     def name(self, toy: tuple[str, str], act: str, rng: np.random.Generator) -> None:
         seen = observe([replace(self.toys[toy], act=act)])
@@ -157,13 +189,16 @@ class Seeing:
         return [p for p in self.held_pairs if not self.times(p)]
 
     def world_exam(self, number: int) -> dict:
-        """On a private copy: what comes of pairs she never lived, seen and asked."""
+        """On a private copy: what comes of pairs she never lived, seen, asked, and asked in a wording
+        she never practised."""
         rng = np.random.default_rng([self.state["seed"], 6, number])
-        never, seen, asked = self.never_lived(), 0, 0
+        never, seen, asked, new = self.never_lived(), 0, 0, 0
         for i, pair in enumerate(never):
             t = trial(rng, pair)
             right = NAMED[label(t, NAMED)]
             seen += self.expects(t)[0]["outcome"] == right
-            asked += self._next_word(question(t, i), []) == SAID[right]
+            asked += self._next_word(question(t, i % PRACTISED), []) == SAID[right]
+            new += self._next_word(question(t, PRACTISED), []) == SAID[right]
         return {} if not never else {"lived_seen": round(seen / len(never), 3),
-                                     "lived": round(asked / len(never), 3)}
+                                     "lived": round(asked / len(never), 3),
+                                     "lived_new": round(new / len(never), 3)}

@@ -1,0 +1,14 @@
+1.0 0 125 s {'asked, wording 0': 7, 'asked, wording 1': 0, 'asked, wording 2 (never practised)': 11, 'seen': 100, 'sentences': 100, 'rephrased': None}
+{'asked': 26, 'sentence': 1}
+1.0 150 457 s {'asked, wording 0': 56, 'asked, wording 1': 52, 'asked, wording 2 (never practised)': 44, 'seen': 96, 'sentences': 100, 'rephrased': None}
+{'asked': 12, 'sentence': 0}
+1.0 300 797 s {'asked, wording 0': 81, 'asked, wording 1': 93, 'asked, wording 2 (never practised)': 52, 'seen': 100, 'sentences': 100, 'rephrased': None}
+{'asked': 11, 'sentence': 1}
+1.0 600 1314 s {'asked, wording 0': 89, 'asked, wording 1': 93, 'asked, wording 2 (never practised)': 56, 'seen': 100, 'sentences': 100, 'rephrased': None}
+0.25 0 125 s {'asked, wording 0': 7, 'asked, wording 1': 0, 'asked, wording 2 (never practised)': 11, 'seen': 100, 'sentences': 100, 'rephrased': None}
+{'asked': 36, 'sentence': 1}
+0.25 150 471 s {'asked, wording 0': 37, 'asked, wording 1': 15, 'asked, wording 2 (never practised)': 37, 'seen': 100, 'sentences': 100, 'rephrased': None}
+{'asked': 25, 'sentence': 1}
+0.25 300 818 s {'asked, wording 0': 81, 'asked, wording 1': 59, 'asked, wording 2 (never practised)': 48, 'seen': 100, 'sentences': 100, 'rephrased': None}
+{'asked': 17, 'sentence': 1}
+0.25 600 1311 s {'asked, wording 0': 81, 'asked, wording 1': 59, 'asked, wording 2 (never practised)': 52, 'seen': 100, 'sentences': 100, 'rephrased': None}

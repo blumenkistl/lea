@@ -100,6 +100,12 @@ FOLLOWING = {"er", "sie", "es", "ihn", "ihm", "ihr", "und", "dort", "da", "land"
 LOOSE = {"ist", "hat", "von", "für"}  # words that may change with the order
 TELL = {"erzähl", "erzähle", "erzählst", "erzählen", "weißt"}
 FOLD = str.maketrans({"ä": "a", "ö": "o", "ü": "u", "ß": "s"})
+YES, NO = "ja", "nein"  # what she may say after her sentence (``judges``)
+# a question with one of these is not for yes or no, and she is not listened to beyond her sentence
+OPEN = re.compile(r"was|we[rnm]|wessen|wann|warum|wieso|weshalb|wie|welch\w*|wo(r?(her|hin|mit|nach|für|bei"
+                  r"|zu|von|aus|an|in|auf|über|durch|gegen))?")
+BIDDING = set("""du dir dich mir uns kennst kennt weißt kannst könntest nenne nenn nennen sag sage sagen
+erzähl erzähle erzählen erklär erkläre erklären""".split())
 SILENCE = np.zeros((1, INPUTS))  # of a life without eyes
 
 
@@ -257,7 +263,7 @@ class Lea(Seeing):
                       "version": 0, "brain_file": None, "spellings": {}, "sentences": [],
                       "spans": [], "conversation": [], "training": [], "helper_words": list(GRAMMAR),
                       # practised from birth on; later it would cost her the answers
-                      "rephrases": True, "sees": sees}
+                      "rephrases": True, "sees": sees, "judges": sees}
         self._take_body()
         senses = {"senses": {"heard": OWN, "eyes": EYES.widths, "act": SIGHT - sum(EYES.widths.values()),
                              "own": INPUTS - OWN}, **SENSES} if sees else {"inputs": INPUTS}
@@ -267,7 +273,7 @@ class Lea(Seeing):
             longterm_fade=False, longterm_distinct=0.1, longterm_match=MATCH, longterm_best=True,
             longterm_motor=0.05, longterm_rest=True, longterm_own=self.own,
             longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True,
-            longterm_named=True, longterm_talked=TALK, **senses)
+            longterm_named=True, longterm_talked=TALK, longterm_missing=sees, **senses)
         self.brain.longterm.counting = False  # but in ``hear_question``
         self._index()
         self.save()
@@ -600,6 +606,30 @@ class Lea(Seeing):
                 self.through = self._sentence_of(self.brain.longterm.linked.get(0, -1))
         return said
 
+    def judges(self, question: list[str], said: list[str]) -> str | None:
+        """What she says after her sentence, YES or NO; None where she babbles, or where the question
+        holds a word that asks for something else."""
+        heard = [w.lower() for w in question]
+        if (not self.state.get("judges") or said[-1] != STOP or heard[-1] != "?"
+                or any(w in BIDDING or OPEN.fullmatch(w) for w in heard)):
+            return None
+        word = (self._next_word(question, said) or "").lower()
+        return word if word in (YES, NO) else None
+
+    def practise_judging(self, question: list[str], said: list[str], right: str) -> bool:
+        """The word after her sentence, YES or NO; where she says another she gets the lesson of a wrong
+        word, and one lesson where it was right by a hair's breadth (``teach``). Whether she had it right."""
+        was_right = (self._next_word(question, said) or "").lower() == right
+        if was_right and self._lead() >= SURE:
+            return True
+        target = np.eye(CHOICES)[spelling(self._spell(right))].reshape(1, -1)
+        for _ in range(1 if was_right else LESSONS):
+            self._still_hears = None
+            self._listen(question, said)
+            self.brain.lesson(self._by_sense(self.silence), targets=target)
+        self._still_hears = None
+        return was_right
+
     @contextmanager
     def _talking(self, talk: list[str]):
         """While she hears a question again as she was asked it."""
@@ -752,6 +782,23 @@ class Lea(Seeing):
             return {"kind": "babble", "words": []}
         # she found a sentence with every word of the question, but said something else
         return None if self.says(said, question, self.found) else {"kind": "slip", "words": []}
+
+    def speaks_against(self, question: list[str], number: int) -> bool:
+        """Whether a "nein" may rest on this sentence. It has to hold all of the question but one part, and
+        no other sentence of its kind may do so too: that Chicago lies in the USA says nothing about
+        Atlanta. Like ``doubt`` this runs beside the brain; it can only keep back what she said."""
+        sentence = self.state["sentences"][number]["words"]
+        content = [w for w in question if is_word(w) and w.lower() not in GRAMMAR]
+        kept = {w.lower() for w in content
+                if any(w.lower() == h.lower() or related(w, h, True) for h in sentence)}
+        at = [i for i, w in enumerate(question) if w in content and w.lower() not in kept]
+        # the first word is the verb, the kind of sentence: "wurde geboren" does not answer "starb"
+        if not at or at[0] == 0 or at[-1] - at[0] >= len(at) or abs(len(sentence) - len(question)) > 3:
+            return False
+        kept &= {w.lower() for w in sentence}
+        alike = {tuple(w.lower() for w in s["words"]) for s in self.state["sentences"]
+                 if abs(len(s["words"]) - len(sentence)) <= 2 and kept <= {w.lower() for w in s["words"]}}
+        return len(alike) == 1
 
     def says(self, said: list[str | None], question: list[str], number: int) -> bool:
         """Whether she said this sentence, as it was told or with the name the question gives."""
@@ -933,6 +980,14 @@ class Lea(Seeing):
             said = self.answer(words)
             picture = self.pictured() if self.sees and said[0] in {None, *AS_SAID} else None
             doubt = self.doubt(words, said, picture) if clear else {"kind": "lost", "words": []}
+            judged = None
+            if clear and said[0] not in AS_SAID:
+                judged = self.judges(words, said)
+            if judged == NO:
+                speaks = self.found is not None and self.speaks_against(words, self.found)
+                if speaks and doubt and doubt["kind"] in ("apart", "alike"):
+                    doubt = None  # that a word of the question is not in the sentence is what she says
+                judged = NO if speaks else None
             # in the ring stands the sentence as it was told
             named = self.found is not None and self.says(said, words, self.found)
             told = self.state["sentences"][self.found]["words"] if named else said
@@ -945,6 +1000,7 @@ class Lea(Seeing):
                      "through": None if self.through is None else
                      self.state["sentences"][self.through]["words"],
                      "found": self.found,
+                     "judged": None if doubt else judged,  # "ja" or "nein", where she says so
                      # what stood before her when she said what she has lived, or found no word for it
                      "picture": picture if said[0] or doubt and doubt["kind"] == "wordless" else None,
                      "named": self._named(words, self.found),  # who "er" or "sie" is
@@ -983,15 +1039,22 @@ class Lea(Seeing):
                     self.brain.learn([1.0], [True], self._by_sense(self.silence))
                     self._still_hears = None
             entry["reward"] = 1
-            if to_rephrase(question) is None:
+            if to_rephrase(question) is None and not entry.get("judged"):
                 self.confirm(question, [*(entry.get("through") or []), *(entry["recalled"] or []),
                                         *self._context(entry.get("found"))])
         return entry
 
     def correct(self, entry_id: int, text: str) -> dict:
         """The right sentence for the latest question. A new one is told to her first; then she
-        practises saying it, unless the question leads her to another sentence."""
-        words = self.sentence(tokenize(text))
+        practises saying it, unless the question leads her to another sentence. "Ja" or "Nein" before
+        it is what she is to say after it; alone it goes with the sentence she found."""
+        tokens, judged = tokenize(text), None
+        if tokens and tokens[0].lower() in (YES, NO) and self.state.get("judges"):
+            judged, tokens = tokens[0].lower(), tokens[1:]
+            while tokens and not is_word(tokens[0]):
+                tokens = tokens[1:]
+            tokens = tokens or list(self._latest(entry_id)["recalled"] or [])
+        words = self.sentence(tokens)
         with self._transaction(), self._talking(self._latest(entry_id).get("talk", [])):
             entry = self._latest(entry_id)
             question = entry["question"]
@@ -1019,9 +1082,15 @@ class Lea(Seeing):
                     break
                 self.teach(question, words, by_heart=not rephrased, full=full)
                 rounds += 1
-            if found and not told and not rephrased:
+            if judged and found:
+                for _ in range(ROUNDS):
+                    if self.practise_judging(question, full or words, judged):
+                        break
+                learned = learned and self.judges(question, full or words) == judged
+            if found and not told and not rephrased and not judged:
                 self.confirm(question, [*self._context(self.found), *words])  # she had the right one
-            entry["correction"] = {"sentence": written(full or words), "told": told, "found": found,
+            entry["correction"] = {"sentence": (judged.capitalize() + ". " if judged else "")
+                                   + written(full or words), "told": told, "found": found,
                                    "practice": rounds, "learned": learned}
         return entry
 

@@ -332,3 +332,47 @@ Leas eigener Trainer, nur Geografie, Umfang klein, 366 Fragen, je Frage 5 Erlebn
 - Ein einziges Brain und wenige Sätze: ein Hinweis, keine Schlussprüfung. Alle Gebiete zugleich und das Umformen sind nicht gemessen.
 - Wo sie falsch antwortet, stimmt das Bild (108 von 108 Fragen, ein Brain nach 750 Erlebnissen). Sie mischt die Teile zweier Wörter,
   vor allem "zerbricht" mit "liegt", und sagt dann kein Wort. Die Seite sagt das jetzt so.
+
+### Mit allen Wissensgebieten (31.12.2026): Fragen nach Erlebtem gelingen nicht, die Ursache
+
+Geralds Lea (1.024, alle Gebiete, Umformen, je Frage 5 Erlebnisse) nach 1.206 Fragen: Sätze 97 bis 100 %, gesehen 100 %, gefragt 4 %.
+
+- An einer Kopie, 27 nie erlebte Paare: Das Bild stimmt bei 21, gesehen spricht sie 24 richtig aus, mit nur drei Wörtern gefragt 17, mit
+  der ganzen Frage 1. Einzelne Gedächtnisregionen abzuschalten hilft höchstens auf 4 von 27.
+- Schluss: Sie übt die Spielwelt nur mit den Augen. "Was", "Wenn", "ein" führen seit tausenden Wissensfragen zu Sätzen.
+- Versuch an der Kopie (`pilots/step3k_asked_too.py`): auch nach Erlebtem fragen, zwei Frageformen, Lektion nur bei Fehlern. Nie erlebte Paare:
+
+| Fragen | Lernrate 1: geübte Formen / nie geübte Form | Lernrate 0,25 |
+|---|---|---|
+| 0 | 7, 0 / 11 | 7, 0 / 11 |
+| 150 | 56, 52 / 44 | 37, 15 / 37 |
+| 300 | 81, 93 / 52 | 81, 59 / 48 |
+| 600 | 89, 93 / 56 | 81, 59 / 52 |
+
+- Sätze (40 bekannte Fakten) und Gesehenes blieben bei 100 %, das Umformen wurde nicht gemessen. Eine Kopie, keine Schlussprüfung.
+
+### Nach Erlebtem fragen und Ja/Nein im Trainer (1.1.2027)
+
+Eingebaut: nach jedem zweiten Erlebnis eine Frage nach etwas Erlebtem (vier Frageformen, eine fünfte nur in der Prüfung), je Runde acht
+Ja/Nein-Fragen (`judging.py`). Zwei Einstell-Brains, 512, vier Gebiete (klein), erst 282, dann mit geändertem Trainer 252 Fragen weiter:
+
+| | 100 | 101 |
+|---|---|---|
+| Sätze, letzte Prüfung | 98 / 95 | 98 / 88 |
+| nie Erlebtes gefragt, geübte Frageformen | 89 | 93 |
+| dasselbe, nie geübte Form | 59 | 67 |
+| Ja/Nein, drei Prüfungen danach (Mittel) | 37 | 78 |
+| Ja/Nein nach weiteren 192 Fragen mit Nachüben | **81** | **94** |
+
+- Erst sollte sie nach jeder Antwort selbst wählen zwischen "ja", "nein" und nichts. Das lernte sie kaum (3 bis 36 % nach 240 Fragen).
+  Jetzt wird nur auf ein Urteil gehört, wenn die Frage kein Fragewort enthält (`lea.OPEN`). Das entscheidet das Programm.
+- Seitdem bekommt ein knapp richtiges Urteil eine Lektion mehr (`SURE`). Einen Lauf ohne diese Lektion zum Vergleich gibt es nicht.
+- **Messfehler:** Die Ja/Nein-Zahlen während der Läufe (21 bis 84 %) sind falsch. Das Programm hörte bei "von", "Maler" und anderen Wörtern
+  aus `ASKING` nicht auf ihr Urteil. Jetzt gilt die kurze Liste `BIDDING`; die Zahlen oben sind mit ihr neu gemessen (dieselben Brains, ohne
+  Training). Die 3 bis 36 % im ersten Punkt sind davon nicht betroffen, dort gab es diese Regel noch nicht.
+- "Ja" und "nein" verwechselt sie selten; meist fehlt ein klares Wort. Ausnahme: Ein Wert, den sie nie gehört hat, fehlt auch in
+  `longterm_missing`, und sie sagt "ja" (50 von 58). Auf der Seite steht davor die Nachfrage.
+- Wahres, das ihr nie erzählt wurde: Sie sagt in 42 von 100 Fällen "nein". `Lea.speaks_against` hält die meisten zurück, 6 bleiben
+  ("Ist Baku die Hauptstadt von Aserbaidschan?", gefunden: "Die Stadt Baku liegt in Aserbaidschan."). Das ist eine Prüfung des Programms.
+- Bei Namen, die nie vorkamen, fragt die Seite immer nach (40 von 40).
+- Ein Brain mit 1.024 kam in 45 Minuten nur auf 162 Fragen; dazu ist nichts zu sagen.

@@ -18,6 +18,7 @@ move that directory away to start with a newborn Lea.
 | --- | --- |
 | `lea.py` | the brain, hearing, answering, reward, correction, saving |
 | `curriculum.py` | what the trainer teaches: categories, sizes, and the facts held out for exams |
+| `judging.py` | the trainer's questions for yes or no: a fact turned into a question, right or wrong |
 | `seeing.py` | her eyes and the play world: naming toys, living what comes of an act, answering from it |
 | `trainer.py` | the automatic teacher and its exams |
 | `server.py` | the local web server (this machine only) |

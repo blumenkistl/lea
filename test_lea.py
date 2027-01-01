@@ -12,6 +12,7 @@ import numpy as np
 import pytest
 
 from curriculum import CATEGORIES, choose, examined, taught
+from judging import ask, parts
 from lea import (
     ASK,
     CHOICES,
@@ -458,7 +459,8 @@ def test_rephrasing_is_trained_beside_the_questions(lea, monkeypatch):
     trainer.thread.join(300)
     run = trainer.status()["run"]
     assert trainer.problem is None and run["ended"] == "done" and run["rephrased"] == 2
-    assert all(set(x) == {"asked", "known_wording", "new_wording", "rephrased"} for x in run["exams"])
+    assert all(set(x) - {"judged"} == {"asked", "known_wording", "new_wording", "rephrased"}
+               for x in run["exams"])
     practised = {m["right"] for m in run["mistakes"] if m["question"].startswith("Sag anders")}
     assert practised <= {written(p.asked) for p in pairs() if not p.held_out}
     assert not any(lea.holds(p.asked) for p in pairs())
@@ -597,4 +599,74 @@ def test_training_can_mix_sentences_and_experiences(lea, monkeypatch):
     trainer.run(4, "small", ["geography"], play=True)
     run = lea.state["training"][-1]
     assert run["played"] == 5 * run["asked"] == lea.world["trials"]
-    assert {"known_wording", "lived", "lived_seen"} <= set(run["exams"][-1])
+    assert {"known_wording", "lived", "lived_new", "lived_seen"} <= set(run["exams"][-1])
+
+
+def test_a_question_for_yes_or_no_swaps_the_value_for_one_that_is_wrong():
+    rng, facts = np.random.default_rng(0), [f for f in choose(["countries", "geography"]) if parts(f)]
+    assert facts
+    capital = next(f for f in facts if f.words[-2] == "Ankara")
+    assert ask(rng, capital, facts, True).question == tokenize("Ist Ankara die Hauptstadt der Türkei?")
+    true = [ask(rng, f, facts, True).question for f in facts]
+    for fact in facts[::7]:
+        other = ask(rng, fact, facts, False)
+        assert other.right == "nein" and other.question not in true
+    assert ask(rng, capital, [capital], False) is None  # no other value is known
+
+
+def test_every_question_for_yes_or_no_is_listened_to(lea, monkeypatch):
+    monkeypatch.setattr(lea, "_next_word", lambda question, said: "ja")
+    facts = [f for f in choose(list(CATEGORIES)) if parts(f)]
+    rng = np.random.default_rng(0)
+    deaf = [q for f in facts if lea.judges(q := ask(rng, f, facts, True).question, list(f.words)) != "ja"]
+    assert not deaf, deaf[:5]
+    others = [q for f in choose(list(CATEGORIES)) for q in map(tokenize, f.questions)
+              if q[-1] == "?" and lea.judges(q, list(f.words))]
+    assert not others, others[:5]
+
+
+def test_after_her_sentence_she_says_yes_or_no_and_what_is_strange_is_asked_back(lea, monkeypatch):
+    turkey = tokenize("Die Hauptstadt der Türkei ist Ankara.")
+    italy = tokenize("Die Hauptstadt von Italien ist Rom.")
+    lea.read([turkey, italy])
+    question = tokenize("Ist Rom die Hauptstadt der Türkei?")
+    for _ in range(12):
+        if lea.practise_judging(question, turkey, "nein"):
+            break
+    assert lea.judges(question, turkey) == "nein"
+    assert lea.judges(question, [None]) is None  # nothing is added to babble
+    for other in ("Was ist Ankara?", "In welchem Land liegt Ankara?", "Womit zahlt man?",
+                  "Kennst du Ankara?"):
+        assert lea.judges(tokenize(other), turkey) is None
+
+    def finds(sentence, judged):
+        def answer(question):
+            told = [kept["words"] for kept in lea.state["sentences"]]
+            lea.found, lea.through = told.index(sentence), None
+            return list(sentence)
+        monkeypatch.setattr(lea, "answer", answer)
+        monkeypatch.setattr(lea, "judges", lambda question, said: judged)
+
+    finds(italy, "ja")
+    entry = lea.ask("Ist Rom die Hauptstadt von Italien?")
+    assert (entry["judged"], entry["doubt"]) == ("ja", None)
+    entry = lea.ask("Ist Ankara die Hauptstadt von Italien?")  # yes, though a word is missing: no answer
+    assert entry["judged"] is None and entry["doubt"]["kind"] == "apart"
+    finds(turkey, "nein")
+    strange = lea.ask("Ist Zwickberg die Hauptstadt der Türkei?")
+    assert strange["judged"] is None and strange["doubt"] == {"kind": "unknown", "words": ["Zwickberg"]}
+    born = tokenize("Karl Marx wurde im Jahr 1818 geboren.")
+    usa = tokenize("Die Stadt Chicago liegt in den USA.")
+    lea.read([born, usa, tokenize("Die Stadt Boston liegt in den USA.")])
+    finds(born, "nein")
+    assert lea.ask("Starb Karl Marx im Jahr 1883?")["judged"] is None  # another kind of sentence
+    finds(usa, "nein")
+    assert lea.ask("Liegt die Stadt Ankara in den USA?")["judged"] is None  # many cities lie there
+    finds(turkey, "nein")
+    helper_words = list(lea.state["helper_words"])
+    entry = lea.ask("Ist Rom die Hauptstadt der Türkei?")
+    assert (entry["judged"], entry["doubt"]) == ("nein", None)
+    lea.reward(entry["id"])
+    assert lea.state["helper_words"] == helper_words  # that "Rom" is not in the sentence means something
+    correction = lea.correct(lea.ask("Ist Ankara die Hauptstadt der Türkei?")["id"], "Nein.")["correction"]
+    assert correction["learned"] and correction["sentence"] == "Nein. Die Hauptstadt der Türkei ist Ankara."

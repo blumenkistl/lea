@@ -12,6 +12,7 @@ import time
 import numpy as np
 
 from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, rings, taught
+from judging import Asked, ask, parts
 from lea import SURE, Lea, LeaError, in_full, same, written
 from rephrasing import Pair, pairs
 
@@ -24,6 +25,9 @@ REPHRASED_EXAM = 30  # such sentences per exam, never practised
 REPHRASED_PASSED = 0.8  # and the share of them she must get right, where she practises that
 PLAYED = 5  # experiences in the play world beside each question, where she has eyes
 PLAYED_PASSED = 0.7  # and the share of questions about what she never lived that she must get right
+JUDGED = 8  # questions to be answered with yes or no per round, where she can judge
+JUDGED_EXAM = 20  # such facts per exam, each asked with its own value and with another's
+JUDGED_PASSED = 0.9
 PASSED = 0.95  # training ends when two exams in a row reach this in both wordings
 # the better the last exam, the gentler the lessons, so that new words do not push out old ones
 GENTLER = ((0.8, 1.0), (0.9, 0.5), (1.01, 0.25))
@@ -54,6 +58,7 @@ class Trainer:
         twin, rng = self.lea.twin(), np.random.default_rng([self.lea.state["seed"], 1, number])
         told = pick(rng, self.examined, EXAM_FACTS)
         turned = pick(rng, pairs_held or [], REPHRASED_EXAM)
+        judges = bool(twin.state.get("judges"))
         steps, done = 3 * len(told) + len(turned), 0  # hear a fact, then two questions about it
         for fact in told:
             self._show("exam", done, steps)
@@ -70,6 +75,13 @@ class Trainer:
                 done += 1
         out = {"known_wording": round(right[False] / len(told), 3),
                "new_wording": round(right[True] / len(told), 3)}
+        if judges:
+            held = [f for f in told if parts(f)]
+            asked = [q for f in pick(rng, held, JUDGED_EXAM) for yes in (True, False)
+                     if (q := ask(rng, f, held, yes))]
+            good = [twin.judges(q.question, twin.answer(q.question)) == q.right for q in asked]
+            if good:
+                out["judged"] = round(sum(good) / len(good), 3)
         said = 0
         for pair in turned:
             self._show("exam", done, steps)
@@ -110,6 +122,14 @@ class Trainer:
         self.lea.confirm(question, [*(w for s in fact.before for w in s), *words])
         return True
 
+    def _judge(self, asked: Asked, run: dict) -> None:
+        """A question for yes or no: she says the sentence she keeps, then what she makes of it."""
+        words = list(asked.fact.words)
+        self.lea.teach(asked.question, words, sure=SURE)
+        right = self.lea.practise_judging(asked.question, words, asked.right)
+        run["judged"] = run.get("judged", 0) + 1
+        run["misjudged"] = run.get("misjudged", 0) + (not right)
+
     def _rephrase(self, pair: Pair, run: dict) -> None:
         """She hears a sentence she knows and is to say it in the other order."""
         self._read([pair])
@@ -146,7 +166,10 @@ class Trainer:
         while run["ended"] is None:
             last = min(run["exams"][-1][k] for k in ("known_wording", "new_wording"))
             rate = gentler(last)
-            rate_of_pairs = gentler(run["exams"][-1].get("rephrased", 0))
+            # what is new to her is taught by how well she does that, not by how well she answers
+            rate_of = {Pair: gentler(run["exams"][-1].get("rephrased", 0)), Fact: rate,
+                       Asked: gentler(run["exams"][-1].get("judged", 0))}
+            rate_of_play = gentler(run["exams"][-1].get("lived", 0))
             with lea.lock:
                 new, unread = unread[:NEW], unread[NEW:]
                 self._read(new)
@@ -159,16 +182,22 @@ class Trainer:
                 for _ in range(REPHRASED if turned else 0):
                     waiting_pairs = waiting_pairs or pick(rng, turned, len(turned))
                     tasks.append(waiting_pairs.pop())
+                judged = [f for f in known if parts(f)] if lea.state.get("judges") else []
+                for fact in pick(rng, judged, JUDGED):
+                    tasks.append(ask(rng, fact, judged, bool(rng.integers(2)))
+                                 or ask(rng, fact, judged, True))
                 for i in rng.permutation(len(tasks)):
                     task = tasks[int(i)]
                     self._show("practice", run["asked"], questions)
-                    lea.set_lesson_rate(rate_of_pairs if isinstance(task, Pair) else rate)
+                    lea.set_lesson_rate(rate_of[type(task)])
                     if isinstance(task, Pair):
                         self._rephrase(task, run)
+                    elif isinstance(task, Asked):
+                        self._judge(task, run)
                     elif not self._ask(task, rng, run):
                         missed.append(task)
-                    for _ in range(PLAYED if play and not isinstance(task, Pair) else 0):
-                        lea.set_lesson_rate(rate)
+                    for _ in range(PLAYED if play and isinstance(task, Fact) else 0):
+                        lea.set_lesson_rate(rate_of_play)
                         lea.play(rng)
                         run["played"] += 1
             stopped = self.stop_requested.is_set()
@@ -179,6 +208,7 @@ class Trainer:
                                      **self.exam(100 * number + len(run["exams"]), held, play)})
                 passed = [min(e["known_wording"], e["new_wording"]) >= PASSED
                           and e.get("rephrased", 1) >= REPHRASED_PASSED
+                          and e.get("judged", 1) >= JUDGED_PASSED
                           and e.get("lived", 1) >= PLAYED_PASSED
                           for e in run["exams"][-2:]]
                 run["ended"] = ("stopped" if stopped else "passed" if all(passed)
