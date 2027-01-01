@@ -40,8 +40,9 @@ from dataclasses import replace
 from difflib import SequenceMatcher
 from pathlib import Path
 
-for _name in ("NUMBA_NUM_THREADS", "OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
-    os.environ.setdefault(_name, "1")
+THREADS = ("NUMBA_NUM_THREADS", "OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS")
+for _name in THREADS:
+    os.environ.setdefault(_name, "2")  # a moment is too short for more: with 8 it takes longer
 
 HERE = Path(__file__).resolve().parent
 CADENCE = HERE / "vendor" / "cadence"  # the fork, a git submodule
@@ -115,12 +116,22 @@ def same(said: list[str | None], words: list[str]) -> bool:
     return [w and w.lower() for w in said] == [w.lower() for w in words]
 
 
+# what a memory has learned and how it is wired: replaced as a whole, never written into
+LEARNED = {"head_maps", "position_maps", "anchor_maps", "relative_maps", "slope_maps", "grid_maps",
+           "_head_synapses", "_learning_synapses"}
+
+
+def own_copy(held: dict) -> dict:
+    shared = {name: value for name, value in held.items() if name in LEARNED}
+    return copy.deepcopy({name: value for name, value in held.items() if name not in LEARNED}) | shared
+
+
 def stream_state(brain: Brain) -> tuple:
     """What hearing changes in a brain: its activity and its memories of the moment. The synapses and
     the long-term records are not part of it."""
     memories = [m for name, m in brain.memories.items() if name != "longterm"]
     return (dict(vars(brain)), dict(vars(brain.basal_ganglia)), brain.longterm.snapshot(),
-            [(m, copy.deepcopy({k: v for k, v in vars(m).items() if holds_arrays(v)})) for m in memories])
+            [(m, own_copy({k: v for k, v in vars(m).items() if holds_arrays(v)})) for m in memories])
 
 
 def holds_arrays(value: object) -> bool:
@@ -137,7 +148,7 @@ def resume(brain: Brain, state: tuple) -> None:
     vars(brain.basal_ganglia).update(agent)
     brain.longterm.resume(copy.deepcopy(records))
     for memory, held in memories:
-        vars(memory).update(copy.deepcopy(held))
+        vars(memory).update(own_copy(held))
 
 
 class LeaError(ValueError):
@@ -345,13 +356,28 @@ class Lea(Growing, Seeing):
 
     def twin(self) -> Lea:
         """A private copy of the saved life for exams; nothing it hears reaches Lea."""
-        other = object.__new__(Lea)
+        return self._copy(self.directory, copy.deepcopy(self.state))
+
+    def save_copy(self, directory: Path) -> None:
+        """Writes this life, for ``copy_of``, where nothing else of it is kept."""
+        self.brain.save(directory / "brain.npz", compressed=False)
+        (directory / "life.json").write_text(
+            json.dumps({**self.state, "brain_file": "brain.npz"}, ensure_ascii=False), encoding="utf-8")
+
+    @classmethod
+    def copy_of(cls, directory: Path) -> Lea:
+        """``twin`` of the life saved there, for another process."""
+        return cls._copy(directory, json.loads((directory / "life.json").read_text(encoding="utf-8")))
+
+    @classmethod
+    def _copy(cls, directory: Path, state: dict) -> Lea:
+        other = object.__new__(cls)
         other.directory, other.lock, other.training = None, threading.RLock(), False
         other.latest = other.found = other.through = other._still_hears = None
-        other.state, other._text = copy.deepcopy(self.state), []
+        other.state, other._text = state, []
         other._naming, other.talk, other.firmed = False, [], 0
         other._take_body()
-        other.brain = Brain.load(self.directory / self.state["brain_file"], backend="cpu")
+        other.brain = Brain.load(directory / state["brain_file"], backend="cpu")
         other._link_facts(other.brain)
         other._index()
         return other

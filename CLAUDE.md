@@ -348,3 +348,10 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Programm, nicht Brain: ob auf ein Urteil gehört wird (`OPEN`, `BIDDING`) und ob ein "nein" gelten darf (`speaks_against`).
 - Bereiche und Wachstum (1.1.2027, `growing.py`, `Brain.grow(association=n)` im Fork, Einzelheiten in `JOINT.md`): neue Lea mit zwei
   Denkbereichen, weitere jederzeit auf der Seite. Gleiche Antworten direkt nach dem Wachsen ist geprüft, Erhalt beim Weiterlernen nicht.
+- Tempo (1.1.2027): Lea rechnet auf zwei Kernen (`THREADS`, kurze Messung: 15 % schneller, mit acht wieder langsamer); Prüfungen laufen mit vier
+  Kopien zugleich (`examining.py`, 1.024, 60 Fakten: 179 -> 118 s, gleiche Werte; das Vorlesen der Fakten bleibt nacheinander). Auf das
+  Einschwingen des Netzes entfällt etwa ein Viertel der Rechenzeit, auf die Lektionen knapp ein Fünftel (Profil, 36 Sätze): Nur daran
+  können dünne Netze sparen.
+- Kopieren und Gedächtnissuche (1.1.2027): `stream_state`/`resume` verweisen auf das Gelernte der Gedächtnisse (`LEARNED`), statt je rund
+  30 MB zu kopieren; im Fork kopiert das Lesen der Erlebnisse keine Schlüssel mehr. Zustand danach bitgleich; Antworten und Lehren
+  rund 30 %, Spielwelt gut 10 % schneller (eine Kopie, 1.024, ein Kern). Übrig in der Spielwelt: die Lektion, etwa 0,35 s je Erlebnis.

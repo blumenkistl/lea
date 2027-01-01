@@ -1,8 +1,11 @@
 """Checks of Lea's life and server: ``python -m pytest test_lea.py``."""
 
+import copy
 import http.client
 import json
 import math
+import multiprocessing
+import os
 import shutil
 import threading
 from collections import Counter, defaultdict
@@ -18,12 +21,14 @@ from lea import (
     ASK,
     CHOICES,
     ECHO,
+    LEARNED,
     Lea,
     LeaError,
     in_full,
     pieces,
     related,
     spelling,
+    stream_state,
     tokenize,
     written,
 )
@@ -766,3 +771,48 @@ def test_a_training_stops_after_the_task_at_hand_and_keeps_what_was_practised(le
     trainer.start(50, "small", ["geography"])
     trainer.thread.join(300)
     assert trainer.problem is None and len(lea.state["training"]) == 1  # nothing had begun
+
+
+def test_copies_side_by_side_grade_an_exam_as_one_alone_and_stop_with_the_training(lea, monkeypatch):
+    monkeypatch.setattr("trainer.EXAM_FACTS", 3)
+    monkeypatch.setattr("examining.WORTH_IT", 1)
+    told = tokenize("Die Hauptstadt der Türkei ist Ankara.")
+    lea.read([told])
+    lea.teach(tokenize("Was ist die Hauptstadt der Türkei?"), told)
+    lea.save()
+    trainer, held, results = Trainer(lea), [p for p in pairs() if p.held_out], []
+    monkeypatch.setattr("trainer.REPHRASED_EXAM", 2)
+    for copies in (2, 1):
+        monkeypatch.setattr("examining.COPIES", copies)
+        results.append(trainer.exam(1, held, True))
+    assert results[0] == results[1] and {"known_wording", "rephrased", "lived"} <= set(results[0])
+    monkeypatch.setattr("examining.COPIES", 2)
+    threads = os.environ.get("NUMBA_NUM_THREADS")
+    shown = trainer._show
+
+    def stop_among_the_questions(phase, done, total):
+        if done >= 5:  # the facts are heard: the copies are awake or waking
+            trainer.stop()
+        shown(phase, done, total)
+
+    trainer._show = stop_among_the_questions
+    assert trainer._examined(2, held, True) is None
+    assert os.environ.get("NUMBA_NUM_THREADS") == threads and not multiprocessing.active_children()
+
+
+def test_what_a_state_shares_with_her_memories_is_never_written_into(lea):
+    """A kept state refers to what her memories have learned instead of copying it."""
+    question, fact = tokenize("Wo liegt Rom?"), tokenize("Rom liegt in Italien.")
+    lea.answer(question)
+    state = stream_state(lea.brain)
+    shared = [(held, name) for _, held in state[3] for name in LEARNED & set(held)]
+    assert shared
+    before = [copy.deepcopy(held[name]) for held, name in shared]
+    lea.teach(question, fact)
+    lea.play(np.random.default_rng(1))
+
+    def flat(value):
+        return [value] if isinstance(value, np.ndarray) else [a for part in value for a in flat(part)]
+
+    for (held, name), was in zip(shared, before, strict=True):
+        assert all(map(np.array_equal, flat(held[name]), flat(was))), name

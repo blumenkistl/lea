@@ -8,13 +8,15 @@ from __future__ import annotations
 
 import threading
 import time
+from collections import defaultdict
 
 import numpy as np
 
 from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, rings, taught
+from examining import examine
 from growing import SIZES as REGION_SIZES
 from judging import Asked, ask, parts
-from lea import SURE, Lea, LeaError, in_full, same, written
+from lea import SURE, Lea, LeaError, in_full, written
 from rephrasing import Pair, pairs
 
 NEW = 6  # facts read per round
@@ -61,43 +63,34 @@ class Trainer:
     def exam(self, number: int, pairs_held: list[Pair] | None = None, play: bool = False) -> dict:
         """Share of questions about held-out facts answered with the right sentence, word for word,
         of held-out sentences said in the other order, and of questions about what she never lived."""
-        twin, rng = self.lea.twin(), np.random.default_rng([self.lea.state["seed"], 1, number])
-        told = pick(rng, self.examined, EXAM_FACTS)
+        rng = np.random.default_rng([self.lea.state["seed"], 1, number])
+        facts = pick(rng, self.examined, EXAM_FACTS)
         turned = pick(rng, pairs_held or [], REPHRASED_EXAM)
-        judges = bool(twin.state.get("judges"))
-        steps, done = 3 * len(told) + len(turned), 0  # hear a fact, then two questions about it
-        for fact in told:
-            self._show("exam", done, steps)
-            if not twin.holds(fact.words, fact.before):
-                twin.hear_sentence(list(fact.words), "exam", fact.before)
-            done += 1
-        right = {False: 0, True: 0}
-        for new in right:
-            for fact in told:
-                self._show("exam", done, steps)
+        tasks = []
+        for kind, new in (("known_wording", False), ("new_wording", True)):
+            for fact in facts:
                 question = fact.question(rng, new)
-                said, full = twin.answer(question), in_full(fact.words, fact.before, question)
-                right[new] += same(said, fact.words) or full is not None and same(said, full)
-                done += 1
-        out = {"known_wording": round(right[False] / len(told), 3),
-               "new_wording": round(right[True] / len(told), 3)}
-        if judges:
-            held = [f for f in told if parts(f)]
-            asked = [q for f in pick(rng, held, JUDGED_EXAM) for yes in (True, False)
-                     if (q := ask(rng, f, held, yes))]
-            good = [twin.judges(q.question, twin.answer(q.question)) == q.right for q in asked]
-            if good:
-                out["judged"] = round(sum(good) / len(good), 3)
-        said = 0
-        for pair in turned:
+                full = in_full(fact.words, fact.before, question)
+                tasks.append((kind, question, [fact.words, *([] if full is None else [full])]))
+        if self.lea.state.get("judges"):
+            held = [f for f in facts if parts(f)]
+            for fact in pick(rng, held, JUDGED_EXAM):
+                tasks += [("judged", q.question, q.right) for yes in (True, False)
+                          if (q := ask(rng, fact, held, yes))]
+        tasks += [("rephrased", pair.question, [pair.asked]) for pair in turned]
+        if play:
+            tasks += [("lived", *task) for task in self.lea.lived_tasks(number)]
+        told = [*((f.words, f.before) for f in facts), *((pair.heard, ()) for pair in turned)]
+        steps = len(told) + len(tasks)
+
+        def show(done: int) -> None:
             self._show("exam", done, steps)
-            if not twin.holds(pair.heard):
-                twin.hear_sentence(list(pair.heard), "exam")
-            said += same(twin.answer(pair.question), pair.asked)
-            done += 1
-        self._show("exam", done, steps)
-        return {**out, **({"rephrased": round(said / len(turned), 3)} if turned else {}),
-                **(twin.world_exam(number) if play else {})}
+
+        grades = defaultdict(list)
+        for grade in examine(self.lea, told, tasks, show):
+            for kind, right in grade.items():
+                grades[kind].append(right)
+        return {kind: round(sum(rights) / len(rights), 3) for kind, rights in grades.items()}
 
     def _show(self, phase: str, done: int, total: int) -> None:
         """What the page's progress bar shows: "exam", "practice", "reading" or "telling"."""

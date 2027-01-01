@@ -191,14 +191,17 @@ class Seeing:
     def world_exam(self, number: int) -> dict:
         """On a private copy: what comes of pairs she never lived, seen, asked, and asked in a wording
         she never practised."""
+        grades = [self.lived_task(t, wording) for t, wording in self.lived_tasks(number)]
+        return {name: round(sum(g[name] for g in grades) / len(grades), 3)
+                for name in (grades[0] if grades else ())}
+
+    def lived_tasks(self, number: int) -> list[tuple[Trial, int]]:
+        """One thing and act for every pair she never lived, and the wording to ask it in."""
         rng = np.random.default_rng([self.state["seed"], 6, number])
-        never, seen, asked, new = self.never_lived(), 0, 0, 0
-        for i, pair in enumerate(never):
-            t = trial(rng, pair)
-            right = NAMED[label(t, NAMED)]
-            seen += self.expects(t)[0]["outcome"] == right
-            asked += self._next_word(question(t, i % PRACTISED), []) == SAID[right]
-            new += self._next_word(question(t, PRACTISED), []) == SAID[right]
-        return {} if not never else {"lived_seen": round(seen / len(never), 3),
-                                     "lived": round(asked / len(never), 3),
-                                     "lived_new": round(new / len(never), 3)}
+        return [(trial(rng, pair), i % PRACTISED) for i, pair in enumerate(self.never_lived())]
+
+    def lived_task(self, t: Trial, wording: int) -> dict[str, bool]:
+        right = NAMED[label(t, NAMED)]
+        return {"lived_seen": self.expects(t)[0]["outcome"] == right,
+                "lived": self._next_word(question(t, wording), []) == SAID[right],
+                "lived_new": self._next_word(question(t, PRACTISED), []) == SAID[right]}
