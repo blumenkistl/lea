@@ -376,3 +376,43 @@ Ja/Nein-Fragen (`judging.py`). Zwei Einstell-Brains, 512, vier Gebiete (klein), 
   ("Ist Baku die Hauptstadt von Aserbaidschan?", gefunden: "Die Stadt Baku liegt in Aserbaidschan."). Das ist eine Prüfung des Programms.
 - Bei Namen, die nie vorkamen, fragt die Seite immer nach (40 von 40).
 - Ein Brain mit 1.024 kam in 45 Minuten nur auf 162 Fragen; dazu ist nichts zu sagen.
+
+### Zwei Denkbereiche in einem Brain (Versuch, 1.1.2027)
+
+`playworld/pilots/step4_regions.py`, Ergebnisse in `step4_regions.txt`. Cadence unverändert, 697.000 von 3,03 Mio. Verbindungen stillgelegt.
+Brains 100/101, 512, 138 Fragen und 690 Erlebnisse gemischt, dann 150 Erlebnisse allein mit voller Lernrate. Prüfung an 60 nie geübten
+Fakten, Mittel aus vertrauter und neuer Frageform, in Prozent:
+
+| | Sätze vorher | nach der Spielwelt allein | nie Erlebtes vorher | nachher |
+|---|---|---|---|---|
+| ein Bereich | 73 / 37 | 51 / 31 | 74 / 33 | 63 / 33 |
+| zwei Regionen | 83 / 68 | 81 / 64 | 67 / 41 | 85 / 44 |
+| zufällig ausgedünnt | 79 / 63 | 78 / 56 | 52 / 37 | 74 / 44 |
+
+- Die Vorgabe (Regionen verlieren bei beiden Brains weniger als beide Vergleiche) ist **nicht erfüllt**: Bei Brain 100 verliert das zufällig
+  ausgedünnte genauso wenig.
+- Beide ausgedünnten Varianten liegen bei den Sätzen vor dem einen Bereich. Das spricht für das Ausdünnen, kaum für die Aufteilung.
+- Nur zwei Brains und wenig Übung; kein Brain war fertig gelernt. Warum das Ausdünnen hilft, ist nicht geprüft.
+
+Dieselben sechs Leben nach weiteren 240 Fragen und 1.200 Erlebnissen, dann wieder 150 Erlebnisse allein:
+
+| | Sätze vorher | nach der Spielwelt allein | nie Erlebtes vorher | nachher |
+|---|---|---|---|---|
+| ein Bereich | 96 / 95 | 94 / 85 | 59 / 78 | 93 / 52 |
+| zwei Regionen | 93 / 100 | 91 / 92 | 85 / 85 | 78 / 85 |
+| zufällig ausgedünnt | 89 / 98 | 91 / 90 | 85 / 93 | 89 / 93 |
+
+- Der Vorsprung bei den Sätzen ist weg: Der eine Bereich holt auf, und alle verlieren ähnlich viel. Die Aufteilung allein bringt dafür nichts.
+- 23 % weniger Verbindungen kosteten bei diesem Stand nichts Erkennbares. Nie Erlebtes schwankte beim einen Bereich stärker (zwei Brains).
+
+### Bereiche und Wachstum eingebaut (1.1.2027)
+
+Auf Geralds Entscheidung ohne Wachstumstest: `growing.py`, im Fork `Brain.grow(association=n)`.
+
+- Eine neu geborene Lea hat zwei Bereiche zu je 512: Sprache sowie Sehen und Erleben (Verdrahtung wie im Versuch oben).
+- Auf der Seite "Training" bekommt sie weitere zu 128, 256 oder 512. Ein neuer nimmt alles wahr und ist zuerst stumm. Auch eine ältere Lea kann
+  wachsen, ohne Zurücksetzen.
+- Geprüft an einer Kopie von Geralds Lea (1.024, 36 Sätze): nach dem Wachsen um 256 sind 25 von 25 Antworten gleich, Unterschied der
+  Motoren 0,0; 21 s; Antworten danach etwa 16 % langsamer.
+- "Bisheriges schonen": Synapsen ohne Verbindung zum neuesten Bereich lernen mit einem Viertel ihres Schritts.
+- **Nicht gemessen:** ob Altes dadurch besser erhalten bleibt, wenn sie danach Neues lernt, und ob sie Neues so noch gut genug lernt.

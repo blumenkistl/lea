@@ -12,6 +12,7 @@ import time
 import numpy as np
 
 from curriculum import CATEGORIES, SIZES, TITLES, Fact, choose, examined, pick, rings, taught
+from growing import SIZES as REGION_SIZES
 from judging import Asked, ask, parts
 from lea import SURE, Lea, LeaError, in_full, same, written
 from rephrasing import Pair, pairs
@@ -41,12 +42,17 @@ def gentler(share: float) -> float:
     return next(rate for below, rate in GENTLER if share < below)
 
 
+class Stopped(Exception):
+    """An exam given up, as the training is to stop."""
+
+
 class Trainer:
     def __init__(self, lea: Lea) -> None:
         self.lea = lea
         self.progress: dict | None = None
         self.examined = examined(list(CATEGORIES))
         self.stop_requested = threading.Event()
+        self._gives_up = False  # whether a stop breaks the exam that runs
         self.thread: threading.Thread | None = None
         self.problem: str | None = None
 
@@ -89,12 +95,25 @@ class Trainer:
                 twin.hear_sentence(list(pair.heard), "exam")
             said += same(twin.answer(pair.question), pair.asked)
             done += 1
+        self._show("exam", done, steps)
         return {**out, **({"rephrased": round(said / len(turned), 3)} if turned else {}),
                 **(twin.world_exam(number) if play else {})}
 
     def _show(self, phase: str, done: int, total: int) -> None:
         """What the page's progress bar shows: "exam", "practice", "reading" or "telling"."""
         self.progress = {"phase": phase, "done": min(done, total), "total": total}
+        if self._gives_up and self.stop_requested.is_set():
+            raise Stopped
+
+    def _examined(self, *args) -> dict | None:
+        """The exam of a training; None where it is stopped meanwhile."""
+        self._gives_up = True
+        try:
+            return self.exam(*args)
+        except Stopped:
+            return None
+        finally:
+            self._gives_up = False
 
     def _read(self, facts: list[Fact] | list[Pair]) -> None:
         for fact in facts:
@@ -151,11 +170,14 @@ class Trainer:
         turned = [p for p in pairs() if rephrase and p.heard in sentences]
         held, turned = [p for p in turned if p.held_out], [p for p in turned if not p.held_out]
         waiting_pairs: list[Pair] = []
+        first = self._examined(100 * number, held, play)
+        if first is None:
+            return  # stopped before she was taught anything
         run = {"started": time.strftime("%Y-%m-%d %H:%M"), "goal": questions, "size": size,
                "categories": categories, "asked": 0,
                "corrected": 0, "mistakes": [], "ended": None,
                "rephrased": 0,
-               "exams": [{"asked": 0, **self.exam(100 * number, held, play)}]}
+               "exams": [{"asked": 0, **first}]}
         if play:
             run["played"] = 0
         lea.state["training"].append(run)
@@ -187,6 +209,8 @@ class Trainer:
                     tasks.append(ask(rng, fact, judged, bool(rng.integers(2)))
                                  or ask(rng, fact, judged, True))
                 for i in rng.permutation(len(tasks)):
+                    if self.stop_requested.is_set():
+                        break  # what she has practised so far is kept
                     task = tasks[int(i)]
                     self._show("practice", run["asked"], questions)
                     lea.set_lesson_rate(rate_of[type(task)])
@@ -200,29 +224,33 @@ class Trainer:
                         lea.set_lesson_rate(rate_of_play)
                         lea.play(rng)
                         run["played"] += 1
-            stopped = self.stop_requested.is_set()
+            if self.stop_requested.is_set():
+                run["ended"] = "stopped"
+                break
             done = run["asked"] >= questions
-            if stopped or done or run["asked"] >= run["exams"][-1]["asked"] + EXAM_EVERY:
+            if done or run["asked"] >= run["exams"][-1]["asked"] + EXAM_EVERY:
                 lea.save()
-                run["exams"].append({"asked": run["asked"],
-                                     **self.exam(100 * number + len(run["exams"]), held, play)})
+                result = self._examined(100 * number + len(run["exams"]), held, play)
+                if result is None:
+                    run["ended"] = "stopped"
+                    break
+                run["exams"].append({"asked": run["asked"], **result})
                 passed = [min(e["known_wording"], e["new_wording"]) >= PASSED
                           and e.get("rephrased", 1) >= REPHRASED_PASSED
                           and e.get("judged", 1) >= JUDGED_PASSED
                           and e.get("lived", 1) >= PLAYED_PASSED
                           for e in run["exams"][-2:]]
-                run["ended"] = ("stopped" if stopped else "passed" if all(passed)
-                                else "done" if done else None)
+                run["ended"] = "passed" if all(passed) else "done" if done else None
         lea.set_lesson_rate(1.0)
         lea.save()
         # now she hears the rest, so that she can be asked about everything that was chosen
         rest = [f for f in chosen if not lea.holds(f.words, f.before)]
-        for at in range(0, len(rest), 10):
+        for at in range(0, len(rest), 3):
             if self.stop_requested.is_set():
                 break
             self._show("reading", at, len(rest))
             with lea.lock:
-                self._read(rest[at:at + 10])
+                self._read(rest[at:at + 3])
         # and what belongs together once more in a row, in a ring, so that she can start anywhere
         groups = [g for g in rings(chosen) if all(lea.holds(f.words, f.before) for f in g)]
         for at, group in enumerate(groups):
@@ -294,4 +322,5 @@ class Trainer:
                 "categories": COUNTS,
                 "can_play": self.lea.sees,
                 "can_rephrase": bool(self.lea.state.get("rephrases")),
-                "can_reset": True, "can_undo": (self.lea.directory / "before-training").exists()}
+                "can_reset": True, "can_grow": list(REGION_SIZES),
+                "can_undo": (self.lea.directory / "before-training").exists()}

@@ -346,3 +346,5 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Gebiete, rund 730 Fragen, dazu rund 440 Ja/Nein): Sätze 97-100 %, nie Erlebtes 89/78 % (nie geübte Frageform 52/63 %), Ja/Nein 81/94 %.
   1.024 damit nicht gemessen, keine Schlussprüfung. Ja/Nein nur bei neu geborener Lea (`state["judges"]`).
   Programm, nicht Brain: ob auf ein Urteil gehört wird (`OPEN`, `BIDDING`) und ob ein "nein" gelten darf (`speaks_against`).
+- Bereiche und Wachstum (1.1.2027, `growing.py`, `Brain.grow(association=n)` im Fork, Einzelheiten in `JOINT.md`): neue Lea mit zwei
+  Denkbereichen, weitere jederzeit auf der Seite. Gleiche Antworten direkt nach dem Wachsen ist geprüft, Erhalt beim Weiterlernen nicht.

@@ -51,6 +51,7 @@ import encyclopedia_facts as fx  # noqa: E402
 import numpy as np  # noqa: E402
 from cadence import Brain  # noqa: E402
 
+from growing import Growing  # noqa: E402
 from knowledge import TOKEN, tokenize  # noqa: E402
 from seeing import AS_SAID, EYES, SENSES, SIGHT, Seeing  # noqa: E402
 
@@ -77,9 +78,10 @@ FITS = 0.37  # the share of them that a sentence must hold where several could a
 STRANGE = 0.25  # below this share the question is about something else
 BEFORE = 5  # sentences of a text that still ring in her while she hears the next one
 MATCH = 0.4  # the share of a question that a sentence must hold to be remembered
-# neurons between hearing and memory on one side and speaking on the other. A Lea born with 512 goes on
+# neurons between hearing and memory on one side and speaking on the other, at birth in two regions; more
+# can come later (growing.py). A Lea born with 512 goes on
 MIDDLE = 1024
-FORMAT = 5  # of ``life.json``; a brain cannot grow, and lives of format 4 have 128 in the middle
+FORMAT = 5  # of ``life.json``; lives of format 4 have 128 in the middle
 # German question words and articles say nothing about which sentence is meant, nor do the common
 # ways to ask. Every further helper word is learned from confirmed answers (``Lea.confirm``).
 GRAMMAR = """wer wen wem wessen was wann wo woher wohin wie warum welche welcher welches welchen
@@ -210,7 +212,7 @@ def spelling(number: int) -> np.ndarray:
     return np.array(np.unravel_index(number, (CHOICES,) * PARTS))
 
 
-class Lea(Seeing):
+class Lea(Growing, Seeing):
     def __init__(self, directory: Path, seed: int = 0, sees: bool = True) -> None:
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
@@ -275,6 +277,8 @@ class Lea(Seeing):
             longterm_asked=True, longterm_alike=ALIKE, longterm_told=ECHO, longterm_unsaid=True,
             longterm_named=True, longterm_talked=TALK, longterm_missing=sees, **senses)
         self.brain.longterm.counting = False  # but in ``hear_question``
+        if sees:
+            self._split(TURN, OWN)
         self._index()
         self.save()
 
@@ -713,13 +717,14 @@ class Lea(Seeing):
             "certainty": certainty,
             "regions": {name: {"neurons": len(a), "active": int(np.sum(a > 0.05))}
                         for name, a in regions.items()},
+            "areas": self.areas(regions["association"]),
             "cells": {name: np.round(np.minimum(regions[name], 1), 2).tolist()
                       for name in ("association", "motor")}}
 
     def vitals(self) -> dict:
         """The brain's readings for the page. Takes no lock, so it also answers during training."""
         layout, state = self.brain.connectome, self.state
-        return {"neurons": int(layout.n), "synapses": int(layout.synapses),
+        return {"neurons": int(layout.n), "synapses": int(layout.synapses), "areas": self.regions(),
                 "sentences": len(state["sentences"]), "records": self._records, "max_records": RECORDS,
                 "words": len(state["spellings"]), "max_words": MAX_VOCABULARY,
                 "questions": len(state["conversation"]) + sum(r["asked"] for r in state["training"]),

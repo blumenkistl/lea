@@ -74,7 +74,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <section class="wide" data-page="training"><h2>Training</h2>
 <p class="muted">Der Trainer liest Lea Allgemeinwissen aus Wikidata vor, fragt danach und korrigiert jedes falsche Wort. Auch richtige Wörter übt er nach, wenn sie noch wackeln. Zwischendurch prüft er sie an einer Kopie: ohne Hilfe und nur mit Fakten, die im Training nie vorkommen. Nach zwei Prüfungen hintereinander mit mindestens 95 % ist sie fertig. Zum Schluss bekommt sie noch die übrigen Fakten vorgelesen, das dauert je nach Umfang bis zu 20 Minuten.</p>
 <fieldset class="row" id="categories"><legend>Wissensgebiete</legend></fieldset>
-<div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training rückgängig</button><button id="reset-button" class="danger" hidden>Lea zurücksetzen</button></div>
+<div class="row"><label for="size">Umfang</label><select id="size"><option value="small">Klein: das Bekannteste</option><option value="medium">Mittel</option><option value="large" selected>Groß: alles</option></select><label for="goal">Höchstens</label><input type="number" id="goal" min="1" max="20000" value="3000"><label for="goal">Fragen</label><button class="primary" id="train-button">Training starten</button><button id="stop-button" hidden>Anhalten</button><button id="undo-button" hidden>Letztes Training oder Wachsen rückgängig</button><button id="reset-button" class="danger" hidden>Lea zurücksetzen</button></div>
 <div class="row"><label id="rephrase-row" hidden><input type="checkbox" id="rephrase" checked> Auch Sätze umformen üben („Mark Twain starb im Jahr 1910.“ → „Im Jahr 1910 starb Mark Twain.“)</label></div>
 <p class="muted" id="rephrase-hint" hidden></p>
 <div class="row"><label id="with-play-row" hidden><input type="checkbox" id="with-play" checked> Dazu die Spielwelt: 5 Erlebnisse je Frage</label></div>
@@ -85,6 +85,13 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span><span id="lived-legend" hidden><i style="background:#d1607f"></i>nach nie Erlebtem gefragt</span><span id="judged-legend" hidden><i style="background:#5b8def"></i>Ja/Nein richtig</span></div><div id="curve"></div>
 <details><summary>Prüfungen als Tabelle</summary><table id="exam-table"></table></details>
 <details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
+</section>
+<section data-page="training" id="grow-section" hidden><h2>Wachsen</h2>
+<p class="muted">Lea denkt in Bereichen, die zusammen ein Brain sind. Hier bekommt sie einen neuen dazu, zum Beispiel bevor sie etwas ganz anderes lernen soll. Er ist zuerst stumm: Lea weiß und sagt danach genau dasselbe wie vorher. Erst Übung gibt ihm Gewicht. Für neue Fakten braucht sie keinen Bereich, die merkt sie sich als Sätze. Jeder Bereich macht sie etwas langsamer.</p>
+<ul class="sentences" id="areas"></ul>
+<form class="row" id="grow-form"><label for="grow-name">Neuer Bereich</label><input type="text" id="grow-name" maxlength="40" required placeholder="Mathematik" autocomplete="off"><label for="grow-size">Neuronen</label><select id="grow-size"></select><button class="primary" id="grow-button">Wachsen lassen</button></form>
+<div class="row"><label><input type="checkbox" id="grow-shelter" checked> Bisheriges schonen: Was sie schon kann, lernt nur noch mit einem Viertel der Stärke um</label></div>
+<div id="grow-status" role="status"></div>
 </section>
 <section data-page="fragen"><h2>Fragen</h2>
 <p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Ja/Nein-Fragen gehen auch: „Ist Paris die Hauptstadt der Türkei?“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Hat sie auch in der Spielwelt geübt, frag sie: „Was passiert, wenn ein Teller aus Porzellan herunterfällt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
@@ -402,6 +409,7 @@ function renderTraining(training) {
   $('undo-button').hidden = running || !training.can_undo;
   $('reset-button').hidden = !training.can_reset;  // a server started before this page cannot
   $('reset-button').disabled = $('rephrase').disabled = $('with-play').disabled = running;
+  renderAreas(training, running);
   $('with-play-row').hidden = !training.can_play;
   $('with-play-hint').hidden = training.can_play == null;
   $('with-play-hint').textContent = training.can_play
@@ -470,6 +478,10 @@ function renderHud(brain, running) {
   };
   const parts = [
     list('Aufbau', [['Neuronen', number(brain.neurons)], ['Synapsen', number(brain.synapses)]]),
+    ...(brain.areas ? [list('Denkbereiche', brain.areas.map((a, i) => {
+      const now = brain.latest?.areas?.[i];
+      return now ? [a.name, `${number(now.active)} / ${number(a.neurons)} aktiv`, now.active / a.neurons] : [a.name, number(a.neurons)];
+    }))] : []),
     list('Gedächtnis', [
       ['Sätze', number(brain.sentences)],
       ['Einträge', `${number(brain.records)} / ${number(brain.max_records)}`, brain.records / brain.max_records],
@@ -486,27 +498,58 @@ function renderHud(brain, running) {
       const {active, neurons} = last.regions[key];
       return [name, `${number(active)} / ${number(neurons)}`, active / neurons];
     })));
-    for (const key of ['association', 'motor']) {
+    let at = 0;
+    const fields = [...(last.areas ?? [{name: '', neurons: last.cells.association.length}]).map(a =>
+      [a.name && a.name !== REGIONS.association ? `${REGIONS.association}: ${a.name}` : REGIONS.association, last.cells.association.slice(at, at += a.neurons)]),
+      [REGIONS.motor, last.cells.motor]];
+    for (const [name, field] of fields) {
       const part = el('div'), cells = el('div', null, 'cells');
       cells.setAttribute('aria-hidden', 'true');
-      if (last.cells[key].length > 128) cells.style.gridTemplateColumns = 'repeat(32,1fr)';
-      for (const activity of last.cells[key]) {
+      if (field.length >= 128) cells.style.gridTemplateColumns = 'repeat(32,1fr)';
+      for (const activity of field) {
         const cell = el('i');
         cell.style.opacity = .08 + .92 * activity;
         cells.append(cell);
       }
-      part.append(el('h3', `${REGIONS[key]}: jedes Feld ein Neuron`), cells);
+      part.append(el('h3', name), cells);
       parts.push(part);
     }
+    parts.push(el('p', 'Jedes Kästchen ist ein Neuron, je heller, desto aktiver.', 'muted'));
   } else parts.push(el('p', 'Sobald Lea zuhört oder spricht, siehst du hier, was im Brain passiert.', 'muted'));
   $('hud-body').replaceChildren(...parts);
   $('hud-live').hidden = !running;
 }
+function renderAreas(training, running) {
+  const sizes = training.can_grow, areas = training.brain?.areas;
+  // a server started before this page cannot
+  $('grow-section').hidden = !sizes || !areas || location.hash !== '#training';
+  if (!sizes || !areas) return;
+  if (!$('grow-size').options.length) $('grow-size').replaceChildren(...sizes.map(n => new Option(number(n), n, n === 256, n === 256)));
+  const hears = {words: 'hört Wörter und erinnert sich an Sätze', sights: 'sieht und erlebt'};
+  $('areas').replaceChildren(...areas.map(a => el('li', `${a.name}: ${number(a.neurons)} Neuronen, ${hears[a.hears] ?? 'nimmt alles wahr'}`
+    + `${a.born ? `, seit ${a.born}` : ''}`)));
+  $('grow-button').disabled = $('grow-name').disabled = $('grow-size').disabled = $('grow-shelter').disabled = running || growing;
+}
+let growing = false;
+$('grow-form').onsubmit = async event => {
+  event.preventDefault();
+  const name = $('grow-name').value.trim();
+  growing = true; $('grow-button').disabled = true;
+  $('grow-status').textContent = 'Lea wächst …';
+  $('grow-status').className = '';
+  try {
+    await api('grow', {name, neurons: Number($('grow-size').value), shelter: $('grow-shelter').checked});
+    $('grow-status').textContent = `Lea hat jetzt den Bereich „${name}“.`;
+    $('grow-name').value = '';
+  } catch (error) { $('grow-status').className = 'error'; $('grow-status').textContent = error.message; }
+  growing = false;
+  await pollTraining(); refresh();
+};
 const pollTraining = () => trainingCall('training');
 $('train-button').onclick = () => { shownExams = ''; trainingCall('train', {questions: $('goal').valueAsNumber || 0, size: $('size').value, categories: chosen(), rephrase: !$('rephrase-row').hidden && $('rephrase').checked, play: !$('with-play-row').hidden && $('with-play').checked}); };
 $('stop-button').onclick = () => trainingCall('stop-training', {});
 $('undo-button').onclick = async () => {
-  if (!confirm('Lea auf den Stand vor dem letzten Training zurücksetzen? Alles, was sie seitdem gelesen oder gelernt hat, geht verloren.')) return;
+  if (!confirm('Lea auf den Stand vor dem letzten Training oder Wachsen zurücksetzen? Alles, was sie seitdem gelesen oder gelernt hat, geht verloren.')) return;
   shownExams = ''; await trainingCall('undo-training', {}); refresh();
 };
 // --- the play world ------------------------------------------------------------------------

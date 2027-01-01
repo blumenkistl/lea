@@ -35,6 +35,8 @@ def make_handler(lea: Lea, trainer: Trainer, port: int,
         "/api/stop-training": lambda d: trainer.stop(),
         "/api/undo-training": lambda d: (lea.undo_training(), trainer.status())[1],
         "/api/reset": lambda d: trainer.reset(),
+        "/api/grow": lambda d: (lea.add_region(d["name"], d["neurons"], bool(d.get("shelter", True))),
+                                trainer.status())[1],
     }
     if play:  # her own eyes, or for a Lea born without them a second, small brain
         routes |= {"/api/play-practise": lambda d: play.practise(d["trials"]),

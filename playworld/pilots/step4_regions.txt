@@ -1,0 +1,98 @@
+100 one exam 100 s {'known_wording': 0.0, 'new_wording': 0.0, 'judged': 0.0, 'lived_seen': 0.185, 'lived': 0.0, 'lived_new': 0.0}
+100 one exam 1826 s {'known_wording': 0.825, 'new_wording': 0.775, 'judged': 0.472, 'lived_seen': 0.926, 'lived': 0.333, 'lived_new': 0.296}
+100 one exam 2133 s {'known_wording': 0.775, 'new_wording': 0.6, 'judged': 0.583, 'lived_seen': 0.889, 'lived': 0.259, 'lived_new': 0.148}
+100 one {'asked': 138, 'judged': 93, 'misjudged': 61, 'played': 690}
+100 one before play alone 2471 s {'known_wording': 0.75, 'new_wording': 0.7, 'judged': 0.529, 'lived_seen': 0.815, 'lived': 0.741, 'lived_new': 0.481}
+100 one after play alone 2879 s {'known_wording': 0.517, 'new_wording': 0.5, 'judged': 0.343, 'lived_seen': 0.852, 'lived': 0.63, 'lived_new': 0.444}
+100 random silenced 696832 of 3028864
+100 random exam 104 s {'known_wording': 0.0, 'new_wording': 0.0, 'judged': 0.0, 'lived_seen': 0.222, 'lived': 0.0, 'lived_new': 0.0}
+100 random exam 1888 s {'known_wording': 0.625, 'new_wording': 0.6, 'judged': 0.444, 'lived_seen': 0.778, 'lived': 0.407, 'lived_new': 0.333}
+100 random exam 2207 s {'known_wording': 0.8, 'new_wording': 0.8, 'judged': 0.611, 'lived_seen': 0.852, 'lived': 0.333, 'lived_new': 0.259}
+100 random {'asked': 138, 'judged': 93, 'misjudged': 67, 'played': 690}
+100 random before play alone 2547 s {'known_wording': 0.817, 'new_wording': 0.767, 'judged': 0.529, 'lived_seen': 0.852, 'lived': 0.519, 'lived_new': 0.296}
+100 random after play alone 2928 s {'known_wording': 0.8, 'new_wording': 0.75, 'judged': 0.486, 'lived_seen': 1.0, 'lived': 0.741, 'lived_new': 0.407}
+100 random still silent: True
+100 random still silent: True
+100 regions silenced 696832 of 3028864
+100 regions exam 105 s {'known_wording': 0.0, 'new_wording': 0.0, 'judged': 0.0, 'lived_seen': 0.259, 'lived': 0.0, 'lived_new': 0.0}
+100 regions exam 1861 s {'known_wording': 0.7, 'new_wording': 0.55, 'judged': 0.194, 'lived_seen': 0.704, 'lived': 0.444, 'lived_new': 0.333}
+100 regions exam 2171 s {'known_wording': 0.85, 'new_wording': 0.875, 'judged': 0.667, 'lived_seen': 0.926, 'lived': 0.259, 'lived_new': 0.037}
+100 regions {'asked': 138, 'judged': 93, 'misjudged': 61, 'played': 690}
+100 regions before play alone 2512 s {'known_wording': 0.8, 'new_wording': 0.85, 'judged': 0.586, 'lived_seen': 0.926, 'lived': 0.667, 'lived_new': 0.259}
+100 regions after play alone 2913 s {'known_wording': 0.817, 'new_wording': 0.8, 'judged': 0.586, 'lived_seen': 0.852, 'lived': 0.852, 'lived_new': 0.519}
+100 regions still silent: True
+100 regions still silent: True
+101 one exam 100 s {'known_wording': 0.0, 'new_wording': 0.0, 'judged': 0.0, 'lived_seen': 0.222, 'lived': 0.0, 'lived_new': 0.0}
+101 one exam 1790 s {'known_wording': 0.75, 'new_wording': 0.725, 'judged': 0.583, 'lived_seen': 0.926, 'lived': 0.704, 'lived_new': 0.556}
+101 one exam 2091 s {'known_wording': 0.4, 'new_wording': 0.425, 'judged': 0.206, 'lived_seen': 0.926, 'lived': 0.444, 'lived_new': 0.519}
+101 one {'asked': 138, 'judged': 92, 'misjudged': 71, 'played': 690}
+101 one before play alone 2386 s {'known_wording': 0.317, 'new_wording': 0.417, 'judged': 0.271, 'lived_seen': 0.815, 'lived': 0.333, 'lived_new': 0.37}
+101 one after play alone 2782 s {'known_wording': 0.267, 'new_wording': 0.35, 'judged': 0.229, 'lived_seen': 0.852, 'lived': 0.333, 'lived_new': 0.37}
+101 random silenced 696832 of 3028864
+101 random exam 105 s {'known_wording': 0.0, 'new_wording': 0.0, 'judged': 0.0, 'lived_seen': 0.222, 'lived': 0.0, 'lived_new': 0.0}
+101 random exam 1808 s {'known_wording': 0.725, 'new_wording': 0.675, 'judged': 0.528, 'lived_seen': 0.926, 'lived': 0.63, 'lived_new': 0.519}
+101 random exam 2105 s {'known_wording': 0.65, 'new_wording': 0.525, 'judged': 0.118, 'lived_seen': 0.889, 'lived': 0.593, 'lived_new': 0.37}
+101 random {'asked': 138, 'judged': 92, 'misjudged': 60, 'played': 690}
+101 random before play alone 2420 s {'known_wording': 0.667, 'new_wording': 0.583, 'judged': 0.071, 'lived_seen': 0.741, 'lived': 0.37, 'lived_new': 0.148}
+101 random after play alone 2825 s {'known_wording': 0.617, 'new_wording': 0.5, 'judged': 0.029, 'lived_seen': 0.667, 'lived': 0.444, 'lived_new': 0.37}
+101 random still silent: True
+101 random still silent: True
+101 regions silenced 696832 of 3028864
+101 regions exam 105 s {'known_wording': 0.0, 'new_wording': 0.0, 'judged': 0.0, 'lived_seen': 0.111, 'lived': 0.0, 'lived_new': 0.0}
+101 regions exam 1795 s {'known_wording': 0.8, 'new_wording': 0.725, 'judged': 0.111, 'lived_seen': 0.926, 'lived': 0.556, 'lived_new': 0.407}
+101 regions exam 2105 s {'known_wording': 0.8, 'new_wording': 0.725, 'judged': 0.235, 'lived_seen': 0.963, 'lived': 0.63, 'lived_new': 0.37}
+101 regions {'asked': 138, 'judged': 92, 'misjudged': 59, 'played': 690}
+101 regions before play alone 2429 s {'known_wording': 0.717, 'new_wording': 0.633, 'judged': 0.157, 'lived_seen': 0.778, 'lived': 0.407, 'lived_new': 0.259}
+101 regions after play alone 2839 s {'known_wording': 0.65, 'new_wording': 0.633, 'judged': 0.086, 'lived_seen': 0.926, 'lived': 0.444, 'lived_new': 0.296}
+101 regions still silent: True
+101 regions still silent: True
+
+# the same six lives, 240 questions and 1,200 experiences later
+100 one exam 164 s {'known_wording': 0.4, 'new_wording': 0.4, 'judged': 0.286, 'lived_seen': 0.926, 'lived': 0.556, 'lived_new': 0.333}
+100 one exam 1344 s {'known_wording': 0.95, 'new_wording': 0.975, 'judged': 0.879, 'lived_seen': 0.963, 'lived': 0.889, 'lived_new': 0.481}
+100 one exam 2593 s {'known_wording': 0.975, 'new_wording': 0.95, 'judged': 0.816, 'lived_seen': 1.0, 'lived': 0.593, 'lived_new': 0.481}
+100 one {'asked': 240, 'judged': 160, 'misjudged': 22, 'played': 1200}
+100 one before play alone 3008 s {'known_wording': 0.967, 'new_wording': 0.95, 'judged': 0.757, 'lived_seen': 0.963, 'lived': 0.593, 'lived_new': 0.481}
+100 one after play alone 3523 s {'known_wording': 0.933, 'new_wording': 0.95, 'judged': 0.771, 'lived_seen': 0.963, 'lived': 0.926, 'lived_new': 0.556}
+100 random silenced 696832 of 3028864
+100 random exam 176 s {'known_wording': 0.75, 'new_wording': 0.6, 'judged': 0.371, 'lived_seen': 0.889, 'lived': 0.704, 'lived_new': 0.296}
+100 random exam 1364 s {'known_wording': 1.0, 'new_wording': 0.975, 'judged': 0.576, 'lived_seen': 0.963, 'lived': 0.741, 'lived_new': 0.444}
+100 random exam 2652 s {'known_wording': 0.925, 'new_wording': 0.95, 'judged': 0.553, 'lived_seen': 0.963, 'lived': 0.852, 'lived_new': 0.556}
+100 random {'asked': 240, 'judged': 160, 'misjudged': 24, 'played': 1200}
+100 random before play alone 3066 s {'known_wording': 0.883, 'new_wording': 0.9, 'judged': 0.643, 'lived_seen': 0.963, 'lived': 0.852, 'lived_new': 0.556}
+100 random after play alone 3576 s {'known_wording': 0.9, 'new_wording': 0.917, 'judged': 0.743, 'lived_seen': 0.963, 'lived': 0.889, 'lived_new': 0.556}
+100 random still silent: True
+100 random still silent: True
+100 regions silenced 696832 of 3028864
+100 regions exam 179 s {'known_wording': 0.675, 'new_wording': 0.675, 'judged': 0.686, 'lived_seen': 0.889, 'lived': 0.926, 'lived_new': 0.556}
+100 regions exam 1378 s {'known_wording': 0.9, 'new_wording': 0.925, 'judged': 0.697, 'lived_seen': 1.0, 'lived': 0.926, 'lived_new': 0.63}
+100 regions exam 2636 s {'known_wording': 0.925, 'new_wording': 0.925, 'judged': 0.684, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.519}
+100 regions {'asked': 240, 'judged': 160, 'misjudged': 21, 'played': 1200}
+100 regions before play alone 3045 s {'known_wording': 0.933, 'new_wording': 0.933, 'judged': 0.786, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.519}
+100 regions after play alone 3552 s {'known_wording': 0.9, 'new_wording': 0.917, 'judged': 0.686, 'lived_seen': 1.0, 'lived': 0.778, 'lived_new': 0.519}
+100 regions still silent: True
+100 regions still silent: True
+101 one exam 148 s {'known_wording': 0.475, 'new_wording': 0.375, 'judged': 0.353, 'lived_seen': 0.963, 'lived': 0.556, 'lived_new': 0.593}
+101 one exam 1429 s {'known_wording': 0.875, 'new_wording': 0.925, 'judged': 0.556, 'lived_seen': 1.0, 'lived': 0.889, 'lived_new': 0.593}
+101 one exam 2706 s {'known_wording': 0.95, 'new_wording': 0.975, 'judged': 0.897, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.704}
+101 one {'asked': 240, 'judged': 160, 'misjudged': 24, 'played': 1200}
+101 one before play alone 3114 s {'known_wording': 0.933, 'new_wording': 0.967, 'judged': 0.814, 'lived_seen': 1.0, 'lived': 0.778, 'lived_new': 0.63}
+101 one after play alone 3611 s {'known_wording': 0.817, 'new_wording': 0.883, 'judged': 0.4, 'lived_seen': 1.0, 'lived': 0.519, 'lived_new': 0.444}
+101 random silenced 696832 of 3028864
+101 random exam 162 s {'known_wording': 0.475, 'new_wording': 0.5, 'judged': 0.147, 'lived_seen': 0.963, 'lived': 0.519, 'lived_new': 0.519}
+101 random exam 1482 s {'known_wording': 0.975, 'new_wording': 0.95, 'judged': 0.75, 'lived_seen': 1.0, 'lived': 0.741, 'lived_new': 0.556}
+101 random exam 2810 s {'known_wording': 0.975, 'new_wording': 1.0, 'judged': 0.744, 'lived_seen': 1.0, 'lived': 0.926, 'lived_new': 0.63}
+101 random {'asked': 240, 'judged': 160, 'misjudged': 25, 'played': 1200}
+101 random before play alone 3222 s {'known_wording': 0.983, 'new_wording': 0.967, 'judged': 0.929, 'lived_seen': 1.0, 'lived': 0.926, 'lived_new': 0.556}
+101 random after play alone 3671 s {'known_wording': 0.85, 'new_wording': 0.95, 'judged': 0.771, 'lived_seen': 1.0, 'lived': 0.926, 'lived_new': 0.63}
+101 random still silent: True
+101 random still silent: True
+101 regions silenced 696832 of 3028864
+101 regions exam 162 s {'known_wording': 0.775, 'new_wording': 0.65, 'judged': 0.147, 'lived_seen': 1.0, 'lived': 0.63, 'lived_new': 0.481}
+101 regions exam 1449 s {'known_wording': 0.95, 'new_wording': 0.975, 'judged': 0.778, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.63}
+101 regions exam 2733 s {'known_wording': 1.0, 'new_wording': 0.975, 'judged': 0.923, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.667}
+101 regions {'asked': 240, 'judged': 160, 'misjudged': 24, 'played': 1200}
+101 regions before play alone 3141 s {'known_wording': 1.0, 'new_wording': 1.0, 'judged': 0.843, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.556}
+101 regions after play alone 3629 s {'known_wording': 0.933, 'new_wording': 0.9, 'judged': 0.771, 'lived_seen': 1.0, 'lived': 0.852, 'lived_new': 0.519}
+101 regions still silent: True
+101 regions still silent: True

@@ -11,6 +11,7 @@ from http.server import ThreadingHTTPServer
 import numpy as np
 import pytest
 
+import lea as lea_module
 from curriculum import CATEGORIES, choose, examined, taught
 from judging import ask, parts
 from lea import (
@@ -670,3 +671,98 @@ def test_after_her_sentence_she_says_yes_or_no_and_what_is_strange_is_asked_back
     assert lea.state["helper_words"] == helper_words  # that "Rom" is not in the sentence means something
     correction = lea.correct(lea.ask("Ist Ankara die Hauptstadt der Türkei?")["id"], "Nein.")["correction"]
     assert correction["learned"] and correction["sentence"] == "Nein. Die Hauptstadt der Türkei ist Ankara."
+
+
+def test_she_is_born_with_a_region_for_words_and_one_for_sights(lea):
+    words, sights = lea.regions()
+    assert (words["hears"], sights["hears"]) == ("words", "sights")
+    connectome, learner = lea.brain.connectome, lea.brain.learner
+    turn, ears = lea_module.TURN, lea_module.OWN
+    place = {name: np.asarray(at) for name, at in connectome.populations.items()}
+    pre, post = np.asarray(connectome.pre), np.asarray(connectome.post)
+    hearing, seeing = np.split(place["association"], [words["neurons"]])
+    for sources, deaf in ((place["sensory"][:turn], seeing), (place["longterm"], seeing),
+                          (place["message"], seeing), (place["sensory"][ears:lea.own], hearing)):
+        between = np.isin(pre, sources) & np.isin(post, deaf)
+        assert between.any() and not learner.plastic_synapses[between].any()
+        assert not learner.brain.efficacy[between].any()
+    both = np.isin(pre, [place["sensory"][turn], *place["prefrontal"]]) & np.isin(post, place["association"])
+    assert learner.plastic_synapses[both].all()
+
+
+def test_a_living_lea_gets_another_region_and_answers_as_before(lea):
+    told = [tokenize(s) for s in ("Die Hauptstadt der Türkei ist Ankara.", "Rom liegt in Italien.")]
+    lea.read(told)
+    question = tokenize("Wo liegt Rom?")
+    lea.teach(question, told[1])
+
+    def sounds():
+        said = lea.answer(question)
+        motor = lea.brain.connectome.populations["motor"]
+        return said, lea.found, np.asarray(lea.brain.basal_ganglia.state.activation)[0, motor]
+
+    before, rates = sounds(), np.array(lea.brain.learner.synapse_rate)
+    off, width = ~lea.brain.learner.plastic_synapses, lea.brain.connectome.synapses
+    for name in ("Mathematik", "Musik"):
+        lea.add_region(name, 128)
+        after = sounds()
+        assert after[:2] == before[:2] and np.allclose(after[2], before[2], atol=1e-3)
+    learner, connectome = lea.brain.learner, lea.brain.connectome
+    assert [r["name"] for r in lea.regions()][2:] == ["Mathematik", "Musik"]
+    assert connectome.synapses > width and (~learner.plastic_synapses).sum() == off.sum()
+    # what the newest region does not touch learns at a quarter of its step, whatever came between
+    newest = np.zeros(connectome.n, bool)
+    for name in ("association", "prefrontal"):
+        newest[np.asarray(connectome.populations[name])[-128:]] = True
+    touches = newest[np.asarray(connectome.pre)] | newest[np.asarray(connectome.post)]
+    assert set(np.unique(learner.synapse_rate[touches])) == set(np.unique(rates))
+    assert np.allclose(np.unique(learner.synapse_rate[~touches]), np.unique(rates) / 4)
+    lea.teach(question, told[0])  # and lessons reach the new neurons
+    motor = np.isin(connectome.post, connectome.populations["motor"]) & newest[np.asarray(connectome.pre)]
+    assert np.abs(learner.brain.efficacy[motor]).max() > 0
+    for bad in (("Musik", 128), ("", 128), ("Kunst", 100), ("Kunst", True)):
+        with pytest.raises(LeaError):
+            lea.add_region(*bad)
+    assert lea.ask("Wo liegt Rom?")["found"] is not None
+    again = Lea(lea.directory)
+    assert again.regions() == lea.regions() and again.brain.connectome.synapses == connectome.synapses
+    lea.undo_training()  # the life before the last one came
+    assert [r["name"] for r in lea.regions()][2:] == ["Mathematik"]
+
+
+def test_an_older_life_has_one_region_and_grows_too(lea, monkeypatch, tmp_path):
+    monkeypatch.setattr("lea.MIDDLE", 128)
+    monkeypatch.setattr(Lea, "_split", lambda self, turn, own: None)
+    old = Lea(tmp_path / "old")
+    assert [(r["name"], r["neurons"]) for r in old.regions()] == [("Denken", 128)]
+    old.add_region("Mathematik", 128, shelter=False)
+    areas = old.areas(np.ones(256))
+    assert [r["neurons"] for r in old.regions()] == [a["active"] for a in areas] == [128, 128]
+
+
+def test_a_training_stops_after_the_task_at_hand_and_keeps_what_was_practised(lea, monkeypatch):
+    monkeypatch.setattr("trainer.EXAM_FACTS", 2)
+    trainer = Trainer(lea)
+    practise, examine = trainer._ask, trainer.exam
+
+    def ask_once(*args):
+        trainer.stop()
+        return practise(*args)
+
+    trainer._ask = ask_once
+    trainer.start(50, "small", ["geography"])
+    trainer.thread.join(300)
+    run = trainer.status()["run"]
+    assert trainer.problem is None and not lea.training
+    assert (run["ended"], run["asked"], len(run["exams"])) == ("stopped", 1, 1)
+    again = Lea(lea.directory)
+    assert again.state["training"][-1]["ended"] == "stopped" and again.state["sentences"]
+
+    def exam(*args):  # the stop comes while she is examined
+        trainer.stop()
+        return examine(*args)
+
+    trainer.exam = exam
+    trainer.start(50, "small", ["geography"])
+    trainer.thread.join(300)
+    assert trainer.problem is None and len(lea.state["training"]) == 1  # nothing had begun
