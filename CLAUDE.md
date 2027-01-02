@@ -354,4 +354,7 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   können dünne Netze sparen.
 - Kopieren und Gedächtnissuche (1.1.2027): `stream_state`/`resume` verweisen auf das Gelernte der Gedächtnisse (`LEARNED`), statt je rund
   30 MB zu kopieren; im Fork kopiert das Lesen der Erlebnisse keine Schlüssel mehr. Zustand danach bitgleich; Antworten und Lehren
-  rund 30 %, Spielwelt gut 10 % schneller (eine Kopie, 1.024, ein Kern). Übrig in der Spielwelt: die Lektion, etwa 0,35 s je Erlebnis.
+  rund 30 %, Spielwelt gut 10 % schneller (eine Kopie, 1.024, ein Kern).
+- Lektion (1.1.2027, Fork): Der kompilierte Weg von `Learner.apply` gilt jetzt auch mit Lernraten je Synapse und stillgelegten Synapsen
+  (Lea fiel sonst auf NumPy zurück), der Kontrast einer einzelnen Zeile entsteht ohne Blocktabelle. Bitgleich; eine Lektion etwa 0,42 ->
+  0,26 s (ein Kern), 0,36 -> 0,21 bis 0,25 s (zwei Kerne), bei 8,5 Mio. Synapsen. Zwei Kerne runden anders als einer, auch vorher schon.
