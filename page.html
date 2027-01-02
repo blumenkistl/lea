@@ -62,10 +62,10 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0;font-size:.87rem;color:var
 #tip{position:absolute;top:0;pointer-events:none;background:var(--bg);border:1px solid var(--line);padding:6px 10px;font-size:.8rem;white-space:nowrap}
 table{border-collapse:collapse;font-size:.87rem;margin-top:10px}th,td{text-align:left;font-weight:400;padding:4px 20px 4px 0;border-bottom:1px solid #14302f}
 details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87rem}
-#world{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--bg)}
+#world,#amounts-dots{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--bg)}
 .pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px}.pick label{font-size:.8rem;color:var(--muted)}.pick select,.pick input{display:block;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:8px 10px;margin-top:4px;accent-color:var(--cyan)}
 .leans{display:grid;grid-template-columns:auto 1fr 3.5em;gap:4px 12px;align-items:center;margin-top:10px;font-size:.87rem}.leans b{font-weight:400}.leans .meter{grid-column:auto;height:8px;margin:0}.leans span{text-align:right;font-variant-numeric:tabular-nums}
-.stage:has(#hud[hidden]){grid-template-columns:minmax(0,1240px)}#play-stats{color:var(--muted);font-size:.87rem}
+#amounts-dots{max-width:480px;margin-top:14px}.stage:has(#hud[hidden]){grid-template-columns:minmax(0,1240px)}#play-stats{color:var(--muted);font-size:.87rem}
 #play-verdict{min-height:1.65em;margin-top:12px}
 </style></head><body>
 <div class="bar"><span>Λ CADENCE</span><nav aria-label="Seiten"><a href="#fragen">Fragen</a><a href="#training">Training <i id="nav-live" hidden>●</i></a><a href="#spielwelt">Spielwelt</a></nav></div>
@@ -129,6 +129,16 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="play-error" class="error" role="alert"></div>
 <div id="play-asks" class="asks" role="status" hidden></div>
 <div id="play-answer" aria-live="polite"></div>
+</section>
+<section class="wide" data-page="spielwelt" hidden><h2>Zahlen</h2>
+<p class="muted">Hier lernt ein eigenes kleines Brain, getrennt von Lea, Mengen zusammenzuzählen. Es sieht links und rechts bis zu neun Punkte, jedes Mal an anderen Stellen, und sagt, wie viele es zusammen sind. Regeln liest es keine. 20 der 100 Aufgaben kommen beim Üben nie vor, nach ihnen fragt die Prüfung. Ein ganzes Training mit 200.000 Aufgaben dauert ungefähr zehn Minuten.</p>
+<div class="row"><label for="amounts-sums">Aufgaben</label><input type="number" id="amounts-sums" min="1" max="200000" value="200000"><button class="primary" id="amounts-practise">Üben</button><button id="amounts-stop" hidden>Anhalten</button><button id="amounts-reset" class="danger">Zahlen-Brain zurücksetzen</button></div>
+<div id="amounts-progress" hidden><div class="row"><span id="amounts-count"></span></div><div class="track" id="amounts-bar" role="progressbar" aria-label="Fortschritt beim Üben der Zahlen" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
+<div id="amounts-exam" class="muted" role="status" style="margin-top:12px"></div>
+<details id="amounts-exams" hidden><summary>Prüfungen als Tabelle</summary><table id="amounts-table"></table></details>
+<svg id="amounts-dots" viewBox="0 0 480 130" role="img" aria-label="Zwei Felder mit Punkten"></svg>
+<div class="row"><label for="amounts-a">Links</label><select id="amounts-a"></select><label for="amounts-b">Rechts</label><select id="amounts-b"></select><button class="primary" id="amounts-ask">Wie viele sind es?</button><button id="amounts-never">Etwas nie Geübtes fragen</button></div>
+<div id="amounts-answer" role="status" style="margin-top:12px;min-height:3.4em"></div>
 </section></main>
 <section id="hud" data-page="fragen training" aria-label="Messwerte des Brains"><h2>Brain <span class="live" id="hud-live" hidden>● trainiert</span></h2><div id="hud-body"></div></section></div>
 <script>
@@ -752,6 +762,68 @@ $('play-form').onsubmit = async event => {
   } catch (error) { $('play-error').textContent = error.message; }
   button.disabled = Boolean(play?.running);
 };
+// --- amounts ---------------------------------------------------------------------------------
+let amounts = null, amountsTimer;
+function drawDots(sides) {
+  const field = (side, x) => [svg('rect', {x, y: 8, width: 210, height: 114, fill: 'none', stroke: '#1a3534'}),
+    ...side.map(at => svg('circle', {cx: x + 30 + 50 * (at % 4), cy: 28 + 37 * Math.floor(at / 4), r: 11, fill: '#3ef5ee'}))];
+  $('amounts-dots').replaceChildren(...field(sides[0], 8), ...field(sides[1], 262),
+    svg('text', {x: 240, y: 72, 'text-anchor': 'middle', fill: '#7fb5ae', 'font-size': 22}, '+'));
+}
+function renderAmounts(status) {
+  if (!amounts) {
+    for (const [id, value] of [['amounts-a', 3], ['amounts-b', 4]]) {
+      $(id).replaceChildren(...Array.from({length: status.most + 1}, (_, n) => el('option', String(n))));
+      $(id).value = value;
+    }
+    drawDots([[], []]);
+  }
+  amounts = status;
+  const {running, progress, exams, problem} = status, exam = exams.at(-1);
+  for (const id of ['practise', 'sums', 'reset', 'ask', 'never']) $(`amounts-${id}`).disabled = running;
+  $('amounts-stop').hidden = !running;
+  $('amounts-progress').hidden = !progress;
+  if (progress) {
+    const share = Math.floor(100 * progress.done / progress.total);
+    $('amounts-count').textContent = `${share} % · ${number(progress.done)} von ${number(progress.total)} Aufgaben`;
+    $('amounts-bar').setAttribute('aria-valuenow', share);
+    $('amounts-bar').firstElementChild.style.width = share + '%';
+  }
+  $('amounts-exam').className = problem ? 'error' : 'muted';
+  $('amounts-exam').textContent = problem ?? (!exam ? (running ? 'Das Zahlen-Brain übt …' : 'Es hat noch nichts geübt und kann nur raten.')
+    : `Nach ${number(exam.sums)} Aufgaben: ${percent(exam.never)} der nie geübten richtig, ${percent(exam.never_near)} höchstens um eins daneben. Geübte: ${percent(exam.practised)}.`);
+  $('amounts-exams').hidden = !exam;
+  const row = (tag, cells) => { const r = el('tr'); r.append(...cells.map(c => el(tag, c))); return r; };
+  $('amounts-table').replaceChildren(row('th', ['Aufgaben', 'nie geübt', 'höchstens eins daneben', 'geübt']),
+    ...exams.map(e => row('td', [number(e.sums), percent(e.never), percent(e.never_near), percent(e.practised)])));
+  clearTimeout(amountsTimer);
+  if (running) amountsTimer = setTimeout(() => amountsCall('amounts'), 1000);
+}
+async function amountsCall(route, data) {
+  try { renderAmounts(await api(route, data)); }
+  catch (error) { $('amounts-exam').className = 'error'; $('amounts-exam').textContent = error.message === 'Gibt es nicht.' ? 'Der laufende Server kennt die Zahlen noch nicht. Bitte server.py neu starten.' : error.message;
+    if (amounts?.running) amountsTimer = setTimeout(() => amountsCall('amounts'), 3000); }
+}
+async function askAmounts() {
+  const box = $('amounts-answer');
+  try {
+    const {said, right, practised, dots} = await api('amounts-ask', {a: Number($('amounts-a').value), b: Number($('amounts-b').value)});
+    drawDots(dots);
+    box.replaceChildren(el('div', String(said), 'answer'),
+      el('div', (said === right ? '✓ Richtig. ' : `✗ Richtig wäre ${right}. `) + (practised ? 'Diese Aufgabe kam beim Üben vor.' : 'Diese Aufgabe hat es nie geübt.'), 'muted'));
+  } catch (error) { box.replaceChildren(el('div', error.message, 'error')); }
+}
+$('amounts-practise').onclick = () => { $('amounts-answer').replaceChildren(); amountsCall('amounts-practise', {sums: $('amounts-sums').valueAsNumber || 0}); };
+$('amounts-stop').onclick = () => amountsCall('amounts-stop', {});
+$('amounts-reset').onclick = () => {
+  if (!confirm('Das Zahlen-Brain zurücksetzen? Alles, was es geübt hat, geht verloren. Lea bleibt, wie sie ist.')) return;
+  $('amounts-answer').replaceChildren(); amountsCall('amounts-reset', {});
+};
+$('amounts-ask').onclick = askAmounts;
+$('amounts-never').onclick = () => {
+  const [a, b] = amounts.never[Math.floor(Math.random() * amounts.never.length)];
+  $('amounts-a').value = a; $('amounts-b').value = b; askAmounts();
+};
 // --- pages ---------------------------------------------------------------------------------
 function showPage() {
   const page = {'#training': 'training', '#spielwelt': 'spielwelt'}[location.hash] ?? 'fragen';
@@ -759,7 +831,7 @@ function showPage() {
   for (const link of document.querySelectorAll('nav a'))
     link.toggleAttribute('aria-current', link.hash === '#' + page);
   document.title = `Lea: ${{training: 'Training', spielwelt: 'Spielwelt', fragen: 'Fragen'}[page]}`;
-  if (page === 'spielwelt') playCall('play');
+  if (page === 'spielwelt') { playCall('play'); amountsCall('amounts'); }
   shownExams = '';  // a curve drawn while hidden has no width
   pollTraining();
 }

@@ -2,6 +2,7 @@
 life/
 life-old-*/
 life-playworld/
+life-amounts/
 __pycache__/
 .venv/
 .pytest_cache/

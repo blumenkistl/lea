@@ -370,5 +370,11 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Zwei Kopien: 200 von 200 neuen Aufgaben, 20 von 20 unter null ("geht nicht", auch das eine gelesene Regel), Plus daneben 80 von 80, Altes gleich.
   Eingebaut an einer Kopie der Lea des Nutzers: 40 von 40, altes Wissen in derselben Prüfung unverändert. Führende Nullen lässt das Programm weg.
   Wer nur die Plus-Regeln kennt, rechnet weiter plus (`can_reckon(sign)`); ein neues Training liest nur die fehlenden vor. Offen: Mal, Geteilt, Zahlwörter.
+- Mengen (2.1.2027, `playworld/pilots/step7_amounts.py`, `.txt`): Ein kleines Brain (256, Cadence unverändert, getrennt von Lea) lernt 0+0 bis 9+9 in den
+  Synapsen, nur aus Punkten an wechselnden Stellen. 20 nie geübte Aufgaben nach 200.000 Übungen: 82-87 % (6 von 6 Brains, Vorgabe 80 % bei 5 von 6).
+  Gleich viel Übung mit einem Eingang je Ziffer: Geübtes 100, Neues 0 %. Punkte immer gleich geordnet: Neues 0-20 % (nur Einstell-Brains). Vertauschte
+  Ergebnisse: Neues 2-10 %. Einfacher Ausleser ohne Gleichgewicht: 23-40 % (nicht eingestellt). Erst die Abwechslung zwingt zur Menge. Gegen Ende
+  kleinere Lernschritte sind nötig. Seite "Spielwelt", Abschnitt "Zahlen": `playworld/amounts.py`, Leben in `life-amounts/`, 7 bis 8 Minuten.
+  Offen: in Lea selbst (ihre Augen sehen keine Anzahl, neue Sinne kann ein lebendes Brain nicht bekommen), Minus, mit Wörtern fragen.
 - Speicher (2.1.2027): Zwei Läufe mit je drei Prüfungskopien (je 5 bis 7 GB) füllten 58 GB und rissen WSL samt Claude-Sitzung mit. Prüfungen wecken jetzt
   nur so viele Kopien, wie in den Speicher passen (`examining.copies_that_fit`); Messläufe mit `choom -n 1000` starten.

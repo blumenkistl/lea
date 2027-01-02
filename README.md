@@ -38,6 +38,7 @@ move that directory away to start with a newborn Lea.
 | `experiments/` | separate trials and the results of measurements |
 | `knowledge/*.json` | the facts by category; the trainer offers every file it finds here |
 | `knowledge/*.txt` | the same sentences to read, or to upload on the page |
+| `playworld/amounts.py` | a small brain of its own that learns to add by looking at dots, on the page "Spielwelt" |
 | `playworld/` | the play world itself, its page and the measurements that led to one brain (`JOINT.md`) |
 | `vendor/cadence` | a fork of Cadence with opt-in options for Lea (git submodule) |
 | `research/` | the experiments that led here (German notes in `CLAUDE.md`) |

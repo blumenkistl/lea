@@ -16,13 +16,14 @@ from trainer import Trainer
 
 sys.path.insert(0, str(HERE / "playworld"))
 
+from amounts import Amounts  # noqa: E402
 from play import Play, PlayError, World  # noqa: E402
 
 MAX_BODY = 2_000_000
 
 
-def make_handler(lea: Lea, trainer: Trainer, port: int,
-                 play: Play | World | None = None) -> type[BaseHTTPRequestHandler]:
+def make_handler(lea: Lea, trainer: Trainer, port: int, play: Play | World | None = None,
+                 amounts: Amounts | None = None) -> type[BaseHTTPRequestHandler]:
     allowed_hosts = {f"localhost:{port}", f"127.0.0.1:{port}"}
     routes = {
         "/api/read": lambda d: lea.read(d["sentences"], bool(d.get("more"))),
@@ -44,6 +45,11 @@ def make_handler(lea: Lea, trainer: Trainer, port: int,
                    "/api/play-expect": lambda d: play.expect(d), "/api/play-do": lambda d: play.do(d),
                    "/api/play-ask": lambda d: play.ask(d["text"], d.get("before", "")),
                    "/api/play-reset": lambda d: play.reset()}
+    if amounts:
+        routes |= {"/api/amounts-practise": lambda d: amounts.practise(d["sums"]),
+                   "/api/amounts-stop": lambda d: amounts.stop(),
+                   "/api/amounts-ask": lambda d: amounts.ask(d["a"], d["b"]),
+                   "/api/amounts-reset": lambda d: amounts.reset()}
 
     class Handler(BaseHTTPRequestHandler):
         def _send(self, code: int, body: bytes, content_type: str) -> None:
@@ -75,6 +81,8 @@ def make_handler(lea: Lea, trainer: Trainer, port: int,
                 self._json(200, trainer.status())
             elif self.path == "/api/play" and play:
                 self._json(200, play.status())
+            elif self.path == "/api/amounts" and amounts:
+                self._json(200, amounts.status())
             else:
                 self._json(404, {"error": "Gibt es nicht."})
 
@@ -113,7 +121,8 @@ if __name__ == "__main__":
     server = ThreadingHTTPServer(("127.0.0.1", args.port), BaseHTTPRequestHandler)
     life = Lea(args.life)
     server.RequestHandlerClass = make_handler(
-        life, Trainer(life), args.port, World(life, args.life.with_name(f"{args.life.name}-playworld")))
+        life, Trainer(life), args.port, World(life, args.life.with_name(f"{args.life.name}-playworld")),
+        Amounts(args.life.with_name(f"{args.life.name}-amounts")))
     if life.put_away:
         print("Lea hat jetzt ein größeres Brain und wurde dafür neu geboren. "
               f"Die alte liegt in {life.put_away}")
