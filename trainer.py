@@ -18,7 +18,7 @@ from growing import SIZES as REGION_SIZES
 from judging import Asked, ask, parts
 from lea import SURE, Lea, LeaError, in_full, written
 from reckoning import NAME as RECKONING
-from reckoning import draw_sums
+from reckoning import draw_tasks
 from rephrasing import Pair, pairs
 
 NEW = 6  # facts read per round
@@ -33,7 +33,7 @@ PLAYED_PASSED = 0.7  # and the share of questions about what she never lived tha
 JUDGED = 8  # questions to be answered with yes or no per round, where she can judge
 JUDGED_EXAM = 20  # such facts per exam, each asked with its own value and with another's
 JUDGED_PASSED = 0.9
-RECKONED_EXAM = 24  # sums per exam, new ones every time, where she learns to work them out
+RECKONED_EXAM = 24  # sums and differences per exam, always new ones, where she learns to work them out
 RECKONED_PASSED = 0.9
 PASSED = 0.95  # training ends when two exams in a row reach this in both wordings
 # the better the last exam, the gentler the lessons, so that new words do not push out old ones
@@ -86,7 +86,7 @@ class Trainer:
         tasks += [("rephrased", pair.question, [pair.asked]) for pair in turned]
         if play:
             tasks += [("lived", *task) for task in self.lea.lived_tasks(number)]
-        tasks += [("reckoned", *s) for s in draw_sums(rng, RECKONED_EXAM)] if sums else []
+        tasks += [("reckoned", *s) for s in draw_tasks(rng, RECKONED_EXAM)] if sums else []
         told = [*((f.words, f.before) for f in facts), *((pair.heard, ()) for pair in turned)]
         steps = len(told) + len(tasks)
 

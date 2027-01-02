@@ -16,11 +16,12 @@ from concurrent.futures.process import BrokenProcessPool
 from pathlib import Path
 
 from lea import THREADS, Lea, same
+from reckoning import result
 
 COPIES = max(1, min(4, (os.cpu_count() or 1) // 2))  # each holds a whole brain; 6 were hardly faster
 WORTH_IT = 60  # questions; for fewer the copies would take longer to wake than to answer
 
-LONG = {"reckoned": 8}  # a sum is worked out in about so many answers
+LONG = {"reckoned": 8}  # a task is worked out in about so many answers
 SPARE = 4 * 2**30  # bytes of memory left to everything else
 
 _twin: Lea | None = None
@@ -36,8 +37,7 @@ def grade(twin: Lea, task: tuple) -> dict[str, bool]:
         question, right = rest
         return {kind: twin.judges(question, twin.answer(question)) == right}
     if kind == "reckoned":
-        a, b = rest
-        return {kind: twin.work_out(a, b)[0] == str(a + b)}
+        return {kind: twin.work_out(*rest)[0] == result(*rest)}
     question, answers = rest
     said = twin.answer(question)
     return {kind: any(same(said, answer) for answer in answers)}

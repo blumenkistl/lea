@@ -1985,6 +1985,1942 @@
     "neun plus 9 mit Übertrag ?"
    ],
    "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus nichts ohne Borgen : *fertig .",
+   "questions": [
+    "leer minus nichts ohne Borgen ?"
+   ],
+   "answer": "fertig"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus nichts mit Borgen : geht *nicht .",
+   "questions": [
+    "leer minus nichts mit Borgen ?"
+   ],
+   "answer": "nicht"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 0 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "leer minus 0 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 0 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "leer minus 0 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 1 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "leer minus 1 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 1 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "leer minus 1 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 2 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "leer minus 2 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 2 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "leer minus 2 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 3 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "leer minus 3 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 3 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "leer minus 3 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 4 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "leer minus 4 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 4 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "leer minus 4 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 5 ohne Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "leer minus 5 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 5 mit Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "leer minus 5 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 6 ohne Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "leer minus 6 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 6 mit Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "leer minus 6 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 7 ohne Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "leer minus 7 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 7 mit Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "leer minus 7 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 8 ohne Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "leer minus 8 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 8 mit Borgen : schreibe *Einser , merke ja .",
+   "questions": [
+    "leer minus 8 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 9 ohne Borgen : schreibe *Einser , merke ja .",
+   "questions": [
+    "leer minus 9 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "leer minus 9 mit Borgen : schreibe *Nuller , merke ja .",
+   "questions": [
+    "leer minus 9 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus nichts ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "null minus nichts ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus nichts mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "null minus nichts mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 0 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "null minus 0 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 0 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "null minus 0 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 1 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "null minus 1 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 1 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "null minus 1 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 2 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "null minus 2 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 2 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "null minus 2 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 3 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "null minus 3 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 3 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "null minus 3 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 4 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "null minus 4 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 4 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "null minus 4 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 5 ohne Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "null minus 5 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 5 mit Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "null minus 5 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 6 ohne Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "null minus 6 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 6 mit Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "null minus 6 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 7 ohne Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "null minus 7 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 7 mit Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "null minus 7 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 8 ohne Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "null minus 8 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 8 mit Borgen : schreibe *Einser , merke ja .",
+   "questions": [
+    "null minus 8 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 9 ohne Borgen : schreibe *Einser , merke ja .",
+   "questions": [
+    "null minus 9 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "null minus 9 mit Borgen : schreibe *Nuller , merke ja .",
+   "questions": [
+    "null minus 9 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus nichts ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "eins minus nichts ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus nichts mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "eins minus nichts mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 0 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "eins minus 0 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 0 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "eins minus 0 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 1 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "eins minus 1 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 1 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "eins minus 1 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 2 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "eins minus 2 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 2 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "eins minus 2 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 3 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "eins minus 3 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 3 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "eins minus 3 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 4 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "eins minus 4 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 4 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "eins minus 4 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 5 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "eins minus 5 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 5 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "eins minus 5 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 6 ohne Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "eins minus 6 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 6 mit Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "eins minus 6 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 7 ohne Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "eins minus 7 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 7 mit Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "eins minus 7 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 8 ohne Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "eins minus 8 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 8 mit Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "eins minus 8 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 9 ohne Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "eins minus 9 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "eins minus 9 mit Borgen : schreibe *Einser , merke ja .",
+   "questions": [
+    "eins minus 9 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus nichts ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "zwei minus nichts ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus nichts mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "zwei minus nichts mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 0 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "zwei minus 0 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 0 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "zwei minus 0 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 1 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "zwei minus 1 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 1 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "zwei minus 1 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 2 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "zwei minus 2 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 2 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "zwei minus 2 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 3 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "zwei minus 3 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 3 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "zwei minus 3 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 4 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "zwei minus 4 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 4 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "zwei minus 4 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 5 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "zwei minus 5 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 5 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "zwei minus 5 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 6 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "zwei minus 6 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 6 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "zwei minus 6 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 7 ohne Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "zwei minus 7 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 7 mit Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "zwei minus 7 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 8 ohne Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "zwei minus 8 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 8 mit Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "zwei minus 8 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 9 ohne Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "zwei minus 9 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "zwei minus 9 mit Borgen : schreibe *Zweier , merke ja .",
+   "questions": [
+    "zwei minus 9 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus nichts ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "drei minus nichts ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus nichts mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "drei minus nichts mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 0 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "drei minus 0 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 0 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "drei minus 0 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 1 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "drei minus 1 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 1 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "drei minus 1 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 2 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "drei minus 2 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 2 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "drei minus 2 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 3 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "drei minus 3 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 3 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "drei minus 3 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 4 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "drei minus 4 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 4 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "drei minus 4 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 5 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "drei minus 5 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 5 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "drei minus 5 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 6 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "drei minus 6 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 6 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "drei minus 6 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 7 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "drei minus 7 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 7 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "drei minus 7 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 8 ohne Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "drei minus 8 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 8 mit Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "drei minus 8 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 9 ohne Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "drei minus 9 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "drei minus 9 mit Borgen : schreibe *Dreier , merke ja .",
+   "questions": [
+    "drei minus 9 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus nichts ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "vier minus nichts ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus nichts mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "vier minus nichts mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 0 ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "vier minus 0 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 0 mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "vier minus 0 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 1 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "vier minus 1 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 1 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "vier minus 1 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 2 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "vier minus 2 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 2 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "vier minus 2 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 3 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "vier minus 3 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 3 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "vier minus 3 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 4 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "vier minus 4 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 4 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "vier minus 4 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 5 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "vier minus 5 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 5 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "vier minus 5 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 6 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "vier minus 6 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 6 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "vier minus 6 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 7 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "vier minus 7 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 7 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "vier minus 7 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 8 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "vier minus 8 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 8 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "vier minus 8 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 9 ohne Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "vier minus 9 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "vier minus 9 mit Borgen : schreibe *Vierer , merke ja .",
+   "questions": [
+    "vier minus 9 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus nichts ohne Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "fünf minus nichts ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus nichts mit Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "fünf minus nichts mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 0 ohne Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "fünf minus 0 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 0 mit Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "fünf minus 0 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 1 ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "fünf minus 1 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 1 mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "fünf minus 1 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 2 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "fünf minus 2 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 2 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "fünf minus 2 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 3 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "fünf minus 3 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 3 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "fünf minus 3 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 4 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "fünf minus 4 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 4 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "fünf minus 4 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 5 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "fünf minus 5 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 5 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "fünf minus 5 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 6 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "fünf minus 6 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 6 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "fünf minus 6 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 7 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "fünf minus 7 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 7 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "fünf minus 7 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 8 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "fünf minus 8 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 8 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "fünf minus 8 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 9 ohne Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "fünf minus 9 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "fünf minus 9 mit Borgen : schreibe *Fünfer , merke ja .",
+   "questions": [
+    "fünf minus 9 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus nichts ohne Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "sechs minus nichts ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus nichts mit Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "sechs minus nichts mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 0 ohne Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "sechs minus 0 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 0 mit Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "sechs minus 0 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 1 ohne Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "sechs minus 1 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 1 mit Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "sechs minus 1 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 2 ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "sechs minus 2 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 2 mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "sechs minus 2 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 3 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "sechs minus 3 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 3 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "sechs minus 3 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 4 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "sechs minus 4 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 4 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "sechs minus 4 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 5 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "sechs minus 5 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 5 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "sechs minus 5 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 6 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "sechs minus 6 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 6 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "sechs minus 6 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 7 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "sechs minus 7 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 7 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "sechs minus 7 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 8 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "sechs minus 8 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 8 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "sechs minus 8 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 9 ohne Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "sechs minus 9 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sechs minus 9 mit Borgen : schreibe *Sechser , merke ja .",
+   "questions": [
+    "sechs minus 9 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus nichts ohne Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "sieben minus nichts ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus nichts mit Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "sieben minus nichts mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 0 ohne Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "sieben minus 0 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 0 mit Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "sieben minus 0 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 1 ohne Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "sieben minus 1 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 1 mit Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "sieben minus 1 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 2 ohne Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "sieben minus 2 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 2 mit Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "sieben minus 2 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 3 ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "sieben minus 3 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 3 mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "sieben minus 3 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 4 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "sieben minus 4 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 4 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "sieben minus 4 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 5 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "sieben minus 5 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 5 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "sieben minus 5 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 6 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "sieben minus 6 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 6 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "sieben minus 6 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 7 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "sieben minus 7 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 7 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "sieben minus 7 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 8 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "sieben minus 8 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 8 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "sieben minus 8 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 9 ohne Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "sieben minus 9 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "sieben minus 9 mit Borgen : schreibe *Siebener , merke ja .",
+   "questions": [
+    "sieben minus 9 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus nichts ohne Borgen : schreibe *Achter , merke nein .",
+   "questions": [
+    "acht minus nichts ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus nichts mit Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "acht minus nichts mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 0 ohne Borgen : schreibe *Achter , merke nein .",
+   "questions": [
+    "acht minus 0 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 0 mit Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "acht minus 0 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 1 ohne Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "acht minus 1 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 1 mit Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "acht minus 1 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 2 ohne Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "acht minus 2 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 2 mit Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "acht minus 2 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 3 ohne Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "acht minus 3 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 3 mit Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "acht minus 3 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 4 ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "acht minus 4 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 4 mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "acht minus 4 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 5 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "acht minus 5 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 5 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "acht minus 5 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 6 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "acht minus 6 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 6 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "acht minus 6 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 7 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "acht minus 7 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 7 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "acht minus 7 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 8 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "acht minus 8 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 8 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "acht minus 8 mit Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 9 ohne Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "acht minus 9 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "acht minus 9 mit Borgen : schreibe *Achter , merke ja .",
+   "questions": [
+    "acht minus 9 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus nichts ohne Borgen : schreibe *Neuner , merke nein .",
+   "questions": [
+    "neun minus nichts ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus nichts mit Borgen : schreibe *Achter , merke nein .",
+   "questions": [
+    "neun minus nichts mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 0 ohne Borgen : schreibe *Neuner , merke nein .",
+   "questions": [
+    "neun minus 0 ohne Borgen ?"
+   ],
+   "answer": "Neuner"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 0 mit Borgen : schreibe *Achter , merke nein .",
+   "questions": [
+    "neun minus 0 mit Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 1 ohne Borgen : schreibe *Achter , merke nein .",
+   "questions": [
+    "neun minus 1 ohne Borgen ?"
+   ],
+   "answer": "Achter"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 1 mit Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "neun minus 1 mit Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 2 ohne Borgen : schreibe *Siebener , merke nein .",
+   "questions": [
+    "neun minus 2 ohne Borgen ?"
+   ],
+   "answer": "Siebener"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 2 mit Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "neun minus 2 mit Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 3 ohne Borgen : schreibe *Sechser , merke nein .",
+   "questions": [
+    "neun minus 3 ohne Borgen ?"
+   ],
+   "answer": "Sechser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 3 mit Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "neun minus 3 mit Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 4 ohne Borgen : schreibe *Fünfer , merke nein .",
+   "questions": [
+    "neun minus 4 ohne Borgen ?"
+   ],
+   "answer": "Fünfer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 4 mit Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "neun minus 4 mit Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 5 ohne Borgen : schreibe *Vierer , merke nein .",
+   "questions": [
+    "neun minus 5 ohne Borgen ?"
+   ],
+   "answer": "Vierer"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 5 mit Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "neun minus 5 mit Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 6 ohne Borgen : schreibe *Dreier , merke nein .",
+   "questions": [
+    "neun minus 6 ohne Borgen ?"
+   ],
+   "answer": "Dreier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 6 mit Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "neun minus 6 mit Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 7 ohne Borgen : schreibe *Zweier , merke nein .",
+   "questions": [
+    "neun minus 7 ohne Borgen ?"
+   ],
+   "answer": "Zweier"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 7 mit Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "neun minus 7 mit Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 8 ohne Borgen : schreibe *Einser , merke nein .",
+   "questions": [
+    "neun minus 8 ohne Borgen ?"
+   ],
+   "answer": "Einser"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 8 mit Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "neun minus 8 mit Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 9 ohne Borgen : schreibe *Nuller , merke nein .",
+   "questions": [
+    "neun minus 9 ohne Borgen ?"
+   ],
+   "answer": "Nuller"
+  },
+  {
+   "topic": "reckoning",
+   "sentence": "neun minus 9 mit Borgen : schreibe *Neuner , merke ja .",
+   "questions": [
+    "neun minus 9 mit Borgen ?"
+   ],
+   "answer": "Neuner"
   }
  ]
 }

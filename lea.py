@@ -54,7 +54,7 @@ from cadence import Brain  # noqa: E402
 
 from growing import Growing  # noqa: E402
 from knowledge import TOKEN, tokenize  # noqa: E402
-from reckoning import Reckoning  # noqa: E402
+from reckoning import IMPOSSIBLE, Reckoning  # noqa: E402
 from seeing import AS_SAID, EYES, SENSES, SIGHT, Seeing  # noqa: E402
 
 PARTS, CHOICES = 8, 4  # a word is said in 8 parts of 4: 65,536 spellings
@@ -1006,9 +1006,9 @@ class Lea(Growing, Seeing, Reckoning):
         if to_rephrase(words) is not None and not self.state.get("rephrases"):
             raise LeaError("Sätze umformen lernt nur eine neue Lea, von Anfang an. "
                            "Diese hier würde dabei ihre Antworten verlernen.")
-        numbers = self.sum_asked(words)
-        if numbers:
-            return self._ask_sum(words, *numbers)
+        task = self.task_asked(words)
+        if task:
+            return self._work_out_asked(words, *task)
         talk = self._last_talk() if to_rephrase(words) is None else []
         with self._transaction(learns=False), self._talking(talk):
             self.hear_question(words)
@@ -1049,11 +1049,12 @@ class Lea(Growing, Seeing, Reckoning):
             self.state["conversation"].append(entry)
         return entry
 
-    def _ask_sum(self, question: list[str], a: int, b: int) -> dict:
-        """A sum is worked out on a sheet; the entry holds every step as she said it."""
+    def _work_out_asked(self, question: list[str], a: int, sign: str, b: int) -> dict:
+        """A sum or difference is worked out on a sheet; the entry holds every step as she said it."""
         with self._transaction(learns=False):
-            number, steps = self.work_out(a, b)
-            said = [str(a), "plus", str(b), "ist", number, STOP]
+            number, steps = self.work_out(a, sign, b)
+            outcome = number.split() if number == IMPOSSIBLE else ["ist", number]
+            said = [str(a), sign, str(b), *outcome, STOP]
             entry = {"id": len(self.state["conversation"]) + 1, "question": question, "said": said,
                      "answer": written(said), "more": [], "recalled": None, "found": None,
                      "sheet": [written(step) for step in steps],

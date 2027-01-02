@@ -365,6 +365,10 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
   Eingebaut an einer dritten Kopie: 20 von 20, auch mit Überträgen bis in die fünfte Stelle.
   Sie schlägt Regeln nach und versteht keine Zahlen. Programm, nicht Brain: erkennt die Plus-Aufgabe, schreibt die Zahlen aufs Blatt, fragt nach jedem
   Schritt neu, liest das Ergebnis ab. Denselben Ablauf durch Korrekturen zu lernen (`step5_sums.py`, 35 Aufgaben) gelang gar nicht.
-  Regeln brauchen eigene Wörter für oben, unten, Geschriebenes und die volle Spalte, sonst passen zwei Sätze gleich gut. Offen: Minus, Mal.
+  Regeln brauchen eigene Wörter für oben, unten, Geschriebenes und die volle Spalte, sonst passen zwei Sätze gleich gut.
+- Minus (2.1.2027, im selben Gebiet, jetzt 490 Regeln; `playworld/pilots/step6_minus.txt`): "sieben minus 8 ohne Borgen : schreibe Neuner , merke ja ."
+  Zwei Kopien: 200 von 200 neuen Aufgaben, 20 von 20 unter null ("geht nicht", auch das eine gelesene Regel), Plus daneben 80 von 80, Altes gleich.
+  Eingebaut an einer Kopie der Lea des Nutzers: 40 von 40, altes Wissen in derselben Prüfung unverändert. Führende Nullen lässt das Programm weg.
+  Wer nur die Plus-Regeln kennt, rechnet weiter plus (`can_reckon(sign)`); ein neues Training liest nur die fehlenden vor. Offen: Mal, Geteilt, Zahlwörter.
 - Speicher (2.1.2027): Zwei Läufe mit je drei Prüfungskopien (je 5 bis 7 GB) füllten 58 GB und rissen WSL samt Claude-Sitzung mit. Prüfungen wecken jetzt
   nur so viele Kopien, wie in den Speicher passen (`examining.copies_that_fit`); Messläufe mit `choom -n 1000` starten.

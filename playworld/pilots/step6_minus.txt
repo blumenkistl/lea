@@ -1,0 +1,31 @@
+Differences by rules she has read (step6_minus.py), 2 January 2027. Two copies of a life that had learned sums
+with the built-in category, seeds 21 and 22. Every task is new. Before: known_wording 0.983, new_wording 0.967,
+judged 1.0, lived_seen 1.0, lived 0.963, lived_new 0.519 (the same exam).
+
+seed 21
+{"minute": 6.8, "read": 242}
+{"minute": 14.6, "after_reading": {"right": {"2-2": "8/8", "2-1": "8/8", "3-3": "8/8", "4-2": "8/8", "4-4": "8/8", "below zero": "4/4", "plus": "16/16"}, "wrong": []}}
+{"minute": 21.3, "practised": 242, "missed": []}
+{"minute": 30.3, "after_practice": {"right": {"2-2": "12/12", "2-1": "12/12", "3-3": "12/12", "4-2": "12/12", "4-4": "12/12", "below zero": "6/6", "plus": "24/24"}, "wrong": []}}
+{"minute": 33.9, "old_after": {"known_wording": 0.983, "new_wording": 0.967, "judged": 1.0, "lived_seen": 1.0, "lived": 0.963, "lived_new": 0.556}}
+
+seed 22
+{"minute": 7.0, "read": 242}
+{"minute": 14.7, "after_reading": {"right": {"2-2": "8/8", "2-1": "8/8", "3-3": "8/8", "4-2": "8/8", "4-4": "8/8", "below zero": "4/4", "plus": "16/16"}, "wrong": []}}
+{"minute": 21.2, "practised": 242, "missed": []}
+{"minute": 30.2, "after_practice": {"right": {"2-2": "12/12", "2-1": "12/12", "3-3": "12/12", "4-2": "12/12", "4-4": "12/12", "below zero": "6/6", "plus": "24/24"}, "wrong": []}}
+{"minute": 33.8, "old_after": {"known_wording": 0.983, "new_wording": 0.967, "judged": 1.0, "lived_seen": 1.0, "lived": 1.0, "lived_new": 0.519}}
+
+The built-in category with both signs: Lea's own trainer on a copy of the user's Lea, who could add already,
+120 questions, then 40 tasks asked as on the page, 8 of them chosen as hard. One copy.
+0.2 can [('plus', True), ('minus', False)]
+1.9 old before {'known_wording': 0.983, 'new_wording': 0.967, 'judged': 1.0, 'lived_seen': 1.0, 'lived': 0.963, 'lived_new': 0.519}
+16.8 None done 120 0 0 [{'asked': 0, 'reckoned': 0.5}, {'asked': 120, 'reckoned': 1.0}] []
+21.3 {'plus': '18/18', 'minus': '22/22'}
+21.3 Was ist 47 minus 38? | 47 minus 38 ist 9. | None ['Aufgabe neu: schau auf einer.', 'Sieben minus 8 ohne Borgen: schreibe Neuner, merke ja.', 'Einerplatz voll: schau auf Zehner.', 'Vier minus 3 mit Borgen: schreibe Nuller, merke nein.', 'Zehnerplatz voll: schau auf Hunderter.', 'Leer minus nichts ohne Borgen: fertig.']
+21.4 Was ist 38 minus 47? | 38 minus 47 geht nicht. | None ['Aufgabe neu: schau auf einer.', 'Acht minus 7 ohne Borgen: schreibe Einser, merke nein.', 'Einerplatz voll: schau auf Zehner.', 'Drei minus 4 ohne Borgen: schreibe Neuner, merke ja.', 'Zehnerplatz voll: schau auf Hunderter.', 'Leer minus nichts mit Borgen: geht nicht.']
+21.4 Was ist 9 minus 5? | 9 minus 5 ist vier. | None None
+21.4 Was ist 3 plus 4? | 3 plus 4 ist sieben. | None None
+21.5 Was ist 7 mal 8? | 7 mal 8 ist sechsundfünfzig. | None None
+21.5 Was ist die Hauptstadt von Frankreich? | Die Hauptstadt von Frankreich ist Paris. | None None
+23.3 old after {'known_wording': 0.983, 'new_wording': 0.967, 'judged': 1.0, 'lived_seen': 1.0, 'lived': 0.963, 'lived_new': 0.519}
