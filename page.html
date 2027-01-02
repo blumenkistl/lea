@@ -82,7 +82,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="progress" hidden><div class="row"><span id="progress-name"></span><span id="progress-count"></span></div>
 <div class="track" id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-name"><i></i></div></div>
 <div id="training-status" role="status"></div>
-<div id="results" hidden><div class="legend"><span><i style="background:#1fa39e"></i>vertraute Frageform</span><span><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span><span id="lived-legend" hidden><i style="background:#d1607f"></i>nach nie Erlebtem gefragt</span><span id="judged-legend" hidden><i style="background:#5b8def"></i>Ja/Nein richtig</span></div><div id="curve"></div>
+<div id="results" hidden><div class="legend"><span id="known-legend"><i style="background:#1fa39e"></i>vertraute Frageform</span><span id="new-legend"><i style="background:#c9791f"></i>neue Frageform</span><span id="rephrased-legend" hidden><i style="background:#8f7ff0"></i>neue Sätze umgeformt</span><span id="lived-legend" hidden><i style="background:#d1607f"></i>nach nie Erlebtem gefragt</span><span id="judged-legend" hidden><i style="background:#5b8def"></i>Ja/Nein richtig</span><span id="reckoned-legend" hidden><i style="background:#9bbf3b"></i>neue Aufgaben gerechnet</span></div><div id="curve"></div>
 <details><summary>Prüfungen als Tabelle</summary><table id="exam-table"></table></details>
 <details><summary>Letzte Fehler im Training</summary><ul class="sentences" id="mistakes"></ul></details></div>
 </section>
@@ -94,7 +94,7 @@ details{margin-top:14px}summary{cursor:pointer;color:var(--cyan);font-size:.87re
 <div id="grow-status" role="status"></div>
 </section>
 <section data-page="fragen"><h2>Fragen</h2>
-<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Ja/Nein-Fragen gehen auch: „Ist Paris die Hauptstadt der Türkei?“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Hat sie auch in der Spielwelt geübt, frag sie: „Was passiert, wenn ein Teller aus Porzellan herunterfällt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
+<p class="muted">Lea antwortet mit Sätzen, die sie gelesen hat. Bei „Erzähl mir etwas über …“ sagt sie mehrere. Frag nach dem, was sie gelesen hat, zum Beispiel: „Was weißt du über Mathematik?“, „Wie lauten die Hauptstädte der österreichischen Bundesländer?“ oder „Welches chemische Symbol hat Gold?“ Sie kann auch zwei Sätze verknüpfen: „Welche Währung hat das Land, in dem die Stadt Rom liegt?“ Wer das Umformen gelernt hat, versteht auch: „Sag anders: Mark Twain starb im Jahr 1910.“ Ja/Nein-Fragen gehen auch: „Ist Paris die Hauptstadt der Türkei?“ Nach dem Gebiet „Rechnen“ zählt sie Zahlen bis 9999 zusammen: „Was ist 47 plus 38?“ Danach versteht sie auch Rückfragen: „Wann starb Mark Twain?“, dann „Und wo kam er zur Welt?“ Hat sie auch in der Spielwelt geübt, frag sie: „Was passiert, wenn ein Teller aus Porzellan herunterfällt?“ Sonst nenne den vollen Namen. In Texten versteht sie „er“ und „sie“, wenn die Person kurz davor genannt ist.</p>
 <form class="row" id="question-form"><input type="text" id="question" aria-label="Frage an Lea" placeholder="Wie heißt die Hauptstadt von Österreich?" autocomplete="off"><button class="primary">Fragen</button></form>
 <p id="question-wait" class="asks" hidden>Lea trainiert gerade. Fragen und Vorlesen geht wieder, sobald sie fertig ist.</p>
 <div id="question-error" class="error" role="alert"></div>
@@ -208,6 +208,15 @@ $('read-button').onclick = async () => {
 function renderEntry(entry, isLatest) {
   const box = el('div', null, 'entry'), babble = entry.said.at(-1) == null;
   box.append(el('div', written(entry.question)));
+  if (entry.sheet) {
+    box.append(el('div', entry.doubt ? 'Da bin ich beim Rechnen stecken geblieben. Mehr Übung im Gebiet Rechnen hilft.'
+      : entry.answer, entry.doubt ? 'asks' : 'answer'));
+    const steps = el('details'), list = el('ol', null, 'sentences');
+    list.append(...entry.sheet.map(step => el('li', step)));
+    steps.append(el('summary', `Auf dem Blatt gerechnet, ${entry.sheet.length} Schritte`), list);
+    box.append(steps);
+    return box;
+  }
   if (entry.doubt) box.append(el('div', followUp(entry.doubt), 'asks'),
     el('div', `Gesagt hätte sie: ${entry.answer}`, 'muted'));
   else box.append(el('div', [...(entry.judged ? [entry.judged === 'ja' ? 'Ja.' : 'Nein, soweit ich weiß.'] : []), entry.answer, ...(entry.more || [])].join(' '), 'answer'));
@@ -311,7 +320,8 @@ $('question-form').onsubmit = async event => {
 const REPHRASED = ['rephrased', 'neue Sätze umgeformt', '#8f7ff0'];
 const LIVED = ['lived', 'nach nie Erlebtem gefragt', '#d1607f'];
 const JUDGED = ['judged', 'Ja/Nein richtig', '#5b8def'];
-const seriesOf = exams => [...SERIES, ...[REPHRASED, LIVED, JUDGED].filter(s => exams[0][s[0]] != null)];
+const RECKONED = ['reckoned', 'neue Aufgaben gerechnet', '#9bbf3b'];
+const seriesOf = exams => [...SERIES, REPHRASED, LIVED, JUDGED, RECKONED].filter(s => exams[0][s[0]] != null);
 const SERIES = [['known_wording', 'vertraute Frageform', '#1fa39e'], ['new_wording', 'neue Frageform', '#c9791f']];
 const percent = share => Math.round(share * 100) + ' %';
 function svg(tag, attributes, text) {
@@ -386,7 +396,7 @@ function countFacts() {
   }
   $('train-button').disabled = !names.length;
 }
-const PHASES = {exam: ['Prüfung', 'Schritten'], practice: ['Üben (endet früher, wenn Lea besteht)', 'Fragen'],
+const PHASES = {exam: ['Prüfung', 'Schritten'], rules: ['Rechenregeln vorlesen', 'Regeln'], practice: ['Üben (endet früher, wenn Lea besteht)', 'Fragen'],
   reading: ['Übrige Fakten vorlesen', 'Fakten'], telling: ['Zusammengehöriges am Stück erzählen', 'Themen']};
 function renderProgress(progress) {
   $('progress').hidden = !progress;
@@ -429,9 +439,11 @@ function renderTraining(training) {
     $('rephrased-legend').hidden = !series.includes(REPHRASED);
     $('lived-legend').hidden = !series.includes(LIVED);
     $('judged-legend').hidden = !series.includes(JUDGED);
+    $('reckoned-legend').hidden = !series.includes(RECKONED);
+    $('known-legend').hidden = $('new-legend').hidden = !series.includes(SERIES[0]);
     $('training-status').textContent = `${running ? (training.stopping ? 'Wird angehalten …' : 'Lea trainiert …')
       : ENDINGS[run.ended] ?? 'Unterbrochen.'} ${run.asked} Fragen, ${run.corrected} Korrekturen${run.firmed ? `, ${number(run.firmed)} wackelige Wörter nachgeübt` : ''}${run.rephrased ? `, ${run.rephrased} Umform-Übungen` : ''}${run.played ? `, ${number(run.played)} Erlebnisse` : ''}${run.judged ? `, ${number(run.judged)} Ja/Nein-Fragen` : ''}. `
-      + `Letzte Prüfung: ${percent(exam.known_wording)} vertraute, ${percent(exam.new_wording)} neue Frageform${series.slice(2).map(s => `, ${percent(exam[s[0]])} ${s[1]}`).join('')}.`;
+      + `Letzte Prüfung: ${series.map(s => `${percent(exam[s[0]])} ${s[1]}`).join(', ')}.`;
     $('mistakes').replaceChildren(...run.mistakes.toReversed().map(m => {
       const kind = m.slip == null ? '' : m.slip ? 'versprochen' : 'falsch erinnert';
       const item = el('li', `${m.question} ${m.said} → richtig: `);

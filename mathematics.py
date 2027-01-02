@@ -2,11 +2,11 @@
 
     .venv/bin/python mathematics.py
 
-Lea remembers these results; she does not calculate. She finds a sentence by its words and not by
-their order. So a result is written the other way than its operands (3 mal 4 ist zwölf, drei mal
-vier ist 12): otherwise "2 mal 6" would also be found in "3 mal 2 ist 6". For the same reason a
-number times itself is told as a square, and a wording such as "hat", which many questions use, is
-kept out of the sentences.
+Lea remembers these results; she does not calculate (for that see ``reckoning.py``). She finds a
+sentence by its words and not by their order. So a result is written the other way than its operands
+(3 mal 4 ist zwölf, drei mal vier ist 12): otherwise "2 mal 6" would also be found in "3 mal 2 ist
+6". For the same reason a number times itself is told as a square, and a wording such as "hat",
+which many questions use, is kept out of the sentences.
 """
 
 from __future__ import annotations

@@ -1,0 +1,32 @@
+Written sums by rules she has read (step5_rules.py), 2 January 2027. Two copies of the user's Lea
+(1,024 neurons and a region of 256), seeds 11 and 12. Every sum is new; only rules are taught.
+The five rules for moving on still said 'Zehner voll' here; reckoning.py says 'Zehnerplatz voll'.
+
+seed 11
+{"minute": 3.7, "old_before": {"known_wording": 0.983, "new_wording": 0.967, "judged": 1.0, "lived_seen": 1.0, "lived": 0.963, "lived_new": 0.556}}
+{"minute": 10.1, "read": 247}
+{"minute": 15.7, "after_reading": {"2+2": "10/10", "2+1": "10/10", "3+3": "10/10", "4+2": "10/10"}, "wrong": []}
+{"minute": 28.4, "round": 1, "missed": 0, "which": [], "sums": {"2+2": "10/10", "2+1": "10/10", "3+3": "10/10", "4+2": "9/10"}, "wrong": [[9994, 40, ["Zehntausender voll", "Tausender voll : schau auf Zehntausender ."]]]}
+{"minute": 37.8, "final": {"2+2": "20/20", "2+1": "20/20", "3+3": "20/20", "4+2": "20/20"}, "wrong": []}
+{"minute": 42.3, "old_after": {"known_wording": 0.983, "new_wording": 0.967, "judged": 1.0, "lived_seen": 1.0, "lived": 0.963, "lived_new": 0.519}}
+
+seed 12
+{"minute": 3.7, "old_before": {"known_wording": 0.983, "new_wording": 0.967, "judged": 1.0, "lived_seen": 1.0, "lived": 0.963, "lived_new": 0.556}}
+{"minute": 10.1, "read": 247}
+{"minute": 16.0, "after_reading": {"2+2": "10/10", "2+1": "10/10", "3+3": "10/10", "4+2": "10/10"}, "wrong": []}
+{"minute": 28.8, "round": 1, "missed": 0, "which": [], "sums": {"2+2": "10/10", "2+1": "10/10", "3+3": "10/10", "4+2": "10/10"}, "wrong": []}
+{"minute": 37.8, "final": {"2+2": "20/20", "2+1": "20/20", "3+3": "20/20", "4+2": "20/20"}, "wrong": []}
+{"minute": 42.4, "old_after": {"known_wording": 0.983, "new_wording": 0.967, "judged": 1.0, "lived_seen": 1.0, "lived": 1.0, "lived_new": 0.481}}
+
+The built-in category: Lea's own trainer on another copy, 120 questions, then 20 sums of up to 4 digits
+asked as on the page, 8 of them chosen for their carries. No seed but the life's own.
+0.1 copies 4
+12.0 None done 120 0 5 [{'asked': 0, 'reckoned': 0.0}, {'asked': 120, 'reckoned': 1.0}] []
+14.2 sums 20 20
+14.2 ['Aufgabe neu: schau auf einer.', 'Sieben plus 5 ohne Übertrag: schreibe Zweier, merke ja.', 'Einerplatz voll: schau auf Zehner.', 'Vier plus 3 mit Übertrag: schreibe Achter, merke nein.', 'Zehnerplatz voll: schau auf Hunderter.', 'Sechs plus 4 ohne Übertrag: schreibe Nuller, merke ja.', 'Hunderterplatz voll: schau auf Tausender.', 'Sieben plus 6 mit Übertrag: schreibe Vierer, merke ja.', 'Tausenderplatz voll: schau auf Zehntausender.', 'Leer plus nichts mit Übertrag: schreibe Einser, merke nein.', 'Zehntausenderplatz voll: schau auf Hunderttausender.', 'Leer plus nichts ohne Übertrag: fertig.']
+14.2 Was ist 3 plus 4? | 3 plus 4 ist sieben. | None None False
+14.2 Was ist die Hauptstadt von Frankreich? | Die Hauptstadt von Frankreich ist Paris. | None None False
+14.3 Wann starb Mark Twain? | Mark Twain starb im Jahr 1910. | None None False
+14.3 Was ist 47 minus 12? | Die nächste Primzahl nach 47 ist dreiundfünfzig. | None {'kind': 'apart', 'words': ['minus', '12']} False
+14.3 Ist Paris die Hauptstadt der Türkei? | Die Hauptstadt der Türkei ist Ankara. | None {'kind': 'apart', 'words': ['Paris']} False
+15.8 held out before save {'known_wording': 0.983, 'new_wording': 0.967, 'judged': 1.0, 'lived_seen': 1.0, 'lived': 0.963, 'lived_new': 0.519}

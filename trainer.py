@@ -17,6 +17,8 @@ from examining import examine
 from growing import SIZES as REGION_SIZES
 from judging import Asked, ask, parts
 from lea import SURE, Lea, LeaError, in_full, written
+from reckoning import NAME as RECKONING
+from reckoning import draw_sums
 from rephrasing import Pair, pairs
 
 NEW = 6  # facts read per round
@@ -31,6 +33,8 @@ PLAYED_PASSED = 0.7  # and the share of questions about what she never lived tha
 JUDGED = 8  # questions to be answered with yes or no per round, where she can judge
 JUDGED_EXAM = 20  # such facts per exam, each asked with its own value and with another's
 JUDGED_PASSED = 0.9
+RECKONED_EXAM = 24  # sums per exam, new ones every time, where she learns to work them out
+RECKONED_PASSED = 0.9
 PASSED = 0.95  # training ends when two exams in a row reach this in both wordings
 # the better the last exam, the gentler the lessons, so that new words do not push out old ones
 GENTLER = ((0.8, 1.0), (0.9, 0.5), (1.01, 0.25))
@@ -60,9 +64,11 @@ class Trainer:
 
     # --- one training ---------------------------------------------------------------------------
 
-    def exam(self, number: int, pairs_held: list[Pair] | None = None, play: bool = False) -> dict:
+    def exam(self, number: int, pairs_held: list[Pair] | None = None, play: bool = False,
+             sums: bool = False) -> dict:
         """Share of questions about held-out facts answered with the right sentence, word for word,
-        of held-out sentences said in the other order, and of questions about what she never lived."""
+        of held-out sentences said in the other order, of questions about what she never lived, and of
+        sums worked out."""
         rng = np.random.default_rng([self.lea.state["seed"], 1, number])
         facts = pick(rng, self.examined, EXAM_FACTS)
         turned = pick(rng, pairs_held or [], REPHRASED_EXAM)
@@ -80,6 +86,7 @@ class Trainer:
         tasks += [("rephrased", pair.question, [pair.asked]) for pair in turned]
         if play:
             tasks += [("lived", *task) for task in self.lea.lived_tasks(number)]
+        tasks += [("reckoned", *s) for s in draw_sums(rng, RECKONED_EXAM)] if sums else []
         told = [*((f.words, f.before) for f in facts), *((pair.heard, ()) for pair in turned)]
         steps = len(told) + len(tasks)
 
@@ -93,7 +100,7 @@ class Trainer:
         return {kind: round(sum(rights) / len(rights), 3) for kind, rights in grades.items()}
 
     def _show(self, phase: str, done: int, total: int) -> None:
-        """What the page's progress bar shows: "exam", "practice", "reading" or "telling"."""
+        """What the page's progress bar shows: "exam", "rules", "practice", "reading" or "telling"."""
         self.progress = {"phase": phase, "done": min(done, total), "total": total}
         if self._gives_up and self.stop_requested.is_set():
             raise Stopped
@@ -113,6 +120,18 @@ class Trainer:
             words, before = ((fact.heard, ()) if isinstance(fact, Pair) else (fact.words, fact.before))
             if not self.lea.holds(words, before):
                 self.lea.hear_sentence(list(words), "training", before)
+
+    def _read_rules(self, facts: list[Fact]) -> bool:
+        """She hears all rules for sums at once, for with a part of them no sum comes out. False where
+        the training is stopped meanwhile."""
+        unread = [f for f in facts if f.topic == RECKONING and not self.lea.holds(f.words)]
+        for at in range(0, len(unread), 3):
+            if self.stop_requested.is_set():
+                return False
+            self._show("rules", at, len(unread))
+            with self.lea.lock:
+                self._read(unread[at:at + 3])
+        return True
 
     def _ask(self, fact: Fact, rng: np.random.Generator, run: dict) -> bool:
         """Whether the question is done with. A slip of the tongue is asked about again soon; where
@@ -157,13 +176,13 @@ class Trainer:
             categories: list[str] | None = None, rephrase: bool = False, play: bool = False) -> None:
         lea, categories = self.lea, categories or list(CATEGORIES)
         chosen, self.examined = choose(categories, size), examined(categories)
-        number = len(lea.state["training"])
+        number, sums = len(lea.state["training"]), RECKONING in categories
         rng = np.random.default_rng([lea.state["seed"], 0, number])
         sentences = {f.words for f in chosen}
         turned = [p for p in pairs() if rephrase and p.heard in sentences]
         held, turned = [p for p in turned if p.held_out], [p for p in turned if not p.held_out]
         waiting_pairs: list[Pair] = []
-        first = self._examined(100 * number, held, play)
+        first = self._examined(100 * number, held, play, sums)
         if first is None:
             return  # stopped before she was taught anything
         run = {"started": time.strftime("%Y-%m-%d %H:%M"), "goal": questions, "size": size,
@@ -174,12 +193,15 @@ class Trainer:
         if play:
             run["played"] = 0
         lea.state["training"].append(run)
+        if sums and not self._read_rules(chosen):
+            run["ended"] = "stopped"
         known = [f for f in taught(chosen) if lea.holds(f.words, f.before)]  # they return as review
         unread = pick(rng, [f for f in taught(chosen) if not lea.holds(f.words, f.before)],
                       len(chosen))
         missed: list[Fact] = []
         while run["ended"] is None:
-            last = min(run["exams"][-1][k] for k in ("known_wording", "new_wording"))
+            # where only sums are examined she mostly speaks well already: gentle lessons
+            last = min(run["exams"][-1].get(k, 1) for k in ("known_wording", "new_wording"))
             rate = gentler(last)
             # what is new to her is taught by how well she does that, not by how well she answers
             rate_of = {Pair: gentler(run["exams"][-1].get("rephrased", 0)), Fact: rate,
@@ -223,12 +245,13 @@ class Trainer:
             done = run["asked"] >= questions
             if done or run["asked"] >= run["exams"][-1]["asked"] + EXAM_EVERY:
                 lea.save()
-                result = self._examined(100 * number + len(run["exams"]), held, play)
+                result = self._examined(100 * number + len(run["exams"]), held, play, sums)
                 if result is None:
                     run["ended"] = "stopped"
                     break
                 run["exams"].append({"asked": run["asked"], **result})
-                passed = [min(e["known_wording"], e["new_wording"]) >= PASSED
+                passed = [min(e.get("known_wording", 1), e.get("new_wording", 1)) >= PASSED
+                          and e.get("reckoned", 1) >= RECKONED_PASSED
                           and e.get("rephrased", 1) >= REPHRASED_PASSED
                           and e.get("judged", 1) >= JUDGED_PASSED
                           and e.get("lived", 1) >= PLAYED_PASSED

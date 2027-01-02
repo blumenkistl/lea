@@ -27,6 +27,7 @@ move that directory away to start with a newborn Lea.
 | `page.html` | the page, in the look of cadence.floatingpragma.ai; its texts are German |
 | `wikidata.py`, `knowledge.py` | general knowledge: the download, and its sentences and questions |
 | `mathematics.py` | the category mathematics, generated |
+| `reckoning.py` | the category Rechnen: rules for written sums, and the sheet on which she works them out |
 | `physics.py` | the category physics: terms, quantities with units and instruments, discoveries, values, by hand |
 | `basics.py` | the category Grundwissen: what common words mean, written by hand, with open questions |
 | `stories.py` | the category Kurze Geschichten: 114 stories that say "er" and "sie" after the first sentence |

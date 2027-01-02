@@ -14,6 +14,7 @@ from http.server import ThreadingHTTPServer
 import numpy as np
 import pytest
 
+import examining
 import lea as lea_module
 from curriculum import CATEGORIES, choose, examined, taught
 from judging import ask, parts
@@ -32,6 +33,7 @@ from lea import (
     tokenize,
     written,
 )
+from reckoning import RULES, Sheet, draw_sums, sum_in
 from rephrasing import pairs
 from seeing import Trial
 from server import World, make_handler
@@ -265,8 +267,11 @@ def test_exam_answers_are_never_taught():
     assert len(taught(large)) + len(exam) == len(large) > 2000
     assert set(small) < set(choose(names, "medium")) < set(large)
     assert {f.topic for f in small} == {f.topic for f in large}
-    assert not {f.value.lower() for f in taught(large)} & {f.value.lower() for f in exam}
-    assert all(examined([name]) and taught(choose([name], "small")) for name in names)
+    shared = {f.value.lower() for f in taught(large)} & {f.value.lower() for f in exam}
+    assert shared == {"dreier"}  # a mark in one story, and a digit in the rules for sums
+    assert all(taught(choose([name], "small")) for name in names)
+    assert [name for name in names if not examined([name])] == ["reckoning"]  # there new sums are asked
+    assert len(choose(["reckoning"], "small")) == len(RULES)  # with a part of the rules no sum comes out
 
 
 def test_lea_asks_back_about_what_she_was_never_told(lea):
@@ -626,7 +631,9 @@ def test_every_question_for_yes_or_no_is_listened_to(lea, monkeypatch):
     rng = np.random.default_rng(0)
     deaf = [q for f in facts if lea.judges(q := ask(rng, f, facts, True).question, list(f.words)) != "ja"]
     assert not deaf, deaf[:5]
-    others = [q for f in choose(list(CATEGORIES)) for q in map(tokenize, f.questions)
+    # only the sheet asks by the rules for sums, and it listens to no verdict
+    others = [q for f in choose([c for c in CATEGORIES if c != "reckoning"])
+              for q in map(tokenize, f.questions)
               if q[-1] == "?" and lea.judges(q, list(f.words))]
     assert not others, others[:5]
 
@@ -816,3 +823,74 @@ def test_what_a_state_shares_with_her_memories_is_never_written_into(lea):
 
     for (held, name), was in zip(shared, before, strict=True):
         assert all(map(np.array_equal, flat(held[name]), flat(was))), name
+
+
+def knows_the_rules(lea, monkeypatch):
+    """She holds every rule and says it without a slip; the sheet is as it is."""
+    by_sight = {" ".join(rule[:rule.index(":")]): rule for rule in RULES}
+    for rule in RULES:
+        lea._place(0, rule)
+    monkeypatch.setattr(lea, "answer", lambda question: by_sight[" ".join(question[:-1])])
+
+
+def test_the_rules_lead_to_every_sum(lea, monkeypatch):
+    knows_the_rules(lea, monkeypatch)
+    sums = [(0, 0), (5, 5), (99, 1), (9999, 9999), (9999, 1), (1, 9999), (1000, 20), (47, 38)]
+    for a, b in [*sums, *draw_sums(np.random.default_rng(0), 200)]:
+        assert lea.work_out(a, b)[0] == str(a + b)
+
+
+def test_a_question_for_a_sum_is_told_from_others(lea, monkeypatch):
+    assert sum_in(tokenize("Was ist 47 plus 38?")) == sum_in(["47", "plus", "38"]) == (47, 38)
+    for other in ("Was ist 47 minus 38?", "Was ist 1 plus 2 plus 3?", "Ist 4 plus 5 gleich 9?",
+                  "Was ist 12345 plus 1?", "Was ist vier plus 5?", "Ist Paris die Hauptstadt?"):
+        assert sum_in(tokenize(other)) is None
+    assert lea.sum_asked(tokenize("Was ist 47 plus 38?")) is None  # she has read no rules yet
+    knows_the_rules(lea, monkeypatch)
+    lea._place(0, tokenize("3 plus 4 ist sieben ."))
+    assert lea.sum_asked(tokenize("Was ist 47 plus 38?")) == (47, 38)
+    assert lea.sum_asked(tokenize("Was ist 4 plus 3?")) is None  # that she knows by heart
+
+
+def test_the_sheet_only_does_what_she_says():
+    sheet = Sheet(47, 38)
+    for nonsense in ([None], ["."], tokenize("schreibe Fünfer , merke ja ."),
+                     tokenize("x : schreibe Fünfer , merke ja ."), tokenize("x : schau auf Anna .")):
+        assert not sheet.obey(nonsense)  # she looks at no column yet, or it is no instruction
+    assert sheet.seen() == "Aufgabe neu" and sheet.number() is None
+    assert sheet.obey(tokenize("x : schau auf Zehner ."))
+    assert sheet.seen() == "vier plus 3 ohne Übertrag"
+    assert sheet.obey(tokenize("x : schreibe Neuner , merke nein ."))  # wrong, and it stays so
+    assert sheet.digits == {1: 9} and sheet.number() is None  # the ones are missing
+
+
+def test_a_sum_is_answered_with_its_steps_and_a_broken_one_is_not(lea, monkeypatch):
+    knows_the_rules(lea, monkeypatch)
+    entry = lea.ask("Was ist 47 plus 38?")
+    assert entry["answer"] == "47 plus 38 ist 85." and entry["doubt"] is None
+    assert len(entry["sheet"]) == 6
+    with pytest.raises(LeaError):
+        lea.correct(entry["id"], "47 plus 38 ist 85")
+    assert lea._last_talk() == []
+    knows_the_rules(lea, monkeypatch)  # the refusal went back to the saved life
+    monkeypatch.setattr(lea, "answer", lambda question: ["Aufgabe", None])
+    entry = lea.ask("Was ist 47 plus 38?")
+    assert entry["doubt"]["kind"] == "stuck" and entry["said"][-2] is None
+    json.dumps(lea.status())
+
+
+def test_training_sums_reads_all_rules_first_and_asks_new_sums(lea, monkeypatch):
+    monkeypatch.setattr("trainer.RECKONED_EXAM", 2)
+    trainer = Trainer(lea)
+    trainer.run(1, "small", ["reckoning"])
+    run = lea.state["training"][-1]
+    assert trainer.problem is None and run["ended"] == "done" and lea.can_reckon()
+    assert run["exams"][0] == {"asked": 0, "reckoned": 0.0} and "reckoned" in run["exams"][-1]
+
+
+def test_an_exam_wakes_only_as_many_copies_as_the_memory_holds(monkeypatch):
+    monkeypatch.setattr("examining.COPIES", 4)
+    monkeypatch.setattr("examining.SPARE", 0)
+    assert examining.copies_that_fit() == 4
+    monkeypatch.setattr("examining.SPARE", 2**60)
+    assert examining.copies_that_fit() == 1

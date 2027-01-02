@@ -54,6 +54,7 @@ from cadence import Brain  # noqa: E402
 
 from growing import Growing  # noqa: E402
 from knowledge import TOKEN, tokenize  # noqa: E402
+from reckoning import Reckoning  # noqa: E402
 from seeing import AS_SAID, EYES, SENSES, SIGHT, Seeing  # noqa: E402
 
 PARTS, CHOICES = 8, 4  # a word is said in 8 parts of 4: 65,536 spellings
@@ -223,7 +224,7 @@ def spelling(number: int) -> np.ndarray:
     return np.array(np.unravel_index(number, (CHOICES,) * PARTS))
 
 
-class Lea(Growing, Seeing):
+class Lea(Growing, Seeing, Reckoning):
     def __init__(self, directory: Path, seed: int = 0, sees: bool = True) -> None:
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
@@ -672,7 +673,8 @@ class Lea(Growing, Seeing):
     def _last_talk(self) -> list[str]:
         """The words of the last question and of its answer, a wrong or missing one left out."""
         conversation = self.state["conversation"]
-        if not conversation or to_rephrase(conversation[-1]["question"]) is not None:
+        if (not conversation or conversation[-1].get("sheet")
+                or to_rephrase(conversation[-1]["question"]) is not None):
             return []
         last = conversation[-1]
         words = list(last["question"])
@@ -1004,6 +1006,9 @@ class Lea(Growing, Seeing):
         if to_rephrase(words) is not None and not self.state.get("rephrases"):
             raise LeaError("Sätze umformen lernt nur eine neue Lea, von Anfang an. "
                            "Diese hier würde dabei ihre Antworten verlernen.")
+        numbers = self.sum_asked(words)
+        if numbers:
+            return self._ask_sum(words, *numbers)
         talk = self._last_talk() if to_rephrase(words) is None else []
         with self._transaction(learns=False), self._talking(talk):
             self.hear_question(words)
@@ -1044,12 +1049,27 @@ class Lea(Growing, Seeing):
             self.state["conversation"].append(entry)
         return entry
 
+    def _ask_sum(self, question: list[str], a: int, b: int) -> dict:
+        """A sum is worked out on a sheet; the entry holds every step as she said it."""
+        with self._transaction(learns=False):
+            number, steps = self.work_out(a, b)
+            said = [str(a), "plus", str(b), "ist", number, STOP]
+            entry = {"id": len(self.state["conversation"]) + 1, "question": question, "said": said,
+                     "answer": written(said), "more": [], "recalled": None, "found": None,
+                     "sheet": [written(step) for step in steps],
+                     "doubt": None if number else {"kind": "stuck", "words": []},
+                     "sentences_before": len(self.state["sentences"]), "reward": None, "correction": None}
+            self.state["conversation"].append(entry)
+        return entry
+
     # --- feedback ---------------------------------------------------------------------------
 
     def _latest(self, entry_id: int) -> dict:
         conversation = self.state["conversation"]
         if not conversation or conversation[-1]["id"] != entry_id:
             raise LeaError("Rückmeldung geht nur zur letzten Frage. Stell sie einfach noch einmal.")
+        if conversation[-1].get("sheet"):
+            raise LeaError("Beim Rechnen hilft nur Üben: Trainiere das Gebiet Rechnen.")
         return conversation[-1]
 
     def reward(self, entry_id: int) -> dict:

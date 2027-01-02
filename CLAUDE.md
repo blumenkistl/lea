@@ -358,3 +358,13 @@ Bedeutung ist vom Brain selbst gelernt, eine fertige Vektortabelle ist nur Kontr
 - Lektion (1.1.2027, Fork): Der kompilierte Weg von `Learner.apply` gilt jetzt auch mit Lernraten je Synapse und stillgelegten Synapsen
   (Lea fiel sonst auf NumPy zurück), der Kontrast einer einzelnen Zeile entsteht ohne Blocktabelle. Bitgleich; eine Lektion etwa 0,42 ->
   0,26 s (ein Kern), 0,36 -> 0,21 bis 0,25 s (zwei Kerne), bei 8,5 Mio. Synapsen. Zwei Kerne runden anders als einer, auch vorher schon.
+- Rechnen (2.1.2027, `reckoning.py`, Gebiet "Rechnen", Ergebnisse in `playworld/pilots/step5_rules.txt`): Plus bis 9999 auf einem Blatt, Spalte für
+  Spalte. Lea liest 248 Regeln ("sieben plus 8 ohne Übertrag : schreibe Fünfer , merke ja .") und sagt zu jedem Schritt, was zu tun ist; Cadence
+  unverändert. Zwei Kopien der Lea des Nutzers: 319 von 320 neuen Aufgaben, 80 davon gleich nach dem Lesen; Altes danach gleich (Sätze 98/97, Ja/Nein
+  100, nie Erlebtes 96 -> 96 und 100, nie geübte Form 56 -> 52 und 48). Der Fehler: "Zehntausender" war die letzte Spalte; behoben.
+  Eingebaut an einer dritten Kopie: 20 von 20, auch mit Überträgen bis in die fünfte Stelle.
+  Sie schlägt Regeln nach und versteht keine Zahlen. Programm, nicht Brain: erkennt die Plus-Aufgabe, schreibt die Zahlen aufs Blatt, fragt nach jedem
+  Schritt neu, liest das Ergebnis ab. Denselben Ablauf durch Korrekturen zu lernen (`step5_sums.py`, 35 Aufgaben) gelang gar nicht.
+  Regeln brauchen eigene Wörter für oben, unten, Geschriebenes und die volle Spalte, sonst passen zwei Sätze gleich gut. Offen: Minus, Mal.
+- Speicher (2.1.2027): Zwei Läufe mit je drei Prüfungskopien (je 5 bis 7 GB) füllten 58 GB und rissen WSL samt Claude-Sitzung mit. Prüfungen wecken jetzt
+  nur so viele Kopien, wie in den Speicher passen (`examining.copies_that_fit`); Messläufe mit `choom -n 1000` starten.

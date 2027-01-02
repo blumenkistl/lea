@@ -1,7 +1,8 @@
 """What the trainer teaches: general knowledge from the category files ``knowledge/*.json``.
 
 The facts of a fifth of all answers are held out, together with the wording that adds ``NEW_WORD``:
-they appear in exams only. So an exam never asks for a word a lesson has taught.
+they appear in exams only. So an exam never asks for a word a lesson has taught. The rules for sums
+(``reckoning.py``) are all taught, whatever the size: there the exam asks for new sums.
 """
 
 from __future__ import annotations
@@ -14,6 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from knowledge import FOLDER, tokenize
+from reckoning import TOPIC as RULE
 
 NEW_WORD = "eigentlich"
 
@@ -63,7 +65,8 @@ def choose(categories: list[str], size: str = "large") -> list[Fact]:
     for name in categories:
         for fact in CATEGORIES[name]:
             topics.setdefault(fact.topic, []).append(fact)
-    return [f for facts in topics.values() for f in facts[: max(1, round(SIZES[size] * len(facts)))]]
+    return [f for topic, facts in topics.items()
+            for f in facts[: len(facts) if topic == RULE else max(1, round(SIZES[size] * len(facts)))]]
 
 
 def rings(facts: list[Fact]) -> list[list[Fact]]:
@@ -75,12 +78,12 @@ def rings(facts: list[Fact]) -> list[list[Fact]]:
 
 
 def taught(facts: list[Fact]) -> list[Fact]:
-    return [f for f in facts if not held_out(f.value)]
+    return [f for f in facts if f.topic == RULE or not held_out(f.value)]
 
 
 def examined(categories: list[str]) -> list[Fact]:
     """The held-out facts of these categories, the same ones for every size."""
-    return [f for f in choose(categories) if held_out(f.value)]
+    return [f for f in choose(categories) if f.topic != RULE and held_out(f.value)]
 
 
 def pick(rng: np.random.Generator, source: list[Fact], count: int) -> list[Fact]:

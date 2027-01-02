@@ -18,7 +18,10 @@ from pathlib import Path
 from lea import THREADS, Lea, same
 
 COPIES = max(1, min(4, (os.cpu_count() or 1) // 2))  # each holds a whole brain; 6 were hardly faster
-WORTH_IT = 60  # questions, for fewer the copies would take longer to wake than to answer
+WORTH_IT = 60  # questions; for fewer the copies would take longer to wake than to answer
+
+LONG = {"reckoned": 8}  # a sum is worked out in about so many answers
+SPARE = 4 * 2**30  # bytes of memory left to everything else
 
 _twin: Lea | None = None
 _stop = None
@@ -32,9 +35,24 @@ def grade(twin: Lea, task: tuple) -> dict[str, bool]:
     if kind == "judged":
         question, right = rest
         return {kind: twin.judges(question, twin.answer(question)) == right}
+    if kind == "reckoned":
+        a, b = rest
+        return {kind: twin.work_out(a, b)[0] == str(a + b)}
     question, answers = rest
     said = twin.answer(question)
     return {kind: any(same(said, answer) for answer in answers)}
+
+
+def copies_that_fit() -> int:
+    """How many more brains the memory holds. This process has two, Lea and her first copy. Without this
+    bound two trainings at once filled the machine, and the system killed what it found."""
+    try:
+        with open("/proc/meminfo") as info, open("/proc/self/statm") as own:
+            free = next(int(line.split()[1]) * 1024 for line in info if line.startswith("MemAvailable"))
+            brain = int(own.read().split()[1]) * os.sysconf("SC_PAGE_SIZE") / 2
+    except (OSError, StopIteration):  # not a Linux
+        return COPIES
+    return max(1, min(COPIES, int((free - SPARE) / brain)))
 
 
 def _wake(directory: str, stop) -> None:
@@ -56,9 +74,10 @@ def examine(lea: Lea, told: list[tuple], tasks: list[tuple], show: Callable[[int
         show(done)
         if not twin.holds(words, before):
             twin.hear_sentence(list(words), "exam", before)
-    if COPIES > 1 and len(tasks) >= WORTH_IT:
+    copies = copies_that_fit()
+    if copies > 1 and sum(LONG.get(kind, 1) for kind, *_ in tasks) >= WORTH_IT:
         try:
-            return _side_by_side(twin, tasks, lambda done: show(len(told) + done))
+            return _side_by_side(twin, tasks, copies, lambda done: show(len(told) + done))
         except (BrokenProcessPool, OSError) as error:  # out of memory, say: then one after the other
             print(f"Die Prüfung läuft auf einem Kern weiter: {error}", flush=True)
     out = []
@@ -68,7 +87,8 @@ def examine(lea: Lea, told: list[tuple], tasks: list[tuple], show: Callable[[int
     return out
 
 
-def _side_by_side(twin: Lea, tasks: list[tuple], show: Callable[[int], None]) -> list[dict]:
+def _side_by_side(twin: Lea, tasks: list[tuple], copies: int,
+                  show: Callable[[int], None]) -> list[dict]:
     context = multiprocessing.get_context("spawn")  # a server with threads must not fork
     stop, mine = context.Event(), {name: os.environ.get(name) for name in THREADS}
     pool = None
@@ -76,7 +96,7 @@ def _side_by_side(twin: Lea, tasks: list[tuple], show: Callable[[int], None]) ->
         twin.save_copy(Path(folder))
         try:
             os.environ |= dict.fromkeys(THREADS, "1")  # read by each copy as it wakes
-            pool = ProcessPoolExecutor(min(COPIES, len(tasks)), context, _wake, (folder, stop))
+            pool = ProcessPoolExecutor(min(copies, len(tasks)), context, _wake, (folder, stop))
             waiting = futures = [pool.submit(_answer, task) for task in tasks]
             while waiting:
                 finished, waiting = wait(waiting, timeout=0.5, return_when=FIRST_COMPLETED)
